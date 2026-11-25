@@ -4,7 +4,7 @@ A Telegram bot for practicing driving theory questions with spaced repetition le
 
 ## Features
 
-- Support for English, German (Deutsch), and mixed language questions
+- Support for English, German (Deutsch), Arabic (العربية), and mixed language questions
 - Single and multiple-choice questions
 - Image support for questions with diagrams
 - Spaced repetition algorithm for optimal learning
@@ -27,6 +27,7 @@ cp .env.example .env
 3. Place your question JSON files in the parent directory:
    - `driving_theory_questions.json` (English questions)
    - `driving_theory_questions_de.json` (German questions)
+   - `driving_theory_questions_ar.json` (Arabic questions)
 
 4. Run the bot:
 ```bash

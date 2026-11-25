@@ -39,9 +39,10 @@ class QuestionLoader:
             
             self._questions_cache['english'] = await self._load_questions_async("driving_theory_questions.json")
             self._questions_cache['deutsch'] = await self._load_questions_async("driving_theory_questions_de.json")
-            
+            self._questions_cache['arabic'] = await self._load_questions_async("driving_theory_questions_ar.json")
+
             # Build index for fast lookups
-            for lang in ['english', 'deutsch']:
+            for lang in ['english', 'deutsch', 'arabic']:
                 for q in self._questions_cache[lang]:
                     q_id = q.get('id')
                     if q_id:
@@ -131,8 +132,14 @@ class QuestionLoader:
         """Get cached question pool for a language"""
         if language == 'deutsch':
             questions = self._questions_cache.get('deutsch', [])
+        elif language == 'arabic':
+            questions = self._questions_cache.get('arabic', [])
         elif language == 'mixed':
-            questions = self._questions_cache.get('english', []) + self._questions_cache.get('deutsch', [])
+            questions = (
+                self._questions_cache.get('english', [])
+                + self._questions_cache.get('deutsch', [])
+                + self._questions_cache.get('arabic', [])
+            )
         else:
             questions = self._questions_cache.get('english', [])
         

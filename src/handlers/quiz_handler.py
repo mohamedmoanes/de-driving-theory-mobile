@@ -75,8 +75,9 @@ class QuizHandler:
                 f"Please choose your preferred language:\n"
                 f"1. English\n"
                 f"2. Deutsch\n"
-                f"3. Mixed\n\n"
-                f"Reply with 1, 2, or 3"
+                f"3. Mixed\n"
+                f"4. العربية (Arabic)\n\n"
+                f"Reply with 1, 2, 3, or 4"
             )
             context.user_data['awaiting_language'] = True
     
@@ -156,14 +157,19 @@ class QuizHandler:
             'd': 'deutsch',
             '3': 'mixed',
             'mixed': 'mixed',
-            'm': 'mixed'
+            'm': 'mixed',
+            '4': 'arabic',
+            'arabic': 'arabic',
+            'ar': 'arabic',
+            'ع': 'arabic',
+            'عربى': 'arabic'
         }
-        
+
         language = language_map.get(text.lower())
-        
+
         if not language:
             await update.message.reply_text(
-                "Please reply with 1 (English), 2 (Deutsch), or 3 (Mixed)"
+                "Please reply with 1 (English), 2 (Deutsch), 3 (Mixed), or 4 (العربية)"
             )
             return
         
