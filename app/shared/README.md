@@ -4,9 +4,11 @@ Common Kotlin code (`commonMain`) for all targets. The JVM target is set up firs
 
 Currently in `commonMain`:
 
-- `model/` — `Question` and `Category`.
+- `model/` — `Question`, `Category`, `QuestionProgress`, `AnswerState`, and `ProgressZone`.
+- `model/ProgressZones` — pure predicates for the four overlapping progress tabs.
 - `repository/QuestionsRepository` — suspend API used by presentation code.
 - `repository/InMemoryQuestionsRepository` — fake implementation that indexes questions by id and category.
+- `repository/ProgressRepository` and `InMemoryProgressRepository` — per-question answer history and counts.
 
 Tests live in `commonTest`. Run `./gradlew :shared:jvmTest` from `app/`.
 
