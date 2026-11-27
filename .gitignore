@@ -13,3 +13,4 @@ venv/
 app/**/build/
 .idea/
 local.properties
+app/shared/src/androidMain/assets/questions/

@@ -12,4 +12,4 @@ Currently in `commonMain`:
 
 Tests live in `commonTest`. Run `./gradlew :shared:jvmTest` from `app/`.
 
-The models are intentionally small; translations, media references and the generated bundle will be added when the scraper export is implemented.
+Generated question data lives in `../../data/questions/`, produced by `python3 export_app_bundle.py` from the repo root. There is one `<chapterId>.json` per chapter, with each record carrying `text`/`text_de`/`text_ar`, the matching options, answers and explanations, plus `licenses` and `part1` so class pools can be derived at load time. `manifest.json` lists paths, chapter names and checksums. Media is referenced by URL only. Run `./gradlew syncQuestionAssets` from `app/` to copy the bundle into Android assets.
