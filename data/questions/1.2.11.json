@@ -1,0 +1,824 @@
+[
+  {
+    "id": "1.2.11-003",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which are the areas you must not drive into when there is traffic congestion?",
+    "options": [
+      "Crossroads",
+      "Level crossings",
+      "Driveways"
+    ],
+    "correctAnswers": [
+      "Crossroads",
+      "Level crossings"
+    ],
+    "explanation": "In the case of stagnant traffic, the following areas must be kept free for example for emergency vehicles: intersections, level crossings and cross-walks. For residential exits, this rule does not apply. If you notice that someone wants to drive off his property onto the road, you should give the driver the opportunity to enter the road.",
+    "text_de": "Bei stockendem Verkehr müssen bestimmte Bereiche freigehalten werden. Welche sind dies?",
+    "options_de": [
+      "Kreuzungen",
+      "Bahnübergänge",
+      "Grundstückseinfahrten"
+    ],
+    "correctAnswers_de": [
+      "Kreuzungen",
+      "Bahnübergänge"
+    ],
+    "explanation_de": "Bei stockendem Verkehr müssen – beispielsweise für Einsatzfahrzeuge – folgende Bereiche freigehalten werden: Kreuzungen, Bahnübergänge und Fußgängerübergänge. Für Grundstücksausfahrten gilt diese Regel nicht. Wenn Sie bemerken, dass jemand von seinem Grundstück auf die Fahrbahn fahren möchte, sollten sie den Fahrer in den Verkehr einfädeln lassen.",
+    "text_ar": "يجب الابقاء عل بعض الأماكن مفتوحة في حالة تعطل حركة السير. ما هي هذه الأماكن؟",
+    "options_ar": [
+      "التقاطعات",
+      "معابر السكة الحديدية",
+      "مداخل الأراضي الخاصة"
+    ],
+    "correctAnswers_ar": [
+      "التقاطعات",
+      "معابر السكة الحديدية"
+    ],
+    "explanation_ar": "في حالة توقف الطريق يجب إخلاء تلك النطاقات- لمركبات الطوارئ على سبيل المثال-: التقاطعات، المزلقانات، مسارات المشاه. ولا تسري تلك القاعدة على أماكن الخروج من المباني. وعند ملاحظتك رغبة أحدهم في الخروج من المبنى إلى نهر الطريق،يجب عليك السماح له بذلك."
+  },
+  {
+    "id": "1.2.11-004",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which are the areas you must not drive into when there is traffic congestion?",
+    "options": [
+      "Junctions",
+      "Pedestrian crossings",
+      "'Bus stops with \"zig-zag lines\"'"
+    ],
+    "correctAnswers": [
+      "Junctions",
+      "Pedestrian crossings"
+    ],
+    "explanation": "If traffic slows down, you may only enter intersections if you can leave them quickly. Otherwise you have to wait. Also, junctions of cross streets, cross-walks and level crossings are to be kept free. However, this does not apply to bus stops.",
+    "text_de": "Bei stockendem Verkehr müssen bestimmte Bereiche freigehalten werden. Welche sind dies?",
+    "options_de": [
+      "Einmündungen",
+      "Fußgängerüberwege",
+      "'Bushaltestellen mit \"Zick-Zack-Linien\"'"
+    ],
+    "correctAnswers_de": [
+      "Einmündungen",
+      "Fußgängerüberwege"
+    ],
+    "explanation_de": "Bei stockendem Verkehr dürfen Sie erst in Kreuzungen einfahren, wenn Sie sie zügig wieder verlassen können. Ansonsten müssen Sie warten. Auch Einmündungen von Querstraßen sowie Fußgängerüberwege und Bahnübergänge sind frei zu halten. Für die Bushaltestelle gilt dies jedoch nicht.",
+    "text_ar": "يجب الابقاء عل بعض الأماكن مفتوحة في حالة تعطل حركة السير. ما هي هذه الأماكن؟",
+    "options_ar": [
+      "الطرق الفرعية",
+      "ممرات الراجلين",
+      "'محطات الحافلات ذات \"الخطوط المتعرجة\"'"
+    ],
+    "correctAnswers_ar": [
+      "الطرق الفرعية",
+      "ممرات الراجلين"
+    ],
+    "explanation_ar": "في حالة توقف الطريق يُسمح لك بالمرور في التقاطعات فقط عند قدرتك على سرعة القيام بذلك. وإلا يجب عليك التوقف. وأيضا يجب إخلاء مداخل طرق العبور وطرق المشاه والمزلقات، ولا يسري ذلك على مواقف الحافلات."
+  },
+  {
+    "id": "1.2.11-005-B",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-005-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-005-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do?",
+    "options": [
+      "Reduce speed and, if necessary, stop",
+      "Proceed, pulling over onto the pavement",
+      "Speed up and proceed since the oncoming traffic must wait"
+    ],
+    "correctAnswers": [
+      "Reduce speed and, if necessary, stop"
+    ],
+    "explanation": "Due to the traffic sign you have to wait here. The red arrow in your direction indicates that priority is given to oncoming vehicles. In no case may you drive onto the sidewalk. This is reserved solely for pedestrians.",
+    "text_de": "Wie verhalten Sie sich?",
+    "options_de": [
+      "Geschwindigkeit vermindern und nötigenfalls anhalten",
+      "Weiterfahren und auf den Gehweg ausweichen",
+      "Beschleunigt weiterfahren, weil der Gegenverkehr warten muss"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit vermindern und nötigenfalls anhalten"
+    ],
+    "explanation_de": "Aufgrund des Verkehrsschildes müssen Sie hier warten. Der rote Pfeil in Ihrer Fahrtrichtung besagt, dass den entgegenkommenden Fahrzeugen Vorrang zu gewähren ist. In keinem Fall dürfen Sie auf den Gehweg ausweichen. Dieser ist einzig und allein den Fußgängern vorbehalten.",
+    "text_ar": "كيف يجب عليك أن تتصرف؟",
+    "options_ar": [
+      "التخفيض من السرعة والتوقف إن لزم الأمر",
+      "مواصلة السير والتفادي بالسير على طريق المشاة",
+      "مواصلة السير بسرعة متزايدة لأن حركة المرور المعاكسة ملزمة بالإنتظار"
+    ],
+    "correctAnswers_ar": [
+      "التخفيض من السرعة والتوقف إن لزم الأمر"
+    ],
+    "explanation_ar": "بسبب علامة الإرشاد المرورية يجب عليك التوقف هنا. السهم الأحمر في اتجاهك يشير إلى أن المركبات المقابلة لها أولوية المرور. ولا يُسمح لك بأي حال من الأحوال الدخول في طريق المشاه، حيث أنه يعد مستقلًا بذاته وحق خاص للمشاه فقط."
+  },
+  {
+    "id": "1.2.11-006",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "During traffic congestion, what parts of the road infrastructure must be kept clear?",
+    "options": [
+      "Traffic confluences",
+      "Pedestrian crossings",
+      "Bus stops"
+    ],
+    "correctAnswers": [
+      "Traffic confluences",
+      "Pedestrian crossings"
+    ],
+    "explanation": "The pedestrian crossing (“zebra crossing”) is intended to enable pedestrians to cross the road safely and without danger. For this reason, you must leave pedestrian crossings free under all circumstances. If you drive into a junction (or crossing) in slow-moving traffic, there is a risk that you will block oncoming cross traffic or that oncoming traffic turning left will have to wait unnecessarily long. The junction or crossing would thus become even more clogged and traffic would be obstructed more than necessary.",
+    "text_de": "Welche Bereiche im Straßenverkehrsraum müssen bei stockendem Verkehr frei gehalten werden?",
+    "options_de": [
+      "Einmündungen",
+      "Fußgängerüberwege",
+      "Bushaltestellen"
+    ],
+    "correctAnswers_de": [
+      "Einmündungen",
+      "Fußgängerüberwege"
+    ],
+    "explanation_de": "Der Fußgängerüberweg („Zebrastreifen“) soll Fußgängern das sichere und gefahrlose Überqueren der Fahrbahn ermöglichen. Aus diesem Grund musst du Fußgängerüberwege unter allen Umständen frei lassen. Wenn du bei stockendem Verkehr in eine Einmündung (oder Kreuzung) einfährst, besteht die Gefahr, dass du den kommenden Querverkehr blockierst oder entgegenkommende Linksabbieger unnötig lange warten müssen. Die Einmündung oder Kreuzung würde so also zusätzlich noch mehr verstopfen und der Verkehr wird mehr als nötig behindert.",
+    "text_ar": "ما هي الأماكن الموجودة بمنطقة المرور بالطريق التي يجب أن تظل خالية في حالة تباطؤ حركة المرور؟",
+    "options_ar": [
+      "تقاطع الطرق",
+      "أماكن عبور المشاة",
+      "محطات انتظار الأتوبيس"
+    ],
+    "correctAnswers_ar": [
+      "تقاطع الطرق",
+      "أماكن عبور المشاة"
+    ],
+    "explanation_ar": "يهدف معبر المشاة (\"معبر المشاة\") إلى تمكين المشاة من عبور الطريق بأمان وبدون خطر. لهذا السبب ، يجب ترك معابر المشاة خالية في جميع الظروف. إذا كنت تقود في تقاطع طرق (أو معبر) في حركة مرور بطيئة الحركة ، فهناك خطر من أنك ستمنع حركة المرور القادمة أو أن حركة المرور القادمة التي تنعطف يسارًا ستضطر إلى الانتظار لفترة طويلة دون داع. وبذلك يصبح التقاطع أو المعبر أكثر انسدادًا وسيتم إعاقة حركة المرور أكثر من اللازم."
+  },
+  {
+    "id": "1.2.11-007-M",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/1.2.11-007-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/1.2.11-007-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to continue driving straight ahead. What is correct in this situation?",
+    "options": [
+      "I allow the convoy to pass through",
+      "I wait at the stop line",
+      "I cross over the junction"
+    ],
+    "correctAnswers": [
+      "I allow the convoy to pass through",
+      "I wait at the stop line"
+    ],
+    "explanation": "A group of pedestrians, cyclists or motor vehicles, which is traveling together in road traffic, is called a closed association. Closed associations must be clearly marked and must not be interrupted.\nSo you have to wait until all vehicles drove past you and as long as you have to wait at the stop line.",
+    "text_de": "Sie möchten geradeaus weiterfahren. Was ist in dieser Situation richtig?",
+    "options_de": [
+      "Ich lasse den geschlossenen Verband durchfahren",
+      "Ich warte an der Haltlinie",
+      "Ich überquere die Kreuzung"
+    ],
+    "correctAnswers_de": [
+      "Ich lasse den geschlossenen Verband durchfahren",
+      "Ich warte an der Haltlinie"
+    ],
+    "explanation_de": "Als geschlossener Verband wird eine Gruppe von Fußgängern, Radfahrern oder Kraftfahrzeugen bezeichnet, die zusammengehörig im Straßenverkehr unterwegs ist. Geschlossene Verbände müssen eindeutig gekennzeichnet werden und dürfen nicht unterbrochen werden. \nDaher musst du warten bis alle Fahrzeuge an dir vorbeigefahren sind und solange musst du an der Haltelinie warten.",
+    "text_ar": "ترغب في مواصلة السير إلى الأمام. ما هو الصحيح في هذا الموقف؟",
+    "options_ar": [
+      "أترك المجموعة التي تسير معًا تمر",
+      "أنتظر عند خط التوقف",
+      "أعبر تقاطع الطريق"
+    ],
+    "correctAnswers_ar": [
+      "أترك المجموعة التي تسير معًا تمر",
+      "أنتظر عند خط التوقف"
+    ],
+    "explanation_ar": "تسمى مجموعة من المشاة أو راكبي الدراجات أو السيارات ، التي تسير معًا في حركة المرور على الطرق ، جمعية مغلقة. يجب وضع علامة على الجمعيات المغلقة بشكل واضح ويجب عدم مقاطعة.\nلذلك عليك الانتظار حتى تتجاوزك جميع المركبات وطالما عليك الانتظار عند خط التوقف."
+  },
+  {
+    "id": "1.2.11-103-M",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-103-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-103-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to continue driving straight ahead. What is the right course of action?",
+    "options": [
+      "I remain waiting in my lane",
+      "I move to the right if there is sufficient space in the traffic",
+      "I overtake the vehicle alongside me and switch lanes"
+    ],
+    "correctAnswers": [
+      "I remain waiting in my lane",
+      "I move to the right if there is sufficient space in the traffic"
+    ],
+    "explanation": "The car ahead blocks you in your lane. Nevertheless, you should not overtake on the right before the intersection, as this would be too dangerous. Keep your distance, reduce the speed and stop if necessary. Continue straight ahead when the free lane is free and the traffic light turns green. You can only change on the right lane if there is a sufficiently large traffic gap.",
+    "text_de": "Sie möchten geradeaus weiterfahren. Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich bleibe zunächst in meinem Fahrstreifen",
+      "Ich wechsle bei einer ausreichenden Verkehrslücke nach rechts",
+      "Ich überhole das neben mir fahrende Fahrzeug und wechsle den Fahrstreifen"
+    ],
+    "correctAnswers_de": [
+      "Ich bleibe zunächst in meinem Fahrstreifen",
+      "Ich wechsle bei einer ausreichenden Verkehrslücke nach rechts"
+    ],
+    "explanation_de": "Der vorausfahrende Pkw behindert Sie auf Ihrer Fahrspur. Trotzdem sollten Sie vor der Kreuzung nicht mehr rechts überholen, da dies zu gefährlich wäre. Halten Sie Abstand, verringern Sie die Geschwindigkeit und halten Sie gegebenenfalls an. Fahren Sie bei freier Fahrspur und grüner Ampel geradeaus weiter. Auf die rechte Fahrspur können Sie nur wechseln, wenn hier eine ausreichend große Verkehrslücke entsteht.",
+    "text_ar": "ترغب بمتابعة القيادة مباشرة إلى الأمام. كيف تتصرف بشكل صحيح؟",
+    "options_ar": [
+      "أبقى في مساري في بادىء الأمر",
+      "أتحول إلى اليمين عند وجود فجوة مرورية كافية",
+      "أتجاوز المركبة التي تسير بجانبي وأغير المسار"
+    ],
+    "correctAnswers_ar": [
+      "أبقى في مساري في بادىء الأمر",
+      "أتحول إلى اليمين عند وجود فجوة مرورية كافية"
+    ],
+    "explanation_ar": "إذا كانت السيارة التي أمامك تعيقك عن المرور في حارتك، لا ينبغي عليك أيضا التخطي يمينًا عند التقاطع، نظرًا لخطورة ذلك. يمكنك فقط الانتقال إلى الحارة اليمنى في حالة وجود فراغ بها يسمح بذلك."
+  },
+  {
+    "id": "1.2.11-104",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-104_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-104_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-104.mp4"
+    ],
+    "text": "What should you do?",
+    "options": [
+      "Stop before the left turn and keep the central divide clear",
+      "Turn smoothly, so as not to impede following traffic",
+      "Come to a stop in the central divide, where the other car is stopped"
+    ],
+    "correctAnswers": [
+      "Stop before the left turn and keep the central divide clear"
+    ],
+    "explanation": "If tram rails lead through the left turn lane and you want to turn left when the tram approaches, it is important to wait with sufficient distance in front of the tram rails. When the tram passed, you can turn left.",
+    "text_de": "Wie verhalten Sie sich?",
+    "options_de": [
+      "Vor dem Linksabbiegen warten und den Bereich der Mittelinsel frei halten",
+      "Flüssig abbiegen, um die Nachfolgenden nicht zu behindern",
+      "Zunächst im Bereich der Mittelinsel warten, wo der andere Pkw steht"
+    ],
+    "correctAnswers_de": [
+      "Vor dem Linksabbiegen warten und den Bereich der Mittelinsel frei halten"
+    ],
+    "explanation_de": "Führen Straßenbahnschienen durch die Linksabbiegerspur und Sie wollen bei herannahender Straßenbahn links abbiegen, gilt es, mit genügend Abstand vor den Straßenbahnschienen zu warten. Ist die Straßenbahn vorbei, können Sie links abbiegen.",
+    "text_ar": "كيف تتصرف؟",
+    "options_ar": [
+      "أنتظر فبل الانعطاف يساراً و أترك جزيرة المرور خالية",
+      "الانعطاف بلا تردد حتى لا أعيق حركة المرور ورائي",
+      "أنتظر بادىء الأمر عند الجزيرة المرورية حيث تقف السيارة الأخرى"
+    ],
+    "correctAnswers_ar": [
+      "أنتظر فبل الانعطاف يساراً و أترك جزيرة المرور خالية"
+    ],
+    "explanation_ar": "عند المرور على قضبان الترام عند الانعطاف يسارًا ورغبتك في الانعطاف مع مرور الترام في نفس الوقت، يجب عليك التوقف قبل القضبان بمسافة كافية وانتظار مرور الترام، وبعدها يمكنك الانعطاف."
+  },
+  {
+    "id": "1.2.11-105",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-105_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-105_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-105.mp4"
+    ],
+    "text": "What is the right course of action?",
+    "options": [
+      "Slow down",
+      "Accelerate",
+      "Swerve to the left"
+    ],
+    "correctAnswers": [
+      "Slow down"
+    ],
+    "explanation": "If a cyclist who moves to the left drives in front of you, you must not overtake him if the road is narrowed at this point and there is oncoming traffic. A safety distance of 1.5 to 2 meters could not be maintained here.",
+    "text_de": "Welches Verhalten ist richtig?",
+    "options_de": [
+      "Verzögern",
+      "Beschleunigen",
+      "Nach links ausscheren"
+    ],
+    "correctAnswers_de": [
+      "Verzögern"
+    ],
+    "explanation_de": "Fährt vor Ihnen ein Fahrradfahrer, der nach links ausscheren wird, dürfen Sie ihn nicht überholen, wenn die Fahrbahn an dieser Stelle verengt ist und es Gegenverkehr gibt. Ein Sicherheitsabstand von 1,5 bis 2 Meter wäre hier nicht mehr einzuhalten.",
+    "text_ar": "أي تصرف يكون صحيحاً؟",
+    "options_ar": [
+      "الإبطاء",
+      "زيادة السرعة",
+      "لانحراف نحو اليسار"
+    ],
+    "correctAnswers_ar": [
+      "الإبطاء"
+    ],
+    "explanation_ar": "في حالة مرور قائد دراجة أمامك يريد الاصطفاف يسارًا، لا يجب عليك تخطيه في حالة ضيق الطريق أمامك في هذا المكان ووجود مركبات في الاتجاه المقابل. لا يجب هنا الالتزام بمسافة أمان من 1,5 إلى 2 متر."
+  },
+  {
+    "id": "1.2.11-107",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-107_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-107_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-107.mp4"
+    ],
+    "text": "What is the right course of action?",
+    "options": [
+      "Slow down",
+      "Accelerate",
+      "Swerve to the left"
+    ],
+    "correctAnswers": [
+      "Slow down"
+    ],
+    "explanation": "On your side the road narrows. The cyclist will therefore move to the left. Because of oncoming traffic, you cannot overtake him with the required safety distance of 1.5 to 2 meters. That's why you have to wait and stay behind him.",
+    "text_de": "Welches Verhalten ist richtig?",
+    "options_de": [
+      "Verzögern",
+      "Beschleunigen",
+      "Nach links ausscheren"
+    ],
+    "correctAnswers_de": [
+      "Verzögern"
+    ],
+    "explanation_de": "Auf Ihrer Seite gibt es eine Fahrbahnverengung. Der Fahrradfahrer wird daher nach links ausscheren. Wegen des Gegenverkehrs können Sie ihn nicht mit dem gebotenen Sicherheitsabstand von 1,5 bis 2 Meter überholen. Deshalb müssen Sie verzögern und hinter ihm bleiben.",
+    "text_ar": "ما هو التصرف الصحيح؟",
+    "options_ar": [
+      "التباطؤ",
+      "الإسراع",
+      "التفادي يسارا"
+    ],
+    "correctAnswers_ar": [
+      "التباطؤ"
+    ],
+    "explanation_ar": "في حالة ضيق الحارة المرورية أمامك مما يضطر قائد الدراجة إلى الاصطفاف يسارًا، ووجود مركبات مقابلة تمنعك من اللالتزام بمسافة الأمان من 1,5 إلى 2 متر عند التخطي. هنا يجب عليك الالتزام بالسير خلفه."
+  },
+  {
+    "id": "1.2.11-108",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In which situations are you not allowed to enter a junction even though the traffic light is green?",
+    "options": [
+      "If I would have to stop in the middle of the junction because the traffic is backing up",
+      "If asked to stop by a police officer",
+      "If the sign \"Stop. Give way\" is displayed at the junction"
+    ],
+    "correctAnswers": [
+      "If I would have to stop in the middle of the junction because the traffic is backing up",
+      "If asked to stop by a police officer"
+    ],
+    "explanation": "In the following cases, you must not enter a crossroad, even though the traffic light shows \"green\": with slow-moving traffic, as crossings, for example, must remain free for emergency vehicles. Secondly, when police officers regulate traffic and give instructions that deviate from the meanings of the colors of the traffic lights. In general, a green traffic light tells you that you are allowed to drive and overrules other traffic signs that regulate the right of way. Policeman orders have the highest rank and override traffic lights.",
+    "text_de": "In welchen Fällen dürfen Sie nicht in eine Kreuzung einfahren, obwohl die Ampel „Grün“ zeigt?",
+    "options_de": [
+      "Wenn ich auf der Kreuzung warten muss, weil der Verkehr stockt",
+      "Wenn ein Polizeibeamter „Halt“ gebietet",
+      "Wenn an der Kreuzung das Verkehrszeichen „Halt. Vorfahrt gewähren.“ steht"
+    ],
+    "correctAnswers_de": [
+      "Wenn ich auf der Kreuzung warten muss, weil der Verkehr stockt",
+      "Wenn ein Polizeibeamter „Halt“ gebietet"
+    ],
+    "explanation_de": "In folgenden Fällen dürfen Sie nicht in eine Kreuzung einfahren, obwohl die Ampel „Grün“ zeigt: zum einen bei stockendem Verkehr, da Kreuzungen beispielsweise für Einsatzfahrzeuge frei bleiben müssen. Zum anderen, wenn Polizeibeamte den Verkehr regeln und Weisungen geben, die von den Bedeutungen der Farben der Ampeln abweichen. Generell gilt: Eine grüne Ampel steht für „freie Fahrt“ und setzt andere Verkehrszeichen, die die Vorfahrt regeln, außer Kraft. Weisungen von Polizeibeamten besitzen den höchsten Rang und setzen Ampeln außer Kraft.",
+    "text_ar": "في أي حالات لا يسمح لك بالدخول إلى تقاطع الطريق علماً إن الإشارة الضوئية \"خضراء\"؟",
+    "options_ar": [
+      "إذا كان يجب علي الانتظار على التقاطع بسبب الاحتقان المروري",
+      "إذا أعطى الشرطي أمر \"توقف\"",
+      "إذا كان على التقاطع إشارة مرور \"توقف. استجب لأولوية المرور\""
+    ],
+    "correctAnswers_ar": [
+      "إذا كان يجب علي الانتظار على التقاطع بسبب الاحتقان المروري",
+      "إذا أعطى الشرطي أمر \"توقف\""
+    ],
+    "explanation_ar": "في الحالات التالية لا يجب عليك المرور في التقاطع على الرغم أن إشارة المرور خضراء: في حالة توقف الطريق لأن الطريق على سبيل المثال تم إخلاؤه بسبب مركبات الطوارئ. أو في حالة وجود قواعد أو توجيهات من رجال الشرطة تختلف عن أوامر إشارة المرور. وبشكل عام يسري الآتي: اللون الأخضر يعني\"حرية الحركة\" دون الإلتزام بالإشارات التي تحكم المرور. وكذلك إشارات رجال الشرطة تعد أهم من إشارة المرور."
+  },
+  {
+    "id": "1.2.11-109",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In what instances may you not enter a junction, even though you have right of way?",
+    "options": [
+      "- would have to wait in the junction because the traffic in my direction is backing up",
+      "- would impede a vehicle with flashing blue lights and siren",
+      "- want to turn left and would have to wait in the junction because of oncoming traffic"
+    ],
+    "correctAnswers": [
+      "- would have to wait in the junction because the traffic in my direction is backing up",
+      "- would impede a vehicle with flashing blue lights and siren"
+    ],
+    "explanation": "If the traffic slows down, you may enter a crossroad with a green traffic light or right of way only if you can leave it quickly without blocking it. This is particularly important in order to keep the intersection free for police, fire and ambulance emergency vehicles. If you hear a siren, you have to drive carefully to the crossroad and may only continue if you hinder no emergency vehicle. When turning left, you must slowly enter the intersection and wait there until you can drive freely without oncoming traffic.",
+    "text_de": "In welchen Fällen dürfen Sie in eine Kreuzung nicht einfahren, obwohl Sie Vorfahrt haben?",
+    "options_de": [
+      "- in der Kreuzung warten müsste, weil der Verkehr in meiner Fahrtrichtung stockt",
+      "- ein Fahrzeug mit Blaulicht und Einsatzhorn behindern würde",
+      "- links abbiegen möchte und wegen des Gegenverkehrs in der Kreuzung warten müsste"
+    ],
+    "correctAnswers_de": [
+      "- in der Kreuzung warten müsste, weil der Verkehr in meiner Fahrtrichtung stockt",
+      "- ein Fahrzeug mit Blaulicht und Einsatzhorn behindern würde"
+    ],
+    "explanation_de": "Bei stockendem Verkehr dürfen Sie auch bei grüner Ampel oder Vorfahrt nur dann in eine Kreuzung einfahren, wenn Sie sie zügig wieder verlassen können, ohne sie durch Anhalten weiter zu blockieren. Dies ist insbesondere wichtig, um die Kreuzung für Einsatzfahrzeuge von Polizei, Feuerwehr und Notarzt freizuhalten. Hören Sie das Martinshorn, müssen Sie vorsichtig an den Kreuzungsbereich heranfahren und dürfen erst einfahren, wenn Sie kein Einsatzfahrzeug behindern. Beim Linksabbiegen müssen Sie langsam in die Kreuzung einfahren und dort so lange warten, bis Sie freie Fahrt ohne Gegenverkehr haben.",
+    "text_ar": "في أي الحالات لا يسمح لك بالدخول إلى تقاطع الطريق مع أن لديك حق أولوية المرور؟",
+    "options_ar": [
+      "- كان يجب علي الانتظار في التقاطع بسبب نشوء احتقان مروري في اتجاه سيري",
+      "- كنت سأعرقل سيارة بضوء وامض أزرق و صفارة إنذار",
+      "- كنت أرغب بالانعطاف يساراً وتَوَجَب علي الانتظار في التقاطع بسبب حركة المرور المعاكسة"
+    ],
+    "correctAnswers_ar": [
+      "- كان يجب علي الانتظار في التقاطع بسبب نشوء احتقان مروري في اتجاه سيري",
+      "- كنت سأعرقل سيارة بضوء وامض أزرق و صفارة إنذار"
+    ],
+    "explanation_ar": "في حالة توقف حركة المرور يًسمح لك أيضا بالمرور في التقاطع بينما الإشارة خضراء، فقط إذا أمكنك القيام بذلك بسرعة دون إعاقة الآخرين. ويعد ذلك مهما من أجل إخلاء الطريق لمركبات الطوارئ كسيارات الشرطة وإطفاء الحريق والطوارئ. وعند سماعك لصفارات الإنذار يجب عليك المرور في التقاطع بحرص وفقط عند التأكد من عدم إعاقة مركبات الطوارئ. وعند الانعطاف يسارًا يجب عليك القيام بذلك ببطء في التقاطع والانتظار طويلا حتى تتمكن من المرور دون وجود مركبات مقابلة."
+  },
+  {
+    "id": "1.2.11-110-M",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-110-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-110-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-110-M.mp4"
+    ],
+    "text": "Why must you slow down here and be ready to brake?",
+    "options": [
+      "- cyclist",
+      "- [green] vehicle",
+      "- pedestrian"
+    ],
+    "correctAnswers": [
+      "- cyclist"
+    ],
+    "explanation": "You don't have to slow down because of pedestrians. He is far enough away from the constriction. The red vehicle is standing and is therefore no reason to slow down as well. However, reduce the speed because of the cyclist. He could change lanes without a hand signal and bring about a dangerous situation.",
+    "text_de": "Warum müssen Sie hier verzögern und bremsbereit sein?",
+    "options_de": [
+      "- Radfahrers",
+      "- [grünen] Fahrzeugs",
+      "- Fußgängers"
+    ],
+    "correctAnswers_de": [
+      "- Radfahrers"
+    ],
+    "explanation_de": "Wegen des Fußgängers müssen Sie nicht langsamer fahren, er ist weit genug von der Engstelle entfernt. Das rote Fahrzeug steht und ist ebenfalls kein Grund abzubremsen. Verringern Sie jedoch wegen des Fahrradfahrers die Geschwindigkeit. Er könnte unangekündigt auf die Fahrbahn wechseln und eine gefährliche Situation herbeiführen.",
+    "text_ar": "لم عليك أن تبطئ هنا وتكون مستعدا للفرملة؟",
+    "options_ar": [
+      "- الدراجة الهوائية",
+      "- السيارة [الخضراء]",
+      "- الشخص الراجل"
+    ],
+    "correctAnswers_ar": [
+      "- الدراجة الهوائية"
+    ],
+    "explanation_ar": "لا يتحتم عليك الكبح لوجود شخص مترجل، حيث إنه يبعد عنك بمسافة كافية. وكذلك السيارة الحمراء لا تعد سببا للكبح. ولكن اخفض سرعتك بسبب وجود دراجة هوائية، حيث إنها قد تنعطف دون سابق إنذار مما يسبب خطورة."
+  },
+  {
+    "id": "1.2.11-111",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-111_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-111_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-111.mp4"
+    ],
+    "text": "Why do you have to continue to brake?",
+    "options": [
+      "- refuse truck",
+      "- blue truck",
+      "- cyclist"
+    ],
+    "correctAnswers": [
+      "- refuse truck",
+      "- blue truck"
+    ],
+    "explanation": "A garbage truck comes towards the blue truck and forces him to stop. Since the garbage truck could swing out and get on your lane as it turns, you'll need to wait for the vehicle to be properly merged. The cyclist is no reason for braking.",
+    "text_de": "Warum müssen Sie weiterhin bremsen?",
+    "options_de": [
+      "- Müllfahrzeugs",
+      "- blauen Lkws",
+      "- Radfahrers"
+    ],
+    "correctAnswers_de": [
+      "- Müllfahrzeugs",
+      "- blauen Lkws"
+    ],
+    "explanation_de": "Dem blauen Lkw kommt ein Müllauto entgegen und zwingt ihn zum Anhalten. Da das Müllfahrzeug beim Abbiegen ausschwenken und auf Ihre Spur geraten könnte, müssen Sie warten, bis das Fahrzeug richtig eingeordnet ist. Der Radler ist kein Bremsgrund.",
+    "text_ar": "لم عليك أن تواصل الفرملة؟",
+    "options_ar": [
+      "- سيارة جمع القمامة",
+      "- الشاحنة الزرقاء",
+      "- الدراجة الهوائية"
+    ],
+    "correctAnswers_ar": [
+      "- سيارة جمع القمامة",
+      "- الشاحنة الزرقاء"
+    ],
+    "explanation_ar": "الشاحنة الزرقاء تقابلها عربة نقل القمامة مما يجبرها على التوقف. ولأن عربة نقل القمامة عند انعطافها قد يتساقط منها بعض المحتويات التي قد تعترض طريقك، لذلك يجب عليك انتظارها حتى تصطف بشكل صحيح. ولا يعتبر وجود دراجة سببًا للكبح."
+  },
+  {
+    "id": "1.2.11-112",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-112_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-112_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-112.mp4"
+    ],
+    "text": "You want to drive straight ahead. What should you do?",
+    "options": [
+      "- at the stop line",
+      "- between the yellow and the blue vehicle",
+      "- directly behind the yellow vehicle"
+    ],
+    "correctAnswers": [
+      "- at the stop line"
+    ],
+    "explanation": "In case of halting traffic, you are not allowed to block any intersection or T-junction despite the green traffic light or right of way. You may need to wait at the stop line and cannot close up until the front vehicles are far enough away.",
+    "text_de": "Sie möchten geradeaus fahren. Wie sollten Sie sich verhalten?",
+    "options_de": [
+      "- an der Haltlinie",
+      "- zwischen dem gelben und dem blauen Fahrzeug",
+      "- unmittelbar hinter dem gelben Fahrzeug"
+    ],
+    "correctAnswers_de": [
+      "- an der Haltlinie"
+    ],
+    "explanation_de": "Bei stockendem Verkehr dürfen Sie trotz grüner Ampel oder Vortritt keine Kreuzung oder Einmündung blockieren. Gegebenenfalls müssen Sie an der Haltelinie warten und können erst aufschließen, wenn die vorderen Fahrzeuge weit genug entfernt sind.",
+    "text_ar": "أنتم تودّون القيادة إلى الأمام. كيف يجب عليكم التّصرف؟",
+    "options_ar": [
+      "- على خط التّوقف",
+      "- بين السيارة الصفراء والسيارة الزرقاء",
+      "- خلف السيارة الصفراء مباشرة"
+    ],
+    "correctAnswers_ar": [
+      "- على خط التّوقف"
+    ],
+    "explanation_ar": "في حالة توقف حركة المرور لا يُسمح لك بتعطيل التقاطع أو مفترق الطرق على الرغم من الإشارة الخضراء أو أولوية المرور. وإذا لزم الأمر يجب عليك الانتظار في خط التوقف وعدم المرور إلا عند ابتعاد السيارات التي أمامك بالقدر الكافي."
+  },
+  {
+    "id": "1.2.11-113-M",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-113-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-113-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-113-M.mp4"
+    ],
+    "text": "When may you begin driving?",
+    "options": [
+      "Once the truck driver has made a hand signal clearly yielding his right of way",
+      "If I do not endanger or significantly impede the cross traffic",
+      "Immediately because the truck driver is urging me to do so"
+    ],
+    "correctAnswers": [
+      "Once the truck driver has made a hand signal clearly yielding his right of way",
+      "If I do not endanger or significantly impede the cross traffic"
+    ],
+    "explanation": "The truck was signaled by flasher that he waives his right of way. Therefore, is after the truck driver has clearly waived with hands on his priority right and if you do not endangering the cross traffic or not substantially behinderst.",
+    "text_de": "Wann dürfen Sie losfahren?",
+    "options_de": [
+      "Nachdem der Lkw-Fahrer mit Handzeichen eindeutig auf seine Vorfahrt verzichtet hat",
+      "Wenn ich den Querverkehr nicht gefährde oder nicht wesentlich behindere",
+      "Sofort, da der Lkw-Fahrer mich dazu auffordert"
+    ],
+    "correctAnswers_de": [
+      "Nachdem der Lkw-Fahrer mit Handzeichen eindeutig auf seine Vorfahrt verzichtet hat",
+      "Wenn ich den Querverkehr nicht gefährde oder nicht wesentlich behindere"
+    ],
+    "explanation_de": "Der Lkw hat per Lichthupe signalisiert, dass er auf seine Vorfahrt verzichtet. Deswegen ist, nachdem der Lkw-Fahrer mit Handzeichen eindeutig auf seine Vorfahrt verzichtet hat richtig und wenn du den Querverkehr nicht gefährdest oder nicht wesentlich behinderst.",
+    "text_ar": "متى يجوز لك التحرك؟",
+    "options_ar": [
+      "بعد أن يتخلى قائد الشاحنة من خلال إشارة واضحة بيده عن حقه في أولوية السير",
+      "إن لم أشكل خطرًا على حركة المرور المتقاطع أو لم أعيقها بشدَّة",
+      "على الفور، لأن قائد الشاحنة طلب مني هذا"
+    ],
+    "correctAnswers_ar": [
+      "بعد أن يتخلى قائد الشاحنة من خلال إشارة واضحة بيده عن حقه في أولوية السير",
+      "إن لم أشكل خطرًا على حركة المرور المتقاطع أو لم أعيقها بشدَّة"
+    ],
+    "explanation_ar": "وأشار الشاحنة التي كتبها المتعري أنه يتنازل عن حقه في الطريق. ولذلك، بعد أن تنازلت عن سائق شاحنة بشكل واضح مع اليدين على حق الاولوية بالنسبة له، وإذا كنت لا تهدد حركة المرور عبر أم لا behinderst إلى حد كبير."
+  },
+  {
+    "id": "1.2.11-114-M",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/1.2.11-114-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/1.2.11-114-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/1.2.11-114-M.mp4"
+    ],
+    "text": "When may you take the turn?",
+    "options": [
+      "Only once the truck driver has used a hand signal to clearly indicate he is foregoing his right of way",
+      "Only if I do not endanger or significantly impede the cross traffic",
+      "Immediately, because the truck driver is prompting me to do that"
+    ],
+    "correctAnswers": [
+      "Only once the truck driver has used a hand signal to clearly indicate he is foregoing his right of way",
+      "Only if I do not endanger or significantly impede the cross traffic"
+    ],
+    "explanation": "As you want to turn left, oncoming traffic has priority. Only when the lorry driver gives up his right of way with a clear hand signal can you pass with due regard for oncoming traffic. Flashing your lights is not sufficient here.",
+    "text_de": "Wann dürfen Sie abbiegen?",
+    "options_de": [
+      "Erst, wenn der Lkw-Fahrer mit Handzeichen eindeutig auf seine Vorfahrt verzichtet hat",
+      "Nur, wenn ich den Querverkehr nicht gefährde oder nicht wesentlich behindere",
+      "Sofort, da der Lkw-Fahrer mich dazu auffordert"
+    ],
+    "correctAnswers_de": [
+      "Erst, wenn der Lkw-Fahrer mit Handzeichen eindeutig auf seine Vorfahrt verzichtet hat",
+      "Nur, wenn ich den Querverkehr nicht gefährde oder nicht wesentlich behindere"
+    ],
+    "explanation_de": "Da du nach links abbiegen möchtest hat der Gegenverkehr Vorrang. Erst wenn der Lkw-Fahrer mit eindeutigen Handzeichen auf seine Vorfahrt verzichtet, kannst du unter Beachtung des Querverkehrs passieren. Die Lichthupe reicht hier nicht aus.",
+    "text_ar": "متى يجوز لك الانعطاف؟",
+    "options_ar": [
+      "فقط، بعد أن تخلى قائد الشاحنة من خلال إشارة واضحة بيده عن حقه في أولوية السير",
+      "فقط، إن لم أشكل خطرًا على حركة المرور المتقاطع أو لم أعيقها بشكل جوهري",
+      "على الفور، لأن قائد الشاحنة طلب مني هذا"
+    ],
+    "correctAnswers_ar": [
+      "فقط، بعد أن تخلى قائد الشاحنة من خلال إشارة واضحة بيده عن حقه في أولوية السير",
+      "فقط، إن لم أشكل خطرًا على حركة المرور المتقاطع أو لم أعيقها بشكل جوهري"
+    ],
+    "explanation_ar": "عندما تريد الانعطاف يسارًا ، تكون الأولوية لحركة المرور القادمة. فقط عندما يتخلى سائق الشاحنة عن حقه في المرور بإشارة يدوية واضحة ، يمكنك المرور مع المراعاة الواجبة لحركة المرور القادمة. وميض الأضواء الخاصة بك ليس كافيا هنا."
+  },
+  {
+    "id": "1.2.11-201-M",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-201-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-201-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to drive straight ahead. What should you do if the [red] truck immediately drives off on “green”?",
+    "options": [
+      "I wait and allow the truck to move off",
+      "I give a warning signal if necessary",
+      "I also drive off immediately"
+    ],
+    "correctAnswers": [
+      "I wait and allow the truck to move off",
+      "I give a warning signal if necessary"
+    ],
+    "explanation": "You should wait here and let the truck move off, giving warning signs if necessary as it appears to be turning right. (Turn signal right)",
+    "text_de": "Sie möchten geradeaus fahren. Wie sollten Sie sich verhalten, wenn der [rote] Lkw bei „Grün“ sofort losfährt?",
+    "options_de": [
+      "Ich warte und lasse den Lkw losfahren",
+      "Ich gebe gegebenenfalls Warnzeichen",
+      "Ich fahre auch sofort los"
+    ],
+    "correctAnswers_de": [
+      "Ich warte und lasse den Lkw losfahren",
+      "Ich gebe gegebenenfalls Warnzeichen"
+    ],
+    "explanation_de": "Du solltest hier warten und den Lkw losfahren lassen und gegebenenfalls Warnzeichen geben da er nach rechts abzubiegen scheint. (Blinker rechts)",
+    "text_ar": "ترغب في السير إلى الأمام مباشرة. كيف ينبغي عليك التصرف إذا تحركت الشاحنة [الحمراء] على الفور عندما تصبح إشارة المرور \"خضراء\"؟",
+    "options_ar": [
+      "أنتظر وأترك الشاحنة تتحرك",
+      "أعطي إشارة تحذير عند الضرروة",
+      "أتحرك على الفور أيضاً"
+    ],
+    "correctAnswers_ar": [
+      "أنتظر وأترك الشاحنة تتحرك",
+      "أعطي إشارة تحذير عند الضرروة"
+    ],
+    "explanation_ar": "يجب عليك الانتظار هنا وترك الشاحنة بالسيارة باتجاه آخر، وأين علامات التحذير المناسبة لأنه يبدو أن يمينا. (المؤشر الأيمن)"
+  },
+  {
+    "id": "1.2.11-202-M",
+    "categoryId": "1.2.11",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-202-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-202-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.11-202-M.mp4"
+    ],
+    "text": "You want to drive straight ahead. Where should you position yourself in this situation?",
+    "options": [
+      "On the right behind the truck",
+      "On the left behind the truck",
+      "Directly behind the motorbike"
+    ],
+    "correctAnswers": [
+      "On the right behind the truck"
+    ],
+    "explanation": "The truck swerves to turn right, wait until the turn is completed. Then you can drive straight ahead.",
+    "text_de": "Sie möchten geradeaus fahren. Wo sollten Sie sich in dieser Situation positionieren?",
+    "options_de": [
+      "Rechts hinter dem Lkw",
+      "Links hinter dem Lkw",
+      "Direkt hinter dem Motorrad"
+    ],
+    "correctAnswers_de": [
+      "Rechts hinter dem Lkw"
+    ],
+    "explanation_de": "Der Lkw schert aus zum Rechtabbiegen, warten Sie bis der Abbiegevorgang abgeschlossen ist. Danach können Sie geradeausfahren.",
+    "text_ar": "ترغب في السير إلى الأمام مباشرة. أين ينبغي عليك التموضع في هذا الموقف؟",
+    "options_ar": [
+      "يمينًا خلف الشاحنة",
+      "يسارًا خلف الشاحنة",
+      "خلف الدراجة النارية مباشرة"
+    ],
+    "correctAnswers_ar": [
+      "يمينًا خلف الشاحنة"
+    ],
+    "explanation_ar": "الشاحنة انحرفت إلى يمينا، تنتظر الانتهاء من عملية الانحناء هي. ثم يمكنك الذهاب مباشرة.\n\nThe truck swerved to the right turn, wait for completion by the bending process is. You can then go straight.\n\nDer Lkw schert aus zum Rechtabbiegen, warten Sie bis der Abbiegevorgang abgeschlossen ist. Danach können Sie geradeausfahren."
+  }
+]

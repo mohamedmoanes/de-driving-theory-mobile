@@ -1,0 +1,238 @@
+[
+  {
+    "id": "2.2.13-001",
+    "categoryId": "2.2.13",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where must you use a parking disc for parking?",
+    "options": [
+      "At a defective parking meter",
+      "Where stipulated by traffic signs",
+      "In a no-waiting area"
+    ],
+    "correctAnswers": [
+      "At a defective parking meter",
+      "Where stipulated by traffic signs"
+    ],
+    "explanation": "Wherever traffic signs dictate, the car driver must use a parking disc. It is also used when a defective parking meter makes the withdrawal of a valid parking ticket impossible. The use of a parking disc for a limited stopping restriction does not entitle you to park here for more than three minutes.",
+    "text_de": "Wo müssen Sie zum Parken eine Parkscheibe benutzen?",
+    "options_de": [
+      "An einer defekten Parkuhr",
+      "Wo es durch Verkehrszeichen angeordnet ist",
+      "Im eingeschränkten Haltverbot"
+    ],
+    "correctAnswers_de": [
+      "An einer defekten Parkuhr",
+      "Wo es durch Verkehrszeichen angeordnet ist"
+    ],
+    "explanation_de": "Überall dort, wo Verkehrszeichen dies vorschreiben, muss der/die Kfz-FahrerIn eine Parkscheibe benutzen. Sie kommt ebenfalls zum Einsatz, wenn eine defekte Parkuhr das Ziehen eines gültigen Parkscheins unmöglich macht. Die Nutzung einer Parkscheibe im eingeschränkten Halteverbot berechtigt Sie nicht dazu, hier länger als drei Minuten zu parken.",
+    "text_ar": "أين ومتى يتعين عليك استعمال قرص تحديد مدة الوقوف؟",
+    "options_ar": [
+      "عندما يكون عداد موقف السيارات معطلا",
+      "عندما تشير علامات الطريق إلى ذلك",
+      "في المناطق ذات منع التوقف المحدود"
+    ],
+    "correctAnswers_ar": [
+      "عندما يكون عداد موقف السيارات معطلا",
+      "عندما تشير علامات الطريق إلى ذلك"
+    ],
+    "explanation_ar": "أينما وُجدت إشارات مرور هنا فإن ذلك يحتم علي قائد المركبة أن يستخدم قرص تحديد مدة وقوف السيارات. كما يُستخدم في حالة ما إذا كان عداد انتظار السيارات التالف يجعل عملية سحب تذكرة الوقوف السارية غير ممكنة. حيث إن استخدام قرص تحديد مدة وقوف السيارات في المناطق التي يُحذر فيها الوقوف لا يُجيز لك التوقف هنا لأكثر من ثلاث دقائق."
+  },
+  {
+    "id": "2.2.13-002",
+    "categoryId": "2.2.13",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The time on a parking meter has not yet run out. What do you do?",
+    "options": [
+      "- use the time left on the meter without inserting more money",
+      "- not use the time left on the meter",
+      "- only use the time left on the meter when using a parking disc"
+    ],
+    "correctAnswers": [
+      "- use the time left on the meter without inserting more money"
+    ],
+    "explanation": "If a parking meter has not yet expired, you may use the rest of the parking time and leave your vehicle for free at the parking lot for the remaining time. You do not need a parking disc for this.",
+    "text_de": "Eine Parkuhr ist noch nicht abgelaufen. Wie verhalten Sie sich?",
+    "options_de": [
+      "- ausnutzen, ohne die Parkuhr erneut zu betätigen",
+      "- nicht ausnutzen",
+      "- nur ausnutzen, wenn Sie eine Parkscheibe verwenden"
+    ],
+    "correctAnswers_de": [
+      "- ausnutzen, ohne die Parkuhr erneut zu betätigen"
+    ],
+    "explanation_de": "Wenn eine Parkuhr noch nicht abgelaufen ist, dürfen Sie die restliche Parkzeit nutzen und Ihr Fahrzeug für die verbleibende Zeit kostenfrei auf dem dortigen Parkplatz abstellen. Dazu benötigen Sie keine Parkscheibe.",
+    "text_ar": "لم تنتهي بعد مدة الركن التي تشير إليها عداد موقف السيارت، ما الذي يمكنك فعله في هذه الحالة؟",
+    "options_ar": [
+      "- يمكنك الاستفادة منها دون الحاجة إلى تفعيل ساعة الوقوف من جديد",
+      "- لا يمكنك الاستفادة منها",
+      "- يمكن الاستفادة منها فقط عند استخدام قرص تحديد مدة الوقوف"
+    ],
+    "correctAnswers_ar": [
+      "- يمكنك الاستفادة منها دون الحاجة إلى تفعيل ساعة الوقوف من جديد"
+    ],
+    "explanation_ar": "في حالة عدم انتهاء وقت انتظار السيارة فبإمكانك أن تستخدم المتبقي من وقت الانتظار و تترك سيارتك مجانًا في موقف السيارات المحلي لبقية المدة المستحقة، وذلك دون الحاجة إلي قرص تحديد مدة وقوف السيارات."
+  },
+  {
+    "id": "2.2.13-003",
+    "categoryId": "2.2.13",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "At 10.40, you enter an area where parking is allowed for 2 hours when using a parking disc. What time must you set on the parking disc?",
+    "options": [
+      "11.00",
+      "12.40",
+      "13.00"
+    ],
+    "correctAnswers": [
+      "11.00"
+    ],
+    "explanation": "The pointer of the disc should be adjusted to the stroke of half an hour following the time of parking. If you arrive at 10.40 hours, the pointer should be at 11.00. Thereby the parking duration does not matter.",
+    "text_de": "Sie kommen um 10.40 Uhr in einem Bereich an, in dem mit Parkscheibe 2 Stunden lang geparkt werden darf. Welche Uhrzeit müssen Sie auf der Parkscheibe einstellen?",
+    "options_de": [
+      "11.00 Uhr",
+      "12.40 Uhr",
+      "13.00 Uhr"
+    ],
+    "correctAnswers_de": [
+      "11.00 Uhr"
+    ],
+    "explanation_de": "Der Zeiger der Scheibe ist auf den Strich der halben Stunde einzustellen, die dem Zeitpunkt des Anhaltens folgt. Bei einer Ankunft um 10.40 Uhr ist der Zeiger auf 11.00 Uhr zu stellen. Die Parkdauer spielt dabei keine Rolle.",
+    "text_ar": "تصل على الساعة 10 و40 دقيقة إلى مكان يُسمح فيه بالركن لمدة ساعتين مع استخدام قرص تحديد مدة التوقف. ما هو التوقيت الذي عليك ضبطه على القرص؟",
+    "options_ar": [
+      "الساعة الحادية عشر صباحا",
+      "الساعة 12 و40 دقيقة",
+      "الساعة الواحدة بعد الظهر"
+    ],
+    "correctAnswers_ar": [
+      "الساعة الحادية عشر صباحا"
+    ],
+    "explanation_ar": "يجب ضبط مؤشر القرص علي نصف ساعة من بعد لحظة الوقوف. فإذا قدمت في الساعة 10:40 فيجب أن يكون المؤشر على الساعة 11:00.ولا تلعب مدة الوقوف هنا أي دور."
+  },
+  {
+    "id": "2.2.13-004",
+    "categoryId": "2.2.13",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to park in a car park where there is a parking-ticket machine. What must you remember?",
+    "options": [
+      "Place a valid parking ticket in your vehicle so it is easy to read from outside",
+      "Do not exceed the parking time indicated on the parking ticket",
+      "A parking ticket is never needed when using a parking disc"
+    ],
+    "correctAnswers": [
+      "Place a valid parking ticket in your vehicle so it is easy to read from outside",
+      "Do not exceed the parking time indicated on the parking ticket"
+    ],
+    "explanation": "The car driver must put the valid parking ticket from in the vehicle so that it is visible from the outside. Avoid exceeding the parking time printed on the receipt, also referred to as a parking ticket. A parking disc as a replacement for a parking ticket is only valid if the parking meter is defective.",
+    "text_de": "Sie wollen auf einem Platz mit Parkscheinautomat parken. Was haben Sie zu beachten?",
+    "options_de": [
+      "Gültigen Parkschein am Fahrzeug so anbringen, dass er von außen gut lesbar ist",
+      "Die auf dem Parkschein angegebene Parkzeit nicht überschreiten",
+      "Ein Parkschein ist immer überflüssig, wenn Sie eine Parkscheibe benutzen"
+    ],
+    "correctAnswers_de": [
+      "Gültigen Parkschein am Fahrzeug so anbringen, dass er von außen gut lesbar ist",
+      "Die auf dem Parkschein angegebene Parkzeit nicht überschreiten"
+    ],
+    "explanation_de": "Der/die Kfz-FahrerIn muss den gültigen Parkschein von außen gut sichtbar im Fahrzeug ablegen. Vermeiden Sie es, die auf dem auch als Parkticket bezeichneten Beleg aufgedruckte Parkzeit zu überschreiten. Eine Parkscheibe als Ersatz für einen Parkschein ist nur dann gültig, wenn die Parkuhr oder der Parkautomat defekt sind.",
+    "text_ar": "تريد ركن السيارة في مكان للركن مزود بآلة تذاكر لركن السيارات. ما الذي عليك الانتباه إليه؟",
+    "options_ar": [
+      "وضع تذكرة ركن صالحة على السيارة بحيث تكون مقروئة بوضوح",
+      "عدم تجاوز مدة الركن المشار إليها بالتذكرة",
+      "لا حاجة لتذكرة الركون إذا كنت تستخدم قرص تحديد مدة وقوف السيارات"
+    ],
+    "correctAnswers_ar": [
+      "وضع تذكرة ركن صالحة على السيارة بحيث تكون مقروئة بوضوح",
+      "عدم تجاوز مدة الركن المشار إليها بالتذكرة"
+    ],
+    "explanation_ar": "يجب علي قائد المركبة أن يضع تذكرة الانتظار السارية في مكان ظاهر بشكل جيد من خارج السيارة. كذلك تجنب تجاوز وقت الانتظار المطبوع علي الايصال الذي يشار إليه أيضًا باسم تذكرة وقوف السيارات. و يعتبر قرص تحديد مدة وقوف السيارات بديلًا مناسبًا لتذكرة الانتظار في حالة كان عداد انتظار السيارات معطلًا."
+  },
+  {
+    "id": "2.2.13-101",
+    "categoryId": "2.2.13",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When may you remain parked at a parking meter without activating it?",
+    "options": [
+      "To allow people to get in and out of the vehicle",
+      "To load and unload the vehicle",
+      "To do some quick shopping"
+    ],
+    "correctAnswers": [
+      "To allow people to get in and out of the vehicle",
+      "To load and unload the vehicle"
+    ],
+    "explanation": "After field work, the lighting and signaling device must be cleaned if necessary. The parking time doesn't need to be monitored while entering or exiting and loading or unloading. When driving slowly up to the priority road, the road must be sufficiently visible.",
+    "text_de": "Wozu darf an nicht laufenden Parkuhren gehalten werden?",
+    "options_de": [
+      "Zum Ein- oder Aussteigen",
+      "Zum Be- oder Entladen",
+      "Zu einem kurzen Einkauf"
+    ],
+    "correctAnswers_de": [
+      "Zum Ein- oder Aussteigen",
+      "Zum Be- oder Entladen"
+    ],
+    "explanation_de": "Die Parkzeit braucht beim Ein- oder Aussteigen sowie zum Be- oder Entladen nicht überwacht werden.",
+    "text_ar": "ما ها الأسباب التي تسمح بالتوقف عند ساعات الركن المعطّلة؟",
+    "options_ar": [
+      "للنزول والصعود من السيارة",
+      "لتحميل وتفريغ الحمولة",
+      "للتسوق بسرعة"
+    ],
+    "correctAnswers_ar": [
+      "للنزول والصعود من السيارة",
+      "لتحميل وتفريغ الحمولة"
+    ],
+    "explanation_ar": "بعد العمل الميداني يجب تنظيف معدات الإضاءة و أجهزة الإشارة في حالة لزم الأمر. كما لا ينبغي مراقبة وقت انتظار السيارات عند الدخول أو الخروج و أيضا عند التحميل أو التفريغ. في حالة القيادة ببطء في طريق رئيسي يجب أن يكون الطريق مرئيا بما فيه الكفاية."
+  }
+]

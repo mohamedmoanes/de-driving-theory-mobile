@@ -1,0 +1,648 @@
+[
+  {
+    "id": "1.2.36-001",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A police officer is regulating the traffic at a crossroads even though the traffic lights are in operation. What applies?",
+    "options": [
+      "The police officer's signals",
+      "The traffic light signals",
+      "The traffic signs governing priority"
+    ],
+    "correctAnswers": [
+      "The police officer's signals"
+    ],
+    "explanation": "Road traffic regulations have a defined ranking, which you must observe. Thus, a police officer is superior to everything else. Followed by traffic lights, which in turn are above the traffic signs. If there are no traffic signs, traffic lights or police, the rule \"left yields to right\" applies.",
+    "text_de": "Ein Polizeibeamter regelt auf einer Kreuzung den Verkehr, obwohl die Ampeln in Betrieb sind. Was gilt?",
+    "options_de": [
+      "Die Zeichen des Polizeibeamten",
+      "Die Lichtzeichen der Ampeln",
+      "Die vorfahrtregelnden Verkehrszeichen"
+    ],
+    "correctAnswers_de": [
+      "Die Zeichen des Polizeibeamten"
+    ],
+    "explanation_de": "Bei der Verkehrsregelung im Straßenverkehr gibt es eine festgelegte Rangordnung, die Sie beachten müssen. Demnach ist ein Polizeibeamter allem anderen übergeordnet. Danach sind die Lichtzeichen der Ampeln zu befolgen, die wiederum über den Verkehrszeichen stehen. Gibt es weder Verkehrsschilder noch Ampeln oder Polizisten, gilt die Regel „rechts vor links“.",
+    "text_ar": "يقوم شرطي المرور بتنظيم حركة المرور على أحد التقاطعات رغم وجود الإشارات الضوئية المشغلة. ما الذي يجب اتباعه؟",
+    "options_ar": [
+      "إشارات شرطي المرور",
+      "الإشارات الضوئية",
+      "الإشارات المرورية الموجودة في قانون أولوية السير"
+    ],
+    "correctAnswers_ar": [
+      "إشارات شرطي المرور"
+    ],
+    "explanation_ar": "توجد تدرجات قانونية يجب عليك اتباعها تنص عليها لوائح المرور والتي تنظم حركة السير. حيث أن ضابط الشرطة هو صاحب الكلمة الأولى، ويتبعه الإشارات الضوئية لإشارة المرور والتي تتفوق على علامات المرور. وفي حالة عدم وجود علامات إرشاد أو إشارات ضوئية أو رجال المرور، تسري قاعدة \"أولوية المرور لليمين\"."
+  },
+  {
+    "id": "1.2.36-002",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A police officer is regulating the traffic at a crossroads where there are also traffic signs governing priority. What applies?",
+    "options": [
+      "The police officer's signals",
+      "The traffic signs governing priority",
+      "'The rule \"right before left\"'"
+    ],
+    "correctAnswers": [
+      "The police officer's signals"
+    ],
+    "explanation": "The instructions of the policeman have the highest priority. You have to obey, no matter what the signs say. The following order of priority of the traffic regulation applies: The police officer has the highest authority. Traffic lights are superior to traffic signs. Traffic signs are superior to the basic rule \"left yields to right\".",
+    "text_de": "Ein Polizeibeamter regelt den Verkehr auf einer Kreuzung, an der vorfahrtregelnde Verkehrszeichen aufgestellt sind. Was gilt?",
+    "options_de": [
+      "Die Zeichen des Polizeibeamten",
+      "Die vorfahrtregelnden Verkehrszeichen",
+      "'Die Regel \"rechts vor links\"'"
+    ],
+    "correctAnswers_de": [
+      "Die Zeichen des Polizeibeamten"
+    ],
+    "explanation_de": "Die Anordnungen und Weisungen des Polizisten haben oberste Priorität. Ihnen ist Folge zu leisten, es ist dann egal, was auf den Schildern steht. Es besteht folgende Rangfolge der Verkehrsregelung: Oberste Autorität hat der/die PolizistIn. Ampeln sind Verkehrszeichen übergeordnet. Verkehrszeichen sind der Grundregel „rechts vor links“ übergeordnet.",
+    "text_ar": "على أحد التقاطعات يقوم شرطي المرور بتنظيم حركة السير وعلى نفس التقاطع توجد الإشارات المرورية المحددة لحق الأسبقية. ما الذي يجب اتباعه؟",
+    "options_ar": [
+      "إشارات شرطي المرور",
+      "الإشارات المرورية المحددة لصاحب الأسبقية",
+      "'اتباع قاعدة \"اليمين قبل اليسار\"'"
+    ],
+    "correctAnswers_ar": [
+      "إشارات شرطي المرور"
+    ],
+    "explanation_ar": "تعد أوامر رجال المرور وتوجيهاتهم لها الأولوية الأولى. حيث يجب اتباعهم بغض النظر عما تنص عليه العلامات الإرشادية. حيث يسري الترتيب التالي لتنظيم المرور: فالسلطة الأولى لرجال الشرطة. ثم تتفوق إشارات المرور على العلامات الإرشادية من حيث الأهمية. وتتفوق العلامات الإرشادية على قاعدة \"أولوية المرور لليمين\"."
+  },
+  {
+    "id": "1.2.36-003",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How important are instructions from police officers?",
+    "options": [
+      "They must be obeyed",
+      "They must be obeyed only if they tally with the traffic signs installed",
+      "They release you from your own duty to take care"
+    ],
+    "correctAnswers": [
+      "They must be obeyed"
+    ],
+    "explanation": "The driver must always follow the signs and instructions of police officers. Other arrangements and rules, such as traffic lights or traffic signs, are put last. However, the road user must not neglect due diligence.",
+    "text_de": "Welche Bedeutung haben Weisungen von Polizeibeamten?",
+    "options_de": [
+      "Ihnen ist Folge zu leisten",
+      "Ihnen ist nur Folge zu leisten, wenn sie mit den aufgestellten Verkehrszeichen übereinstimmen",
+      "Sie entbinden von der eigenen Sorgfaltspflicht"
+    ],
+    "correctAnswers_de": [
+      "Ihnen ist Folge zu leisten"
+    ],
+    "explanation_de": "Der/die Kfz-FahrerIn müssen die Zeichen und Weisungen von Polizeibeamten immer befolgen. Andere Anordnungen und Regeln wie Ampeln oder Verkehrszeichen werden hintenangestellt. Dabei darf der/die VerkehrsteilnehmerIn jedoch nicht die Sorgfaltspflicht vernachlässigen.",
+    "text_ar": "ما هو معنى وقيمة الإرشادات التي يقدمها رجال الشرطة؟",
+    "options_ar": [
+      "يجب اتباعها",
+      "اتباعها فقط في حالة ملاءمتها لإشارات المرور الموضوعة",
+      "تعفيك من واجب مراعات الإشارات الأخرى"
+    ],
+    "correctAnswers_ar": [
+      "يجب اتباعها"
+    ],
+    "explanation_ar": "يجب على قائدي السيارات اتباع إشارات وتوجيهات رجال الشرطة دائما. ثم تأتي في مرتبة تالية الأوامر والقواعد كالإشارات أو العلامات الإرشادية. ولا يجب على مستخدمي الطريق إغفال الانتباه لذلك."
+  },
+  {
+    "id": "1.2.36-004-B",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.36-004-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.36-004-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What is correct?",
+    "options": [
+      "The yellow car must leave the crossroads",
+      "I must get ready to proceed",
+      "I can turn now"
+    ],
+    "correctAnswers": [
+      "The yellow car must leave the crossroads",
+      "I must get ready to proceed"
+    ],
+    "explanation": "The police officer gives the traffic instructions by his body position and with specific arm movements. A raised arm means: The drivers waiting at the intersection are not allowed to continue driving, previously locked drivers should prepare for the onward journey. For this, the policeman spreads his arms from the body or puts them on the body, depending on the instructions. If the police officer stands with his chest to the driver, the driver must stop. If the police officer stands sideways and the driver sees his profile, the driver may continue driving at a moderate speed.",
+    "text_de": "Welches Verhalten ist richtig?",
+    "options_de": [
+      "Der gelbe Pkw muss die Kreuzung räumen",
+      "Ich muss mich auf die Weiterfahrt vorbereiten",
+      "Ich darf schon jetzt abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Der gelbe Pkw muss die Kreuzung räumen",
+      "Ich muss mich auf die Weiterfahrt vorbereiten"
+    ],
+    "explanation_de": "Der Polizeibeamte gibt die Verkehrsanweisungen durch seine Körperposition und mit spezifischen Armbewegungen. Ein gehobener Arm bedeutet: Weiterfahren an der Kreuzung für die dort stehenden Fahrer nicht erlaubt, zuvor gesperrte Fahrer sollen sich auf die Weiterfahrt vorbereiten. Dafür spreizt der Polizist die Arme vom Körper ab oder legt sie am Körper an, je nach Weisung. Steht der Polizeibeamte mit der Brust zum Fahrer, muss Letzterer stoppen. Steht der Verkehrspolizist seitlich und der Fahrer sieht dessen Profil, darf der Fahrer in gemäßigter Geschwindigkeit weiterfahren.",
+    "text_ar": "ما هو التصرف الصحيح؟",
+    "options_ar": [
+      "على السيارة الصفراء الخروج من تقاطع الطريق",
+      "علي الاستعداد لمواصلة السير",
+      "يحق لي الانعطاف من الآن"
+    ],
+    "correctAnswers_ar": [
+      "على السيارة الصفراء الخروج من تقاطع الطريق",
+      "علي الاستعداد لمواصلة السير"
+    ],
+    "explanation_ar": "يصدر رجل الشرطة توجيهاته في المرور من خلال حركات جسده ويده. فرفع اليد للأعلى يعني: عدم السماح بمرور السائق المتوقف في التقاطع، ويجب على السائقين المتوقفين في الجهة الأخرى الاستعداد لبدء السير. ولذلك يرفع رجل الشرطة يده لأعلى أو يضعها على جسده، حسب التوجيه. وفي حالة وقوف رجل الشرطة بوجهه أمام السائق، يجب على السائق التوقف. وإذا وقف رجل المرور موجها جانبه للسائق، يجب على السائق المرور بسرعة معتدلة."
+  },
+  {
+    "id": "1.2.36-005-B",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.36-005-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.36-005-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What is correct?",
+    "options": [
+      "Wait at the crossroads",
+      "Turn without stopping"
+    ],
+    "correctAnswers": [
+      "Wait at the crossroads"
+    ],
+    "explanation": "The police officer regulates traffic by the help of body gestures. A transversely outstretched arm to the engine means you have to stop at the intersection. If the officer stands with his chest looking towards you, your direction of travel is locked. With two outstretched arms or arms pressed to the body, he can release the direction of travel. If the policeman is standing sideways towards you and you can see his profile, you are allowed to drive slowly. If his arm is stretched upwards, you have to stop and if the traffic is closed, you may continue driving soon. Vehicles in an intersection must leave.",
+    "text_de": "Welches Verhalten ist richtig?",
+    "options_de": [
+      "Vor der Kreuzung warten",
+      "Ohne zu halten abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Vor der Kreuzung warten"
+    ],
+    "explanation_de": "Der Polizeibeamte regelt den Verkehr mittels Körpergesten. Ein quer zur Fahrtrichtung ausgestreckter Arm bedeutet: an der Kreuzung halten. Steht er mit der Brust zu Ihnen, ist Ihre Fahrtrichtung gesperrt. Mit zwei ausgestreckten oder am Körper liegenden Armen kann er die Fahrtrichtung freigeben. Steht der Polizist seitlich zu Ihnen und Sie sehen sein Profil, dürfen Sie langsam fahren. Streckt der den Arm nach oben, müssen Sie anhalten und bei gesperrtem Verkehr dürfen Sie bald weiterfahren. Fahrzeuge, die auf einer Kreuzung stehen, müssen diese verlassen.",
+    "text_ar": "ما هو التصرف الصحيح؟",
+    "options_ar": [
+      "الانتظار قبل تقاطع الطريق",
+      "الانعطاف دون توقف"
+    ],
+    "correctAnswers_ar": [
+      "الانتظار قبل تقاطع الطريق"
+    ],
+    "explanation_ar": "يقوم رجل الشرطة بتنظيم المرور من خلال حركات جسمه. فعند مد اليد أمام المركبات يعني ذلك: التوقف في التقاطع. وفي حالة توقفه أمام المركبه بوجهه، يعني ذلك وجوب توقف المركبة. وفي حالة بسط كلتا يديه أو وضعهما على الجسد يعني ذلك إتاحة إمكانية المرور. وفي حالة توقفه موجها جانبه إليك، يجب عليك المرور ببطء. وفي حالة مد يده لأعلى يجب عليك التوقف وفي حالة التوقف يجب عليك الاستعداد للمرور. والمركبات المتوقفة في التقاطع يجب عليها المرور."
+  },
+  {
+    "id": "1.2.36-006-B",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.2.36-006-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.2.36-006-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What is correct?",
+    "options": [
+      "Cross the crossroads at a brisk pace",
+      "Wait at the crossroads for further instructions from the police officer"
+    ],
+    "correctAnswers": [
+      "Cross the crossroads at a brisk pace"
+    ],
+    "explanation": "The car driver, who sees the policeman from the side, can cross the intersection. He/she can drive through the intersection without stopping because the policeman has cleared the direction of travel for him/her. It is not necessary for the policeman to spread his arms.",
+    "text_de": "Welches Verhalten ist richtig?",
+    "options_de": [
+      "Kreuzung zügig überqueren",
+      "Vor der Kreuzung auf weitere Weisungen des Polizeibeamten warten"
+    ],
+    "correctAnswers_de": [
+      "Kreuzung zügig überqueren"
+    ],
+    "explanation_de": "Der/die Kfz-FahrerIn, der/die den Polizisten von der Seite sieht, kann die Kreuzung überqueren. Er/sie kann ohne Anhalten durch die Kreuzung fahren, da der Polizist die Fahrtrichtung für ihn/sie freigegeben hat. Es ist nicht erforderlich, dass der Polizist die Arme ausbreitet.",
+    "text_ar": "أي تصرف يكون صحيحاً؟",
+    "options_ar": [
+      "أعبر التقاطع بسرعة",
+      "قبل التقاطع أترقب تعليمات أخرى من الشرطي"
+    ],
+    "correctAnswers_ar": [
+      "أعبر التقاطع بسرعة"
+    ],
+    "explanation_ar": "يجب على قائد المركبة الذي يستطيع رؤية جانب رجل المرور بالسير في التقاطع، حيث إن رجل المرور بذلك قد سمح له بالمرور في التقاطع وعدم التوقف. ولا يشترط عند ذلك أن يبسط رجل المرور يده."
+  },
+  {
+    "id": "1.2.36-007",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In your rear-view mirror, you see the words \"STOP POLIZEI\" (Stop Police) in red illuminated letters on the roof of a police car immediately behind your car. Who does this apply to?",
+    "options": [
+      "To you only",
+      "To all following vehicles",
+      "To all vehicles on the road"
+    ],
+    "correctAnswers": [
+      "To you only"
+    ],
+    "explanation": "Since the request is displayed to the front and you are directly front of the police car, the request is addressed to you. You are required by law to follow the instructions from police officers.",
+    "text_de": "Im Rückspiegel sehen Sie auf dem Dach eines unmittelbar hinter Ihnen fahrenden Streifenwagens in roter Leuchtschrift „STOP POLIZEI“. Für wen gilt dies?",
+    "options_de": [
+      "Nur für Sie",
+      "Für alle nachfolgenden Fahrzeuge",
+      "Für alle Fahrzeuge, die sich auf der Straße befinden"
+    ],
+    "correctAnswers_de": [
+      "Nur für Sie"
+    ],
+    "explanation_de": "Da die Aufforderung nach vorn abgestrahlt wird und Sie sich als nächstes Fahrzeug vor dem Polizeiwagen befinden, richtet sich die Aufforderung an Sie. Sie sind gesetzlich verpflichtet, diesen Weisungen der Polizeibeamten zu folgen.",
+    "text_ar": "إنك ترى من خلال مرآة الرؤية الخلفية لسيارتك إشارة خطية حمراء مضيئة \"STOP POLIZEI\" (قف شرطة) من على سقف سيارة دورية تسير خلفك مباشرة. من تقصد هذه الإشارة؟",
+    "options_ar": [
+      "أنا فقط",
+      "جميع المركبات خلفي",
+      "جميع المركبات المتواجدة على الطريق"
+    ],
+    "correctAnswers_ar": [
+      "أنا فقط"
+    ],
+    "explanation_ar": "في حالة وجود أمر من سيارة الشرطة للمركبات التي تسير أمامها، ووجودك حينها أمام سيارة الشرطة مباشرة، يجب عليك قانونا إتباع تلك التوجيهات."
+  },
+  {
+    "id": "1.2.36-008",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The words \"BITTE FOLGEN\" (PLEASE FOLLOW) are illuminated on a police car immediately preceding your car. What does this mean?",
+    "options": [
+      "Only you must follow the police car",
+      "All cars driving in the same direction must follow the police car",
+      "Only heavy goods transports must follow the police car"
+    ],
+    "correctAnswers": [
+      "Only you must follow the police car"
+    ],
+    "explanation": "Policemen are allowed to stop car drivers to carry out traffic checks and to check their ability to drive. The request to stop can be made through the PLEASE FOLLOW sign on the police vehicle in front of you. By law, you must comply with this directive.",
+    "text_de": "An einem direkt vor Ihnen fahrenden Polizeifahrzeug leuchtet „BITTE FOLGEN“ auf. Welche Bedeutung hat dies?",
+    "options_de": [
+      "Nur Sie müssen dem Polizeifahrzeug folgen",
+      "Alle Fahrzeuge, die in gleicher Richtung fahren, müssen dem Polizeifahrzeug folgen",
+      "Nur Schwertransporte müssen dem Polizeifahrzeug folgen"
+    ],
+    "correctAnswers_de": [
+      "Nur Sie müssen dem Polizeifahrzeug folgen"
+    ],
+    "explanation_de": "Polizisten ist es erlaubt, Kfz-FahrerInnen zur Durchführung von Verkehrskontrollen und der Überprüfung der Verkehrstüchtigkeit anzuhalten. Die Aufforderung zum Anhalten kann durch das Zeichen BITTE FOLGEN am direkt vor Ihnen fahrenden Polizeifahrzeug erfolgen. Gesetzlich müssen Sie dieser Weisung nachkommen.",
+    "text_ar": "في سيارة الشرطة التي تسير أمامك مباشرة تومض عبارة \"BITTE FOLGEN\" (المرجو اللحاق بنا). ما معنى هذا؟",
+    "options_ar": [
+      "يجب عليك أنت فقط أن تلحق بسيارة الشرطة",
+      "على جميع السيارات التي تسير في نفس الاتجاه اللحاق بسيارة الشرطة",
+      "فقط المركبات ذات الوزن الثقيل يجب أن تلحق بسيارة الشرطة"
+    ],
+    "correctAnswers_ar": [
+      "يجب عليك أنت فقط أن تلحق بسيارة الشرطة"
+    ],
+    "explanation_ar": "يُسمح لرجال الشرطة بإيقاف المركبات بغرض التحكم في حركة المرور ومراقبة النشاط المروري. وقد يأتي أمر التوف على شكل علامة \"يرجى الاتباع\" الموجودة على سيارة الشرطة التي تسير أمامك. يجب عليك قانونا اتباع تلك التعليمات."
+  },
+  {
+    "id": "1.2.36-011",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are overtaken by a police vehicle, which pulls in immediately in front of you. The words \"BITTE FOLGEN\" (PLEASE FOLLOW) appear illuminated in red on the roof. What should you do?",
+    "options": [
+      "- follow the police vehicle",
+      "- stop if the police vehicle stops",
+      "- allow the engine to continue running once I have stopped"
+    ],
+    "correctAnswers": [
+      "- follow the police vehicle",
+      "- stop if the police vehicle stops"
+    ],
+    "explanation": "The signal \"PLEASE FOLLOW\" always applies to the driver directly behind the police car. So, you have to follow the instructions of the police, drive after the officers and stop behind the police car as soon as it stops.",
+    "text_de": "Ein Polizeifahrzeug überholt Sie und schert unmittelbar vor Ihnen ein. Auf dem Dach erscheint in roter Leuchtschrift „BITTE FOLGEN“. Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "- dem Polizeifahrzeug folgen",
+      "- anhalten, wenn das Polizeifahrzeug anhält",
+      "- nach dem Anhalten den Motor laufen lassen"
+    ],
+    "correctAnswers_de": [
+      "- dem Polizeifahrzeug folgen",
+      "- anhalten, wenn das Polizeifahrzeug anhält"
+    ],
+    "explanation_de": "Das Signal „BITTE FOLGEN“ gilt immer für den/die Kfz-FahrerIn, der/die dem Polizeifahrzeug unmittelbar folgt. Sie müssen also der Anweisung der Polizei Folge leisten, den BeamtInnen hinterherfahren und hinter dem Polizeiauto anhalten, sobald dieses anhält.",
+    "text_ar": "تقوم سيارة شرطة بتجاوزك ثم تدخل مسار سيرك أمامك مباشرة. بالإضافة إلى ذلك تضيء جملة \"BITTE FOLGEN\" (\"الرجاء الاتباع\") باللون الأحمر من على سطح السيارة. كيف يجب عليك أن تتصرف؟",
+    "options_ar": [
+      "- اتباع سيارة الشرطة",
+      "- التوقف إن توقفت سيارة الشرطة أيضا",
+      "- ترك المحرك مشغلا بعد التوقف"
+    ],
+    "correctAnswers_ar": [
+      "- اتباع سيارة الشرطة",
+      "- التوقف إن توقفت سيارة الشرطة أيضا"
+    ],
+    "explanation_ar": "تسري الإشارة الصوتية \"يرجى الاتباع\" على السيارات التي تسير خلف سيارة الشرطة مباشرة. حيث يجب عليك اتباع تلك التوجيهات من رجال الشرطة، سواء بالسير خلف سيارة الشرطة أو التوقف خلفها عند توقفها."
+  },
+  {
+    "id": "1.2.36-012",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are overtaken by a police vehicle, which pulls in immediately in front of you. The words \"BITTE FOLGEN\" (PLEASE FOLLOW) appear illuminated in red on the roof. To whom does this apply?",
+    "options": [
+      "To me",
+      "To all vehicles in my lane",
+      "For police and rescue vehicles following behind"
+    ],
+    "correctAnswers": [
+      "To me"
+    ],
+    "explanation": "The signal \"PLEASE FOLLOW\" on a police car applies to the vehicle immediately behind the police, in this case for you. The police may stop you for traffic control. Follow the police vehicle and stop when it stops.",
+    "text_de": "Ein Polizeifahrzeug überholt Sie und schert unmittelbar vor Ihnen ein. Auf dem Dach erscheint in roter Leuchtschrift „BITTE FOLGEN“. Für wen gilt dies?",
+    "options_de": [
+      "Für mich",
+      "Für alle Fahrzeuge auf meinem Fahrstreifen",
+      "Für nachfolgende Polizei- und Rettungsfahrzeuge"
+    ],
+    "correctAnswers_de": [
+      "Für mich"
+    ],
+    "explanation_de": "Das Signal „BITTE FOLGEN“ an einem Polizeifahrzeug gilt für das Fahrzeug unmittelbar dahinter, hier also für Sie. Die Polizei darf Sie zur Verkehrskontrolle anhalten. Folgen Sie dem Polizeifahrzeug und halten Sie an, wenn es anhält.",
+    "text_ar": "تقوم سيارة شرطة بتجاوزك ثم تدخل مسار سيرك أمامك مباشرة. بالإضافة إلى ذلك تضيء جملة \"BITTE FOLGEN\" (\"الرجاء الاتباع\") باللون الأحمر من على سطح السيارة. من المقصود بذلك؟",
+    "options_ar": [
+      "أنا",
+      "كل المركبات الموجودة على مسار سيري",
+      "سيارات الشرطة والطوارئ التالية"
+    ],
+    "correctAnswers_ar": [
+      "أنا"
+    ],
+    "explanation_ar": "تسري إشارة \"يرجى الاتباع\" الصادرة من سيارة الشرطة على السيارة التي تسير خلفها مباشرة، هنا تسري عليك. حيث يُسمح لرجل الشرطة بإيقافك للتحكم في المرور. قم باتباع سيارة الشرطة والتوقف خلفها إذا توقفت."
+  },
+  {
+    "id": "1.2.36-013",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A police signalling disc is displayed towards you from a vehicle driving in front of you. What does this mean?",
+    "options": [
+      "I have to follow the vehicle until it stops",
+      "I may not overtake the vehicle",
+      "I have to turn in the direction indicated"
+    ],
+    "correctAnswers": [
+      "I have to follow the vehicle until it stops",
+      "I may not overtake the vehicle"
+    ],
+    "explanation": "Basically, the driver who drives directly behind the police car has to follow the signal given by the police. If this is recognizable, the police signaling disc may also apply to drivers in front. You must not overtake the police car and you have to follow it.",
+    "text_de": "Aus einem unmittelbar vor Ihnen fahrenden Fahrzeug wird Ihnen mit der „Polizeikelle“ Zeichen gegeben. Was bedeutet dies?",
+    "options_de": [
+      "Ich muss dem Fahrzeug folgen, bis es anhält",
+      "Ich darf das Fahrzeug nicht überholen",
+      "Ich muss in die gezeigte Richtung abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Ich muss dem Fahrzeug folgen, bis es anhält",
+      "Ich darf das Fahrzeug nicht überholen"
+    ],
+    "explanation_de": "Grundsätzlich hat derjenige/diejenige Kfz-FahrerIn das durch die Polizei gegebene Signal zu befolgen, der/die unmittelbar hinter dem Polizeifahrzeug fährt. Wenn dies erkennbar ist, kann die Polizeikelle auch für vorausfahrende FahrzeugführerInnen gelten. Sie dürfen das Polizeiauto nicht überholen und müssen ihm folgen.",
+    "text_ar": "يتم التلويح لك من السيارة التي تسير أمامك مباشرة \"بإشارة الشرطة\". ما المقصود بذلك؟",
+    "options_ar": [
+      "يجب علي أن أتبع السيارة إلى أن تتوقف",
+      "لا يسمح لي بتجاوز السيارة",
+      "يجب علي الانعطاف في الاتجاه المشار إليه"
+    ],
+    "correctAnswers_ar": [
+      "يجب علي أن أتبع السيارة إلى أن تتوقف",
+      "لا يسمح لي بتجاوز السيارة"
+    ],
+    "explanation_ar": "وبشكل أساسي يجب على قائد السيارة المعنية بإشارة سيارة الشرطة والتي تسير خلفها باتباعها. ويمكن أن تسري علامة الشرطة أيضا على المركبات التي تسير أمام سيارة الشرطة إذا كان ذلك ملحوظا. لا يُسمح لك بتخطي سيارة الشرطة، ويجب عليك اتباعها."
+  },
+  {
+    "id": "1.2.36-014-M",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.36-014-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.36-014-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I cross over the junction carefully",
+      "I wait outside of the junction for further instructions from the police officer",
+      "I let [the blue vehicle] move first"
+    ],
+    "correctAnswers": [
+      "I cross over the junction carefully"
+    ],
+    "explanation": "The police officer is hierarchically first in the right-of-way. Basic rule \"right before left\", traffic signs and light signals have no effect at this moment. Nevertheless, be attentive because other road users could still behave incorrectly.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich überquere die Kreuzung vorsichtig",
+      "Ich warte vor der Kreuzung auf weitere Weisungen des Polizeibeamten",
+      "Ich lasse [das blaue Fahrzeug] zuerst fahren"
+    ],
+    "correctAnswers_de": [
+      "Ich überquere die Kreuzung vorsichtig"
+    ],
+    "explanation_de": "Der Polizeibeamte steht hierarchisch an erster Stelle bei der Vorfahrtregelung. Grundregel \"Rechts vor Links\", Verkehrzeichen und Lichtzeichenanlagen haben keine Wirkung in diesem Moment. Seien Sie dennoch aufmerksam, weil sich andere Verkehrsteilnehmer dennoch falsch verhalten könnten.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أعبر تقاطع الطريق بحذر",
+      "أنتظر قبل تقاطع الطريق المزيد من تعليمات رجل الشرطة",
+      "أترك [المركبة الزرقاء] تمر أولًا"
+    ],
+    "correctAnswers_ar": [
+      "أعبر تقاطع الطريق بحذر"
+    ],
+    "explanation_ar": "يكون ضابط الشرطة على رأس التسلسل الهرمي عندما يتعلق الأمر بحق الطريق. القاعدة الأساسية \"اليمين قبل اليسار\" ، إشارات المرور وإشارات المرور ليس لها أي تأثير في هذه اللحظة. ومع ذلك ، كن حذرًا ، لأن مستخدمي الطريق الآخرين لا يزالون يتصرفون بشكل غير صحيح."
+  },
+  {
+    "id": "1.2.36-015-M",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.36-015-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.36-015-M.png"
+    ],
+    "videoUrls": [],
+    "text": "Who has priority here?",
+    "options": [
+      "The [red] car",
+      "The motorbike",
+      "Me"
+    ],
+    "correctAnswers": [
+      "The [red] car"
+    ],
+    "explanation": "The traffic is regulated by the police so that the red car is allowed to drive first.",
+    "text_de": "Wer darf zuerst fahren?",
+    "options_de": [
+      "Der [rote] Pkw",
+      "Das Motorrad",
+      "Ich"
+    ],
+    "correctAnswers_de": [
+      "Der [rote] Pkw"
+    ],
+    "explanation_de": "Der Verkehr wird von der Polizei geregelt, daher darf der rote PKW als erstes fahren.",
+    "text_ar": "من الذي يُسمح له بالسير أولا؟",
+    "options_ar": [
+      "سيارة الركوب [الحمراء]",
+      "الدراجة البخارية",
+      "أنا"
+    ],
+    "correctAnswers_ar": [
+      "سيارة الركوب [الحمراء]"
+    ],
+    "explanation_ar": "تتحكم الشرطة في حركة المرور ، لذلك يُسمح للسيارة الحمراء بالذهاب أولاً."
+  },
+  {
+    "id": "1.2.36-016-M",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.2.36-016-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.2.36-016-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the right thing to do in this situation?",
+    "options": [
+      "- wait before the junction",
+      "- without waiting, turn right",
+      "- turn round"
+    ],
+    "correctAnswers": [
+      "- wait before the junction"
+    ],
+    "explanation": "If a traffic police officer is directing traffic, the instructions must be followed.  In this situation, the traffic policeman stands in front of you, facing you and with his arms outstretched. This means that you have to wait at the intersection and vehicles from the right and left have the right of way.",
+    "text_de": "Was ist in dieser Situation richtig?",
+    "options_de": [
+      "- vor der Kreuzung warten",
+      "- ohne zu warten nach rechts abbiegen",
+      "- umkehren"
+    ],
+    "correctAnswers_de": [
+      "- vor der Kreuzung warten"
+    ],
+    "explanation_de": "Falls ein Verkehrspolizist den Verkehr regelt, müssen die Anweisungen befolgt werden.  In dieser Situation steht der Verkehrspolizist, mit dem Gesicht zugewandt und mit ausgestreckten Armen vor dir. Das bedeutet, dass du an der Kreuzung warten musst und die Fahrzeuge von rechts und links Vorfahrt haben.",
+    "text_ar": "ما هو الصواب في هذه الحالة؟",
+    "options_ar": [
+      "- أنتظر أمام التقاطع",
+      "- أنعطف يمينًا دون انتظار",
+      "- أدور حوله"
+    ],
+    "correctAnswers_ar": [
+      "- أنتظر أمام التقاطع"
+    ],
+    "explanation_ar": "إذا كان ضابط شرطة المرور يوجه حركة المرور، فيجب اتباع التعليمات.  في هذه الحالة، يقف شرطي المرور أمامك، مواجهًا لك، وذراعيه ممدودتين. وهذا يعني أنه يتعين عليك الانتظار عند التقاطع وأن يكون للمركبات من اليمين واليسار حق الأولوية."
+  },
+  {
+    "id": "1.2.36-101-B",
+    "categoryId": "1.2.36",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.36-101-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.36-101-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What applies here?",
+    "options": [
+      "The crossroads may be crossed",
+      "You must wait for further signals from the police officer before the crossroads may be entered",
+      "Turning off is prohibited"
+    ],
+    "correctAnswers": [
+      "The crossroads may be crossed"
+    ],
+    "explanation": "The traffic policeman's gesture dictates the behavior in traffic. If the officer stands lengthways to your direction of travel and you can see his profile, you can continue and turn right. Right-turning drivers should cross the intersection quickly, as long as no pedestrian or cyclist approaches them. If you want to turn left, enter the intersection to ensure undisturbed traffic flow and wait for the policeman's instructions.",
+    "text_de": "Was gilt hier?",
+    "options_de": [
+      "Die Kreuzung darf überquert werden",
+      "Vor dem Einfahren in die Kreuzung muss auf weitere Zeichen des Polizeibeamten gewartet werden",
+      "Abbiegen ist nicht zulässig"
+    ],
+    "correctAnswers_de": [
+      "Die Kreuzung darf überquert werden"
+    ],
+    "explanation_de": "Die Gestik des Verkehrspolizisten diktiert das Verhalten im Verkehr. Steht der Beamte längs zur eigenen Fahrtrichtung und sehen Sie sein Profil, dürfen Sie weiterfahren und nach rechts abbiegen. Rechtsabbieger sollen die Kreuzung zügig überqueren, soweit ihnen kein Fußgänger oder Radfahrer entgegenkommt. Wollen Sie links abbiegen, fahren Sie in die Kreuzung ein, um einen ungestörten Verkehrsfluss zu gewährleisten, und warten Sie auf die Weisungen des Polizisten.",
+    "text_ar": "ما الصحيح هنا؟",
+    "options_ar": [
+      "يُسمح باجتياز التقاطع",
+      "يجب انتظار إشارات أخرى لشرطي المرور قبل الدخول في التقاطع",
+      "الانعطاف غير مسموح به"
+    ],
+    "correctAnswers_ar": [
+      "يُسمح باجتياز التقاطع"
+    ],
+    "explanation_ar": "يوجه رجل المرور حركة المرور بجسده. في حالة وقوف رجل المرور في اتجاه حركتك ورؤيتك لوجهه، يُسمح لك بمواصلة السير والانعطاف يمينًا. يٌسمح للمنعطفين يمينًا بالمرور دائما، في حالة عدم وجود مشاه أو دراجات تعبر الطريق. في حالة رغبتك في الانعطاف يسارا، قم بالانعطاف في التقاطع حتى لا تعيق سلاسة حركة المرور، وانتظر توجيهات رجل الشرطة."
+  }
+]

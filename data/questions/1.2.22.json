@@ -1,0 +1,289 @@
+[
+  {
+    "id": "1.2.22-101",
+    "categoryId": "1.2.22",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum distance a load may project backwards beyond the rear reflectors without a projection marker being necessary?",
+    "options": [],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "The lighting or the brake light signals the end of the vehicle. With this, you estimating the correct safety distance. If a protruding object of the vehicle in front of you is visually marked, it protrudes at least one meter. You should take this into account in your assessment of the necessary safety distance and increase it accordingly.",
+    "text_de": "Wie weit darf eine Ladung über die Rückstrahler nach hinten höchstens hinausragen, ohne dass eine Kennzeichnung erforderlich ist?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "1"
+    ],
+    "explanation_de": "Die Beleuchtung bzw. das Bremslicht signalisiert Ihnen das Ende des Fahrzeugs. Danach richten Sie sich beim Abschätzen des Sicherheitsabstandes. Ist ein herausragender Gegenstand des voranfahrenden Fahrzeugs optisch gekennzeichnet, ragt er mindestens einen Meter heraus. Sie sollten dies bei Ihrer Einschätzung des nötigen Sicherheitsabstands berücksichtigen und ihn entsprechend vergrößern.",
+    "text_ar": "إلى أي مدى يمكن أن تنوء الحمولة فوق العاكس الضوئي الخلفي دون الحاجة إلى وضع علامة تحذيرية؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "1"
+    ],
+    "explanation_ar": "تشير الإضاءة أو ضوء الفرامل إلى نهاية السيارة. بعد ذلكتستطيع تقدير مسافة الأمان. إذا كان هناك عنصر بارز مكن رؤيته بالسيارة التي أمامك ، فإنه يبرز على الأقل مترا واحدا. فيجب أن تأخذ ذلك في الاعتبار عند تقييمك مسافة الأمان الضرورية بأن تصبح المسافة أكبر وفقًا لذلك."
+  },
+  {
+    "id": "1.2.22-102",
+    "categoryId": "1.2.22",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How must a load projecting more than 1 m beyond the rear reflectors of the vehicle be marked in darkness?",
+    "options": [
+      "By a red light and red rear reflector",
+      "By an orange warning plate",
+      "By switching the fog tail lamp on"
+    ],
+    "correctAnswers": [
+      "By a red light and red rear reflector"
+    ],
+    "explanation": "If you carry cargo that protrudes more than 1 m from the end of the vehicle, it must be marked accordingly by a red light and a red reflector. Thus, the end of the load is made visible to the traffic behind you and a correspondingly high safety distance can be maintained. An orange warning sign shows the transport of dangerous goods subject to marking. The rear fog lamp does not improve the visibility and must not be used.",
+    "text_de": "Womit ist bei Dunkelheit eine Ladung zu kennzeichnen, die mehr als 1 m über die Rückstrahler des Fahrzeugs hinausragt?",
+    "options_de": [
+      "Mit roter Leuchte und rotem Rückstrahler",
+      "Mit orangefarbener Warntafel",
+      "Durch Einschalten der Nebelschlussleuchte"
+    ],
+    "correctAnswers_de": [
+      "Mit roter Leuchte und rotem Rückstrahler"
+    ],
+    "explanation_de": "Wenn Sie Ladung befördern, welche mehr als 1 m über das Fahrzeugende hinausragt, muss dieses entsprechend durch eine rote Leuchte sowie einen roten Rückstrahler gekennzeichnet werden. So wird für den Nachverkehr das Ende der Ladung optisch sichtbar gemacht und ein dementsprechend großer Sicherheitsabstand kann eingehalten werden. Eine orangene Warntafel macht den Transport kennzeichnungspflichtiger, gefährlicher Güter ersichtlich. Die Nebelschlussleuchte verbessert die Sichtbarkeit nicht und darf auch nicht verwendet werden.",
+    "text_ar": "ما هي العلامة التي يجب وضعها في الظلام للإشارة إلى وجود حمولة تنوء بأكثر من متر واحد فوق العاكس الضوئي الخلفي للسيارة؟",
+    "options_ar": [
+      "عن طريق مصباح أحمر وعاكس ضوئي أحمر",
+      "لوحة تحذيرية ذات لون برتقالي",
+      "تشغيل مصباح الضباب الخلفي"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق مصباح أحمر وعاكس ضوئي أحمر"
+    ],
+    "explanation_ar": "في حالة وجود حمولة تبرز عن المركبة بمقدار 1 م، يجب التنبيه لذلك عن طريق الإضاءة الحمراء أو الأنوار الخلفية الحمراء بالمركبة. وبذلك تتضح حدود الحمولة بالنسبة للمركبات اللاحقة مما يمكنها من الالتزام بمسافة أمان كبيرة. كما أن وجود علامة التحذير البرتقالية يسهل من تمييز وسائل النقل، وتوضيح وجود بضائع خطرة بها. ولا تقوم مصابيح الضباب بتحسين الرؤية ولا يًسمح باستخدامها."
+  },
+  {
+    "id": "1.2.22-104",
+    "categoryId": "1.2.22",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can be the effect of an overload of only 20%?",
+    "options": [
+      "The brakes may be overstrained",
+      "Steering may become worse",
+      "There may be too much strain on the load-bearing parts of the vehicle"
+    ],
+    "correctAnswers": [
+      "The brakes may be overstrained",
+      "Steering may become worse",
+      "There may be too much strain on the load-bearing parts of the vehicle"
+    ],
+    "explanation": "The entire vehicle design, the drivability and the center of gravity of a car are matched and tested by the manufacturer to a certain maximum permissible load limit. Exceeding the maximum limit can affect the driving behavior of the vehicle negatively. In addition, you risk permanent damage, such as warping and breaking load-bearing parts on your car.",
+    "text_de": "Was kann schon durch eine 20 %ige Überladung eintreten?",
+    "options_de": [
+      "Überbeanspruchung der Bremsen",
+      "Verschlechterung des Lenkverhaltens",
+      "Schäden an tragenden Fahrzeugteilen"
+    ],
+    "correctAnswers_de": [
+      "Überbeanspruchung der Bremsen",
+      "Verschlechterung des Lenkverhaltens",
+      "Schäden an tragenden Fahrzeugteilen"
+    ],
+    "explanation_de": "Die gesamte Fahrzeugkonstruktion, das Fahrverhalten und der Schwerpunkt eines Pkw sind vom Hersteller auf eine bestimmte zulässige Höchstgrenze der Ladung abgestimmt und geprüft. Das Überschreiten der Höchstgrenze kann das Fahrverhalten des Fahrzeugs negativ beeinflussen. Des Weiteren riskieren Sie bleibende Schäden wie das Verziehen und Brechen tragender Teile an Ihrem Pkw.",
+    "text_ar": "ما الذي يمكن أن يحدث بمجرد تحميل السيارة بحمولة زائدة بنسبة 20 بالمائة؟",
+    "options_ar": [
+      "إجهاد زائد للفرامل",
+      "تدهور قدرة التحكم في المقود",
+      "حدوث أضرار على مستوى الأجزاء الحاملة بالسيارة"
+    ],
+    "correctAnswers_ar": [
+      "إجهاد زائد للفرامل",
+      "تدهور قدرة التحكم في المقود",
+      "حدوث أضرار على مستوى الأجزاء الحاملة بالسيارة"
+    ],
+    "explanation_ar": "فالبنية الكلية للمركبة وأسلوب القيادة ونقاط القوة في السيارة، كل ذلك قد حددته الجهة الصانعة واختبرته بما يتوافق معه من الحد الأقصى للحمولة المسموح بها. كما أن تجاوز الحد الأقصى قد يؤثر على بالسلب على التحكم في قيادة المركبة. وقد تتعرض لخطر حدوث أضرار كانثناء الأجزاء الحاملة أو كسرها."
+  },
+  {
+    "id": "1.2.22-106",
+    "categoryId": "1.2.22",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the significance of orange warning plates on a vehicle?",
+    "options": [
+      "- dangerous goods",
+      "- cattle",
+      "- easily perishable food"
+    ],
+    "correctAnswers": [
+      "- dangerous goods"
+    ],
+    "explanation": "An orange warning sign indicates vehicles that are loaded with dangerous goods as so-called hazardous materials transportation. Other car drivers should be warned this way. In the event of a traffic accident, the orange warning sign serves as a clue to the emergency services.",
+    "text_de": "Welche Bedeutung haben orangefarbene Warntafeln an einem Fahrzeug?",
+    "options_de": [
+      "- Gefahrguttransport",
+      "- Viehtransport",
+      "- Transport leicht verderblicher Lebensmittel"
+    ],
+    "correctAnswers_de": [
+      "- Gefahrguttransport"
+    ],
+    "explanation_de": "Eine orangefarbene Warntafel kennzeichnet Fahrzeuge, die mit gefährlichen Gütern beladen sind als sogenannte Gefahrguttransporte. Andere Kfz-FahrerInnen sollen so vor ihnen gewarnt werden. Bei einem Verkehrsunfall dient die orangefarbene Warntafel den Rettungskräften als Hinweis.",
+    "text_ar": "إلى ماذا تشير اللوحات البرتقالية المثبتة على سيارة ما؟",
+    "options_ar": [
+      "- نقل بضائع خطيرة",
+      "- نقل المواشي",
+      "- نقل المواد الغذائية سريعة التلف"
+    ],
+    "correctAnswers_ar": [
+      "- نقل بضائع خطيرة"
+    ],
+    "explanation_ar": "تقوم علامة التحذير البرتقالية بتمييز المركبات التي تحمل مواد خطرة وتسميتها بوسائل نقل البضائع الخطرة. ويجب تحذير سائقي السيارات الآخرين منها. وفي حالة وقوع حادث مروري تعد علامة التحذير البرتقالية علامة لفرق الإنقاذ."
+  },
+  {
+    "id": "1.2.22-107",
+    "categoryId": "1.2.22",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you be aware of if you want to transport a load?",
+    "options": [
+      "- may not interfere with me",
+      "- may not slide even when I brake",
+      "- may never project over the front of the vehicle"
+    ],
+    "correctAnswers": [
+      "- may not interfere with me",
+      "- may not slide even when I brake"
+    ],
+    "explanation": "The load must be carefully secured so that it can't fall down. The car driver may not be handicapped by the load, not even in his/her visibility. The permissible dimensions and weight limits must be observed. At the front, the load may protrude only above a height of 2.5 m by a maximum of 50 cm. This regulation reduces the risk of injury in the event of a rear-end collision.",
+    "text_de": "Was haben Sie zu beachten, wenn Sie Ladung transportieren möchten?",
+    "options_de": [
+      "- mich nicht behindern",
+      "- selbst bei einer Vollbremsung nicht verrutschen",
+      "- nie nach vorn über das Fahrzeug hinausragen"
+    ],
+    "correctAnswers_de": [
+      "- mich nicht behindern",
+      "- selbst bei einer Vollbremsung nicht verrutschen"
+    ],
+    "explanation_de": "Die Beladung ist sorgfältig vor möglichem Herabfallen zu sichern. Der/die Kfz-FahrerIn darf durch die Ladung nicht behindert sein, auch nicht in der Sicht. Die zulässigen Maße und Gewichtsbegrenzungen sind einzuhalten. Vorn darf die Ladung nur oberhalb einer Höhe von 2,5 m um maximal 50 cm hinausragen. Diese Regelung reduziert das Verletzungsrisiko bei einem Auffahrunfall.",
+    "text_ar": "ماذا يجب عليك أن تراعي عندما ترغب بنقل حمولة؟",
+    "options_ar": [
+      "- أن تعيقني",
+      "- أن تتزلق عند الفرملة الكاملة",
+      "- أن تنوء إلى الأمام فوق المركبة ابداً"
+    ],
+    "correctAnswers_ar": [
+      "- أن تعيقني",
+      "- أن تتزلق عند الفرملة الكاملة"
+    ],
+    "explanation_ar": "يجب مراعاة تأمين الحمولة من احتمالية السقوط. ولا يجب أن تتم إعاقة قائد السيارة بسبب الحمولة، أو إعاقة رؤيته للطريق. ينبغي كذلك الالتزام بالكميات وحدود الوزن المسموح بهما. وفي المقدمة يجب أن تكون الحمولة فقط أعلى من ارتفاع 2،5 متر بحوالي 50 سم. فهذه التدابير تقلل من خطر الإصابة عند وقوع حادث سير."
+  },
+  {
+    "id": "1.2.22-108",
+    "categoryId": "1.2.22",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "From what height it is permitted for loads to project up to 50 cm in front of your vehicle?",
+    "options": [
+      "2.50 m",
+      "2.00 m",
+      "3.00 m"
+    ],
+    "correctAnswers": [
+      "2.50 m"
+    ],
+    "explanation": "If your vehicle has a height of up to 2.5 m, the cargo may protrude forwards by 50 cm. This cargo projection up to 50 cm is also permitted on trains and must never be exceeded in order to minimize the risk of injury in rear-end collisions.",
+    "text_de": "Ab welcher Höhe darf Ladung bis zu 50 cm nach vorn über Ihr Kraftfahrzeug hinausragen?",
+    "options_de": [
+      "2,50 m",
+      "2,00 m",
+      "3,00 m"
+    ],
+    "correctAnswers_de": [
+      "2,50 m"
+    ],
+    "explanation_de": "Hat Ihr Kraftfahrzeug eine Höhe bis zu 2,5 m, darf die Ladung nach vorne um 50 cm hinausragen. Dieser Ladungsüberstand bis zu 50 cm ist auch bei Zügen erlaubt und darf keinesfalls überschritten werden, um das Verletzungsrisiko bei Auffahrunfällen zu minimieren.",
+    "text_ar": "إعتباراً من أي أرتفاع يسمح للحمولة بالبروز إلى غاية 50 سنتيمتر إلى الأمام فوق المركبة؟",
+    "options_ar": [
+      "2,5 متر",
+      "2,00 متر",
+      "3,00 متر"
+    ],
+    "correctAnswers_ar": [
+      "2,5 متر"
+    ],
+    "explanation_ar": "في حالة وجود حمولة بالمركبة يزيد ارتفاعها عن 2,5 متر، لا يُسمح بأن تبرز الحمولة من المقدمة أكثر من 50 سم. ويسري نفس الأمر أيضا على القطارات بحيث لا تبرز حمولتها من الأمام لأكثر من 50 سم، وذلك لتقليل خطر الإصابة عند وقوع حادث."
+  },
+  {
+    "id": "1.2.22-109",
+    "categoryId": "1.2.22",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What do you have to make sure of regarding the load on your vehicle?",
+    "options": [
+      "My vehicle may not exceed the gross axle weight rating",
+      "I have to use suitable equipment to prevent the load from shifting",
+      "My vehicle may exceed the gross vehicle weight rating by a maximum of 5%"
+    ],
+    "correctAnswers": [
+      "My vehicle may not exceed the gross axle weight rating",
+      "I have to use suitable equipment to prevent the load from shifting"
+    ],
+    "explanation": "When loading your vehicle, you must not exceed the permissible axial loads. You must secure the cargo in accordance with the recognized rules of engineering",
+    "text_de": "Was müssen Sie bei der Beladung Ihres Fahrzeugs beachten?",
+    "options_de": [
+      "Mein Fahrzeug darf die zulässigen Achslasten nicht überschreiten",
+      "Ich muss die Ladung mit geeigneten Mitteln gegen Verrutschen sichern",
+      "Mein Fahrzeug darf die zulässige Gesamtmasse maximal um 5 % überschreiten"
+    ],
+    "correctAnswers_de": [
+      "Mein Fahrzeug darf die zulässigen Achslasten nicht überschreiten",
+      "Ich muss die Ladung mit geeigneten Mitteln gegen Verrutschen sichern"
+    ],
+    "explanation_de": "Beim Beladen Ihres Fahrzeugs dürfen Sie die zulässigen Achslasten nicht überschreiten. Sie müssen die Ladung gemäß den anerkannten Regeln der Technik sichern.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند تحميل مركبتك؟",
+    "options_ar": [
+      "يجب ألا تتخطي مركبتي حمولة المحور المسموح بها",
+      "يجب أن أقوم بتأمين الحمل بالأدوات المناسبة ضد الانزلاق",
+      "يُسمح بأن تتخطي مركبتي الكتلة الإجمالية المسموح بها بحد أقصى 5 %"
+    ],
+    "correctAnswers_ar": [
+      "يجب ألا تتخطي مركبتي حمولة المحور المسموح بها",
+      "يجب أن أقوم بتأمين الحمل بالأدوات المناسبة ضد الانزلاق"
+    ],
+    "explanation_ar": "لا يُسمح لك بتخطي حمولة المحور المقررة عند وجود حملة بالمركبة. حيث يجب تأمين الحمولة طبقا للقواعد التقنية المعلنة."
+  }
+]

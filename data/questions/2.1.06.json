@@ -1,0 +1,1979 @@
+[
+  {
+    "id": "2.1.06-002",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why can it be dangerous if you, as the last in a queue, immediately overtake as soon as the oncoming traffic is past?",
+    "options": [
+      "Because you must reckon with others in the queue swinging out to overtake",
+      "Because the distance needed to overtake might not be sufficient",
+      "Because if you perhaps need to push back into the queue, this could lead to an accident"
+    ],
+    "correctAnswers": [
+      "Because you must reckon with others in the queue swinging out to overtake",
+      "Because the distance needed to overtake might not be sufficient",
+      "Because if you perhaps need to push back into the queue, this could lead to an accident"
+    ],
+    "explanation": "If a convoy has formed, drivers should basically overtake one after the other. The last of a convoy has the longest overtaking path and must also expect other vehicles starting to overtake in front of him.",
+    "text_de": "Warum kann es gefährlich sein, wenn Sie als Letzter einer Kolonne sofort überholen, nachdem der Gegenverkehr gerade abgerissen ist?",
+    "options_de": [
+      "Weil Sie damit rechnen müssen, dass auch andere zum Überholen ausscheren",
+      "Weil der Überholweg nicht ausreichen könnte",
+      "Weil ein eventuell notwendiges Wiedereinscheren in die Kolonne zu einem Unfall führen kann"
+    ],
+    "correctAnswers_de": [
+      "Weil Sie damit rechnen müssen, dass auch andere zum Überholen ausscheren",
+      "Weil der Überholweg nicht ausreichen könnte",
+      "Weil ein eventuell notwendiges Wiedereinscheren in die Kolonne zu einem Unfall führen kann"
+    ],
+    "explanation_de": "Hat sich eine Kolonne gebildet, sollte grundsätzlich der Reihe nach überholt werden. Der Letzte einer Kolonne hat den längsten Überholweg und muss zudem damit rechnen, dass Fahrzeuge vor ihm zum Überholen ausscheren.",
+    "text_ar": "لماذا تكون محاولة التجاوز مباشرة بعد انقطاع السير في الاتجاه المعاكس خطيرا عندما تكون أنت الأخير في طابور السير؟",
+    "options_ar": [
+      "لأنه عليك أن تأخذ في عين الاعتبار أن سائقين آخرين سيحاولون التجاوز أيضا",
+      "لأن مسار التجاوز قد لا يكون كافيا",
+      "لأن الاضطرار إلى العودة إلى مسار السير يمكن أن يؤدي إلى حادثة"
+    ],
+    "correctAnswers_ar": [
+      "لأنه عليك أن تأخذ في عين الاعتبار أن سائقين آخرين سيحاولون التجاوز أيضا",
+      "لأن مسار التجاوز قد لا يكون كافيا",
+      "لأن الاضطرار إلى العودة إلى مسار السير يمكن أن يؤدي إلى حادثة"
+    ],
+    "explanation_ar": "في حالة وجود طابور سيارات يجب القيام بالتخطي. وتكون السيارة الموجودة في آخر الطابور لديها أطول طريق مناورة لذلك يجب الوضع في الحسبان منح فرصة التخطي للسيارة التي أمامك."
+  },
+  {
+    "id": "2.1.06-003-B",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/2.1.06-003-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/2.1.06-003-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you remember if you want to overtake?",
+    "options": [
+      "The van could start to overtake the vehicle travelling in front of it",
+      "Oncoming traffic could appear",
+      "As no oncoming traffic is in sight, you may overtake without hesitation"
+    ],
+    "correctAnswers": [
+      "The van could start to overtake the vehicle travelling in front of it",
+      "Oncoming traffic could appear"
+    ],
+    "explanation": "In an overtaking maneuver you should make sure that the oncoming lane is free. Be sure that there are no bends or gates as well and you only overtake a car. Watch out for more road users, especially trucks.",
+    "text_de": "Was müssen Sie beachten, wenn Sie überholen wollen?",
+    "options_de": [
+      "Der Transporter könnte zum Überholen des vor ihm fahrenden Fahrzeugs ansetzen",
+      "Es könnte Gegenverkehr auftauchen",
+      "Da kein Gegenverkehr zu sehen ist, können Sie unbedenklich überholen"
+    ],
+    "correctAnswers_de": [
+      "Der Transporter könnte zum Überholen des vor ihm fahrenden Fahrzeugs ansetzen",
+      "Es könnte Gegenverkehr auftauchen"
+    ],
+    "explanation_de": "Bei einem Überholmanöver sollten Sie auf eine freie Gegenspur achten. Dazu seien Sie sich sicher, dass keine Kurven oder Bahnschranken kommen und Sie nur ein Auto überholen. Achten Sie gerade bei Lkw auf weitere Verkehrsteilnehmer.",
+    "text_ar": "ماذا عليك مراعاته إن كنت تريد التجاوز؟",
+    "options_ar": [
+      "قد تبدأ سيارة النقل بتجاوز المركبة التي تسير قبلها",
+      "قد تظهر حركة مرور معاكسة",
+      "بما أنك لا ترى حركة مرور معاكسة فإنك تستطيع التجاوز بلا تردد"
+    ],
+    "correctAnswers_ar": [
+      "قد تبدأ سيارة النقل بتجاوز المركبة التي تسير قبلها",
+      "قد تظهر حركة مرور معاكسة"
+    ],
+    "explanation_ar": "عند القيام بمناورة تخطي يجب الانتباه إلى المركبات المقابلة. ومع ذلك تأكد من عدم وجود منحنيات أو حواجز مزلقانات، وأنك ستقوم بتخطي سيارة واحدة فقط. قم بالحرص على سلامة مستخدمي الطريق الآخرين."
+  },
+  {
+    "id": "2.1.06-004-B",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-004-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-004-B.png"
+    ],
+    "videoUrls": [],
+    "text": "Are you allowed to overtake the black car on this autobahn on the right?",
+    "options": [
+      "No, because there is no queue of vehicles in the left lane",
+      "Yes, if you do not drive faster than 80 km/h",
+      "Yes, because there is enough space to overtake"
+    ],
+    "correctAnswers": [
+      "No, because there is no queue of vehicles in the left lane"
+    ],
+    "explanation": "The black car may not be overtaken on the right in this example. On freeways and highways, you may only overtake on the right as an exception. This is the case, for example, when a vehicle queue has formed on the left.",
+    "text_de": "Dürfen Sie auf dieser Autobahn den schwarzen Pkw rechts überholen?",
+    "options_de": [
+      "Nein, weil auf dem linken Fahrstreifen keine Fahrzeugschlange ist",
+      "Ja, wenn Sie dabei nicht schneller als 80 km/h fahren",
+      "Ja, weil zum Überholen ausreichend Platz ist"
+    ],
+    "correctAnswers_de": [
+      "Nein, weil auf dem linken Fahrstreifen keine Fahrzeugschlange ist"
+    ],
+    "explanation_de": "Der schwarze Pkw darf in diesem Beispiel nicht rechts überholt werden. Auf Autobahnen und Kraftfahrstraßen dürfen Sie nur ausnahmsweise rechts überholen. Dies ist zum Beispiel dann der Fall, wenn sich links eine Fahrzeugschlange gebildet hat.",
+    "text_ar": "هل تستطيع تجاوز السيارة السوداء يمينا على هذا الطريق السريع؟",
+    "options_ar": [
+      "لا، لأنه لا يوجد طابور مرور على حارة السير اليسرى",
+      "نعم، بشرط عدم السير بسرعة تفوق 80 كم/ساعة",
+      "نعم، بسبب وجود مسافة كافية للتجاوز"
+    ],
+    "correctAnswers_ar": [
+      "لا، لأنه لا يوجد طابور مرور على حارة السير اليسرى"
+    ],
+    "explanation_ar": "في هذا المثال يجب عدم تخطي السيارة السوداء. يمكنك على الطرق السريعة التخطي جهة اليمين كاستثناء. وذلك على سبيل المثال عند وجود طابور من السيارات جهة اليسار."
+  },
+  {
+    "id": "2.1.06-005-B",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-005-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-005-B.png"
+    ],
+    "videoUrls": [],
+    "text": "Both cars are travelling at about 30 km/h. Are you allowed to overtake both before the bend?",
+    "options": [
+      "- the distance you need to overtake would be too great",
+      "- the light-coloured car could pull out to overtake",
+      "- you are not allowed to cross the broken line"
+    ],
+    "correctAnswers": [
+      "- the distance you need to overtake would be too great",
+      "- the light-coloured car could pull out to overtake"
+    ],
+    "explanation": "You may go over the broken line. An overtaking process would still be too dangerous here, because the manageable distance to overtake before the turn is too short. You also have to expect that the driver of the light car will start to overtake.",
+    "text_de": "Die Pkws fahren mit etwa 30 km/h. Dürfen Sie beide noch vor der Kurve überholen?",
+    "options_de": [
+      "- Ihr Überholweg zu lang würde",
+      "- der helle Pkw zum Überholen ausscheren könnte",
+      "- die unterbrochene Linie nicht überfahren werden darf"
+    ],
+    "correctAnswers_de": [
+      "- Ihr Überholweg zu lang würde",
+      "- der helle Pkw zum Überholen ausscheren könnte"
+    ],
+    "explanation_de": "Sie dürften die unterbrochene Linie überfahren. Ein Überholvorgang wäre hier dennoch zu gefährlich, da die überschaubare Strecke vor der Kurve zum Überholen zu kurz ist. Sie müssen auch damit rechnen, dass der/die Kfz-FahrerIn des hellen Pkw zum Überholen ansetzt.",
+    "text_ar": "تسير السيارتان بسرعة 30 كم/ساعة تقريبا. هل يسمح لك بتجاوزهما قبل المنعطف؟",
+    "options_ar": [
+      "- طريق التجاوز يصبح طويلا جدا",
+      "- السيارة ذات اللون الفاتح قد تخرج من مسارها بهدف التجاوز",
+      "- من الممنوع اجتياز خطوط السير المتقطعة"
+    ],
+    "correctAnswers_ar": [
+      "- طريق التجاوز يصبح طويلا جدا",
+      "- السيارة ذات اللون الفاتح قد تخرج من مسارها بهدف التجاوز"
+    ],
+    "explanation_ar": "يمكنك السير على الخط المتقطع. وتكون مناورة التخطي هنا خطيرة للغاية لأن القدرة على رؤية الطريق قبل المنحنى تكون محدودة للغاية. يجب الوضع في الحسبان أن قائد المركبة الفاتحة سيسمح بالتخطي."
+  },
+  {
+    "id": "2.1.06-006-B",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/2.1.06-006-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/2.1.06-006-B.png"
+    ],
+    "videoUrls": [],
+    "text": "The driver of the overtaking car has evidently made a miscalculation. What must you do?",
+    "options": [
+      "Brake immediately and veer to the right",
+      "Proceed as before"
+    ],
+    "correctAnswers": [
+      "Brake immediately and veer to the right"
+    ],
+    "explanation": "The car driver should reduce the speed. Otherwise an accident could occur. If this is not enough, you could additionally fall back on the grass verge on the right.",
+    "text_de": "Der Überholende hat sich offensichtlich verschätzt. Was müssen Sie tun?",
+    "options_de": [
+      "Sofort bremsen und nach rechts ausweichen",
+      "Wie bisher weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Sofort bremsen und nach rechts ausweichen"
+    ],
+    "explanation_de": "Der/die Kfz-FahrerIn sollte die Geschwindigkeit reduzieren. Ansonsten besteht die Gefahr des Unfalls. Reicht dies nicht, sollten Sie zusätzlich auf den rechts liegenden Grünstreifen ausweichen.",
+    "text_ar": "من الواضح أن الشخص الذي يقوم بالتجاوز أساء التقدير. ماذا عليك أن تفعل؟",
+    "options_ar": [
+      "الفرملة فورا والإنحراف يمينا للتفادي",
+      "مواصلة السير بلا تغيير"
+    ],
+    "correctAnswers_ar": [
+      "الفرملة فورا والإنحراف يمينا للتفادي"
+    ],
+    "explanation_ar": "يجب على قائد السيارة تقليل السرعة حتى لا تقع حوادث. وفي حالة عدم كفاية ذلك يجب الابتعاد عن الخط الأخضر في يمين الطريق."
+  },
+  {
+    "id": "2.1.06-007-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-007-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-007-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-007-M.mp4"
+    ],
+    "text": "You want to overtake. What is the right course of action now?",
+    "options": [
+      "I refrain from overtaking",
+      "I accelerate",
+      "I maintain my speed"
+    ],
+    "correctAnswers": [
+      "I refrain from overtaking"
+    ],
+    "explanation": "As the vehicle behind you has already started the overtaking process, you should refrain from overtaking.",
+    "text_de": "Sie möchten überholen. Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich verzichte auf das Überholen",
+      "Ich beschleunige",
+      "Ich behalte die Geschwindigkeit bei"
+    ],
+    "correctAnswers_de": [
+      "Ich verzichte auf das Überholen"
+    ],
+    "explanation_de": "Da das Fahrzeug hinter dir den Überholvorgang bereits gestartet hat, solltest du auf das Überholen verzichten.",
+    "text_ar": "أنت ترغب في التجاوز. كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أتخلى عن التجاوز",
+      "أزيد السرعة",
+      "أحتفظ بالسرعة"
+    ],
+    "correctAnswers_ar": [
+      "أتخلى عن التجاوز"
+    ],
+    "explanation_ar": "منذ بدأت السيارة بالفعل خلفك والتجاوز، يجب الامتناع عن التجاوز."
+  },
+  {
+    "id": "2.1.06-008-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-008-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-008-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-008-M.mp4"
+    ],
+    "text": "You want to overtake. What should you do?",
+    "options": [
+      "- only if I have a clear view over the necessary stretch of road",
+      "- only if there is no oncoming vehicle",
+      "- at the same time, as the [blue car]"
+    ],
+    "correctAnswers": [
+      "- only if I have a clear view over the necessary stretch of road",
+      "- only if there is no oncoming vehicle"
+    ],
+    "explanation": "Here you can overtake if you can see over the required distance and if there is no oncoming vehicle (limited visibility).",
+    "text_de": "Sie möchten überholen. Was sollten Sie beachten?",
+    "options_de": [
+      "- nur, wenn ich die dafür erforderliche Strecke übersehen kann",
+      "- erst dann, wenn kein Fahrzeug entgegenkommt",
+      "- gleichzeitig mit dem [blauen Pkw]"
+    ],
+    "correctAnswers_de": [
+      "- nur, wenn ich die dafür erforderliche Strecke übersehen kann",
+      "- erst dann, wenn kein Fahrzeug entgegenkommt"
+    ],
+    "explanation_de": "Hier kannst du überholen, wenn du die dafür erforderliche Strecke übersehen kannst und wenn kein Fahrzeug (eingeschränkte Sicht) entgegenkommt.",
+    "text_ar": "أنت ترغب في التجاوز. ما الذي ينبغي عليك الانتباه إليه؟",
+    "options_ar": [
+      "- فقط إن كان بإمكاني تجاهل المسافة الضرورية للتجاوز",
+      "- فقط ما لم تكن هناك مركبة قادمة من الجهة المقابلة لي",
+      "- في نفس التوقيت مع [سيارة الركوب الزرقاء]"
+    ],
+    "correctAnswers_ar": [
+      "- فقط إن كان بإمكاني تجاهل المسافة الضرورية للتجاوز",
+      "- فقط ما لم تكن هناك مركبة قادمة من الجهة المقابلة لي"
+    ],
+    "explanation_ar": "هنا يمكنك تجاوز ما اذا كان يمكنك التغاضي عن حاجة لهذه الدورة، وعندما لم مركبة (عرض مقيد) يأتي لقاء."
+  },
+  {
+    "id": "2.1.06-009",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-009.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-009.png"
+    ],
+    "videoUrls": [],
+    "text": "Why are you not allowed to overtake here?",
+    "options": [
+      "Because the visible stretch is not sufficient",
+      "Because I would not be able to maintain an adequate distance to the side in the event of oncoming traffic",
+      "Because I am not permitted to cross the central line"
+    ],
+    "correctAnswers": [
+      "Because the visible stretch is not sufficient",
+      "Because I would not be able to maintain an adequate distance to the side in the event of oncoming traffic"
+    ],
+    "explanation": "In general, you must not overtake if the entire overtaking distance is not visible or the side clearance to other road users cannot be met. Both negative factors are given in the present situation: The assessable track is too short for a safe overtaking maneuver. The minimum distance to the cyclists of 1.5 m cannot be met with oncoming traffic.",
+    "text_de": "Warum dürfen Sie hier nicht überholen?",
+    "options_de": [
+      "Weil die übersehbare Strecke nicht ausreichend ist",
+      "Weil ich bei Gegenverkehr keinen ausreichenden Seitenabstand hätte",
+      "Weil ich die Mittellinie nicht überfahren darf"
+    ],
+    "correctAnswers_de": [
+      "Weil die übersehbare Strecke nicht ausreichend ist",
+      "Weil ich bei Gegenverkehr keinen ausreichenden Seitenabstand hätte"
+    ],
+    "explanation_de": "Generell dürfen Sie nicht überholen, wenn die gesamte Überholstrecke nicht einsehbar ist oder der Seitenabstand zu anderen Verkehrsteilnehmern nicht eingehalten werden kann. Beide Negativ-Faktoren sind in der vorliegenden Situation gegeben: Die übersehbare Strecke ist durch die Kurve für einen gefahrlosen Überholvorgang zu kurz. Der Mindestabstand zu den Radfahrern von 1,5 m kann bei auftauchendem Gegenverkehr nicht eingehalten werden.",
+    "text_ar": "لماذا لا يُسمح لك بالتجاوز هنا؟",
+    "options_ar": [
+      "لأن المسافة الواضحة لا تكفي لذلك",
+      "لأنه لن يكون لي مسافة جانبية كافية عند ظهور حركة مرور معاكسة",
+      "لأنه لا يُسمح لي بتجاوز الخط الأوسط"
+    ],
+    "correctAnswers_ar": [
+      "لأن المسافة الواضحة لا تكفي لذلك",
+      "لأنه لن يكون لي مسافة جانبية كافية عند ظهور حركة مرور معاكسة"
+    ],
+    "explanation_ar": "وبشكل عام غير مسموح لك بالتخطي إذا اكنت لا تستطيع رؤية طريق التخطي بشكل كامل أو لا تستطيع الالتزام بالمسافة الجانبية المقررة مع السيارة الأخرى. وفي حالة وجود كلا العاملين السلبيين: ان تكون رؤسة طريق التخطي مقصورة بسبب المنحنى مما يسبب مخاطر. وعدم القدرة على المحافظة على مسافة جانبية مع الدراجات تقدر بـ1,5 متر."
+  },
+  {
+    "id": "2.1.06-010",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are being overtaken and the oncoming traffic is getting dangerously close. Despite this the other vehicle continues with the overtaking manoeuvre. What should you do?",
+    "options": [
+      "- reduce my speed",
+      "- maintain my speed",
+      "- increase my speed"
+    ],
+    "correctAnswers": [
+      "- reduce my speed"
+    ],
+    "explanation": "You have to slow down and drive to the right, so that the overtaking vehicle driver can go back into lane on time. In no case should you increase the speed if you are overtaken.",
+    "text_de": "Sie werden überholt und der Gegenverkehr kommt gefährlich nahe. Trotzdem setzt das andere Fahrzeug den Überholvorgang fort. Wie verhalten Sie sich?",
+    "options_de": [
+      "- verringere die Geschwindigkeit",
+      "- behalte die Geschwindigkeit bei",
+      "- erhöhe die Geschwindigkeit"
+    ],
+    "correctAnswers_de": [
+      "- verringere die Geschwindigkeit"
+    ],
+    "explanation_de": "Sie müssen abbremsen und äußerst rechts fahren, damit der/die überholende Kfz-FahrerIn noch rechtzeitig einscheren kann. Auf keinen Fall dürfen Sie die Geschwindigkeit erhöhen, wenn Sie überholt werden.",
+    "text_ar": "يتم تجاوزك وأقتربت منك حركة المرور المعاكسة بشكل خطير. بالرغم من ذلك تستمر المركبة الأخرى بعملية التجاوز. كيف تتصرف؟",
+    "options_ar": [
+      "- أخفض السرعة",
+      "- أحافظ على نفس السرعة",
+      "- أزيد السرعة"
+    ],
+    "correctAnswers_ar": [
+      "- أخفض السرعة"
+    ],
+    "explanation_ar": "يجب عليك الكبح والسير أقصى اليمين بحيث تستطيع رؤية المركبة التي تقوم بالتخطي في الوقت الصحيح. وغير مسموح بزيادة السرعة بأي حال من الأحوال عند قيام مركبة بتخطيك."
+  },
+  {
+    "id": "2.1.06-011",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "D",
+      "D1",
+      "D1E",
+      "DE",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-011_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-011_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-011.mp4"
+    ],
+    "text": "Why should you brake hard now?",
+    "options": [
+      "Because of the car",
+      "Because of the truck",
+      "Because of the tractor"
+    ],
+    "correctAnswers": [
+      "Because of the car"
+    ],
+    "explanation": "Since the blue passenger car will most likely get on your lane, you have to slow down immediately and keep to the right.",
+    "text_de": "Warum müssen Sie jetzt stark bremsen?",
+    "options_de": [
+      "Wegen des Pkws",
+      "Wegen des Lkws",
+      "Wegen des Traktors"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Pkws"
+    ],
+    "explanation_de": "Da der blaue Pkw allem Anschein nach auf Ihren Fahrstreifen kommen wird, müssen Sie augenblicklich stark bremsen und sich möglichst rechts halten.",
+    "text_ar": "لماذا يجب عليك أن تفرمل الآن بقوة؟",
+    "options_ar": [
+      "بسبب السيارة",
+      "بسبب الشاحنة",
+      "بسبب الجرار"
+    ],
+    "correctAnswers_ar": [
+      "بسبب السيارة"
+    ],
+    "explanation_ar": "يجب عليك الكبح بشدة والالتزام بأقصى اليمين لأن السيارة الزرقاء قد تتسلل داخل حارتك المرورية."
+  },
+  {
+    "id": "2.1.06-012-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-012-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-012-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-012-M.mp4"
+    ],
+    "text": "What is the right course of action?",
+    "options": [
+      "I overtake [the blue car] and then move into the middle lane",
+      "I overtake [the red van] and then move into the middle lane",
+      "I brake slightly to prompt the vehicle behind to keep its distance"
+    ],
+    "correctAnswers": [
+      "I overtake [the blue car] and then move into the middle lane"
+    ],
+    "explanation": "As the car driver, you do not have to dodge to the middle lane when another car pushes you from behind or uses the flash light. You should overtake the blue car and the red van as usual. To change safely to the middle lane, the overtaking process must be completed. Only then you can change.",
+    "text_de": "Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich überhole [den blauen Pkw] und wechsle dann in den mittleren Fahrstreifen",
+      "Ich überhole [den roten Transporter] und wechsle dann in den mittleren Fahrstreifen",
+      "Ich fordere den Nachfolgenden durch leichtes Bremsen auf, mehr Abstand herzustellen"
+    ],
+    "correctAnswers_de": [
+      "Ich überhole [den blauen Pkw] und wechsle dann in den mittleren Fahrstreifen"
+    ],
+    "explanation_de": "Als der/die Kfz-FahrerIn müssen Sie nicht auf die mittlere Spur ausweichen, wenn ein anderes Auto sie von hinten bedrängt oder die Lichthupe einsetzt. Sie sollten den blauen Pkw und den roten Transporter wie gewohnt überholen. Um gefahrlos auf die mittlere Spur zu wechseln, muss der Überholvorgang abgeschlossen sein. Erst danach können Sie wechseln.",
+    "text_ar": "كيف تتصرف بشكل صحيح؟",
+    "options_ar": [
+      "أتجاوز [السيارة الزرقاء] ثم أغير مسار سيري إلى المسار الأوسط",
+      "أتجاوز سيارة [النقل الحمراء] ثم أغير مسار سيري إلى المسار الأوسط",
+      "أطالب السائق ورائي بتوسيع المسافة بيننا عن طريق الفرملة الخفيفة"
+    ],
+    "correctAnswers_ar": [
+      "أتجاوز [السيارة الزرقاء] ثم أغير مسار سيري إلى المسار الأوسط"
+    ],
+    "explanation_ar": "يجب عليك كقائد مركبة عدم الانتقال إلى الحارة الوسطى عند وجود سيارة ملاصقة خلفك أو تشغيل فلاش الإضاءة. يجب تخطي السيارة الزرقاء والشاحنة الحمراء كما هو معتاد. وللانتقال إلى الحارة الوسطى دون تشكيل خطروة يجب ضمان عدم تخطي السيارة الموجودة خلفك."
+  },
+  {
+    "id": "2.1.06-013",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-013_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-013_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-013.mp4"
+    ],
+    "text": "You want to overtake. What is the right course of action now?",
+    "options": [
+      "I cease the overtaking manoeuvre and remain behind the truck",
+      "I accelerate and quickly continue the overtaking manoeuvre",
+      "I maintain my speed and continue the overtaking manoeuvre"
+    ],
+    "correctAnswers": [
+      "I cease the overtaking manoeuvre and remain behind the truck"
+    ],
+    "explanation": "You already indicated and want to overtake the truck. In the rearview mirror you can see a red car approaching on the left lane at high speed. You need to stop the overtaking process immediately and stay behind the truck. If you continue, you force the red car to brake suddenly. He could drive against your car.",
+    "text_de": "Sie möchten überholen. Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich breche den Überholvorgang ab und bleibe hinter dem Lkw",
+      "Ich beschleunige und setze den Überholvorgang zügig fort",
+      "Ich behalte die Geschwindigkeit bei und setze den Überholvorgang fort"
+    ],
+    "correctAnswers_de": [
+      "Ich breche den Überholvorgang ab und bleibe hinter dem Lkw"
+    ],
+    "explanation_de": "Sie haben den Blinker bereits gesetzt und möchten den Lkw überholen. Im Rückspiegel sehen Sie, wie sich ein roter Pkw mit hoher Geschwindigkeit auf dem linken Fahrstreifen nähert. Sie müssen den Überholvorgang sofort abbrechen und hinter dem Lkw bleiben. Setzen Sie ihn fort, zwingen Sie den roten Pkw zum starken Abbremsen. Er könnte auf Ihr Fahrzeug auffahren.",
+    "text_ar": "أنت ترغب في التجاوز. كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أتوقف عن عملية التجاوز وأظل خلف الشاحنة",
+      "أزيد من السرعة وأواصل عملية التجاوز بشكل متسارع",
+      "أحتفظ بنفس السرعة وأواصل عملية التجاوز"
+    ],
+    "correctAnswers_ar": [
+      "أتوقف عن عملية التجاوز وأظل خلف الشاحنة"
+    ],
+    "explanation_ar": "عند تشغيل إشارة الوميض والرغبة في تخطي الشاحنة. قم بالنظر في المرآة الخلفية لمراقبة اقتراب السيارة الحمراء بسرعة عالية في الحارة اليسرى. يجب التخلي عن فكرة التخطي والالتزام بالمرور خلف الشاحنة. فعند تقدمك قد تجبر السيارة الحمراء على الكبح بشدة، وقد تصطدم بك."
+  },
+  {
+    "id": "2.1.06-014",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-014_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-014_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-014.mp4"
+    ],
+    "text": "What is the right course of action?",
+    "options": [
+      "I quickly continue the overtaking manoeuvre",
+      "I cease the overtaking manoeuvre, and pull back into the right-hand lane",
+      "I brake, but continue the overtaking manoeuvre"
+    ],
+    "correctAnswers": [
+      "I quickly continue the overtaking manoeuvre"
+    ],
+    "explanation": "While overtaking a truck, you observe a fast approaching car in the rearview mirror. It is too late to complete the overtaking process. Accelerate and complete the overtaking process quickly but safely. Basically, subsequent vehicles do not have priority; even not on the freeway.",
+    "text_de": "Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich setze den Überholvorgang zügig fort",
+      "Ich breche den Überholvorgang ab und schere wieder nach rechts ein",
+      "Ich bremse, setze den Überholvorgang aber fort"
+    ],
+    "correctAnswers_de": [
+      "Ich setze den Überholvorgang zügig fort"
+    ],
+    "explanation_de": "Bei sich schnell annährenden Fahrzeugen von hinten gilt es sich nicht aus der Ruhe bringen zu lassen, den Überholvorgang abzuschließen und bei der nächsten Möglichgkeit den Fahrstreifen frei zu machen.",
+    "text_ar": "كيف تتصرف بالشكل الصحيح؟",
+    "options_ar": [
+      "أواصل عملية التجاوز بشكل متسارع",
+      "أقطع عملية التجاوز وأميل مرة أخرى نحو اليمين",
+      "أفرمل، لكن أواصل عملية التجاوز"
+    ],
+    "correctAnswers_ar": [
+      "أواصل عملية التجاوز بشكل متسارع"
+    ],
+    "explanation_ar": "عند تخطي شاحنة قم بمراقبة السيارة التي تقترب بسرعة عن طريق النظر إليها في المرآة. ولعدم فوات فرصة التخطي، قم بالتسارع وإتمام عملية التخطي، وهنا تسري قاعدة عدم أولوية مرور المركبات اللاحقة، حتى أنها لا يمكنها الدخول على الطريق السريع."
+  },
+  {
+    "id": "2.1.06-015",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-015_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-015_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-015.mp4"
+    ],
+    "text": "What is the right course of action?",
+    "options": [
+      "I overtake the van and then move into the middle lane",
+      "I move immediately into the lane to the right",
+      "I brake slightly to prompt the vehicle behind to keep its distance"
+    ],
+    "correctAnswers": [
+      "I overtake the van and then move into the middle lane"
+    ],
+    "explanation": "A driver drives dangerously close to you on the left-hand lane and signals his/her overtaking intent with his flash light. You should still overtake the transporter on the mid-lane and then get back into the lane in front of it to defuse the situation.",
+    "text_de": "Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich überhole den Transporter und wechsle dann auf den mittleren Fahrstreifen",
+      "Ich wechsle sofort auf den Fahrstreifen nach rechts",
+      "Ich fordere den Nachfolgenden durch leichtes Bremsen auf, mehr Abstand herzustellen"
+    ],
+    "correctAnswers_de": [
+      "Ich überhole den Transporter und wechsle dann auf den mittleren Fahrstreifen"
+    ],
+    "explanation_de": "Ein/eine Pkw-FahrerIn fährt auf dem linken Fahrstreifen gefährlich dicht zu Ihnen auf und signalisiert Ihnen durch Lichthupe seine/ihre Überholabsicht. Sie sollten den Transporter auf der mittleren Fahrbahn noch überholen und sich dann vor ihm einordnen, um die Situation zu entschärfen.",
+    "text_ar": "كيف تتصرف بالشكل الصحيح؟",
+    "options_ar": [
+      "أتجاوز عربة النقل ثم أنتقل إلى حارة السير الوسطى",
+      "أنتقل فوراً إلى حارة السير نحو اليمين",
+      "أطلب من المسافر ورائي عن طريق فرملة خفيفة أن يترك مسافة أكبر بيننا"
+    ],
+    "correctAnswers_ar": [
+      "أتجاوز عربة النقل ثم أنتقل إلى حارة السير الوسطى"
+    ],
+    "explanation_ar": "عند وجود قائد مركبة يسير أقصى اليسار ملاصقا لك بشكل خطير ويعبر عن رغبته في التخطي من خلال الإضاءة، يجب عليك المرور بجانب الشاحنة التي تسير في منتصف الطريق والاصطفاف أمامها لتفادي الموقف."
+  },
+  {
+    "id": "2.1.06-016-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "C1",
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-016-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-016-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-016-M.mp4"
+    ],
+    "text": "What should you do now?",
+    "options": [
+      "I slow down",
+      "I drive as far to the right-side as possible",
+      "I accelerate"
+    ],
+    "correctAnswers": [
+      "I slow down",
+      "I drive as far to the right-side as possible"
+    ],
+    "explanation": "As a vehicle is approaching from the front and want to overtake a car behind you (red), you should slow down and extremely drive far right.",
+    "text_de": "Wie sollten Sie sich jetzt verhalten?",
+    "options_de": [
+      "Ich verzögere",
+      "Ich fahre äußerst rechts",
+      "Ich beschleunige"
+    ],
+    "correctAnswers_de": [
+      "Ich verzögere",
+      "Ich fahre äußerst rechts"
+    ],
+    "explanation_de": "Da sich ein Fahrzeug von vorne nähert und ein Wagen hinter dir (rot) überholen möchte, solltest du verzögern und äußerst weit rechts fahren.",
+    "text_ar": "كيف ينبغي عليك أن تتصرف الآن؟",
+    "options_ar": [
+      "أسير ببطء",
+      "أسير على اليمين تماماً",
+      "أزيد السرعة"
+    ],
+    "correctAnswers_ar": [
+      "أسير ببطء",
+      "أسير على اليمين تماماً"
+    ],
+    "explanation_ar": "كوسيلة يقترب من الأمام ويريد تجاوز سيارة خلفك (الحمراء)، يجب أن تبطئ ومحرك للغاية اليمين المتطرف. - As a vehicle is approaching from the front and want to overtake a car behind you (red), you should slow down and extremely drive far right. - Da sich ein Fahrzeug von vorne nähert und ein Wagen hinter dir (rot) überholen möchte, solltest du verzögern und äußerst weit rechts fahren."
+  },
+  {
+    "id": "2.1.06-017-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-017-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-017-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-017-M.mp4"
+    ],
+    "text": "Why must you slow down here?",
+    "options": [
+      "Because of the overtaking car",
+      "Because the maximum permitted speed is 80 km/h",
+      "Because of the tractor"
+    ],
+    "correctAnswers": [
+      "Because of the overtaking car"
+    ],
+    "explanation": "The oncoming car overtakes despite opposing traffic about 250 m in front of you. You have to reduce your speed and drive to the far right. So, you defuse the situation and give the overtaking car more time and space to complete the overtaking process. The tractor moves away from the intersection and poses no danger.",
+    "text_de": "Warum müssen Sie hier verzögern?",
+    "options_de": [
+      "Wegen des überholenden Pkws",
+      "Weil maximal 80 km/h erlaubt sind",
+      "Wegen des Traktors"
+    ],
+    "correctAnswers_de": [
+      "Wegen des überholenden Pkws"
+    ],
+    "explanation_de": "Der entgegenkommende Pkw überholt trotz Gegenverkehr ca. 250 m vor Ihnen. Sie müssen Ihre Geschwindigkeit reduzieren und ganz rechts fahren. So entschärfen Sie die Situation und geben dem überholenden Pkw mehr Zeit und Platz, den Überholvorgang abzuschließen und einzuscheren. Der Traktor entfernt sich von der Kreuzung und stellt keine Gefahr dar.",
+    "text_ar": "لماذا يجب عليك التأخر هنا؟",
+    "options_ar": [
+      "بسبب السيارات التي تتخطاك",
+      "لأن الحد الأقصى للسرعة 80 كم/س",
+      "بسبب الجرار"
+    ],
+    "correctAnswers_ar": [
+      "بسبب السيارات التي تتخطاك"
+    ],
+    "explanation_ar": "عند قيام السيارة المقابلة بالتخطي على بعد حوالي 250 متر منك، يجب عليك تقليل سرعتك والالتزام بأقصى اليمين. وبذلك تتفادى الموقف وتمنح السيارة التي تقوم بالتخطي مزيدا من المساحة والوقت لإتمام عملية التخطي وإعادة الاصطفاف. الجرار يبتعد عن التقاطع ولا يشكل خطرا."
+  },
+  {
+    "id": "2.1.06-018-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-018-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-018-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-018-M.mp4"
+    ],
+    "text": "What should you do now?",
+    "options": [
+      "I slow down",
+      "I drive as far to the right-side as possible",
+      "I accelerate"
+    ],
+    "correctAnswers": [
+      "I slow down",
+      "I drive as far to the right-side as possible"
+    ],
+    "explanation": "If a car overtakes you despite oncoming traffic, you should delay and try to drive to the right as far as possible. This gives the other vehicle enough space to safely complete the overtaking process.",
+    "text_de": "Wie sollten Sie sich jetzt verhalten?",
+    "options_de": [
+      "Ich verzögere",
+      "Ich fahre äußerst rechts",
+      "Ich beschleunige"
+    ],
+    "correctAnswers_de": [
+      "Ich verzögere",
+      "Ich fahre äußerst rechts"
+    ],
+    "explanation_de": "Wenn Sie ein Fahrzeug trotz Gegenverkehr überholt, sollten Sie verzögern und versuchen, so weit als möglich rechts zu fahren. Damit bieten Sie dem anderen Fahrzeug genug Platz, um den Überholvorgang sicher abzuschließen.",
+    "text_ar": "كيف ينبغي عليك أن تتصرف الآن؟",
+    "options_ar": [
+      "أسير ببطء",
+      "أسير على اليمين تماماً",
+      "أزيد السرعة"
+    ],
+    "correctAnswers_ar": [
+      "أسير ببطء",
+      "أسير على اليمين تماماً"
+    ],
+    "explanation_ar": "عند وجود مركبة مقابلة تقوم بالتخطي يجب عليك الحذر والسير أقصى اليمين. وبذلك تمنح المركبة الأخرى مساحة كافية لإتمام عملية التخطي بأمان."
+  },
+  {
+    "id": "2.1.06-019-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "AM"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-019-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-019-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-019-M.mp4"
+    ],
+    "text": "Why are you not allowed to overtake in this situation?",
+    "options": [
+      "Because the motorbike wants to overtake me",
+      "Because my overtaking distance is too long",
+      "Because this is a no-overtaking zone"
+    ],
+    "correctAnswers": [
+      "Because the motorbike wants to overtake me",
+      "Because my overtaking distance is too long"
+    ],
+    "explanation": "You are not allowed to overtake because of the motorbike coming at a fast speed behind you that will overtake you. Also the distance required to overtake is too long in this situation",
+    "text_de": "Warum dürfen Sie in dieser Situation nicht überholen?",
+    "options_de": [
+      "Weil das Motorrad mich überholen könnte",
+      "Weil mein Überholweg zu lang ist",
+      "Weil ein Überholverbot besteht"
+    ],
+    "correctAnswers_de": [
+      "Weil das Motorrad mich überholen könnte",
+      "Weil mein Überholweg zu lang ist"
+    ],
+    "explanation_de": "Sie dürfen nicht überholen, da das Motorrad mit einer hohen Geschwindigkeit hinter Ihnen kommt, die Sie überholen wird. Auch die zum Überholen erforderliche Distanz ist in dieser Situation zu groß.",
+    "text_ar": "لماذا لا يُسمح لك بالتجاوز في هذا الموقف؟",
+    "options_ar": [
+      "لأن الدراجة النارية قد تتجاوزني",
+      "لأن طريقي للتجاوز طويل جداً",
+      "لأن هناك حظر للتجاوز"
+    ],
+    "correctAnswers_ar": [
+      "لأن الدراجة النارية قد تتجاوزني",
+      "لأن طريقي للتجاوز طويل جداً"
+    ],
+    "explanation_ar": "لا يسمح لك لتجاوز بسبب دراجة نارية قادمة في وقت سريع خلفك من شأنها أن يدرككم. أيضا المسافة المطلوبة لتجاوز طويلة جدا في هذا الموقف - You are not allowed to overtake because of the motorbike coming at a fast speed behind you that will overtake you. Also the distance required to overtake is too long in this situation - Sie dürfen nicht überholen, da das Motorrad mit einer hohen Geschwindigkeit hinter Ihnen kommt, die Sie überholen wird. Auch die zum Überholen erforderliche Distanz ist in dieser Situation zu groß."
+  },
+  {
+    "id": "2.1.06-020-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "L"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-020-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-020-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-020-M.mp4"
+    ],
+    "text": "What should you do now?",
+    "options": [
+      "I slow down",
+      "I drive as far to the right-side as possible",
+      "I stop"
+    ],
+    "correctAnswers": [
+      "I slow down",
+      "I drive as far to the right-side as possible"
+    ],
+    "explanation": "Given the truck that is overtaking you has incoming traffic, you should slow down and drive as far to the right as possible to allow him to overtake you",
+    "text_de": "Wie sollten Sie sich jetzt verhalten?",
+    "options_de": [
+      "Ich verzögere",
+      "Ich fahre äußerst rechts",
+      "Ich halte an"
+    ],
+    "correctAnswers_de": [
+      "Ich verzögere",
+      "Ich fahre äußerst rechts"
+    ],
+    "explanation_de": "Da der Lastwagen, der Sie überholt, ankommenden Verkehr hat, sollten Sie langsamer werden und so weit wie möglich nach rechts fahren, damit er Sie überholen kann.",
+    "text_ar": "كيف ينبغي عليك أن تتصرف الآن؟",
+    "options_ar": [
+      "أن أُقلّل السّرعة",
+      "أسير على اليمين تماماً",
+      "أتوقف"
+    ],
+    "correctAnswers_ar": [
+      "أن أُقلّل السّرعة",
+      "أسير على اليمين تماماً"
+    ],
+    "explanation_ar": "وبالنظر إلى الشاحنة التي تم التجاوز كنت قد حركة المرور الواردة، يجب أن تبطئ ودفع بقدر إلى اليمين ممكن ليتسنى له يدرككم - Given the truck that is overtaking you has incoming traffic, you should slow down and drive as far to the right as possible to allow him to overtake you - Da der Lastwagen, der Sie überholt, ankommenden Verkehr hat, sollten Sie langsamer werden und so weit wie möglich nach rechts fahren, damit er Sie überholen kann."
+  },
+  {
+    "id": "2.1.06-021-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-021-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-021-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-021-M.mp4"
+    ],
+    "text": "You want to overtake. What is the right course of action now?",
+    "options": [
+      "I refrain from overtaking the truck, because I do not have a clear view over the necessary stretch of road",
+      "I follow the motorbike, because the truck is using its indicators to signal an opportunity to overtake",
+      "I reduce my distance to the truck, to enable me to overtake more quickly"
+    ],
+    "correctAnswers": [
+      "I refrain from overtaking the truck, because I do not have a clear view over the necessary stretch of road"
+    ],
+    "explanation": "You should not overtake the truck, as you cannot see the distance required for this.",
+    "text_de": "Sie möchten überholen. Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich überhole den Lkw nicht, da ich die dafür erforderliche Strecke nicht einsehen kann",
+      "Ich folge dem Motorrad, da der Lkw durch Blinken eine Überholmöglichkeit signalisiert",
+      "Ich verringere den Abstand zum Lkw, damit ich schneller überholen kann"
+    ],
+    "correctAnswers_de": [
+      "Ich überhole den Lkw nicht, da ich die dafür erforderliche Strecke nicht einsehen kann"
+    ],
+    "explanation_de": "Du solltest den Lkw nicht überholen, da du die dafür erforderliche Strecke nicht einsehen kannst.",
+    "text_ar": "أنت ترغب في التجاوز. كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "لا أتخطى الشاحنة لأنه لا يمكنني إدراك المسافة اللازمة لهذا",
+      "أتبع الدراجة البخارية لأن الشاحنة تشير من خلال إشارة الوميض الضوئي إلى إمكانية التجاوز",
+      "أقلل مسافة التباعد مع الشاحنة حتى يمكنني التجاوز بشكل أسرع"
+    ],
+    "correctAnswers_ar": [
+      "لا أتخطى الشاحنة لأنه لا يمكنني إدراك المسافة اللازمة لهذا"
+    ],
+    "explanation_ar": "يجب أن لا تجاوز الشاحنة، لأنك لا تستطيع رؤية اللازمة لهذا الطريق."
+  },
+  {
+    "id": "2.1.06-022-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-022-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-022-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-022-M.mp4"
+    ],
+    "text": "Why must you abort your overtaking manoeuvre?",
+    "options": [
+      "Because the tractor wants to turn left",
+      "Because it could obstruct oncoming traffic",
+      "Because a no-overtaking zone is visible ahead"
+    ],
+    "correctAnswers": [
+      "Because the tractor wants to turn left",
+      "Because it could obstruct oncoming traffic"
+    ],
+    "explanation": "You should abort the overtaking maneuver because the tractor wants to turn left and because oncoming traffic may be obstructed.",
+    "text_de": "Warum müssen Sie den Überholvorgang abbrechen?",
+    "options_de": [
+      "Weil der Traktor nach links abbiegen möchte",
+      "Weil der Gegenverkehr behindert werden kann",
+      "Weil ein Überholverbot in Sicht ist"
+    ],
+    "correctAnswers_de": [
+      "Weil der Traktor nach links abbiegen möchte",
+      "Weil der Gegenverkehr behindert werden kann"
+    ],
+    "explanation_de": "Du solltest den Überholvorgang abbrechen, weil der Traktor nach links abbiegen möchte und weil der Gegenverkehr behindert werden kann.",
+    "text_ar": "لماذا يجب عليك التوقف عن عملية التجاوز؟",
+    "options_ar": [
+      "لأن الجرار يرغب في الانعطاف نحو اليسار",
+      "لأن هذا يمكن أن يعيق حركة السير المقابلة",
+      "لظهور حظر التجاوز"
+    ],
+    "correctAnswers_ar": [
+      "لأن الجرار يرغب في الانعطاف نحو اليسار",
+      "لأن هذا يمكن أن يعيق حركة السير المقابلة"
+    ],
+    "explanation_ar": "يجب أن إجهاض التجاوز لأن جرار أن يسارا وبسبب قدوم حركة المرور قد أعاقت."
+  },
+  {
+    "id": "2.1.06-023-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-023-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-023-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-023-M.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "- do not overtake, because the tractor wants to pull out to the left",
+      "- overtake carefully, because the tractor is demanding I do so",
+      "- overtake immediately, because the overtaking distance is large enough"
+    ],
+    "correctAnswers": [
+      "- do not overtake, because the tractor wants to pull out to the left"
+    ],
+    "explanation": "You should not overtake because the tractor will swerve to the left (see indicator).",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "- nicht, da der Traktor nach links ausscheren wird",
+      "- vorsichtig, da der Traktor mich dazu auffordert",
+      "- sofort, da der Überholweg dafür ausreicht"
+    ],
+    "correctAnswers_de": [
+      "- nicht, da der Traktor nach links ausscheren wird"
+    ],
+    "explanation_de": "Du solltest nicht überholen, weil der Traktor nach links (siehe Blinker) ausscheren wird.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "- لا أتجاوز لأن الجرار يمكن أن ينحرف جهة اليسار",
+      "- أتجاوز بحذر لأن الجرار طلب مني هذا",
+      "- أتجاوز على الفور لأن طريق التجاوز يكفي للقيام بهذا"
+    ],
+    "correctAnswers_ar": [
+      "- لا أتجاوز لأن الجرار يمكن أن ينحرف جهة اليسار"
+    ],
+    "explanation_ar": "يجب أن لا تجاوز لأن الجرار إلى اليسار (انظر المؤشرات) تأرجح بها."
+  },
+  {
+    "id": "2.1.06-024-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-024-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-024-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to overtake. What is the right course of action here?",
+    "options": [
+      "I do not overtake, because the [yellow] vehicle might want to overtake",
+      "I do not overtake, because oncoming traffic could emerge",
+      "I overtake, because no oncoming traffic is visible"
+    ],
+    "correctAnswers": [
+      "I do not overtake, because the [yellow] vehicle might want to overtake",
+      "I do not overtake, because oncoming traffic could emerge"
+    ],
+    "explanation": "The correct behavior (proactive) here is not to overtake as the yellow vehicle could overtake and oncoming traffic could appear (restricted view).",
+    "text_de": "Sie möchten überholen. Wie verhalten Sie sich hier richtig?",
+    "options_de": [
+      "Ich überhole nicht, da das [gelbe] Fahrzeug überholen könnte",
+      "Ich überhole nicht, da Gegenverkehr auftauchen könnte",
+      "Ich überhole, da kein Gegenverkehr zu erkennen ist"
+    ],
+    "correctAnswers_de": [
+      "Ich überhole nicht, da das [gelbe] Fahrzeug überholen könnte",
+      "Ich überhole nicht, da Gegenverkehr auftauchen könnte"
+    ],
+    "explanation_de": "Das richtige Verhalten (vorausschauend) hier ist, nicht überholen, weil das gelbe Fahrzeug überholen könnte und Gegenverkehr auftauchen könnte. (eingeschränkte Sicht)",
+    "text_ar": "أنت ترغب في التجاوز. كيف تتصرف هنا بالشكل الصحيح؟",
+    "options_ar": [
+      "لا أتجاوز، لأن المركبة [الصفراء] قد تتجاوز",
+      "لا أتجاوز، لأن حركة السير المقابلة قد تظهر",
+      "أتجاوز، لأنه لا توجد حركة سير بالجهة المقابلة"
+    ],
+    "correctAnswers_ar": [
+      "لا أتجاوز، لأن المركبة [الصفراء] قد تتجاوز",
+      "لا أتجاوز، لأن حركة السير المقابلة قد تظهر"
+    ],
+    "explanation_ar": "هو السلوك الصحيح (قبل) هنا، لا تجاوز، لأن السيارة الصفراء قد تجاوز، ويمكن أن تظهر حركة قدوم. (عرض المقيدة)"
+  },
+  {
+    "id": "2.1.06-025-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-025-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-025-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I brake immediately",
+      "I drive as far to the right as possible",
+      "I continue driving as before"
+    ],
+    "correctAnswers": [
+      "I brake immediately",
+      "I drive as far to the right as possible"
+    ],
+    "explanation": "As a vehicle is in your lane, you should slow down immediately and as far as possible turn right to avoid a collision.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich bremse sofort",
+      "Ich fahre so weit wie möglich rechts",
+      "Ich fahre unverändert weiter"
+    ],
+    "correctAnswers_de": [
+      "Ich bremse sofort",
+      "Ich fahre so weit wie möglich rechts"
+    ],
+    "explanation_de": "Da sich ein Fahrzeug auf deinem Fahrstreifen befindet, solltest du sofort bremsen und so weit wie möglich rechts fahren, um einen Aufprall zu vermeiden.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أقوم بالفرملة على الفور",
+      "أقوم بالقيادة يميناً قدر الإمكان",
+      "أواصل القيادة دون تغيير"
+    ],
+    "correctAnswers_ar": [
+      "أقوم بالفرملة على الفور",
+      "أقوم بالقيادة يميناً قدر الإمكان"
+    ],
+    "explanation_ar": "وسيلة هي في الممر الخاص بك، يجب أن تبطئ على الفور وبقدر يمينا ممكن لتجنب الاصطدام."
+  },
+  {
+    "id": "2.1.06-026-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "C1",
+      "D",
+      "D1",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-026-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-026-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-026-M.mp4"
+    ],
+    "text": "Why are you not allowed to overtake now?",
+    "options": [
+      "- motorbike",
+      "- layout of the road",
+      "- [red] car"
+    ],
+    "correctAnswers": [
+      "- motorbike",
+      "- layout of the road"
+    ],
+    "explanation": "Because of the motorcycle (oncoming traffic) and the course of the road and the resulting poor visibility, you are not allowed to overtake the cyclist.",
+    "text_de": "Warum dürfen Sie jetzt nicht überholen?",
+    "options_de": [
+      "- Motorrads",
+      "- Straßenverlaufs",
+      "- [roten] Pkws"
+    ],
+    "correctAnswers_de": [
+      "- Motorrads",
+      "- Straßenverlaufs"
+    ],
+    "explanation_de": "Wegen des Motorrads (Gegenverkehr) und des Straßenverlaufs und der daraus resultierenden schlechten Sicht, darfst du den Radfahrer nicht überholen.",
+    "text_ar": "لماذا لا يُسمح لك بالتجاوز الآن؟",
+    "options_ar": [
+      "- الدراجة النارية",
+      "- مجرى الطريق",
+      "- سيارة الركاب [الحمراء]"
+    ],
+    "correctAnswers_ar": [
+      "- الدراجة النارية",
+      "- مجرى الطريق"
+    ],
+    "explanation_ar": "بسبب الدراجات النارية (حركة قدوم) وبالطبع الطريق وضعف الرؤية الناتجة عن ذلك، يجب أن لا تتفوق على راكبي الدراجات."
+  },
+  {
+    "id": "2.1.06-027-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-027-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-027-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.06-027-M.mp4"
+    ],
+    "text": "Why are you not allowed to overtake here now?",
+    "options": [
+      "- motorbike",
+      "- [red car]",
+      "- signposted prohibition on overtaking"
+    ],
+    "correctAnswers": [
+      "- motorbike"
+    ],
+    "explanation": "At this moment, a motorcyclist passes the tractor. Wait until you can safely begin the overtaking manoeuvre.",
+    "text_de": "Warum dürfen Sie jetzt nicht überholen?",
+    "options_de": [
+      "- Motorrads",
+      "- [roten Pkws]",
+      "- ausgeschilderten Überholverbots"
+    ],
+    "correctAnswers_de": [
+      "- Motorrads"
+    ],
+    "explanation_de": "In diesem Moment fährt ein Motorradfahrer an dem Traktor vorbei. Warten Sie bis Sie den Überholvorgang gefahrlos beginnen können.",
+    "text_ar": "لماذا لا يُسمح لك بالتجاوز الآن؟",
+    "options_ar": [
+      "- الدراجة النارية",
+      "- [سيارة الركوب الحمراء]",
+      "- حظر التجاوز المُوَضَّح في اللافتة"
+    ],
+    "correctAnswers_ar": [
+      "- الدراجة النارية"
+    ],
+    "explanation_ar": "في هذه اللحظة يمر سائق دراجة نارية متجاوزًا الجرار. انتظر حتى تتمكن من بدء عملية التجاوز بأمان."
+  },
+  {
+    "id": "2.1.06-028-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.06-028-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.06-028-M.png"
+    ],
+    "videoUrls": [],
+    "text": "Why are you not allowed to overtake here?",
+    "options": [
+      "- do not have an adequate view of the road ahead",
+      "- cannot maintain an adequate passing distance from the cyclists if there is any oncoming traffic",
+      "- may not cross over the central lane markings"
+    ],
+    "correctAnswers": [
+      "- do not have an adequate view of the road ahead",
+      "- cannot maintain an adequate passing distance from the cyclists if there is any oncoming traffic"
+    ],
+    "explanation": "Due to the curve and the trees, you cannot see the rest of the road sufficiently. Out of town, you must keep a minimum distance of 2 metres to the side of cyclists. In the event of sudden oncoming traffic, you would not be able to maintain this distance when overtaking. Therefore, you must not overtake here.",
+    "text_de": "Warum dürfen Sie hier nicht überholen?",
+    "options_de": [
+      "- den weiteren Straßenverlauf nicht ausreichend einsehen kann",
+      "- bei Gegenverkehr keinen ausreichenden Seitenabstand zu den Radfahrern einhalten kann",
+      "- die Leitlinie nicht überfahren darf"
+    ],
+    "correctAnswers_de": [
+      "- den weiteren Straßenverlauf nicht ausreichend einsehen kann",
+      "- bei Gegenverkehr keinen ausreichenden Seitenabstand zu den Radfahrern einhalten kann"
+    ],
+    "explanation_de": "Durch die Kurve und die Bäume kannst du den weiteren Straßenverlauf nicht ausreichend einsehen. Außerorts musst du bei Radfahrern einen seitlichen Mindestabstand von 2 Metern einhalten. Bei plötzlich auftretendem Gegenverkehr könntest du beim Überholen diesen Abstand nicht einhalten. Deshalb darfst du hier nicht überholen.",
+    "text_ar": "لماذا لا يُسمح لك بالتجاوز هنا؟",
+    "options_ar": [
+      "- لا يمكنني رؤية باقي مسار الطريق بالقدر الكافي",
+      "- لا يمكنني الالتزام بمسافة تباعد جانبية كافية مع قائدي الدراجات عند وجود حركة مرور مقابلة",
+      "- لا يمكنني اجتياز الخط الإرشادي"
+    ],
+    "correctAnswers_ar": [
+      "- لا يمكنني رؤية باقي مسار الطريق بالقدر الكافي",
+      "- لا يمكنني الالتزام بمسافة تباعد جانبية كافية مع قائدي الدراجات عند وجود حركة مرور مقابلة"
+    ],
+    "explanation_ar": "نظرًا للمنحنى والأشجار ، لا يمكنك رؤية بقية الطريق بشكل كافٍ. خارج المدينة ، يجب أن تحافظ على مسافة لا تقل عن مترين إلى جانب راكبي الدراجات. في حالة اقتراب حركة المرور المفاجئة ، لن تتمكن من الحفاظ على هذه المسافة عند التجاوز. لذلك ، يجب ألا تتجاوز هنا."
+  },
+  {
+    "id": "2.1.06-029-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.06-029-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.06-029-M.png"
+    ],
+    "videoUrls": [],
+    "text": "Why are you not allowed to overtake here?",
+    "options": [
+      "Because the side clearance to the cyclists is too small",
+      "Because I may endanger oncoming traffic",
+      "Because I may not cross the centre line"
+    ],
+    "correctAnswers": [
+      "Because the side clearance to the cyclists is too small",
+      "Because I may endanger oncoming traffic"
+    ],
+    "explanation": "The road is too small to allow enough side distance to cyclists and oncoming traffic at the same time.",
+    "text_de": "Warum dürfen Sie hier nicht überholen?",
+    "options_de": [
+      "Weil der Seitenabstand zu den Radfahrern zu gering wird",
+      "Weil eine Gefährdung des Gegenverkehrs möglich ist",
+      "Weil die Leitlinie nicht überfahren werden darf"
+    ],
+    "correctAnswers_de": [
+      "Weil der Seitenabstand zu den Radfahrern zu gering wird",
+      "Weil eine Gefährdung des Gegenverkehrs möglich ist"
+    ],
+    "explanation_de": "Die Straße ist zu schmal, um gleichzeitig ausreichenden Seitenabstand zu den Radfahrern und zu dem Gegenverkehr einhalten zu können.",
+    "text_ar": "لماذا لا يُسمح لك بالتجاوز هنا؟",
+    "options_ar": [
+      "لأن المسافة الجانبية مع قائدي الدراجات قليلة للغاية",
+      "لأن هذا يمكن أن يعرض حركة المرور المقابلة للخطر",
+      "لأنه لا يجوز اجتياز الخط الإرشادي"
+    ],
+    "correctAnswers_ar": [
+      "لأن المسافة الجانبية مع قائدي الدراجات قليلة للغاية",
+      "لأن هذا يمكن أن يعرض حركة المرور المقابلة للخطر"
+    ],
+    "explanation_ar": "الشارع ضيق للغاية بحيث يتعذر عليه الاحتفاظ بمسافة جانبية كافية لراكبي الدراجات وحركة المرور القادمة في نفس الوقت."
+  },
+  {
+    "id": "2.1.06-030",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to overtake on a tree-lined avenue. What special aspect should you bear in mind?",
+    "options": [
+      "Side clearances are frequently misjudged in this situation",
+      "Vehicles with high superstructures frequently perform evasive manoeuvres to avoid branches in this situation",
+      "Accidents involving trees are particularly frequent here"
+    ],
+    "correctAnswers": [
+      "Side clearances are frequently misjudged in this situation",
+      "Vehicles with high superstructures frequently perform evasive manoeuvres to avoid branches in this situation",
+      "Accidents involving trees are particularly frequent here"
+    ],
+    "explanation": "The avenue is framed by trees. Therefore, the change of light and shadow often leads to the incorrect estimation of distances. Likewise, it can often lead to trees falling and vehicles with high bodies trying to avoid branches.",
+    "text_de": "Sie möchten auf einer Allee überholen. Welche Besonderheit sollten Sie beachten?",
+    "options_de": [
+      "Seitenabstände werden hier häufig falsch eingeschätzt",
+      "Fahrzeuge mit hohen Aufbauten weichen hier häufig Ästen aus",
+      "Die Häufigkeit von Baumunfällen ist hier besonders hoch"
+    ],
+    "correctAnswers_de": [
+      "Seitenabstände werden hier häufig falsch eingeschätzt",
+      "Fahrzeuge mit hohen Aufbauten weichen hier häufig Ästen aus",
+      "Die Häufigkeit von Baumunfällen ist hier besonders hoch"
+    ],
+    "explanation_de": "Die Allee ist von Bäumen umrahmt. Daher kommt es durch den Licht und Schatten wechsle häufig dazu das Abstände falsche eingeschätzt werden. Ebenso kann es häufig zu Baumumfällen kommen und zu Fahrzeugen mit hohen Aufbauten die versuchen Ästen auszuweichen.",
+    "text_ar": "ترغب في التجاوز في طريق به أشجار. ما هو الشيء الخاص الذي ينبغي عليك الانتباه إليه؟",
+    "options_ar": [
+      "يتم هنا تقدير المسافات الجانبية بشكل خاطيء غالبًا",
+      "تقوم المركبات ذات الأسطح العالية بملامسة أفرع الأشجار غالبًا",
+      "تكرار حوادث الأشجار هنا كبيرة بشكل خاص"
+    ],
+    "correctAnswers_ar": [
+      "يتم هنا تقدير المسافات الجانبية بشكل خاطيء غالبًا",
+      "تقوم المركبات ذات الأسطح العالية بملامسة أفرع الأشجار غالبًا",
+      "تكرار حوادث الأشجار هنا كبيرة بشكل خاص"
+    ],
+    "explanation_ar": "الجادة محاطة بالأشجار. لذلك ، غالبًا ما يؤدي تغيير الضوء والظل إلى تقدير غير صحيح للمسافات. وبالمثل ، يمكن أن يؤدي في كثير من الأحيان إلى سقوط الأشجار ومحاولة المركبات ذات الأجسام العالية تجنب الأغصان."
+  },
+  {
+    "id": "2.1.06-031-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/2.1.06-031-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/2.1.06-031-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/2.1.06-031-M.mp4"
+    ],
+    "text": "Why must you discontinue your overtaking manoeuvre here?",
+    "options": [
+      "Because the tractor will turn off to the left",
+      "Because the motorbike will overtake me",
+      "Because I can see a no-overtaking sign"
+    ],
+    "correctAnswers": [
+      "Because the tractor will turn off to the left"
+    ],
+    "explanation": "The tractor starts to turn left. The tractor drives across the left lane of the road. If you overtake now, you would collide with the tractor.",
+    "text_de": "Warum müssen Sie den Überholvorgang jetzt abbrechen?",
+    "options_de": [
+      "Weil der Traktor nach links abbiegen wird",
+      "Weil das Motorrad mich überholen wird",
+      "Weil ein Überholverbotsschild in Sicht ist"
+    ],
+    "correctAnswers_de": [
+      "Weil der Traktor nach links abbiegen wird"
+    ],
+    "explanation_de": "Der Traktor setzt zum Linksabbiegen an. Dabei fährt der Traktor über die linke Spur der Fahrbahn. Wenn Du jetzt überholst, würdest Du mit dem Traktor kollidieren.",
+    "text_ar": "لماذا يجب عليك الآن التوقف عن عملية التجاوز؟",
+    "options_ar": [
+      "لأن الجرار سوف ينعطف نحو اليسار",
+      "لأن الدراجة النارية سوف تتجاوزني",
+      "لظهور لافتة بحظر التجاوز"
+    ],
+    "correctAnswers_ar": [
+      "لأن الجرار سوف ينعطف نحو اليسار"
+    ],
+    "explanation_ar": "يبدأ الجرار في الدوران يسارًا. يقود الجرار عبر الممر الأيسر للطريق. إذا تجاوزت الآن ، فسوف تصطدم بالجرار."
+  },
+  {
+    "id": "2.1.06-032",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving on a road with one lane for each direction. A convoy of motor vehicles is driving up ahead of you. Why should you refrain from overtaking in order to prevent a dangerous situation from occurring?",
+    "options": [
+      "Because the overtaking distance is considerably larger than with single vehicles",
+      "Because I should not break the convoy by pulling back into my lane early",
+      "Because I cannot assess the road traffic situation ahead of the convoy"
+    ],
+    "correctAnswers": [
+      "Because the overtaking distance is considerably larger than with single vehicles",
+      "Because I should not break the convoy by pulling back into my lane early",
+      "Because I cannot assess the road traffic situation ahead of the convoy"
+    ],
+    "explanation": "A group of pedestrians, cyclists or motor vehicles, which is traveling together in road traffic, is called a closed association. Closed associations must be clearly marked and must not be interrupted.\nBecause a closed association consists of several vehicles, you cannot really understand the traffic situation. When overtaking a closed bandage, you should avoid premature inserting, which makes the overtaking path significantly longer.",
+    "text_de": "Sie fahren auf einer Straße mit einem Fahrstreifen für jede Richtung. Vor Ihnen fährt ein geschlossener Verband von Kraftfahrzeugen. Warum sollten Sie zur Vermeidung von gefährlichen Situationen auf ein Überholen verzichten?",
+    "options_de": [
+      "Weil der Überholweg deutlich größer als bei Einzelfahrzeugen ist",
+      "Weil ich den geschlossenen Verband nicht durch vorzeitiges Einscheren unterbrechen soll",
+      "Weil ich die Verkehrssituation vor dem geschlossenen Verband nicht überblicken kann"
+    ],
+    "correctAnswers_de": [
+      "Weil der Überholweg deutlich größer als bei Einzelfahrzeugen ist",
+      "Weil ich den geschlossenen Verband nicht durch vorzeitiges Einscheren unterbrechen soll",
+      "Weil ich die Verkehrssituation vor dem geschlossenen Verband nicht überblicken kann"
+    ],
+    "explanation_de": "Als geschlossener Verband wird eine Gruppe von Fußgängern, Radfahrern oder Kraftfahrzeugen bezeichnet, die zusammengehörig im Straßenverkehr unterwegs ist. Geschlossene Verbände müssen eindeutig gekennzeichnet werden und dürfen nicht unterbrochen werden.\nDadurch, dass ein geschlossener Verband aus mehreren Fahrzeugen besteht, kannst du die Verkehrssituation nicht richtig überblicken. Beim Überholen eines geschlossenen Verbandes solltest du ein vorzeitiges Einscheren vermeiden, dadurch wird der Überholweg deutlich länger.",
+    "text_ar": "تقود في طريق يحتوي على حارة مرورية واحدة لكل اتجاه. وتسير أمامك مجموعة متتابعة من المركبات. لماذا ينبغي عليك التخلي عن فكرة التجاوز من أجل تفادي التعرض لمواقف خطرة؟",
+    "options_ar": [
+      "لأن طريق التجاوز سيكون أطول بكثير عنه في حالة وجود سيارة واحدة",
+      "لأنه لا ينبغي لي قطع مجموعة السيارات المتتابعة من خلال الدخول المبكر في صف السيارات",
+      "لأنه لا يمكنني رؤية حالة حركة المرور أمام مجموعة السيارات المتتابعة"
+    ],
+    "correctAnswers_ar": [
+      "لأن طريق التجاوز سيكون أطول بكثير عنه في حالة وجود سيارة واحدة",
+      "لأنه لا ينبغي لي قطع مجموعة السيارات المتتابعة من خلال الدخول المبكر في صف السيارات",
+      "لأنه لا يمكنني رؤية حالة حركة المرور أمام مجموعة السيارات المتتابعة"
+    ],
+    "explanation_ar": "تسمى مجموعة من المشاة أو راكبي الدراجات أو السيارات ، التي تسير معًا في حركة المرور على الطرق ، جمعية مغلقة. يجب وضع علامة على الجمعيات المغلقة بشكل واضح ويجب عدم مقاطعة.\nنظرًا لأن جمعية مغلقة تتكون من عدة مركبات ، لا يمكنك فهم وضع المرور حقًا. عند تجاوز ضمادة مغلقة ، يجب عليك تجنب الإدراج المبكر ، مما يجعل مسار التجاوز أطول بكثير."
+  },
+  {
+    "id": "2.1.06-033-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.1.06-033-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.1.06-033-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.1.06-033-M.mp4"
+    ],
+    "text": "Why is it dangerous to overtake in this situation?",
+    "options": [
+      "Because vehicles ahead may swerve out",
+      "Because I cannot see far enough along the route necessary for overtaking",
+      "Because there is not sufficient space to pull back in between the vehicles ahead"
+    ],
+    "correctAnswers": [
+      "Because vehicles ahead may swerve out",
+      "Because I cannot see far enough along the route necessary for overtaking",
+      "Because there is not sufficient space to pull back in between the vehicles ahead"
+    ],
+    "explanation": "You are driving in a convoy of several cars behind a lorry on a winding road with oncoming traffic. Ideally, the car behind the lorry overtakes first before the vehicles behind move up and start to overtake. \nOn the left-hand bend, you cannot see the overtaking lane sufficiently. You will probably have to cancel the overtaking manoeuvre and pull in between two vehicles. There is a possibility that the distance between the vehicles in front is too small and that you will endanger yourself and other road users by pulling in.",
+    "text_de": "Warum ist ein Überholen in dieser Situation zu gefährlich?",
+    "options_de": [
+      "Weil vorausfahrende Fahrzeuge ausscheren könnten",
+      "Weil ich die zum Überholen notwendige Strecke nicht weit genug einsehen kann",
+      "Weil zwischen den vorausfahrenden Fahrzeugen nicht ausreichend Platz zum Wiedereinscheren ist"
+    ],
+    "correctAnswers_de": [
+      "Weil vorausfahrende Fahrzeuge ausscheren könnten",
+      "Weil ich die zum Überholen notwendige Strecke nicht weit genug einsehen kann",
+      "Weil zwischen den vorausfahrenden Fahrzeugen nicht ausreichend Platz zum Wiedereinscheren ist"
+    ],
+    "explanation_de": "Du fährst in einer Kolonne mit mehreren Pkws hinter einem Lkw auf einer kurvigen Straße mit Gegenverkehr. Im Idealfall überholt der Pkw hinter dem Lkw zuerst, bevor die nachfolgenden Fahrzeuge nachrücken und zum Überholen ansetzen. \nIn der Linkskurve kannst du die Überholstrecke nicht ausreichend einsehen. Wahrscheinlich musst du den Überholvorgang abbrechen und zwischen zwei Fahrzeugen einscheren. Es besteht dabei die Möglichkeit, dass zwischen den vorausfahrenden Fahrzeugen der Abstand zu gering ist und du durch das einscheren dich und die anderen Verkehrsteilnehmer gefährdest.",
+    "text_ar": "لماذا يُعد التجاوز خطيرًا للغاية في هذا الموقف؟",
+    "options_ar": [
+      "لأن المركبات التي تسير في الأمام يمكن أن تنحرف",
+      "لأنه لا يمكنني رؤية المسافة اللازمة للتجاوز بالقدر الكافي",
+      "لعدم وجود مساحة كافية بين المركبات التي تسير أمامك التي تمكنك من العودة للدخول في الصف"
+    ],
+    "correctAnswers_ar": [
+      "لأن المركبات التي تسير في الأمام يمكن أن تنحرف",
+      "لأنه لا يمكنني رؤية المسافة اللازمة للتجاوز بالقدر الكافي",
+      "لعدم وجود مساحة كافية بين المركبات التي تسير أمامك التي تمكنك من العودة للدخول في الصف"
+    ],
+    "explanation_ar": "أنت تقود في عمود مع عدة سيارات خلف شاحنة على طريق متعرج مع حركة المرور القادمة. من الناحية المثالية ، تتفوق السيارة خلف الشاحنة أولاً قبل أن تتحرك المركبات اللاحقة للأعلى وإعدادها للتغلب عليها.\nفي المنحنى الأيسر ، لا يمكنك رؤية مسار التجاوز بشكل كافٍ. ربما يتعين عليك إلغاء عملية التجاوز وإدراج سيارتين. هناك احتمال أن تكون المسافة بين المركبات في المقدمة منخفضة للغاية وأنك تعرض نفسك للخطر والمستخدمين الآخرين على الطرق."
+  },
+  {
+    "id": "2.1.06-034-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "AM"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.06-034-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.06-034-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.06-034-M.mp4"
+    ],
+    "text": "Why are you not permitted to overtake in this situation?",
+    "options": [
+      "Because the motorbike might overtake me",
+      "Because I do not have enough speed",
+      "Because overtaking is prohibited here"
+    ],
+    "correctAnswers": [
+      "Because the motorbike might overtake me",
+      "Because I do not have enough speed"
+    ],
+    "explanation": "You are not allowed to overtake in this situation because the tractor is travelling too fast for you to overtake it at your maximum speed of 50 km/h.\nThe motorbike is also approaching at high speed. It will probably overtake you as there is a long straight ahead and no oncoming traffic in sight.",
+    "text_de": "Warum dürfen Sie in dieser Situation nicht überholen?",
+    "options_de": [
+      "Weil das Motorrad mich überholen könnte",
+      "Weil meine Geschwindigkeit nicht ausreicht",
+      "Weil ein Überholverbot besteht"
+    ],
+    "correctAnswers_de": [
+      "Weil das Motorrad mich überholen könnte",
+      "Weil meine Geschwindigkeit nicht ausreicht"
+    ],
+    "explanation_de": "Du darfst in dieser Situation nicht überholen, denn der Traktor fährt zu schnell, sodass du ihn mit deiner Maximalgeschwindigkeit von 50 km/h nicht überholen kannst.\nAußerdem nährt sich das Motorrad mit hoher Geschwindigkeit. Es wird dich wahrscheinlich überholen, da eine lange Gerade kommt und kein Gegenverkehr in Sicht ist.",
+    "text_ar": "لماذا لا يُسمح لك بالتجاوز في هذا الموقف؟",
+    "options_ar": [
+      "لأن الدراجة النارية قد تتجاوزني",
+      "لأن سرعتي غير كافية",
+      "لأن هناك حظر للتجاوز"
+    ],
+    "correctAnswers_ar": [
+      "لأن الدراجة النارية قد تتجاوزني",
+      "لأن سرعتي غير كافية"
+    ],
+    "explanation_ar": "لا يُسمح لك بالتجاوز في هذه الحالة لأن الجرار يسير بسرعة كبيرة بحيث لا يمكنك تجاوزه بسرعتك القصوى البالغة 50 كم/ساعة.\nبالإضافة إلى ذلك، تقترب الدراجة النارية بسرعة عالية. من المحتمل أن تتفوق عليك نظرًا لوجود طريق طويل للأمام ولا توجد حركة مرور قادمة في الأفق."
+  },
+  {
+    "id": "2.1.06-035-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.06-035-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.06-035-M.png"
+    ],
+    "videoUrls": [],
+    "text": "The vehicles ahead of you are driving at about 30 km/h. Why are you not permitted to overtake before the road bend?",
+    "options": [
+      "Because my overtaking distance is too long",
+      "Because the [red] car might pull out to overtake",
+      "Because I am not permitted to cross the lane marking"
+    ],
+    "correctAnswers": [
+      "Because my overtaking distance is too long",
+      "Because the [red] car might pull out to overtake"
+    ],
+    "explanation": "You are not allowed to overtake before the bend as your overtaking distance is too long to overtake both vehicles before the bend. There is also not enough distance between the two cars for you to pull in. In addition, the red car has the right of way to overtake in front of you; if you both start the overtaking manoeuvre, there is a danger for you and oncoming traffic. As the bend is not visible, you cannot know whether oncoming traffic is coming.",
+    "text_de": "Die Fahrzeuge vor Ihnen fahren mit etwa 30 km/h. Warum dürfen Sie vor der Kurve nicht überholen?",
+    "options_de": [
+      "Weil mein Überholweg zu lang ist",
+      "Weil der [rote] Pkw zum Überholen ausscheren könnte",
+      "Weil ich die Leitlinie nicht überfahren darf"
+    ],
+    "correctAnswers_de": [
+      "Weil mein Überholweg zu lang ist",
+      "Weil der [rote] Pkw zum Überholen ausscheren könnte"
+    ],
+    "explanation_de": "Du darfst vor der Kurve nicht überholen da dein Überholweg zu lang ist, um beide Fahrzeuge vor der Kurve zu überholen. Um zwischen den beiden Pkws einzuscheren, reicht der Abstand auch nicht aus. Außerdem hat der rote Pkw hat das Vorrecht, vor dir zu überholen, solltet ihr beide den Überholvorgang beginnen, besteht eine Gefahr für dich und den Gegenverkehr. Da die Kurve nicht einsehbar ist, kannst du nicht wissen, ob Gegenverkehr kommt.",
+    "text_ar": "تسير المركبات أمامك بسرعة 30 كم/ساعة تقريباً. لماذا لا يُسمح لك بالتجاوزقبل المنعطف؟",
+    "options_ar": [
+      "لأن طريقي للتجاوز طويل جداً",
+      "لأن سيارة الركوب [الحمراء] يمكن أن تنحرف من أجل التجاوز",
+      "لأنه لا يجوز اجتياز الخط الإرشادي"
+    ],
+    "correctAnswers_ar": [
+      "لأن طريقي للتجاوز طويل جداً",
+      "لأن سيارة الركوب [الحمراء] يمكن أن تنحرف من أجل التجاوز"
+    ],
+    "explanation_ar": "لا يُسمح لك بالتجاوز قبل المنحنى لأن مسافة التجاوز طويلة جدًا بحيث لا يمكنك تجاوز المركبتين قبل المنحنى. لا توجد مسافة كافية للقطع بين السيارتين. بالإضافة إلى ذلك، يحق للسيارة الحمراء التجاوز أمامك. إذا بدأتما التجاوز، فستكون أنت وحركة المرور القادمة في خطر. نظرًا لأنك لا تستطيع رؤية المنحنى، فلا يمكنك معرفة ما إذا كانت حركة المرور القادمة قادمة أم لا."
+  },
+  {
+    "id": "2.1.06-103-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.1.06-103-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.1.06-103-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.1.06-103-M.mp4"
+    ],
+    "text": "Why do you have to switch to the right-hand lane?",
+    "options": [
+      "- [red] car",
+      "- [blue] car",
+      "- [yellow tractor]"
+    ],
+    "correctAnswers": [
+      "- [red] car"
+    ],
+    "explanation": "The traffic sign indicates a narrowing (end of a lane) in 200 metres. \nThe lane is led into oncoming traffic through the narrowing, so you must be extra vigilant not to end up in oncoming traffic.",
+    "text_de": "Weshalb müssen Sie jetzt auf den rechten Fahrstreifen wechseln?",
+    "options_de": [
+      "- [roten] Pkws",
+      "- [blauen] Pkws",
+      "- [gelben Traktors]"
+    ],
+    "correctAnswers_de": [
+      "- [roten] Pkws"
+    ],
+    "explanation_de": "Das Verkehrsschild zeigt eine Einengung (Ende eines Fahrstreifens) in 200 Metern an. \nDer Fahrstreifen wird durch die Verengung in den Gegenverkehr geführt, daher musst du besonders wachsam sein, um nicht im Gegenverkehr zu landen.",
+    "text_ar": "لماذا يجب عليك الآن الانتقال إلى حارة السير اليُمنى؟",
+    "options_ar": [
+      "- سيارة الركوب [الحمراء]",
+      "- سيارة الركوب [الزرقاء]",
+      "- [الجرار الأصفر]"
+    ],
+    "correctAnswers_ar": [
+      "- سيارة الركوب [الحمراء]"
+    ],
+    "explanation_ar": "تشير الشاخصة إلى وجود ضيق (نهاية مسلك) بمقدار 200 متر.\nيتم توجيه الممر إلى حركة المرور القادمة من خلال التضييق ، لذلك يجب أن تكون أكثر يقظة حتى لا ينتهي بك الأمر في حركة المرور القادمة ."
+  },
+  {
+    "id": "2.1.06-104-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.06-104-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.06-104-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.06-104-M.mp4"
+    ],
+    "text": "What is the right course of action here?",
+    "options": [
+      "I do not overtake the [cyclists] for now",
+      "I overtake the [cyclists]",
+      "I sound my horn to prompt the [cyclists] to ride one behind the other"
+    ],
+    "correctAnswers": [
+      "I do not overtake the [cyclists] for now"
+    ],
+    "explanation": "You should not overtake for the time being, as you are driving side by side and you can't keep enough lateral distance.",
+    "text_de": "Wie verhalten Sie sich hier richtig?",
+    "options_de": [
+      "Ich überhole die [Radfahrerinnen] vorerst nicht",
+      "Ich überhole die [Radfahrerinnen]",
+      "Ich fordere die [Radfahrerinnen] durch Hupen auf, hintereinanderzufahren"
+    ],
+    "correctAnswers_de": [
+      "Ich überhole die [Radfahrerinnen] vorerst nicht"
+    ],
+    "explanation_de": "Du solltest vorerst nicht überholen, da ihr nebeneinander fahrt und nicht genügend Seitenabstand eingehalten werden kann.",
+    "text_ar": "كيف تتصرف هنا بالشكل الصحيح؟",
+    "options_ar": [
+      "لا أتجاوز [قائدات الدراجات] في الوقت الحالي",
+      "أتخطى [قائدات الدراجات]",
+      "أطلب من [قائدات الدراجات] عبر آلة التنبيه السير بشكل متتابع خلف بعضهم البعض"
+    ],
+    "correctAnswers_ar": [
+      "لا أتجاوز [قائدات الدراجات] في الوقت الحالي"
+    ],
+    "explanation_ar": "لا ينبغي عليك التجاوز في الوقت الحالي ، لأنك تقود جنباً إلى جنب ولا يمكنك الاحتفاظ بمسافة جانبية كافية."
+  },
+  {
+    "id": "2.1.06-105",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.06-105_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.06-105_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.06-105.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I slow down to walking speed",
+      "I drive over to the right-side as far as possible",
+      "I drive on past the pedestrian"
+    ],
+    "correctAnswers": [
+      "I slow down to walking speed",
+      "I drive over to the right-side as far as possible"
+    ],
+    "explanation": "In such a situation, you must slow down to walking speed and keep to the right as much as possible. You should not drive past the pedestrians because the danger is too high.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich bremse auf Schrittgeschwindigkeit ab",
+      "Ich fahre möglichst weit rechts",
+      "Ich fahre an den Fußgängern vorbei"
+    ],
+    "correctAnswers_de": [
+      "Ich bremse auf Schrittgeschwindigkeit ab",
+      "Ich fahre möglichst weit rechts"
+    ],
+    "explanation_de": "In einer solchen Situation musst du auf Schrittgeschwindigkeit abbremsen und dich möglichst rechts halten. Du solltest nicht an den Fußgänger vorbei fahren da eine zu hohe Gefährdung besteht.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أقوم بالفرملة بسرعة المشي",
+      "أسير جهة اليمين قدر الإمكان",
+      "أتخطى السائرين على الأقدام"
+    ],
+    "correctAnswers_ar": [
+      "أقوم بالفرملة بسرعة المشي",
+      "أسير جهة اليمين قدر الإمكان"
+    ],
+    "explanation_ar": "في مثل هذه الحالة ، يجب عليك الإبطاء من سرعة المشي والالتزام باليمين قدر الإمكان. لا يجب أن تتجاوز المشاة لأن الخطر كبير جدًا."
+  },
+  {
+    "id": "2.1.06-106-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.06-106-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.06-106-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.06-106-M.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I reduce my speed",
+      "I maintain my speed",
+      "I overtake [the cyclist]"
+    ],
+    "correctAnswers": [
+      "I reduce my speed"
+    ],
+    "explanation": "You have to reduce your speed because the side distance to the cyclist cannot be kept.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich verringere meine Geschwindigkeit",
+      "Ich behalte meine Geschwindigkeit bei",
+      "Ich überhole [den Radfahrer]"
+    ],
+    "correctAnswers_de": [
+      "Ich verringere meine Geschwindigkeit"
+    ],
+    "explanation_de": "Du musst deine Geschwindigkeit verringern da der Seitenabstand zum Radfahrer nicht eingehalten werden kann.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أخفض من سرعتي",
+      "أحتفظ بسرعتي",
+      "أتجاوز [قائد الدراجة]"
+    ],
+    "correctAnswers_ar": [
+      "أخفض من سرعتي"
+    ],
+    "explanation_ar": "يجب عليك تقليل سرعتك لأنه لا يمكن الحفاظ على المسافة الجانبية لراكب الدراجة."
+  },
+  {
+    "id": "2.1.06-107-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.06-107-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.06-107-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.06-107-M.mp4"
+    ],
+    "text": "Why should you not overtake the moped rider in this situation?",
+    "options": [
+      "Because this might cause the moped rider to fall",
+      "Because I am not allowed to drive significantly faster than the moped rider",
+      "Because I am unable to maintain the requisite amount of side clearance"
+    ],
+    "correctAnswers": [
+      "Because this might cause the moped rider to fall",
+      "Because I am not allowed to drive significantly faster than the moped rider",
+      "Because I am unable to maintain the requisite amount of side clearance"
+    ],
+    "explanation": "In the roadworks area, the speed limit is 30 km/h and the road is narrowed. \nYou are therefore not allowed to drive as fast as would be necessary to overtake the moped rider safely. \nDue to the narrowness of the road, you cannot keep the required distance to the side and the poor condition of the road could cause the moped rider to fall if you overtake him.",
+    "text_de": "Warum sollten Sie den Mofafahrer in dieser Situation nicht überholen?",
+    "options_de": [
+      "Weil der Mofafahrer dann stürzen könnte",
+      "Weil ich nicht wesentlich schneller als der Mofafahrer fahren darf",
+      "Weil ich den erforderlichen Seitenabstand nicht einhalten kann"
+    ],
+    "correctAnswers_de": [
+      "Weil der Mofafahrer dann stürzen könnte",
+      "Weil ich nicht wesentlich schneller als der Mofafahrer fahren darf",
+      "Weil ich den erforderlichen Seitenabstand nicht einhalten kann"
+    ],
+    "explanation_de": "Im Baustellenbereich ist die Geschwindigkeit auf 30 km/h begrenzt und die Fahrbahn ist verengt. \nDu darfst also nicht so schnell fahren wie nötig wäre, um den Mofafahrer sicher überholen zu können. \nWegen der Enge der Fahrbahn kannst du nicht den erforderlichen Seitenabstand einhalten und durch den schlechten Zustand der Fahrbahn könnte der Mofafahrer stürzen, falls du ihn überholst.",
+    "text_ar": "لماذا ينبغي عليك عدم تجاوز راكب الدراجة النارية في هذا الموقف؟",
+    "options_ar": [
+      "لأن هذا قد يؤدي إلى سقوط قائد الدراجة النارية",
+      "لأنه لا يجوز لي القيادة بشكل أسرع بكثير من قائد الدراجة النارية",
+      "لأنه لا يمكنني الالتزام بمسافة التباعد الجانبية اللازمة"
+    ],
+    "correctAnswers_ar": [
+      "لأن هذا قد يؤدي إلى سقوط قائد الدراجة النارية",
+      "لأنه لا يجوز لي القيادة بشكل أسرع بكثير من قائد الدراجة النارية",
+      "لأنه لا يمكنني الالتزام بمسافة التباعد الجانبية اللازمة"
+    ],
+    "explanation_ar": "في منطقة البناء، تقتصر السرعة على 30 كم/ساعة ويتم تضييق الطريق. \nلذا، لا يُسمح لك بالقيادة بالسرعة التي تحتاجها حتى تتمكن من تجاوز سائق الدراجة البخارية بأمان. \nنظرًا لضيق الطريق، لا يمكنك الحفاظ على الخلوص الجانبي المطلوب، ونظرًا لحالة الطريق السيئة، قد يسقط سائق الدراجة البخارية إذا تجاوزته."
+  },
+  {
+    "id": "2.1.06-201-M",
+    "categoryId": "2.1.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/2.1.06-201-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/2.1.06-201-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/2.1.06-201-M.mp4"
+    ],
+    "text": "What is the right course of action here?",
+    "options": [
+      "I do not overtake [the cyclist] for now",
+      "I overtake [the cyclist]",
+      "I sound my horn to urge [the cyclist] to keep right"
+    ],
+    "correctAnswers": [
+      "I do not overtake [the cyclist] for now"
+    ],
+    "explanation": "You cannot overtake the cyclist here because you cannot keep a sufficient distance to the side.",
+    "text_de": "Wie verhalten Sie sich hier richtig?",
+    "options_de": [
+      "Ich überhole [den Radfahrer] vorerst nicht",
+      "Ich überhole [den Radfahrer]",
+      "Ich fordere [den Radfahrer] durch Hupen auf, nach rechts zu fahren"
+    ],
+    "correctAnswers_de": [
+      "Ich überhole [den Radfahrer] vorerst nicht"
+    ],
+    "explanation_de": "Du kannst den Radfahrer hier noch nicht überholen, da kein ausreichender Seitenabstand eingehalten werden kann.",
+    "text_ar": "كيف تتصرف هنا بالشكل الصحيح؟",
+    "options_ar": [
+      "لا أتجاوز [قائد الدراجة] في الوقت الحالي",
+      "أتجاوز [قائد الدراجة]",
+      "أطلب من [قائد الدراجة] عبر آلة التنبيه أن يقود نحو اليمين"
+    ],
+    "correctAnswers_ar": [
+      "لا أتجاوز [قائد الدراجة] في الوقت الحالي"
+    ],
+    "explanation_ar": "لا يمكنك تجاوز الدراج هنا لأنه لا يمكنك الاحتفاظ بمسافة كافية إلى الجانب."
+  }
+]

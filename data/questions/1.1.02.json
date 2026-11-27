@@ -1,0 +1,2622 @@
+[
+  {
+    "id": "1.1.02-004",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you reckon with when approaching children?",
+    "options": [
+      "Rash behaviour on the part of the children",
+      "Fast and correct reactions of the children",
+      "Proper road conduct of the children"
+    ],
+    "correctAnswers": [
+      "Rash behaviour on the part of the children"
+    ],
+    "explanation": "Children can always behave ill-considered and are therefore exempt from the principle of trust towards other road users. Thus, when children approach you, you must reduce your speed to be ready to brake.",
+    "text_de": "Womit ist zu rechnen, wenn man sich Kindern nähert?",
+    "options_de": [
+      "Mit unüberlegtem Verhalten der Kinder",
+      "Mit schnellem und richtigem Reagieren der Kinder",
+      "Mit verkehrsgerechtem Verhalten der Kinder"
+    ],
+    "correctAnswers_de": [
+      "Mit unüberlegtem Verhalten der Kinder"
+    ],
+    "explanation_de": "Kinder können sich jederzeit unüberlegt verhalten und sind aus diesem Grund vom Vertrauensgrundsatz gegenüber anderen Verkehrsteilnehmern ausgenommen. Wenn sich Kinder nähern, müssen Sie daher Ihre Geschwindigkeit reduzieren, um bremsbereit zu sein.",
+    "text_ar": "ما الذي يجب توقع حدوثه عند الاقتراب من الأطفال؟",
+    "options_ar": [
+      "سلوك الأطفال بشكل طائش",
+      "رد فعل سريع وصحيح من قبل الأطفال",
+      "سلوك الأطفال بشكل ينم عن الوعي بقوانين السير"
+    ],
+    "correctAnswers_ar": [
+      "سلوك الأطفال بشكل طائش"
+    ],
+    "explanation_ar": "ويمكن للأطفال أن يتصرفوا دون مبالاة في أي وقت، وبالتالي يعفون من مبدأ الثقة تجاه مستخدمي الطرق الآخرين. لذلك، مع اقتراب الأطفال، تحتاج إلى تقليل سرعتك لتكون على استعداد للفرامل."
+  },
+  {
+    "id": "1.1.02-005",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What conduct must you expect of children at zebra crossings?",
+    "options": [
+      "They will run onto the zebra crossing without paying attention to traffic",
+      "They will turn around on the zebra crossing for no apparent reason and run back",
+      "They will wait at the curb because they always correctly judge the speed and distance of approaching vehicles"
+    ],
+    "correctAnswers": [
+      "They will run onto the zebra crossing without paying attention to traffic",
+      "They will turn around on the zebra crossing for no apparent reason and run back"
+    ],
+    "explanation": "Children generally do not have the necessary training to always behave according to the rules in road traffic. Therefore, it is quite conceivable that they do not know the meaning of a zebra crossing and enter the road despite approaching vehicles or suddenly run back after crossing.",
+    "text_de": "Mit welchem Verhalten von Kindern müssen Sie an Zebrastreifen rechnen?",
+    "options_de": [
+      "Sie laufen auf den Zebrastreifen, ohne auf den Verkehr zu achten",
+      "Sie kehren ohne erkennbaren Grund auf dem Zebrastreifen um und laufen zurück",
+      "Sie schätzen Geschwindigkeit und Entfernung herannahender Fahrzeuge immer richtig ein und warten am Fahrbahnrand"
+    ],
+    "correctAnswers_de": [
+      "Sie laufen auf den Zebrastreifen, ohne auf den Verkehr zu achten",
+      "Sie kehren ohne erkennbaren Grund auf dem Zebrastreifen um und laufen zurück"
+    ],
+    "explanation_de": "Kinder haben grundsätzlich nicht die nötige Ausbildung, um sich im Straßenverkehr immer regelkonform zu verhalten. Daher ist es ohne Weiteres denkbar, dass sie die Bedeutung eines Zebrastreifens nicht kennen und trotz herannahender Fahrzeuge die Straße betreten oder nach deren Überquerung plötzlich zurücklaufen.",
+    "text_ar": "ما هو السلوك المتوقع صدوره عن الأطفال عند ممر الراجلين؟",
+    "options_ar": [
+      "أن يقوموا بالجري على ممر الراجلين دون الانتباه إلى حركة السير",
+      "أن يعكسوا طريقهم على ممر الراجلين وأن يرجعوا دون سبب واضح",
+      "أن يقدروا المسافة بينهم وبين السيارات القادمة وكذلك سرعتها بشكل صحيح وأن ينتظروا على جانب الطريق"
+    ],
+    "correctAnswers_ar": [
+      "أن يقوموا بالجري على ممر الراجلين دون الانتباه إلى حركة السير",
+      "أن يعكسوا طريقهم على ممر الراجلين وأن يرجعوا دون سبب واضح"
+    ],
+    "explanation_ar": "من حيث المبدأ ، لا يتلقى الأطفال التدريب اللازم على التصرف بشكل صحيح في حركة المرور. لذلك ، من السهل أن نتصور أنهم لا يعرفون معنى التمشي ويدخلون الشارع على الرغم من الاقتراب من المركبات أو الركض فجأة بعد عبورهم."
+  },
+  {
+    "id": "1.1.02-009-B",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.1.02-009-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.1.02-009-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you do?",
+    "options": [
+      "Brake heavily immediately and remain ready to brake",
+      "Continue at the same speed because the children will certainly stop",
+      "Proceed at the same speed so as not to obstruct the traffic following behind"
+    ],
+    "correctAnswers": [
+      "Brake heavily immediately and remain ready to brake"
+    ],
+    "explanation": "If a child suddenly runs across the road without paying attention to the traffic, you should immediately slow down and continue driving ready to brake. Also, make sure that other children follow. It is essential to stay at walking pace to be able to stop completely if necessary.",
+    "text_de": "Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "Sofort stark bremsen und bremsbereit bleiben",
+      "Mit gleicher Geschwindigkeit weiterfahren, weil die Kinder bestimmt stehen bleiben",
+      "Mit gleicher Geschwindigkeit weiterfahren, um einen Nachfolgenden nicht zu behindern"
+    ],
+    "correctAnswers_de": [
+      "Sofort stark bremsen und bremsbereit bleiben"
+    ],
+    "explanation_de": "Wenn plötzlich ein Kind über die Straße rennt, ohne auf den Verkehr zu achten, sollten Sie sofort Ihre Geschwindigkeit drosseln und bremsbereit weiterfahren. Achten Sie auch darauf, ob weitere Kinder folgen. Es ist unbedingt erforderlich, im Schritttempo zu bleiben, um, falls nötig, ganz anhalten zu können.",
+    "text_ar": "كيف يجب عليك التصرف؟",
+    "options_ar": [
+      "الفرملة بشدة والبقاء مستعدا للفرملة",
+      "مواصلة السير بنفس السرعة لأن الأطفال سيتوقفون حتما",
+      "مواصلة السير بنفس السرعة كي لا تعرقل حركة المرور خلفك"
+    ],
+    "correctAnswers_ar": [
+      "الفرملة بشدة والبقاء مستعدا للفرملة"
+    ],
+    "explanation_ar": "إذا ركض طفل فجأة عبر الشارع دون أن ينتبه إلى حركة المرور ، فيجب عليك على الفور تقليل سرعتك والاستمرار في الكبح. تأكد أيضًا من متابعة المزيد من الأطفال. لا بد من البقاء في وتيرة المشي لتكون قادرة على التوقف إذا لزم الأمر."
+  },
+  {
+    "id": "1.1.02-022",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What do you have to reckon with when children are waiting at traffic lights?",
+    "options": [
+      "- will already start running when the traffic lights in my driving direction change from green to amber",
+      "- will also start running when the light is red because they cannot wait since it's taking them too long",
+      "- will push each other onto the roadway"
+    ],
+    "correctAnswers": [
+      "- will already start running when the traffic lights in my driving direction change from green to amber",
+      "- will also start running when the light is red because they cannot wait since it's taking them too long",
+      "- will push each other onto the roadway"
+    ],
+    "explanation": "Due to a lack of life experience as well as insufficient education, children do not always behave according to the rules in road traffic and, for example, get into the lane during a scuffle. Furthermore, you must expect children to suddenly run across the road, even if the traffic lights are still red or the lights of the cross-traffic are just changing.",
+    "text_de": "Womit ist zu rechnen, wenn Kinder an einer Ampel warten?",
+    "options_de": [
+      "- schon losrennen, wenn die Ampel in meiner Fahrtrichtung von Grün auf Gelb umschaltet",
+      "- auch bei Rot loslaufen, weil es ihnen zu lange dauert",
+      "- sich gegenseitig auf die Fahrbahn schubsen"
+    ],
+    "correctAnswers_de": [
+      "- schon losrennen, wenn die Ampel in meiner Fahrtrichtung von Grün auf Gelb umschaltet",
+      "- auch bei Rot loslaufen, weil es ihnen zu lange dauert",
+      "- sich gegenseitig auf die Fahrbahn schubsen"
+    ],
+    "explanation_de": "Aufgrund mangelnder Lebenserfahrung sowie unzureichender Ausbildung verhalten sich Kinder im Straßenverkehr nicht immer regelkonform und geraten beispielsweise während einer Rangelei auf die Fahrbahn. Ferner müssen Sie damit rechnen, dass Kinder plötzlich über die Straße laufen, selbst wenn ihre Ampel noch Rot zeigt oder die des Querverkehrs gerade umspringt.",
+    "text_ar": "ما الذي يجب أخذه بعين الاعتبار في حالة وجود أطفال ينتظرون عند الإشارة الضوئية؟",
+    "options_ar": [
+      "- سينطلقون بمجرد أن تتحول إشارة المرور الضوئية الموجودة في اتجاه سيري من الأخضر إلى الأصفر",
+      "- سينطلقون حتى لو كانت إشارة المرور الضوئية حمراء، لأنهم لا يريدون الانتظار طويلا",
+      "- سيدفعون بعضهم البعض على طريق السيارات"
+    ],
+    "correctAnswers_ar": [
+      "- سينطلقون بمجرد أن تتحول إشارة المرور الضوئية الموجودة في اتجاه سيري من الأخضر إلى الأصفر",
+      "- سينطلقون حتى لو كانت إشارة المرور الضوئية حمراء، لأنهم لا يريدون الانتظار طويلا",
+      "- سيدفعون بعضهم البعض على طريق السيارات"
+    ],
+    "explanation_ar": "بسبب نقص الخبرة في الحياة وعدم كفاية التعليم الأطفال في حركة المرور على الطرق لا تتصرف دائما وفقا للقواعد ، على سبيل المثال ، الحصول على الطريق أثناء الصراع. بالإضافة إلى أنها يجب أن نتوقع أن الأطفال فجأة تشغيل عبر الشارع حتى لو كانت إشارات المرور الخاصة بهم لا تزال حمراء أو كانت حركة المرور على وشك التغيير."
+  },
+  {
+    "id": "1.1.02-023",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A group of children are cycling on a cycle path that ends. What do you have to reckon with?",
+    "options": [
+      "- will move onto the roadway without paying attention",
+      "- will move too far onto the roadway",
+      "- will get off their bicycles and wait until the roadway is clear"
+    ],
+    "correctAnswers": [
+      "- will move onto the roadway without paying attention",
+      "- will move too far onto the roadway"
+    ],
+    "explanation": "Children in particular, who are generally not overly familiar with traffic rules, tend to make unpredictable manoeuvres. Therefore, especially at the end of a cycle path, you should be aware that the young road users could drive onto the road without warning. Furthermore, it often happens that children ride in groups next to each other and thus partially swerve into your lane.",
+    "text_de": "Ein Radweg, auf dem eine Gruppe von Kindern fährt, endet. Womit muss gerechnet werden?",
+    "options_de": [
+      "- bedenkenlos auf die Fahrbahn wechseln",
+      "- zu weit in die Fahrbahn kommen",
+      "- absteigen und warten, bis alles frei ist"
+    ],
+    "correctAnswers_de": [
+      "- bedenkenlos auf die Fahrbahn wechseln",
+      "- zu weit in die Fahrbahn kommen"
+    ],
+    "explanation_de": "Insbesondere Kinder, die mit den Verkehrsregeln grundsätzlich nicht übermäßig vertraut sind, neigen zu unvorhersehbaren Manövern. Daher sollten Sie vor allem am Ende eines Radweges darauf achten, dass die jungen Verkehrsteilnehmer ohne Vorwarnung auf die Straße fahren könnten. Ferner kommt es häufig vor, dass Kinder in Gruppen nebeneinander fahren und dadurch teilweise auf Ihre Fahrbahn ausscheren.",
+    "text_ar": "ما الذي يجب توقعه لحظة انتهاء طريق للدراجات كان يستعمله مجموعة من الأطفال؟",
+    "options_ar": [
+      "- سينتقلون دون تردد إلى طريق سير السيارات",
+      "- سيدخلون إلى طريق السيارات بأسلوب شاسع",
+      "- سينزلون من الدراجة وينتظرون إلى أن يخلو الطريق كليا"
+    ],
+    "correctAnswers_ar": [
+      "- سينتقلون دون تردد إلى طريق سير السيارات",
+      "- سيدخلون إلى طريق السيارات بأسلوب شاسع"
+    ],
+    "explanation_ar": "والأطفال على وجه الخصوص، الذين لا يكونون عموما على دراية بقواعد المرور، معرضون لمناورات لا يمكن التنبؤ بها. لذلك، وخاصة في نهاية مسار دورة، يجب التأكد من أن مستخدمي الطرق الشباب يمكن أن تأخذ إلى الطريق دون سابق إنذار. ومن الشائع أيضا للأطفال أن يقودجنبا إلى جنب في مجموعات، وأحيانا القص على الطريق الخاص بك."
+  },
+  {
+    "id": "1.1.02-024-B",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-024-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-024-B.png"
+    ],
+    "videoUrls": [],
+    "text": "Which statements are correct?",
+    "options": [
+      "You may pass on the right-hand side at walking speed provided that passengers are not obstructed and you are sure no-one is endangered",
+      "If no-one is obstructed or endangered, you may pass on the right-hand side at a speed faster than walking speed",
+      "Passengers must allow moving traffic to pass before boarding"
+    ],
+    "correctAnswers": [
+      "You may pass on the right-hand side at walking speed provided that passengers are not obstructed and you are sure no-one is endangered"
+    ],
+    "explanation": "If you do not obstruct or endanger the passengers getting on or off the tram, you may pass the stopping tram slowly at walking speed. It is important to note that passengers have absolute priority in this situation and do not have to let moving traffic pass. If necessary, you as the vehicle driver must stop and wait.",
+    "text_de": "Was ist hier richtig?",
+    "options_de": [
+      "Man darf mit Schrittgeschwindigkeit rechts vorbeifahren, wenn Fahrgäste nicht behindert werden und eine Gefährdung ausgeschlossen ist",
+      "Wenn niemand behindert oder gefährdet wird, darf man rechts auch schneller als mit Schrittgeschwindigkeit vorbeifahren",
+      "Die Fahrgäste müssen vor dem Einsteigen den fließenden Verkehr durchlassen"
+    ],
+    "correctAnswers_de": [
+      "Man darf mit Schrittgeschwindigkeit rechts vorbeifahren, wenn Fahrgäste nicht behindert werden und eine Gefährdung ausgeschlossen ist"
+    ],
+    "explanation_de": "Wenn Sie die ein- oder aussteigenden Fahrgäste nicht behindern oder gefährden, dürfen Sie an der haltenden Straßenbahn langsam mit Schrittgeschwindigkeit vorbeifahren. Wichtig ist dabei: Die Fahrgäste haben in dieser Situation den absoluten Vorrang und müssen den fließenden Verkehr nicht durchlassen. Falls es notwendig ist, müssen Sie als Fahrzeugführer anhalten und warten.",
+    "text_ar": "ما هو التصرف الصحيح هنا؟",
+    "options_ar": [
+      "يسمح بمواصلة السير يمينا بسرعة المشي إذا كان هذا الأمر لا يشكل أي خطر على الركاب أو يعرقلهم",
+      "يسمح بمواصلة السير يمينا بأسرع من سرعة المشي إذا كان هذا الأمر لا يشكل خطرا أو عرقلة لأحد",
+      "على الركاب السماح لحركة المرور بالمتابعة قبل ركوبهم"
+    ],
+    "correctAnswers_ar": [
+      "يسمح بمواصلة السير يمينا بسرعة المشي إذا كان هذا الأمر لا يشكل أي خطر على الركاب أو يعرقلهم"
+    ],
+    "explanation_ar": "إذا لم تقم بإعاقة أو تعريض المسافرين الذين يدخلون أو يغادرون للخطر ، فقد تكون تمشي ببطء في المشي على الترام المتوقف. من المهم أن نلاحظ أن الركاب لديهم الأولوية المطلقة في هذا الموقف وليس لديهم للسماح لحركة المرور المتدفقة من خلال. إذا لزم الأمر ، يجب أن تتوقف وتنتظر كسائق."
+  },
+  {
+    "id": "1.1.02-026-B",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-026-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-026-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you heed in this situation?",
+    "options": [
+      "- not overtake the bus while it is still moving",
+      "- pass the stationary bus at walking speed provided you are sure that passengers are not endangered",
+      "- overtake the bus while it is still moving"
+    ],
+    "correctAnswers": [
+      "- not overtake the bus while it is still moving",
+      "- pass the stationary bus at walking speed provided you are sure that passengers are not endangered"
+    ],
+    "explanation": "If a public bus or school bus has its hazard lights on and is still moving, you must not overtake it. If the bus has come to a halt at the stop, you may pass at walking pace and at an appropriate distance. This is necessary in order not to endanger the passengers getting on and off the bus. If you are travelling in the opposite lane, you must also slow down or stop to ensure the safety of the passengers.",
+    "text_de": "Was müssen Sie in dieser Situation beachten?",
+    "options_de": [
+      "- den Bus so lange nicht überholen, wie er noch fährt",
+      "- an dem haltenden Bus mit Schrittgeschwindigkeit vorbeifahren, wenn eine Gefährdung von Fahrgästen ausgeschlossen ist",
+      "- den Bus überholen, solange er noch fährt"
+    ],
+    "correctAnswers_de": [
+      "- den Bus so lange nicht überholen, wie er noch fährt",
+      "- an dem haltenden Bus mit Schrittgeschwindigkeit vorbeifahren, wenn eine Gefährdung von Fahrgästen ausgeschlossen ist"
+    ],
+    "explanation_de": "Wenn ein Linienbus oder Schulbus die Warnblinkanlage eingeschaltet hat und noch fährt, dürfen Sie ihn nicht überholen. Ist der Bus an der Haltestelle zum Stehen gekommen, können Sie im Schritttempo und in gebührendem Abstand vorbeifahren. Dies ist nötig, um die ein- und aussteigenden Fahrgäste nicht zu gefährden. Sind Sie auf der Gegenfahrbahn unterwegs, müssen Sie ebenfalls die Geschwindigkeit drosseln oder anhalten, um die Sicherheit der Fahrgäste zu gewährleisten.",
+    "text_ar": "ماذا يجب أن تراعي في هذا الموقف؟",
+    "options_ar": [
+      "- عدم تجاوز الباص طالما هو يسير",
+      "- تجاوز الباص بسرعة المشي إذا كان هذا الأمر لا يشكل أي خطر على الركاب",
+      "- تجاوز الباص طالما هو يسير"
+    ],
+    "correctAnswers_ar": [
+      "- عدم تجاوز الباص طالما هو يسير",
+      "- تجاوز الباص بسرعة المشي إذا كان هذا الأمر لا يشكل أي خطر على الركاب"
+    ],
+    "explanation_ar": "إذا كانت الحافلة أو الحافلة المدرسية قد أشعلت أضواء التحذير من الخطر ولا تزال تقود ، فلا يجب عليك تجاوزها. عندما تتوقف الحافلة عند محطة الأتوبيس ، يمكنك أن تقود سيارتك في الماضي بخطى سريعة وعلى مسافة مناسبة. هذا أمر ضروري حتى لا يعرض الركاب للداخل والخارج للخطر. عند السفر في الممر المقابل ، يجب عليك أيضًا إبطاء السرعة أو إيقافها لضمان سلامة الركاب."
+  },
+  {
+    "id": "1.1.02-027",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What do you have to reckon with when elderly persons using walking frames cross the road?",
+    "options": [
+      "They may stop on the road",
+      "They may turn round and go back",
+      "They will cross the road slowly"
+    ],
+    "correctAnswers": [
+      "They may stop on the road",
+      "They may turn round and go back",
+      "They will cross the road slowly"
+    ],
+    "explanation": "When elderly people with walking aids cross the road, you have a higher duty of care. The principle of trust is suspended. You must expect these people to stop suddenly or turn around unexpectedly. Older people also take a comparatively long time to cross the road.",
+    "text_de": "Womit müssen Sie rechnen, wenn ältere Personen mit Gehhilfe die Fahrbahn überqueren?",
+    "options_de": [
+      "Dass sie auf der Fahrbahn stehen bleiben",
+      "Dass sie auf der Fahrbahn umkehren",
+      "Dass sie die Fahrbahn langsam überqueren"
+    ],
+    "correctAnswers_de": [
+      "Dass sie auf der Fahrbahn stehen bleiben",
+      "Dass sie auf der Fahrbahn umkehren",
+      "Dass sie die Fahrbahn langsam überqueren"
+    ],
+    "explanation_de": "Wenn ältere Personen mit Gehhilfe die Straße überqueren, gilt für Sie erhöhte Sorgfaltspflicht. Der Vertrauensgrundsatz ist aufgehoben. Sie müssen damit rechnen, dass diese Personen plötzlich stehen bleiben oder unerwartet wieder umdrehen. Auch brauchen ältere Menschen beim Überqueren der Fahrbahn vergleichsweise lange.",
+    "text_ar": "ماذا يجب أن تضعه في الحسبان عند عبور كبار السن بعكازاتهم للطريق؟",
+    "options_ar": [
+      "أن يتوقفوا وسط الطريق",
+      "أن يرجعوا أدراجهم في وسط الطريق",
+      "أن يعبروا الطريق ببطء"
+    ],
+    "correctAnswers_ar": [
+      "أن يتوقفوا وسط الطريق",
+      "أن يرجعوا أدراجهم في وسط الطريق",
+      "أن يعبروا الطريق ببطء"
+    ],
+    "explanation_ar": "إذا كان كبار السن الذين يحملون ممشى يعبرون الشارع ، فعليك أن تكون أكثر اجتهادًا. تم إلغاء مبدأ الثقة. عليك أن تتوقع أن يتوقف هؤلاء الأشخاص فجأة أو أن يعودوا بشكل غير متوقع. أيضا ، يحتاج كبار السن إلى فترة طويلة نسبيا عند عبور الطريق."
+  },
+  {
+    "id": "1.1.02-028",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A person in a wheelchair is travelling along the road although there is a pavement on the right. What do you do?",
+    "options": [
+      "I follow behind the wheelchair until I can overtake it",
+      "I overtake it, leaving plenty of room on the side because the wheelchair may swing out",
+      "I honk the horn to indicate that the person is not behaving correctly"
+    ],
+    "correctAnswers": [
+      "I follow behind the wheelchair until I can overtake it",
+      "I overtake it, leaving plenty of room on the side because the wheelchair may swing out"
+    ],
+    "explanation": "Disabled and elderly people sometimes do not behave in a roadworthy manner due to physical limitations. Therefore, please be especially careful and be sure to show consideration. Expect the wheelchair user to suddenly and unexpectedly swerve and drive even further into the lane. In such situations, it is not permitted to use the horn or drive around the person at high speed.",
+    "text_de": "Trotz vorhandenen Gehweges auf der rechten Straßenseite fährt eine Person im Rollstuhl auf der Straße. Wie verhalten Sie sich?",
+    "options_de": [
+      "Ich fahre so lange hinterher, bis ich überholen kann",
+      "Ich überhole mit großem Seitenabstand, weil ich mit Ausweichbewegungen rechnen muss",
+      "Ich mache die Person durch Hupen darauf aufmerksam, dass sie sich falsch verhält"
+    ],
+    "correctAnswers_de": [
+      "Ich fahre so lange hinterher, bis ich überholen kann",
+      "Ich überhole mit großem Seitenabstand, weil ich mit Ausweichbewegungen rechnen muss"
+    ],
+    "explanation_de": "Behinderte und ältere Personen verhalten sich aufgrund körperlicher Einschränkungen manchmal nicht verkehrsgerecht. Seien Sie deshalb bitte besonders vorsichtig und nehmen Sie unbedingt Rücksicht. Rechnen Sie damit, dass der Rollstuhlfahrer plötzlich und unerwartet ausweicht und noch weiter auf die Fahrbahn fährt. Es ist in solchen Situationen nicht erlaubt, die Hupe zu benutzen oder um die Person mit hoher Geschwindigkeit herumzufahren.",
+    "text_ar": "يسير شخص بكرسيه المتحرك على الشارع رغم وجود رصيف مشاة على طرفه. كيف تتصرف؟",
+    "options_ar": [
+      "أسير وراءه حتى تسنح لي فرصة لتجاوزه",
+      "أتجاوزه مع الحفاظ على مساحة جانبية كبيرة لأن علي أن أضع في الحسبان حركات انحراف",
+      "أنبه الشخص بالزمار على تصرفه الخاطئ"
+    ],
+    "correctAnswers_ar": [
+      "أسير وراءه حتى تسنح لي فرصة لتجاوزه",
+      "أتجاوزه مع الحفاظ على مساحة جانبية كبيرة لأن علي أن أضع في الحسبان حركات انحراف"
+    ],
+    "explanation_ar": "وفي بعض الأحيان، لا يتصرف المعوقون والمسنون بطريقة ملائمة لحركة المرور بسبب القيود البدنية. لذلك، يرجى توخي المزيد من الحذر وتوخي الحذر. نتوقع من مستخدم كرسي متحرك لتفادي فجأة وبشكل غير متوقع ومواصلة على الطريق. لا يسمح باستخدام القرن أو القيادة حول الشخص بسرعة عالية في مثل هذه الحالات."
+  },
+  {
+    "id": "1.1.02-029",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Having crossed the road, a person in a wheelchair cannot get up the curb and onto the pavement. What do you do?",
+    "options": [
+      "I stop and switch on the hazard warning lights",
+      "I get out of the car and help the person in the wheelchair",
+      "I honk the horn and drive around the person"
+    ],
+    "correctAnswers": [
+      "I stop and switch on the hazard warning lights",
+      "I get out of the car and help the person in the wheelchair"
+    ],
+    "explanation": "You should help the person. To do this, you may stop and switch on the hazard warning lights to warn other road users of possible dangers. It is not permitted to honk your horn and drive around the person in this situation. This would frighten and unsettle the wheelchair user.",
+    "text_de": "Eine Person im Rollstuhl schafft es nach dem Überqueren der Straße nicht, mit dem Rollstuhl den Bordstein zu überwinden, um den Gehweg zu erreichen. Wie verhalten Sie sich?",
+    "options_de": [
+      "Ich halte und schalte die Warnblinkanlage ein",
+      "Ich steige aus und helfe der Person im Rollstuhl",
+      "Ich hupe und fahre um die Person herum"
+    ],
+    "correctAnswers_de": [
+      "Ich halte und schalte die Warnblinkanlage ein",
+      "Ich steige aus und helfe der Person im Rollstuhl"
+    ],
+    "explanation_de": "Sie sollten der Person helfen. Dafür dürfen Sie anhalten und die Warnblinkanlage einschalten, um andere Verkehrsteilnehmer vor möglichen Gefahren zu warnen. Es ist nicht erlaubt, in dieser Situation zu hupen und um die Person herumzufahren. Dadurch würden Sie den Rollstuhlfahrer erschrecken und verunsichern.",
+    "text_ar": "يعجز شخص على كرسي متحرك عن الصعود فوق حافة الرصيف للوصول إلى الممشى بعد عبوره للشارع. كيف تتصرف؟",
+    "options_ar": [
+      "أتوقف وأشعل أضواء التحذير",
+      "أنزل من السيارة وأساعد الشخص المقعد",
+      "أزمر وأواصل السير حوله"
+    ],
+    "correctAnswers_ar": [
+      "أتوقف وأشعل أضواء التحذير",
+      "أنزل من السيارة وأساعد الشخص المقعد"
+    ],
+    "explanation_ar": "يجب أن تساعد الشخص للقيام بذلك ، قد تتوقف وتشغل أضواء تحذير الخطر لتحذير مستخدمي الطرق الآخرين من المخاطر المحتملة. وليس مسموحا لها أن تقرن في هذه الحالة وأن تقود حول الشخص. هذا سيخيف مستخدم الكرسي المتحرك ويجعلهم غير واثقين"
+  },
+  {
+    "id": "1.1.02-032",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-032.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-032.png"
+    ],
+    "videoUrls": [],
+    "text": "Who has a severe visual handicap?",
+    "options": [
+      "The man",
+      "The child",
+      "The woman"
+    ],
+    "correctAnswers": [
+      "The man"
+    ],
+    "explanation": "You must expect a severe visual impairment in the case of persons with the following markings: If a person is wearing a yellow armband with three black dots and/or a white blind person's cane extended diagonally.",
+    "text_de": "Bei welcher Person müssen Sie mit einer schweren Sehbehinderung rechnen?",
+    "options_de": [
+      "Dem Mann",
+      "Dem Kind",
+      "Der Frau"
+    ],
+    "correctAnswers_de": [
+      "Dem Mann"
+    ],
+    "explanation_de": "Bei Personen mit folgenden Kennzeichen müssen Sie mit einer schweren Sehbehinderung rechnen: Wenn eine Person eine gelbe Armbinde mit drei schwarzen Punkten und/oder einen weißen, schräg vorgestreckten Blindenstock trägt.",
+    "text_ar": "عند أي شخص تتوقع إعاقة بصرية شديدة؟",
+    "options_ar": [
+      "الرجل",
+      "الطفل",
+      "المرأة"
+    ],
+    "correctAnswers_ar": [
+      "الرجل"
+    ],
+    "explanation_ar": "بالنسبة للأشخاص ذوي الخصائص التالية، يجب أن تتوقع ضعفًا بصريًا شديدًا: إذا كان الشخص يرتدي حزام ذراع أصفر مع ثلاث نقاط سوداء و/أو عصا بيضاء مائلة."
+  },
+  {
+    "id": "1.1.02-036",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-036.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-036.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do?",
+    "options": [
+      "Stop",
+      "Let the man cross the road",
+      "Make eye contact with the man"
+    ],
+    "correctAnswers": [
+      "Stop",
+      "Let the man cross the road"
+    ],
+    "explanation": "Visually impaired pedestrians often wear an armband and have a guide dog with a white driving harness with them. It is not possible to make eye contact with a visually impaired road user. Therefore, you are obliged to show special consideration here. You must stop to allow the pedestrian to cross the road safely.",
+    "text_de": "Wie verhalten Sie sich?",
+    "options_de": [
+      "Anhalten",
+      "Den Mann die Straße überqueren lassen",
+      "Blickkontakt aufnehmen"
+    ],
+    "correctAnswers_de": [
+      "Anhalten",
+      "Den Mann die Straße überqueren lassen"
+    ],
+    "explanation_de": "Sehbehinderte Fußgänger tragen häufig eine Armbinde und haben einen Blindenhund mit weißem Fahrgeschirr bei sich. Es ist nicht möglich, mit einem sehbehinderten Verkehrsteilnehmer Blickkontakt aufzunehmen. Daher sind Sie hier zu besonderer Rücksichtnahme verpflichtet. Sie müssen anhalten, um dem Fußgänger ein gefahrloses Überqueren der Fahrbahn zu ermöglichen.",
+    "text_ar": "كيف يجب عليك أن تتصرف؟",
+    "options_ar": [
+      "التوقف",
+      "السماح للرجل بعبور الشارع",
+      "التواصل معه بالنظر"
+    ],
+    "correctAnswers_ar": [
+      "التوقف",
+      "السماح للرجل بعبور الشارع"
+    ],
+    "explanation_ar": "وغالبا ً ما يرتدي المشاة ذوو الإعاقة البصرية أربطة الذراع ويحملون الكلب المرشد بتسخير أبيض. لا يمكن الاتصال بالعين مع مستخدم الطريق ضعاف البصر. لذلك، أنت ملزم بإيلاء اعتبار خاص هنا. ويجب أن يتوقفوا للسماح للمشاة بعبور الطريق بأمان."
+  },
+  {
+    "id": "1.1.02-037",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.1.02-037.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.1.02-037.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be aware of?",
+    "options": [
+      "Pedestrians crossing the road in front of the bus",
+      "People crossing the road from left to right to get to the bus",
+      "The bus will reverse suddenly"
+    ],
+    "correctAnswers": [
+      "Pedestrians crossing the road in front of the bus",
+      "People crossing the road from left to right to get to the bus"
+    ],
+    "explanation": "Where buses or trams wait at stops, you must always assume that people will suddenly step onto the road. Some passengers run quickly across the street to reach the bus. When passengers get off the bus, they often enter the lane surprisingly without paying attention to the traffic. Because the reversing light is not lit, you as the driver behind you can be sure that the bus will leave the bus stop driving forwards.",
+    "text_de": "Womit müssen Sie rechnen?",
+    "options_de": [
+      "Personen überqueren vor dem Bus die Straße",
+      "Personen rennen von links über die Straße, um den Bus zu erreichen",
+      "Der Bus fährt plötzlich rückwärts"
+    ],
+    "correctAnswers_de": [
+      "Personen überqueren vor dem Bus die Straße",
+      "Personen rennen von links über die Straße, um den Bus zu erreichen"
+    ],
+    "explanation_de": "Wo Busse oder Straßenbahnen an Haltestellen warten, müssen Sie stets davon ausgehen, dass hier plötzlich Personen auf die Fahrbahn treten. Manche Fahrgäste rennen schnell über die Straße, um den Bus noch zu erreichen. Beim Aussteigen betreten Personen häufig überraschend die Fahrbahn, ohne auf den Verkehr zu achten. Wegen des nicht leuchtenden Rückfahrscheinwerfers können Sie als nachfolgender Fahrzeugführer grundsätzlich darauf vertrauen, dass der Bus die Haltestelle vorwärtsfahrend verlassen wird.",
+    "text_ar": "ما الذي يجب توقعه؟",
+    "options_ar": [
+      "أشخاص يعبرون الشارع أمام الحافلة",
+      "أشخاص يركضون من اليسار عبر الشارع للوصول إلى الحافلة",
+      "الحافلة تسير فجأة إلى الوراء"
+    ],
+    "correctAnswers_ar": [
+      "أشخاص يعبرون الشارع أمام الحافلة",
+      "أشخاص يركضون من اليسار عبر الشارع للوصول إلى الحافلة"
+    ],
+    "explanation_ar": "عندما تنتظر الحافلات أو الترام عند التوقف ، يجب أن تفترض دائمًا أن الناس يخطئون فجأة على الطريق هنا. بعض الركاب يركضون بسرعة عبر الشارع للوصول إلى الحافلة. عند النزول ، غالبًا ما يدخل الطريق بشكل مفاجئ دون الانتباه إلى حركة المرور. نظرًا للضوء العكسي غير المضيء ، كبرنامج التشغيل التالي ، يمكنك دائمًا الاعتماد على الحافلة التي تترك المحطة للأمام."
+  },
+  {
+    "id": "1.1.02-038-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-038-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-038-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What risks must you be aware of?",
+    "options": [
+      "- proceed onto the road",
+      "- continue on the cycle path",
+      "- stop moving"
+    ],
+    "correctAnswers": [
+      "- proceed onto the road"
+    ],
+    "explanation": "Cyclists do not always behave in a way that is appropriate for traffic. Here, even if the child has previously looked to your left, he or she could ride onto the roadway. To avoid a dangerous situation, you should therefore reduce your speed and be ready to brake.",
+    "text_de": "Mit welchen Gefahren müssen Sie rechnen?",
+    "options_de": [
+      "- auf die Fahrbahn fahren",
+      "- auf dem Radweg weiterfahren",
+      "- stehen bleiben"
+    ],
+    "correctAnswers_de": [
+      "- auf die Fahrbahn fahren"
+    ],
+    "explanation_de": "Fahrradfahrer verhalten sich nicht immer verkehrsgerecht. Hier könnte das Kind, auch wenn es vorher zu Ihnen nach links gesehen hat, auf die Fahrbahn fahren. Um eine gefährliche Situation zu vermeiden, sollten Sie daher Ihr Tempo senken und in Bremsbereitschaft gehen.",
+    "text_ar": "ما هي المخاطر التي يجب توقع حدوثها؟",
+    "options_ar": [
+      "- سوف يسوق على طريق السير",
+      "- سوف يستمر بقيادة دراجته على طريق الدراجات الهوائية",
+      "- سوف يبقى واقفاً"
+    ],
+    "correctAnswers_ar": [
+      "- سوف يسوق على طريق السير"
+    ],
+    "explanation_ar": "راكبي الدراجات لا تتصرف دائما بشكل صحيح. هنا ، الطفل ، حتى لو كان قد سبق ورأيت يسارك ، وهو يقود سيارتك على الطريق. لتجنب حدوث موقف خطير ، يجب عليك خفض وتيرتك والاستعداد للكبح."
+  },
+  {
+    "id": "1.1.02-039-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-039-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-039-M.png"
+    ],
+    "videoUrls": [],
+    "text": "How do you behave?",
+    "options": [
+      "watch out for children",
+      "be ready to brake",
+      "continue driving at the same speed"
+    ],
+    "correctAnswers": [
+      "watch out for children",
+      "be ready to brake"
+    ],
+    "explanation": "Reduce speed and watch the two children very closely. Be careful and ready to brake. Stop if the children's behaviour makes this necessary.",
+    "text_de": "Wie verhalten Sie sich?",
+    "options_de": [
+      "Kinder beobachten",
+      "Bremsbereit sein",
+      "Mit unveränderter Geschwindigkeit weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Kinder beobachten",
+      "Bremsbereit sein"
+    ],
+    "explanation_de": "Reduzieren Sie die Geschwindigkeit und beobachten Sie die beiden Kinder sehr genau. Seien Sie vorsichtig und bremsbereit. Halten Sie an, wenn das Verhalten der Kinder dies erforderlich macht.",
+    "text_ar": "كيف يجب عليك أن تتصرف؟",
+    "options_ar": [
+      "مراقبة الأطفال",
+      "التهيؤ للفرملة",
+      "مواصلة السير بنفس السرعة"
+    ],
+    "correctAnswers_ar": [
+      "مراقبة الأطفال",
+      "التهيؤ للفرملة"
+    ],
+    "explanation_ar": "هدىء السرعة. وراقب كلا الطفلين بعناية. وكن مستعدا لإستخدام الفرامل. قف عندما يستوجب ذلك حركة الأطفال."
+  },
+  {
+    "id": "1.1.02-040-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-040-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-040-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be aware of?",
+    "options": [
+      "- turn to the left",
+      "- go to the other side of the road",
+      "- not impede me as I proceed"
+    ],
+    "correctAnswers": [
+      "- turn to the left",
+      "- go to the other side of the road"
+    ],
+    "explanation": "It is always possible that cyclists do not behave in a way that is appropriate for the traffic. A cyclist could turn left or change sides of the road without indicating this with a hand signal. If there are two cyclists, it is possible that the second will also follow the first without hand signals. Therefore, you should be ready to brake even if the cyclists continue straight ahead.",
+    "text_de": "Womit müssen Sie rechnen?",
+    "options_de": [
+      "- nach links abbiegen",
+      "- auf die andere Straßenseite fahren",
+      "- mich beim Weiterfahren nicht beeinträchtigen"
+    ],
+    "correctAnswers_de": [
+      "- nach links abbiegen",
+      "- auf die andere Straßenseite fahren"
+    ],
+    "explanation_de": "Es ist immer möglich, dass sich Radfahrer nicht verkehrsgerecht verhalten. Ein Radfahrer könnte nach links abbiegen oder die Straßenseite wechseln, ohne dies mit Handzeichen anzuzeigen. Bei zwei Radfahrern ist es möglich, dass der zweite ebenfalls ohne Handzeichen dem ersten folgt. Deshalb sollten Sie bremsbereit sein, auch wenn die Radfahrer weiter geradeaus fahren.",
+    "text_ar": "ماذا يجب عليك أن تضعه في الحسبان؟",
+    "options_ar": [
+      "- تنعطف يسارا",
+      "- تسير على الجانب الآخر من الطريق",
+      "- لن تعيقني في مواصلة السير"
+    ],
+    "correctAnswers_ar": [
+      "- تنعطف يسارا",
+      "- تسير على الجانب الآخر من الطريق"
+    ],
+    "explanation_ar": "دائما ماقد يحدث أن بعض قائدي الدراجات يخالفون قواعد المرور. قد ينعطف قائد الدراجة يسارا أو يقوم بتغيير الإتجاه دون إصدار إشارة يدوية. وقد يحدث عند وجود دراجتين أن تسير الأولى خلف الثانية دون إصدار أية إشارة يدوية. ولذا عليكم أن تكونوا مستعدين لإستخدام الفرامل حتى عندما يسلك السائق الأول طريقا مستقيما."
+  },
+  {
+    "id": "1.1.02-041-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-041-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-041-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What risks must you be aware of?",
+    "options": [
+      "the children will not get off the road in time",
+      "some children will turn around again",
+      "all children will wait on the pavement"
+    ],
+    "correctAnswers": [
+      "the children will not get off the road in time",
+      "some children will turn around again"
+    ],
+    "explanation": "If a ball is lying on the road, it can be assumed that a child will come and fetch it. For you as a driver, this means: stop immediately so that the child can fetch the ball safely. With children, you have to expect that they will behave in a way that is contrary to traffic regulations and that they will not be able to assess dangers correctly.",
+    "text_de": "Mit welchen Gefahren müssen Sie rechnen?",
+    "options_de": [
+      "Die Kinder verlassen die Fahrbahn nicht rechtzeitig",
+      "Einzelne Kinder kehren wieder um",
+      "Alle Kinder warten auf dem Gehweg"
+    ],
+    "correctAnswers_de": [
+      "Die Kinder verlassen die Fahrbahn nicht rechtzeitig",
+      "Einzelne Kinder kehren wieder um"
+    ],
+    "explanation_de": "Liegt ein Ball auf der Straße, ist davon auszugehen, dass ein Kind ihn holen kommen wird. Für Sie als Autofahrer heißt das: sofort anhalten, damit das Kind den Ball gefahrlos holen kann. Bei Kindern müssen Sie damit rechnen, dass sie sich verkehrswidrig verhalten und Gefahren nicht richtig einschätzen können.",
+    "text_ar": "ما هي المخاطر المتوقعة؟",
+    "options_ar": [
+      "لا يغادر الأطفال طريق السير في الوقت المناسب",
+      "بعض الأطفال يرجعون",
+      "كل الأطفال ينتظرون على رصيف المشاة"
+    ],
+    "correctAnswers_ar": [
+      "لا يغادر الأطفال طريق السير في الوقت المناسب",
+      "بعض الأطفال يرجعون"
+    ],
+    "explanation_ar": "عند وجود كرة في الطريق, من المفترض أن يأتي طفل ليلتقطها. وهذا يعني بالنسبة لك كقائد السيارة أن تتوقف حالا حتى يستطيع الطفل أن يلتقط الكرة بسلام, وعليه فإنه في حالة الأطفال يجب أن تأخذ بعين الأعتبار أنهم قد يقومون بتصرفات تخالف قواعد المرور , فهم لا يقدرون ما وراء ذلك من مخاطر بطريقة صحيحة."
+  },
+  {
+    "id": "1.1.02-042-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-042-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-042-M.png"
+    ],
+    "videoUrls": [],
+    "text": "How should you behave?",
+    "options": [
+      "slow to walking pace",
+      "remain ready to brake",
+      "continue driving at same speed"
+    ],
+    "correctAnswers": [
+      "slow to walking pace",
+      "remain ready to brake"
+    ],
+    "explanation": "The rule here is: reduce speed immediately, be ready to brake and drive slowly past the situation. It can be assumed that children who are playing are not paying attention to the traffic and are not behaving in a way that is appropriate for the traffic.",
+    "text_de": "Wie sollten Sie sich verhalten?",
+    "options_de": [
+      "Auf Schrittgeschwindigkeit abbremsen",
+      "Bremsbereit bleiben",
+      "Unvermindert weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Auf Schrittgeschwindigkeit abbremsen",
+      "Bremsbereit bleiben"
+    ],
+    "explanation_de": "Hier gilt: Geschwindigkeit sofort reduzieren, bremsbereit sein und langsam an der Situation vorbeifahren. Bei spielenden Kindern ist davon auszugehen, dass sie nicht auf den Verkehr achten und sich nicht verkehrsgerecht verhalten.",
+    "text_ar": "كيف عليك أن تتصرف؟",
+    "options_ar": [
+      "تخفيض السرعة لغاية سرعة المشي",
+      "البقاء مستعدا للفرملة",
+      "مواصلة السير بدون تخفيض السرعة"
+    ],
+    "correctAnswers_ar": [
+      "تخفيض السرعة لغاية سرعة المشي",
+      "البقاء مستعدا للفرملة"
+    ],
+    "explanation_ar": "وهنا : تهدىء من السرعة فورا , وتكن مستعدا لإستخدام الفرامل,كما تتحركببطىء عند مرورك بالحدث , ففي حالة الأطفال وهم يلعبون يفترض أنهم لا ينتبهون لحركة المرور ويقومون بتصرفات مخالفة لقواعد المرور."
+  },
+  {
+    "id": "1.1.02-043-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-043-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-043-M.png"
+    ],
+    "videoUrls": [],
+    "text": "How must you behave?",
+    "options": [
+      "slow to walking pace immediately",
+      "remain ready to brake",
+      "drive past at the same speed"
+    ],
+    "correctAnswers": [
+      "slow to walking pace immediately",
+      "remain ready to brake"
+    ],
+    "explanation": "Most likely, a child will come running into the road after the ball without paying attention to the traffic. Immediately slow your vehicle down to walking speed. Be especially alert and ready to brake!",
+    "text_de": "Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "Sofort auf Schrittgeschwindigkeit abbremsen",
+      "Bremsbereit bleiben",
+      "Mit unverminderter Geschwindigkeit vorbeifahren"
+    ],
+    "correctAnswers_de": [
+      "Sofort auf Schrittgeschwindigkeit abbremsen",
+      "Bremsbereit bleiben"
+    ],
+    "explanation_de": "Höchstwahrscheinlich wird dem Ball hinterher ein Kind auf die Straße gerannt kommen, ohne dabei auf den Verkehr zu achten. Verlangsamen Sie Ihr Fahrzeug sofort auf Schrittgeschwindigkeit. Seien Sie besonders aufmerksam und bremsbereit!",
+    "text_ar": "كيف يجب عليك أن تتصرف؟",
+    "options_ar": [
+      "تخفيض السرعة فورا لغاية سرعة المشي",
+      "البقاء مستعدا للفرملة",
+      "المرور ومواصلة السير بدون تخفيض السرعة"
+    ],
+    "correctAnswers_ar": [
+      "تخفيض السرعة فورا لغاية سرعة المشي",
+      "البقاء مستعدا للفرملة"
+    ],
+    "explanation_ar": "من أكثر الإحتمالات أن يجري طفل خلف الكرة في الشارع دون أن ينتبه لحركة المرور, ففي هذة الحالة,هدىء من سرعة المركبة الخاصة بك فورا, وكن حريصا جدا وكن مستعدا لإستخدام الفرامل."
+  },
+  {
+    "id": "1.1.02-046-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-046-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-046-M.png"
+    ],
+    "videoUrls": [],
+    "text": "In this situation, which vehicles may drive past, at walking speed only, while ensuring there is no danger to any passengers?",
+    "options": [
+      "- are travelling in the same direction",
+      "- are oncoming"
+    ],
+    "correctAnswers": [
+      "- are travelling in the same direction",
+      "- are oncoming"
+    ],
+    "explanation": "When the hazard warning lights of a bus are switched on at a bus stop, all vehicles in both directions must pass the bus at walking speed. There shall be no danger to or obstruction of passengers boarding or alighting the bus.",
+    "text_de": "Welche Fahrzeuge dürfen hier nur mit Schrittgeschwindigkeit und unter Ausschluss jeglicher Gefährdung der Fahrgäste vorbeifahren?",
+    "options_de": [
+      "- in gleicher Richtung fahren",
+      "- entgegenkommen"
+    ],
+    "correctAnswers_de": [
+      "- in gleicher Richtung fahren",
+      "- entgegenkommen"
+    ],
+    "explanation_de": "Wenn an einer Haltestelle die Warnblinkanlage eines Busses angeschaltet ist, müssen in beiden Fahrtrichtungen alle Fahrzeuge den Bus mit Schrittgeschwindigkeit passieren. Eine Gefährdung oder Behinderung der ein- und aussteigenden Fahrgäste ist auszuschließen.",
+    "text_ar": "ما هي المركبات التي يسمح لها بمواصلة السير فقط بسرعة المشي و بشرط عدم تعريض الركاب إلى أي نوع من المخاطر؟",
+    "options_ar": [
+      "- التي تسير في نفس الإتجاه",
+      "- القادمة من الإتجاه المعاكس"
+    ],
+    "correctAnswers_ar": [
+      "- التي تسير في نفس الإتجاه",
+      "- القادمة من الإتجاه المعاكس"
+    ],
+    "explanation_ar": "في حالة تشغيل جهاز التحذير من المخاطر في محطة ما, فعلى جميع المركبات أن تسير في كلا الإتجاهين بمقدار سرعة المشي, فبذلك يتم استبعاد حدوث أية مخاطر أو حالات إعاقة للركاب."
+  },
+  {
+    "id": "1.1.02-048-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-048-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-048-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you do now?",
+    "options": [
+      "I slow down to walking pace",
+      "I remain ready to brake",
+      "I overtake [the cyclist]"
+    ],
+    "correctAnswers": [
+      "I slow down to walking pace",
+      "I remain ready to brake"
+    ],
+    "explanation": "Since there are children both on the left and right on the street, you should brake to walking pace and remain ready to brake.",
+    "text_de": "Wie sollten Sie sich jetzt verhalten?",
+    "options_de": [
+      "Ich bremse auf Schrittgeschwindigkeit ab",
+      "Ich bleibe bremsbereit",
+      "Ich überhole [den Radfahrer]"
+    ],
+    "correctAnswers_de": [
+      "Ich bremse auf Schrittgeschwindigkeit ab",
+      "Ich bleibe bremsbereit"
+    ],
+    "explanation_de": "Da sich Kinder sowohl links, als auch rechts auf der Straße befinden, solltest du auf Schrittgeschwindigkeit abbremsen und bremsbereit bleiben.",
+    "text_ar": "كيف ينبغي عليك أن تتصرف الآن؟",
+    "options_ar": [
+      "أن أقوم بالفرملة بسرعة المشي",
+      "أن أظل متأهب للفرملة",
+      "أن أتجاوز [قائد الدراجة الهوائية]"
+    ],
+    "correctAnswers_ar": [
+      "أن أقوم بالفرملة بسرعة المشي",
+      "أن أظل متأهب للفرملة"
+    ],
+    "explanation_ar": "كما غادر الأطفال وكلاهما حق على الطريق، ويجب أن يتباطأ إلى سرعة المشي وعلى استعداد لالفرامل."
+  },
+  {
+    "id": "1.1.02-049",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-049_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-049_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-049.mp4"
+    ],
+    "text": "What should you do in this situation?",
+    "options": [
+      "I perform an emergency braking manoeuvre",
+      "I sound my horn and continue driving",
+      "I accelerate"
+    ],
+    "correctAnswers": [
+      "I perform an emergency braking manoeuvre"
+    ],
+    "explanation": "Immediately perform emergency braking to prevent a collision with the cyclist coming from the left. Continuing to ride would be dangerous in the situation, even though the traffic lights are green in your direction.",
+    "text_de": "Wie verhalten Sie sich in dieser Situation?",
+    "options_de": [
+      "Ich führe eine Gefahrenbremsung durch",
+      "Ich hupe und fahre weiter",
+      "Ich beschleunige"
+    ],
+    "correctAnswers_de": [
+      "Ich führe eine Gefahrenbremsung durch"
+    ],
+    "explanation_de": "Führen Sie sofort eine Gefahrenbremsung durch, um einen Zusammenstoß mit dem von links kommenden Radfahrer zu verhindern. Weiterzufahren wäre in der Situation gefährlich, obwohl die Ampel in Ihrer Richtung Grün zeigt.",
+    "text_ar": "كيف تتصرف في هذه الحالة؟",
+    "options_ar": [
+      "أجري فرملة طارئة",
+      "أزمر و أتابع السير",
+      "أزيد السرعة"
+    ],
+    "correctAnswers_ar": [
+      "أجري فرملة طارئة"
+    ],
+    "explanation_ar": "قم بإستخدام فرملة الطوارىء فورأ , لتجنب الإصطدام بقائد الدراجة القادم من الجهة اليسرى, لأن الإستمرار في السير حينها سيكون خطر على الرغم من أن الإشارة تعطيك الضوء الأخضر للسير في إتجاهك."
+  },
+  {
+    "id": "1.1.02-050-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-050-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-050-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-050-M.mp4"
+    ],
+    "text": "Why must you drive slowly here and be ready to brake?",
+    "options": [
+      "Because the traffic situation is confusing",
+      "Because there is a child on the carriageway",
+      "Because [the white van] is moving off"
+    ],
+    "correctAnswers": [
+      "Because the traffic situation is confusing",
+      "Because there is a child on the carriageway"
+    ],
+    "explanation": "The child behind the van on the left runs towards the roadway. You cannot see whether it will stop. Therefore, be especially attentive and careful in this unclear traffic situation. Drive slowly and be ready to brake.",
+    "text_de": "Warum müssen Sie hier langsam und bremsbereit fahren?",
+    "options_de": [
+      "Weil die Verkehrssituation unübersichtlich ist",
+      "Weil sich ein Kind auf der Fahrbahn befindet",
+      "Weil [der weiße Transporter] anfährt"
+    ],
+    "correctAnswers_de": [
+      "Weil die Verkehrssituation unübersichtlich ist",
+      "Weil sich ein Kind auf der Fahrbahn befindet"
+    ],
+    "explanation_de": "Das Kind hinter dem links stehenden Transporter läuft in Richtung Fahrbahn. Sie können nicht erkennen, ob es stehen bleiben wird. Seien Sie daher in dieser unübersichtlichen Verkehrssituation besonders aufmerksam und vorsichtig. Fahren Sie langsam und seien Sie bremsbereit.",
+    "text_ar": "لماذا يجب عليكم هنا القيادة ببطئ والاستعداد للتوقف؟",
+    "options_ar": [
+      "لأنّ الحالة المرورية غير واضحة",
+      "بسبب وجود طفل على الطريق",
+      "لأن [سيارة النقل البيضاء] تودّ الإنطلاق"
+    ],
+    "correctAnswers_ar": [
+      "لأنّ الحالة المرورية غير واضحة",
+      "بسبب وجود طفل على الطريق"
+    ],
+    "explanation_ar": "في حالةأن طفل يجري تجاهقارعة الطريق قادما من خلف شاحنة تقف على الجانب الأيسر, فأنت لا تستطيع أن تتعرف على أن الطفل سيتوقف أم لا, لذا في مثل هذا الموقف المروري الغير واضح, كن حذرا و هدىء السرعة وكذلك كن مستعدا لإستخدام الفرامل."
+  },
+  {
+    "id": "1.1.02-051-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.1.02-051-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.1.02-051-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the correct course of action in this situation?",
+    "options": [
+      "I stop and allow the person to cross the road",
+      "I drive to the left past the person, leaving sufficient clearance space",
+      "I flash my headlights to signal to the person that I am giving way"
+    ],
+    "correctAnswers": [
+      "I stop and allow the person to cross the road"
+    ],
+    "explanation": "The man is wearing a yellow armband and has a guide dog with him. He is blind or visually impaired and cannot see the traffic situation. Special care must be taken for blind people. Therefore, you must let him cross the road in front of you.",
+    "text_de": "Wie verhalten Sie sich in dieser Situation richtig?",
+    "options_de": [
+      "Ich halte an und lasse die Person die Straße überqueren",
+      "Ich fahre mit ausreichendem Abstand links an der Person vorbei",
+      "Ich signalisiere der Person durch Betätigung der Lichthupe, dass ich warte"
+    ],
+    "correctAnswers_de": [
+      "Ich halte an und lasse die Person die Straße überqueren"
+    ],
+    "explanation_de": "Der Mann, trägt eine gelbe Armbinde und führt einen Blindenhund mit sich. Er ist blind oder sehbehindert und kann die Verkehrssituation nicht sehen. Blinden gegenüber gilt besondere Rücksicht. Daher musst du ihn vor dir die Straße überqueren lassen.",
+    "text_ar": "كيف تتصرف في هذا الموقف بالشكل الصحيح؟",
+    "options_ar": [
+      "أتوقف وأترك الشخص يعبر الشارع",
+      "أعبر بمسافة كافية على يسار الشخص",
+      "أعطي إشارة للشخص من خلال التنبيه بالإضاءة إلى أني أنتظر"
+    ],
+    "correctAnswers_ar": [
+      "أتوقف وأترك الشخص يعبر الشارع"
+    ],
+    "explanation_ar": "يرتدي الرجل شارة صفراء ويرافقه كلب إرشادي. كفيف أو ضعيف البصر ولا يستطيع رؤية حالة المرور. يتم إيلاء اهتمام خاص للمكفوفين. لذلك يجب أن تدعه يعبر الشارع أمامك."
+  },
+  {
+    "id": "1.1.02-052",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why must you anticipate that children might behave unpredictably in road traffic situations?",
+    "options": [
+      "- are easily distracted",
+      "- are frequently unable to fully grasp the road traffic situation",
+      "- are frequently unable to correctly detect the direction from which a sound is coming"
+    ],
+    "correctAnswers": [
+      "- are easily distracted",
+      "- are frequently unable to fully grasp the road traffic situation",
+      "- are frequently unable to correctly detect the direction from which a sound is coming"
+    ],
+    "explanation": "Children often behave unpredictably, which is why other road users always have to count on the unexpected. Due to external stimuli in the environment, small children are constantly distracted from the road and traffic. They continuously let their eyes hike in the area and get stuck with interesting events or objects. The noise perception also only develops in the course of life and is only available to a limited extent in children. That is why children can usually not assign the many noises in road traffic to a certain direction and it is more difficult for them to assess them purely acoustically from which direction a vehicle approaches.\nIn addition to the perception of the direction, the perception of distances, speeds and braking distance in childhood is not yet fully pronounced. Therefore, children can often only overlook the traffic situation incompletely.",
+    "text_de": "Warum müssen Sie damit rechnen, dass Kinder sich im Straßenverkehr unvorhersehbar verhalten?",
+    "options_de": [
+      "- leicht ablenkbar sind",
+      "- die Verkehrssituation häufig nur unvollständig überblicken können",
+      "- oft nicht zuordnen können, aus welcher Richtung ein Geräusch kommt"
+    ],
+    "correctAnswers_de": [
+      "- leicht ablenkbar sind",
+      "- die Verkehrssituation häufig nur unvollständig überblicken können",
+      "- oft nicht zuordnen können, aus welcher Richtung ein Geräusch kommt"
+    ],
+    "explanation_de": "Kinder verhalten sich oftmals unvorhersehbar, weshalb andere Verkehrsteilnehmer bei Kindern immer mit dem Unerwarteten rechnen müssen. Durch äußere Reize in der Umwelt werden kleine Kinder ständig von der Straße und dem Verkehr abgelenkt. Sie lassen ihren Blick kontinuierlich in der Umgebung wandern und bleiben bei interessanten Geschehen oder Gegenständen hängen. Auch die Geräuschwahrnehmung entwickelt sich erst im Laufe des Lebens und ist bei Kindern nur eingeschränkt vorhanden. Deswegen können Kinder die vielen Geräusche im Straßenverkehr meist keiner bestimmten Richtung zuordnen und es fällt ihnen schwerer, rein akustisch einzuschätzen, aus welcher Richtung sich ein Fahrzeug nähert.\nNeben der Richtungswahrnehmung ist auch die Wahrnehmung von Entfernungen, Geschwindigkeiten und Bremswegen im Kindesalter noch nicht vollständig ausgeprägt. Daher können Kinder die Verkehrssituation häufig nur unvollständig überblicken.",
+    "text_ar": "لماذا يجب عليك توقع أن يتصرف الأطفال في حركة المرور بشكل لا يمكن التنبوء به؟",
+    "options_ar": [
+      "- يسهل صرف انتباههم",
+      "- لا يمكنهم غالبًا استعراض حالة المرور إلا بشكل غير كامل",
+      "- لا يمكنهم غالبًا معرفة الاتجاه الذي يأتي منه الصوت"
+    ],
+    "correctAnswers_ar": [
+      "- يسهل صرف انتباههم",
+      "- لا يمكنهم غالبًا استعراض حالة المرور إلا بشكل غير كامل",
+      "- لا يمكنهم غالبًا معرفة الاتجاه الذي يأتي منه الصوت"
+    ],
+    "explanation_ar": "غالبًا ما يتصرف الأطفال بشكل غير متوقع ، ولهذا السبب يتعين على مستخدمي الطرق الآخرين دائمًا الاعتماد على ما هو غير متوقع. بسبب المحفزات الخارجية في البيئة ، يصرف الأطفال الصغار باستمرار عن الطريق وحركة المرور. لقد تركوا أعينهم باستمرار في المنطقة والتعثر مع أحداث أو أشياء مثيرة للاهتمام. يتطور تصور الضوضاء أيضًا فقط في سياق الحياة وهو متاح فقط إلى حد محدود في الأطفال. لهذا السبب لا يمكن للأطفال عادةً تعيين العديد من الضوضاء في حركة المرور على الطرق إلى اتجاه معين ومن الصعب عليهم تقييمهم صوتيًا بحتًا من أي اتجاه تقترب السيارة.\nبالإضافة إلى إدراك الاتجاه ، فإن إدراك المسافات والسرعات ومسافة الكبح في مرحلة الطفولة لم ينطق بعد. لذلك ، لا يمكن للأطفال في كثير من الأحيان التغاضي عن حالة المرور بشكل غير مكتمل."
+  },
+  {
+    "id": "1.1.02-107",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A child is walking on the pavement with a dog on a lead. Can this cause a dangerous situation?",
+    "options": [
+      "Yes, if the dog suddenly runs onto the roadway and pulls the child along behind",
+      "Yes, if the dog tears away and the child runs after the dog",
+      "No, because dogs are afraid of traffic"
+    ],
+    "correctAnswers": [
+      "Yes, if the dog suddenly runs onto the roadway and pulls the child along behind",
+      "Yes, if the dog tears away and the child runs after the dog"
+    ],
+    "explanation": "Dangerous situations can arise here. The dog could break loose, and the child could run after him. It would also be conceivable that the dog would run onto the road, and the child would pull along. They should, therefore, drive slowly and be ready to brake.",
+    "text_de": "Auf dem Gehweg läuft ein Kind mit einem Hund an der Leine. Kann hieraus eine Gefahr entstehen?",
+    "options_de": [
+      "Ja, wenn der Hund plötzlich auf die Fahrbahn läuft und das Kind hinter sich herzieht",
+      "Ja, wenn der Hund sich losreißt und das Kind hinterherrennt",
+      "Nein, weil Hunde den Verkehr scheuen"
+    ],
+    "correctAnswers_de": [
+      "Ja, wenn der Hund plötzlich auf die Fahrbahn läuft und das Kind hinter sich herzieht",
+      "Ja, wenn der Hund sich losreißt und das Kind hinterherrennt"
+    ],
+    "explanation_de": "Hier können gefährliche Situationen entstehen. Der Hund könnte sich losreißen und das Kind ihm hinterherlaufen. Es wäre auch denkbar, dass der Hund auf die Fahrbahn rennt und das Kind einfach mitzieht. Sie sollten deshalb langsam fahren und bremsbereit sein.",
+    "text_ar": "يسير طفل رفقة كلب مربوط بقيد على ممر الراجلين. هل يمكن أن ينجم عن ذلك خطر ما؟",
+    "options_ar": [
+      "نعم، إذا انطلق الكلب إلى طريق السيارات بشكل مفاجئ وجر الطفل وراءه",
+      "نعم، إذا تخلص الكلب من القيد ثم لحق به الطفل",
+      "لا، لأن الكلاب تخاف من حركة السير"
+    ],
+    "correctAnswers_ar": [
+      "نعم، إذا انطلق الكلب إلى طريق السيارات بشكل مفاجئ وجر الطفل وراءه",
+      "نعم، إذا تخلص الكلب من القيد ثم لحق به الطفل"
+    ],
+    "explanation_ar": "هنا قد تنشأ بعض المخاطر, فقد يتحرر الكلب من قبضة الطفل, فيجري الطفل خلفه, وقد يعقل أن الكلب يركض على الطريق ونطلق بذلك الطفل معه, فعليك أن تقود ببطىء وأن تكون مستعدا لإستخدام الفرامل."
+  },
+  {
+    "id": "1.1.02-108-B",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-108-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-108-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you heed in this situation?",
+    "options": [
+      "- pass at walking speed only",
+      "- pass only if you are sure that passengers are not endangered",
+      "- not pass under any circumstances"
+    ],
+    "correctAnswers": [
+      "- pass at walking speed only",
+      "- pass only if you are sure that passengers are not endangered"
+    ],
+    "explanation": "When public transport and school buses are at a stop and their hazard warning lights are switched on, the following applies: Vehicles may only pass them at walking speed and at a sufficient distance. This applies to oncoming traffic as well as to vehicles travelling in the same direction as the bus. Any danger to passengers must be ruled out by you as the driver of the vehicle.",
+    "text_de": "Was müssen Sie in dieser Situation beachten?",
+    "options_de": [
+      "- nur mit Schrittgeschwindigkeit vorbeifahren",
+      "- nur vorbeifahren, wenn eine Gefährdung von Fahrgästen ausgeschlossen ist",
+      "- in keinem Fall vorbeifahren"
+    ],
+    "correctAnswers_de": [
+      "- nur mit Schrittgeschwindigkeit vorbeifahren",
+      "- nur vorbeifahren, wenn eine Gefährdung von Fahrgästen ausgeschlossen ist"
+    ],
+    "explanation_de": "Wenn Linien- und Schulbussen an einer Haltestelle stehen und ihre Warnblinkanlage eingeschaltet ist, dann gilt: Fahrzeuge dürfen nur in Schrittgeschwindigkeit und mit einem ausreichenden Abstand an ihnen vorbeifahren. Dies gilt für den entgegenkommenden Verkehr genauso wie für Fahrzeuge, die in gleicher Richtung wie der Bus unterwegs sind. Jede Gefährdung der Fahrgäste muss durch Sie als Fahrzeugführer ausgeschlossen werden.",
+    "text_ar": "ماذا يجب أن تراعي في هذا الموقف؟",
+    "options_ar": [
+      "- بالمرور ومواصلة السير فقط بسرعة المشي",
+      "- بالمرور ومواصلة السير إذا كان هذا الأمر لا يشكل أي خطر على الركاب",
+      "- لا يسمح لك بمواصلة السير على الإطلاق"
+    ],
+    "correctAnswers_ar": [
+      "- بالمرور ومواصلة السير فقط بسرعة المشي",
+      "- بالمرور ومواصلة السير إذا كان هذا الأمر لا يشكل أي خطر على الركاب"
+    ],
+    "explanation_ar": "في حالة وقوف بعض الحافلات المدرسية أو الحافلات الخطية في إحدى المحطات ويتم تشغيل جهاز التحذير من المخاطر, فلا يسمح للمركبات ألا تسير سوى بسرعة تعادل سرعة المشي وأن يتركوا بينهم مسافة كافية, وهذا يسري على المركبات المواجهة أيضا تمام كما يسري على المركبات التي تأخذ نفس إتجاه الحافلات. ينبغي عليك ككقائد مركبة أن تستبعد أية مخاطر قد يتعرض لها الركاب."
+  },
+  {
+    "id": "1.1.02-109-B",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-109-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-109-B.png"
+    ],
+    "videoUrls": [],
+    "text": "Which statements are correct in this situation?",
+    "options": [
+      "Cars coming from the opposite direction may pass the bus provided that they do so with care",
+      "You may pass the bus provided that you do so with care",
+      "As you are coming from the opposite direction, you do not need to worry about the bus"
+    ],
+    "correctAnswers": [
+      "Cars coming from the opposite direction may pass the bus provided that they do so with care",
+      "You may pass the bus provided that you do so with care"
+    ],
+    "explanation": "Vehicles coming from both directions may only pass public buses, school buses and trams stopped at bus stops with caution. As the bus has not switched on its hazard warning lights, you do not have to slow your vehicle down to walking speed. Be especially attentive in the situation!",
+    "text_de": "Was ist in dieser Situation richtig?",
+    "options_de": [
+      "Die entgegenkommenden Pkw dürfen nur vorsichtig an dem Bus vorbeifahren",
+      "Sie dürfen nur vorsichtig an dem Bus vorbeifahren",
+      "Als Gegenverkehr brauchen Sie den Bus nicht besonders zu beachten"
+    ],
+    "correctAnswers_de": [
+      "Die entgegenkommenden Pkw dürfen nur vorsichtig an dem Bus vorbeifahren",
+      "Sie dürfen nur vorsichtig an dem Bus vorbeifahren"
+    ],
+    "explanation_de": "Aus beiden Richtungen kommende Fahrzeuge dürfen nur vorsichtig an Linienbussen, Schulbussen und Straßenbahnen vorbeifahren, die an Haltestellen stehen. Da der Bus die Warnblinkanlage nicht eingeschaltet hat, müssen Sie Ihr Fahrzeug nicht auf Schrittgeschwindigkeit abbremsen. Seien Sie in der Situation besonders aufmerksam!",
+    "text_ar": "ما الصحيح في هذا الموقف؟",
+    "options_ar": [
+      "لا يسمح للسيارات القادمة من الإتجاه المعاكس أن تمر من أمام الباص إلا بحذر",
+      "لا يسمح لك أن تمر من أمام الباص إلا بحذر",
+      "لا حاجة لك لتركز بشدة على الباص إن كنت تسير في حركة المرور المعاكسة"
+    ],
+    "correctAnswers_ar": [
+      "لا يسمح للسيارات القادمة من الإتجاه المعاكس أن تمر من أمام الباص إلا بحذر",
+      "لا يسمح لك أن تمر من أمام الباص إلا بحذر"
+    ],
+    "explanation_ar": "على المركبات القادمة من كلا الإتجاهين فقط أن يأخذوا حذرهم من خط الترام والحافلات الخطية وحافلات المدارس التي تقف في إحدى المحطات. ولأن الحافلة لم تصدر جهاز التحذير من المخاطر فليس عليك أن تهدىء من سرعة المركبة لتصل لسرعة المشي, لذا كن في هذا الموقف منتبها."
+  },
+  {
+    "id": "1.1.02-110-B",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-110-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-110-B.png"
+    ],
+    "videoUrls": [],
+    "text": "Which statements are correct in this situation?",
+    "options": [
+      "The bus may be passed in either lane but no faster than at walking speed",
+      "Vehicles in both lanes must stop if passengers would otherwise be endangered",
+      "The vehicles in the left lane may pass the bus without paying any special attention"
+    ],
+    "correctAnswers": [
+      "The bus may be passed in either lane but no faster than at walking speed",
+      "Vehicles in both lanes must stop if passengers would otherwise be endangered"
+    ],
+    "explanation": "If a bus is at a stop and its hazard warning lights are switched on, you as the driver may only pass the bus at walking speed on the same carriageway. Keep a sufficient distance. If necessary, you must stop and wait. The reason for this is the safety of bus passengers, which must always be ensured. This also applies to road users travelling in oncoming traffic on the same carriageway.",
+    "text_de": "Was ist in dieser Situation richtig?",
+    "options_de": [
+      "Auf beiden Fahrstreifen darf höchstens mit Schrittgeschwindigkeit an dem Bus vorbeigefahren werden",
+      "Auf beiden Fahrstreifen muss angehalten werden, wenn sonst Fahrgäste gefährdet würden",
+      "Die Fahrzeuge auf dem linken Fahrstreifen dürfen ohne besondere Vorsicht an dem Bus vorbeifahren"
+    ],
+    "correctAnswers_de": [
+      "Auf beiden Fahrstreifen darf höchstens mit Schrittgeschwindigkeit an dem Bus vorbeigefahren werden",
+      "Auf beiden Fahrstreifen muss angehalten werden, wenn sonst Fahrgäste gefährdet würden"
+    ],
+    "explanation_de": "Wenn ein Bus in der Haltestelle steht und seine Warnblinkanlage eingeschaltet ist, dürfen Sie als Fahrer auf derselben Fahrbahn nur im Schritttempo am Bus vorbeifahren. Halten Sie genügend Abstand. Falls nötig müssen Sie anhalten und warten. Der Grund hierfür ist die Sicherheit der Busfahrgäste, für die immer gesorgt sein muss. Dies gilt auch für Verkehrsteilnehmer, die im Gegenverkehr auf derselben Fahrbahn unterwegs sind.",
+    "text_ar": "ما الصحيح في هذه الحالة؟",
+    "options_ar": [
+      "يسمح بتجاوز الحافلة بسرعة المشي كحد أقصى على كلا المسارين",
+      "يجب التوقف على كلا المسارين إذا كانت متابعة القيادة قد تعرض الركاب للخطر",
+      "يسمح للمركبات على المسار الأيسر بتجاوز الحافلة بدون حذر خاص"
+    ],
+    "correctAnswers_ar": [
+      "يسمح بتجاوز الحافلة بسرعة المشي كحد أقصى على كلا المسارين",
+      "يجب التوقف على كلا المسارين إذا كانت متابعة القيادة قد تعرض الركاب للخطر"
+    ],
+    "explanation_ar": "في حالة وقوف حافلة في المحطةوجهاز التحذير من المخاطر قد التشغيل, يسمح لك كسائق على نفس المسار القيادة بسرعة تعادل سرعة المشي, مع الإحتفاظ بمسافة كافية, وإذا لزم الأمر توقف وانتظر, وذلك حرصا على سلامة ركاب الحافلات الذين يتحتم الاعتناء بهم دوما, وينطبق ذلك على مستخدمي الطرق الذين يسيرون على نفس المسار في حركة مرورية معاكسة."
+  },
+  {
+    "id": "1.1.02-112",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In a residential area a ball rolls out in front of your vehicle. How must you react?",
+    "options": [
+      "Brake",
+      "Continue driving",
+      "Avoid hitting it"
+    ],
+    "correctAnswers": [
+      "Brake"
+    ],
+    "explanation": "If a ball rolls in front of your vehicle in a residential area, you must expect a child to suddenly run into the road. You must therefore brake and be ready to stop, as the principle of trust does not apply in this case.",
+    "text_de": "In einem Wohngebiet rollt ein Ball vor Ihr Fahrzeug. Wie müssen Sie reagieren?",
+    "options_de": [
+      "Bremsen",
+      "Weiterfahren",
+      "Ausweichen"
+    ],
+    "correctAnswers_de": [
+      "Bremsen"
+    ],
+    "explanation_de": "Wenn ein Ball in einem Wohngebiet vor Ihr Fahrzeug rollt, müssen Sie damit rechnen, dass ein Kind plötzlich auf die Straße läuft. Sie müssen daher bremsen und anhaltebereit sein, da der Vertrauensgrundsatz in diesem Fall nicht gilt.",
+    "text_ar": "في منطقة سكنية تدحرجت كرة أمام سيارتك. كيف يجب أن تتصرف؟",
+    "options_ar": [
+      "الفرملة",
+      "متابعة السير",
+      "التفادي"
+    ],
+    "correctAnswers_ar": [
+      "الفرملة"
+    ],
+    "explanation_ar": "في حالة مرور كرة من أمام مركبتك في منطقة سكنية, عليك الأخذ في الأعتبار أن طفل ما سيركض فجأة في الشارع ولذا عليك أن تبطئ السرعة وأن تكون مستعدا للوقوف ولا تتعامل بمبدأ الثقة في هذة الحالة."
+  },
+  {
+    "id": "1.1.02-113",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are approaching children playing on the pavement. How must you behave?",
+    "options": [
+      "Slow down and be ready to brake",
+      "Continue driving as before so as not to impede the traffic behind you",
+      "Sound your horn and continue driving"
+    ],
+    "correctAnswers": [
+      "Slow down and be ready to brake"
+    ],
+    "explanation": "Children playing on the pavement could unexpectedly run onto the roadway. The principle of trust is therefore suspended. You must reduce speed and be ready to brake.",
+    "text_de": "Sie nähern sich Kindern, die auf dem Gehweg spielen. Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "Langsamer fahren und bremsbereit sein",
+      "Unverändert weiterfahren, um den nachfolgenden Verkehr nicht zu behindern",
+      "Hupen und weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Langsamer fahren und bremsbereit sein"
+    ],
+    "explanation_de": "Kinder, die auf dem Gehweg spielen, könnten unerwartet auf die Fahrbahn laufen. Der Vertrauensgrundsatz ist daher aufgehoben. Sie müssen die Geschwindigkeit vermindern und bremsbereit sein.",
+    "text_ar": "إنك تقترب من أطفال يلعبون على طريق المشاة. كيف يجب أن تتصرف؟",
+    "options_ar": [
+      "الإبطاء والبقاء مستعدا للفرملة",
+      "مواصلة السير بنفس السرعة كي لا تعرقل حركة المرور خلفك",
+      "التزمير ومواصلة السير"
+    ],
+    "correctAnswers_ar": [
+      "الإبطاء والبقاء مستعدا للفرملة"
+    ],
+    "explanation_ar": "في حالة الأطفال الذين يلعبون في الطريق قد يركضوا بطريقة غير مفاجأة , فلا تتعامل بمبدأ الثقة, وتجنب السرعة وكن مستعدا لإستخدام الفرامل."
+  },
+  {
+    "id": "1.1.02-114",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-114.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-114.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you anticipate in this situation?",
+    "options": [
+      "- will run onto the carriageway, pulling the child behind it",
+      "- will break free and the child will run after it",
+      "- will be kept securely under control by the child"
+    ],
+    "correctAnswers": [
+      "- will run onto the carriageway, pulling the child behind it",
+      "- will break free and the child will run after it"
+    ],
+    "explanation": "In this situation, you should be prepared for the danger of the dog running into the lane and dragging the child behind it, and of the dog breaking loose and the child running after it.",
+    "text_de": "Worauf sollten Sie sich in dieser Situation einstellen?",
+    "options_de": [
+      "- läuft auf die Fahrbahn und zieht das Kind hinter sich her",
+      "- reißt sich los und das Kind läuft hinterher",
+      "- wird von dem Kind sicher unter Kontrolle gehalten"
+    ],
+    "correctAnswers_de": [
+      "- läuft auf die Fahrbahn und zieht das Kind hinter sich her",
+      "- reißt sich los und das Kind läuft hinterher"
+    ],
+    "explanation_de": "In dieser Situation solltest du dich auf die Gefahr einstellen, dass der Hund auf die Fahrbahn läuft und das Kind hinter sich herzieht und das der Hund sich los reist und das Kind hinterherläuft.",
+    "text_ar": "ما الذي ينبغي عليك توقعه في هذا الموقف؟",
+    "options_ar": [
+      "- سيسير على طريق القيادة وسيسحب الطفل خلفه",
+      "- سينفك وسيسير الطفل خلفه",
+      "- سيخضع لسيطرة الطفل بكل تأكيد"
+    ],
+    "correctAnswers_ar": [
+      "- سيسير على طريق القيادة وسيسحب الطفل خلفه",
+      "- سينفك وسيسير الطفل خلفه"
+    ],
+    "explanation_ar": "في هذه الحالة يجب عليك ضبط لخطر أن الكلب يركض على الطريق وتستمر الطفل وراءه والكلب يسافر خارج وتشغيل بعد الطفل."
+  },
+  {
+    "id": "1.1.02-115",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-115_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-115_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-115.mp4"
+    ],
+    "text": "In this situation, do you have to proceed slowly and be ready to brake?",
+    "options": [
+      "Yes, because passengers could cross the road from in front of the bus",
+      "Yes, because pedestrians not alighting from the bus could cross the road",
+      "Yes, because the bus will begin moving immediately"
+    ],
+    "correctAnswers": [
+      "Yes, because passengers could cross the road from in front of the bus",
+      "Yes, because pedestrians not alighting from the bus could cross the road"
+    ],
+    "explanation": "As the bus is at the stop and flashing on the right, you should only drive past it very carefully. In addition, there is a person standing directly in front of the bus and thus in your immediate vicinity. You must also expect passengers to get off the bus. Other people may approach the bus from the other side of the road and want to get on. You should therefore slow down in any case so that you can brake immediately if necessary.",
+    "text_de": "Müssen Sie hier langsam und bremsbereit fahren?",
+    "options_de": [
+      "Ja, da Fahrgäste vor dem Bus die Fahrbahn überqueren könnten",
+      "Ja, da Personen, die nicht aus dem Bus kommen, die Fahrbahn überqueren könnten",
+      "Ja, da der Bus sofort anfahren wird"
+    ],
+    "correctAnswers_de": [
+      "Ja, da Fahrgäste vor dem Bus die Fahrbahn überqueren könnten",
+      "Ja, da Personen, die nicht aus dem Bus kommen, die Fahrbahn überqueren könnten"
+    ],
+    "explanation_de": "Da der Bus an der Haltestelle steht und rechts blinkt, sollten Sie nur sehr vorsichtig an ihm vorbeifahren. Darüber hinaus steht eine Person direkt vor dem Bus und damit in Ihrer unmittelbaren Nähe. Sie müssen außerdem damit rechnen, dass Fahrgäste aus dem Bus aussteigen. Weitere Personen könnten sich dem Bus von der anderen Straßenseite aus nähern und in ihn einsteigen wollen. Sie sollten daher auf jeden Fall Ihr Fahrtempo drosseln, um wenn nötig sofort bremsen zu können.",
+    "text_ar": "هل عليك هنا السير ببطء وعلى استعداد للفرملة؟",
+    "options_ar": [
+      "نعم، فقد يقطع الركاب الشارع أمام الباص",
+      "نعم، فقد يقطع أناس لا علاقة لهم بالباص الشارعَ",
+      "نعم، لأن الباص سينطلق فورا"
+    ],
+    "correctAnswers_ar": [
+      "نعم، فقد يقطع الركاب الشارع أمام الباص",
+      "نعم، فقد يقطع أناس لا علاقة لهم بالباص الشارعَ"
+    ],
+    "explanation_ar": "نظرًا لأن الحافلة تتوقف عند محطة الحافلات وتصدر وميضا نحو اليمين ، ينبغي عليك أن تمر بعناية فائقة. بالإضافة إلى ذلك ، يقف شخص أمام الحافلة مباشرةً ، في الجوار المباشر, فعليك أيضًا أن تتوقع أن ينزل الركاب من الحافلة, كما قد يقترب أشخاص آخرون من الحافلة من الجانب الآخر من الشارع ليستقلوا الحافلة. لذلك ، يجب عليك أن تبطىء من سرعتك حتى تتمكن من إستخدام الفرامل فورًا إذا لزم الأمر"
+  },
+  {
+    "id": "1.1.02-116",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-116.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-116.png"
+    ],
+    "videoUrls": [],
+    "text": "The tram has just become stationary at the stop. What is the right course of action?",
+    "options": [
+      "- may not be endangered",
+      "- may not be impeded",
+      "- may be warned using the horn"
+    ],
+    "correctAnswers": [
+      "- may not be endangered",
+      "- may not be impeded"
+    ],
+    "explanation": "You may carefully pass a stopping tram at walking speed - but only if this does not endanger or obstruct any passengers.",
+    "text_de": "Die Straßenbahn ist an der Haltestelle gerade zum Stehen gekommen. Welches Verhalten ist richtig?",
+    "options_de": [
+      "- dürfen nicht gefährdet werden",
+      "- dürfen nicht behindert werden",
+      "- dürfen mit der Hupe gewarnt werden"
+    ],
+    "correctAnswers_de": [
+      "- dürfen nicht gefährdet werden",
+      "- dürfen nicht behindert werden"
+    ],
+    "explanation_de": "An einer haltenden Straßenbahn dürfen Sie vorsichtig mit Schrittgeschwindigkeit vorbeifahren – aber nur dann, wenn dadurch keine Fahrgäste gefährdet oder behindert werden.",
+    "text_ar": "لقد توقف الترام على محطة التوقف الآن. ما هو التصرف الصحيح؟",
+    "options_ar": [
+      "- لا يسمح بتعريضهم للخطر",
+      "- لا يسمح بعرقلتهم",
+      "- يسمح بتحذيرهم بالبوق"
+    ],
+    "correctAnswers_ar": [
+      "- لا يسمح بتعريضهم للخطر",
+      "- لا يسمح بعرقلتهم"
+    ],
+    "explanation_ar": "في حالة مرورك بترام متوقف يسمح لك بالسير بسرعة المشي العادي, وهذا فقط إذا ما كان ذلك لا يعرض الركاب لأية مخاطر أو إعاقات."
+  },
+  {
+    "id": "1.1.02-117",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.1.02-117_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.1.02-117_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.1.02-117.mp4"
+    ],
+    "text": "Why must you pause here?",
+    "options": [
+      "- the child",
+      "- the motorbike",
+      "- the off-road vehicle"
+    ],
+    "correctAnswers": [
+      "- the child"
+    ],
+    "explanation": "It's not clear what the child will do. It would be possible for the child to run onto the road without paying attention to the traffic. Therefore, you must carefully pass through: You should drive very slowly and be ready to brake.",
+    "text_de": "Warum müssen Sie hier verzögern?",
+    "options_de": [
+      "- des Kindes",
+      "- des Motorrades",
+      "- des Geländewagens"
+    ],
+    "correctAnswers_de": [
+      "- des Kindes"
+    ],
+    "explanation_de": "Es ist unklar, was das Kind machen wird. Möglich wäre, dass das Kind auf die Fahrbahn läuft, ohne auf den Verkehr zu achten. Deshalb müssen Sie die Stelle vorsichtig passieren: Fahren Sie sehr langsam und in Bremsbereitschaft.",
+    "text_ar": "لماذا يجب عليك الإبطاء هنا؟",
+    "options_ar": [
+      "- الطفل",
+      "- الدراجة النارية",
+      "- سيارة الدفع الرباعي"
+    ],
+    "correctAnswers_ar": [
+      "- الطفل"
+    ],
+    "explanation_ar": "ليس من الواضح ماذا سيفعل الطفل، فلربما يركض الطفل على الطريق دون الانتباه إلى حركة المرور، لذلك يجب أن تسير في المكان بعناية وتكون القيادة ببطء شديد وتستعد لإستخدام الفرامل"
+  },
+  {
+    "id": "1.1.02-119",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-119.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-119.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you do?",
+    "options": [
+      "Slow to walking pace",
+      "Remain ready to brake",
+      "Continue driving as before"
+    ],
+    "correctAnswers": [
+      "Slow to walking pace",
+      "Remain ready to brake"
+    ],
+    "explanation": "Special caution is always required towards children in road traffic. In this situation, you must expect that the small child will continue to drive onto the road behind the van. Slow down to walking speed and remain alert and ready to brake at all times. Stop if necessary if you are not sure how the child will behave. It would be grossly negligent to just honk your horn and drive on.",
+    "text_de": "Wie sollten Sie sich verhalten?",
+    "options_de": [
+      "Auf Schrittgeschwindigkeit abbremsen",
+      "Bremsbereit bleiben",
+      "Unverändert weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Auf Schrittgeschwindigkeit abbremsen",
+      "Bremsbereit bleiben"
+    ],
+    "explanation_de": "Gegenüber Kindern ist im Straßenverkehr immer besondere Vorsicht geboten. Sie müssen in dieser Situation damit rechnen, dass das kleine Kind hinter dem Transporter weiter auf die Straße fährt. Bremsen Sie auf Schrittgeschwindigkeit ab und bleiben Sie aufmerksam und jederzeit bremsbereit. Halten Sie notfalls an, wenn Sie nicht sicher sind, wie sich das Kind verhalten wird. Es wäre grob fahrlässig, hier nur zu hupen und einfach weiterzufahren.",
+    "text_ar": "كيف ينبغي أن تتصرف؟",
+    "options_ar": [
+      "تخفيض السرعة إلى سرعة المشي",
+      "أن تبقى مستعداً للفرملة",
+      "الاستمرار في القيادة بدون تخفيض للسرعة"
+    ],
+    "correctAnswers_ar": [
+      "تخفيض السرعة إلى سرعة المشي",
+      "أن تبقى مستعداً للفرملة"
+    ],
+    "explanation_ar": "في هذه الحالة يجب توخي الحذر دائمًاتجاه الأطفال، عليك أن تتوقع أن الطفل الصغير الذي يقف خلف الشاحنة قد يواصل السيرعلى الطريق,لذا عليك أن تسير فقط بسرعة المشي العاديوتبقى في حالة تأهب وعلى استعداد لإستخدام الفرامل في أي وقت، إذا لم تكن متأكدًا من سلوك الطفل توقف إذا لزم الأمر, لأنه سيكون من الإهمال الجسيم أن تضغط فقط على اّلة التنبيه وتواصل السير"
+  },
+  {
+    "id": "1.1.02-120-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-120-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-120-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you do?",
+    "options": [
+      "Brake early, to clearly indicate to the pedestrians that I am allowing them to cross",
+      "Continue driving, even if the pedestrians stop briefly",
+      "Arc around the pedestrians, to avoid impeding the following traffic"
+    ],
+    "correctAnswers": [
+      "Brake early, to clearly indicate to the pedestrians that I am allowing them to cross"
+    ],
+    "explanation": "Pedestrians always have absolute priority at pedestrian crossings. Therefore, brake your vehicle in good time and in a clearly visible manner. This way, pedestrians can easily see that you are fulfilling your obligation to wait and that they can enter the roadway. Even if the pedestrians are still standing at the roadside, it would be absolutely forbidden to simply drive on.",
+    "text_de": "Wie sollten Sie sich verhalten?",
+    "options_de": [
+      "Frühzeitig abbremsen, um den Fußgängern deutlich zu machen, dass ich ihnen das Überqueren ermögliche",
+      "Weiterfahren, auch wenn die Fußgänger kurz stehen bleiben",
+      "Mit einem Bogen um die Fußgänger weiterfahren, um den nachfolgenden Verkehr nicht zu behindern"
+    ],
+    "correctAnswers_de": [
+      "Frühzeitig abbremsen, um den Fußgängern deutlich zu machen, dass ich ihnen das Überqueren ermögliche"
+    ],
+    "explanation_de": "An Fußgängerüberwegen haben Fußgänger stets absoluten Vorrang. Bremsen Sie Ihr Fahrzeug deshalb rechtzeitig und deutlich sichtbar ab. So können die Fußgänger gut erkennen, dass Sie Ihrer Warteverpflichtung nachkommen und sie die Fahrbahn betreten können. Auch wenn die Fußgänger noch am Straßenrand stehen, wäre es absolut verboten, einfach weiterzufahren.",
+    "text_ar": "كيف ينبغي أن تتصرف؟",
+    "options_ar": [
+      "تخفيض السرعة مبكراً، حتى يكون واضحاً للمشاة بأنني أمنحهم فرصة العبور",
+      "متابعة القيادة حتى ولو بقى المشاة واقفين لفترة قصيرة",
+      "متابعة القيادة بمسار منحني حول المشاة، حتى لا أعيق حركة السير خلفي"
+    ],
+    "correctAnswers_ar": [
+      "تخفيض السرعة مبكراً، حتى يكون واضحاً للمشاة بأنني أمنحهم فرصة العبور"
+    ],
+    "explanation_ar": "عند ممرات عبورالمشاة ، يكون للمشاة الأولوية المطلقة دائمًا، لذلك هدىء من سرعة المركبة في الوقت المناسب بطريقة واضحة ومرئية للمشاة حتى ييتعرفوا أنك ستتوقف وبذلك يستطيعوا الدخول إلى الممر, علما بأنه ممنوع أن تواصل السير ما زال المشاة على جانب الطريق."
+  },
+  {
+    "id": "1.1.02-121-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-121-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-121-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you do?",
+    "options": [
+      "Wait to allow pedestrians to cross the road",
+      "Continue driving, because there is sufficient time before the pedestrians have reached my side of the road",
+      "Continue driving, because there are pedestrians on the left side of the road only"
+    ],
+    "correctAnswers": [
+      "Wait to allow pedestrians to cross the road"
+    ],
+    "explanation": "When pedestrians wait at a zebra crossing to cross the road, they have priority. This also applies if they are on the left-hand side of the road. You should therefore brake in good time. Pedestrians must be able to see that you are complying with your obligation to stop. Even if the pedestrians stop first and wait, you must give them the right of way in a clearly visible manner.",
+    "text_de": "Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "Anhalten, um den Personen das Überqueren der Fahrbahn zu ermöglichen",
+      "Weiterfahren, weil ausreichend Zeit ist, bis die Personen meine Fahrbahnseite erreicht haben",
+      "Weiterfahren, weil sich Personen nur am linken Fahrbahnrand befinden"
+    ],
+    "correctAnswers_de": [
+      "Anhalten, um den Personen das Überqueren der Fahrbahn zu ermöglichen"
+    ],
+    "explanation_de": "Wenn Fußgänger an einem Zebrastreifen warten, um die Straße zu überqueren, haben sie Vorrang. Dies gilt auch, wenn sie am linken Fahrbahnrand stehen. Daher sollten Sie rechtzeitig bremsen. Die Fußgänger müssen erkennen können, dass Sie Ihrer Haltepflicht nachkommen. Selbst wenn die Fußgänger zunächst stehenbleiben und abwarten, müssen Sie Ihnen deutlich sichtbar den Vortritt lassen.",
+    "text_ar": "كيف يجب أن تتصرف؟",
+    "options_ar": [
+      "التوقف حتى يتمكن الأشخاص من عبور الطريق",
+      "متابعة القيادة لأن هناك وقت كافيا قبل أن يصل الأشخاص إلى جهة الطريق الخاص بي",
+      "متابعة القيادة لأن الأشخاص متواجدون على حافة الطريق اليسرى فقط"
+    ],
+    "correctAnswers_ar": [
+      "التوقف حتى يتمكن الأشخاص من عبور الطريق"
+    ],
+    "explanation_ar": "في حالة إنتظار المشاة على طريق المشاة لعبور الطريق ,تكون لهم الأولوية, وينطبق هذا أيضًا إذا كانوا على الجانب الأيسر من الطريق. لذلك يجب عليك إستخدام الفرامل في الوقت المناسب. يجب أن يكون المشاة قادرين على إدراك التزامهم بضرورة الوقوف ، ولكن حتى لو توقف المشاة وانتظروا ، فيجب عليك إظهار المبادرة بالتنازل لهم عن دورك"
+  },
+  {
+    "id": "1.1.02-122",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-122.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-122.png"
+    ],
+    "videoUrls": [],
+    "text": "What actions should you anticipate at such stops?",
+    "options": [
+      "Pedestrians will step off the tram-stop island unheedingly",
+      "Pedestrians will run across the road to the tram-stop island",
+      "Pedestrians will wait until the road is clear"
+    ],
+    "correctAnswers": [
+      "Pedestrians will step off the tram-stop island unheedingly",
+      "Pedestrians will run across the road to the tram-stop island"
+    ],
+    "explanation": "Pedestrians are required to wait at such traffic islands. You are therefore allowed to pass the tram even if the tram doors are still open. But because people often behave carelessly when getting on and off the tram, dangerous situations arise time and again. For example, without paying attention to the traffic, passengers simply run across the carriageway to reach the tram.",
+    "text_de": "Mit welchem Verhalten müssen Sie an solchen Haltestellen rechnen?",
+    "options_de": [
+      "Fußgänger verlassen die Haltestelleninsel unachtsam",
+      "Fußgänger rennen über die Fahrbahn zur Haltestelleninsel",
+      "Fußgänger warten, bis die Fahrbahn frei ist"
+    ],
+    "correctAnswers_de": [
+      "Fußgänger verlassen die Haltestelleninsel unachtsam",
+      "Fußgänger rennen über die Fahrbahn zur Haltestelleninsel"
+    ],
+    "explanation_de": "Fußgänger sind an solchen Verkehrsinseln wartepflichtig. Das Vorbeifahren an der Straßenbahn ist Ihnen also auch dann erlaubt, wenn die Bahntüren noch geöffnet sind. Doch weil sich Personen beim Ein- und Aussteigen oft unvorsichtig verhalten, entstehen immer wieder Gefahrensituationen. Ohne auf den Verkehr zu achten, rennen Fahrgäste beispielsweise einfach über die Fahrbahn, um die Straßenbahn noch zu erreichen.",
+    "text_ar": "أي تصرف عليك توقعه عند محطات توقف كهذه؟",
+    "options_ar": [
+      "يغادر المشاة محطة التوقف بلا انتباه",
+      "يركض المشاة على الطريق ليصلوا إلى محطة التوقف",
+      "ينتظر المشاة حتى يصبح الطريق خالياً"
+    ],
+    "correctAnswers_ar": [
+      "يغادر المشاة محطة التوقف بلا انتباه",
+      "يركض المشاة على الطريق ليصلوا إلى محطة التوقف"
+    ],
+    "explanation_ar": "على المشاة ضرورة التوقف في مثل هذا الدوران المروري ( الصينية), وسيسمح لك بالسير جانب الترام ما زالت أبواب الترام مفتوحة ، ونظرًا لأن الأشخاص عند الصعود للترام والنزول منه يتصرفون بلا حكمة، دائما ما تحدث المخاطر مرارًا وتكرارًا.فالركاب على سبيل المثال يركضون ببساطة عبر الطريق للحاق بالترام دون الانتباه لحركة المرور."
+  },
+  {
+    "id": "1.1.02-123-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-123-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-123-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to turn right. What must you be prepared for?",
+    "options": [
+      "The truck will stop",
+      "[The pedestrian] could let the truck pass by and then cross the road in front of me",
+      "After the truck has taken the turn, pedestrians could approach from the opposite side of the road"
+    ],
+    "correctAnswers": [
+      "The truck will stop",
+      "[The pedestrian] could let the truck pass by and then cross the road in front of me",
+      "After the truck has taken the turn, pedestrians could approach from the opposite side of the road"
+    ],
+    "explanation": "If you want to turn right, road users travelling in a straight line here have priority. These may be pedestrians or cyclists who want to cross the road. If a truck turns right in front of you, it is also possible that a pedestrian will let it pass. In that case, the lorry would block your view of the other side of the road and thus of the road users travelling from there.",
+    "text_de": "Sie wollen rechts abbiegen. Worauf müssen Sie sich einstellen?",
+    "options_de": [
+      "Der Lkw wird anhalten",
+      "[Der Fußgänger] könnte den Lkw vorbeilassen und dann vor mir die Fahrbahn überqueren",
+      "Nach dem Abbiegen des Lkws könnten Fußgänger von der gegenüberliegenden Straßenseite kommen"
+    ],
+    "correctAnswers_de": [
+      "Der Lkw wird anhalten",
+      "[Der Fußgänger] könnte den Lkw vorbeilassen und dann vor mir die Fahrbahn überqueren",
+      "Nach dem Abbiegen des Lkws könnten Fußgänger von der gegenüberliegenden Straßenseite kommen"
+    ],
+    "explanation_de": "Wenn Sie rechts abbiegen möchten, haben Verkehrsteilnehmer, die hier in gerader Richtung unterwegs sind, Vorrang. Dies können Fußgänger oder Radfahrer sein, die die Straße überqueren wollen. Biegt vor Ihnen ein Lkw rechts ab, ist es auch möglich, dass ein Fußgänger ihn vorbeilässt. Dann würde der Lkw Ihnen die Sicht auf die andere Straßenseite versperren und damit auf die Verkehrsteilnehmer, die von dort unterwegs sind.",
+    "text_ar": "تريد الانعطاف يميناً، ماذا عليك أن تضعه في الحسبان؟",
+    "options_ar": [
+      "سوف تتوقف الشاحنة",
+      "من الممكن أن يسمح [الشخص الراجل] بمرور الشاحنة وبعد ذلك يعبر الطريق أمامي",
+      "بعد انعطاف الشاحنة يمكن أن يأتي المشاة من الجانب الأخر للشارع"
+    ],
+    "correctAnswers_ar": [
+      "سوف تتوقف الشاحنة",
+      "من الممكن أن يسمح [الشخص الراجل] بمرور الشاحنة وبعد ذلك يعبر الطريق أمامي",
+      "بعد انعطاف الشاحنة يمكن أن يأتي المشاة من الجانب الأخر للشارع"
+    ],
+    "explanation_ar": "إذا كنت تريد الدوران يمينًا ، فستكون الأولوية لمستخدمي الطريق المتجهين في طريق رئيسي,يمكن أن يكون هؤلاء من المشاة أو قائدي الدراجات الذين يريدون عبور الطريق , ولكن إذا إنعطفت شاحنة ما أمامك ، فقد يكون أن أحد المشاة سمح لها بالعبور. ثم تختفي الشاحنة عن الأنظار على الجانب الآخر من الطريق ، وبالتالي مستخدمي الطريق المتجهين من هناك."
+  },
+  {
+    "id": "1.1.02-124-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-124-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-124-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be prepared for?",
+    "options": [
+      "For persons crossing",
+      "For visual obstructions",
+      "For vehicle doors opening"
+    ],
+    "correctAnswers": [
+      "For persons crossing",
+      "For visual obstructions",
+      "For vehicle doors opening"
+    ],
+    "explanation": "Where there are many parked cars, you should always drive carefully and considerately. On the one hand, your view is obstructed by the parked vehicles. Secondly, you must always be aware that car doors may be carelessly opened. Other road users may also want to cross the lane between the parked cars.",
+    "text_de": "Worauf müssen Sie sich einstellen?",
+    "options_de": [
+      "Auf querende Personen",
+      "Auf Sichtbehinderungen",
+      "Auf sich öffnende Fahrzeugtüren"
+    ],
+    "correctAnswers_de": [
+      "Auf querende Personen",
+      "Auf Sichtbehinderungen",
+      "Auf sich öffnende Fahrzeugtüren"
+    ],
+    "explanation_de": "Wo viele Autos parken, sollten Sie stets vorsichtig und rücksichtsvoll fahren. Zum einen ist Ihre Sicht durch die parkenden Fahrzeuge behindert. Zum anderen müssen Sie stets damit rechnen, dass Autotüren achtlos geöffnet werden. Auch könnten zwischen den parkenden Autos andere Verkehrsteilnehmer die Fahrbahn überqueren wollen.",
+    "text_ar": "ماذا عليك أن تضعه في الحسبان؟",
+    "options_ar": [
+      "على أشخاص يعبرون الطريق",
+      "على عوائق الرؤية",
+      "على أبواب سيارة تُفتح"
+    ],
+    "correctAnswers_ar": [
+      "على أشخاص يعبرون الطريق",
+      "على عوائق الرؤية",
+      "على أبواب سيارة تُفتح"
+    ],
+    "explanation_ar": "في أماكن وقوف السيارات يجب عليك دائمًا القيادة بحرص وعناية ،فمن ناحية قد يوجد ما يعوق رؤيتك للمركبات المتوقفة, ومن ناحية أخرى عليك دائمًا أن تتوقع أن أبواب بعض السيارات قد تكون مفتوحة بدون إنتباه أو قد يخرج بعض مستخدمو الطريق الاّخرين من بين المركبات ليعبر الطريق. أيضًا ، بين السيارات المتوقفة ، يمكن لمستخدمي الطرق الآخرين عبور الطريق."
+  },
+  {
+    "id": "1.1.02-125-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-125-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-125-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you anticipate?",
+    "options": [
+      "That adults could walk onto the road",
+      "That children could appear between the vehicles",
+      "That it could be necessary to brake heavily"
+    ],
+    "correctAnswers": [
+      "That adults could walk onto the road",
+      "That children could appear between the vehicles",
+      "That it could be necessary to brake heavily"
+    ],
+    "explanation": "The \"Children\" danger sign on the right makes it clear that increased attention and a special degree of caution are necessary at this point. In addition to children, adults can of course also suddenly step onto the roadway between parked vehicles here, requiring heavy braking.",
+    "text_de": "Womit sollten Sie rechnen?",
+    "options_de": [
+      "Dass Erwachsene auf die Fahrbahn treten können",
+      "Dass Kinder zwischen den Fahrzeugen auftauchen können",
+      "Dass starkes Bremsen erforderlich werden kann"
+    ],
+    "correctAnswers_de": [
+      "Dass Erwachsene auf die Fahrbahn treten können",
+      "Dass Kinder zwischen den Fahrzeugen auftauchen können",
+      "Dass starkes Bremsen erforderlich werden kann"
+    ],
+    "explanation_de": "Das auf der rechten Seite zu sehende Gefahrzeichen „Kinder“ macht deutlich, dass an dieser Stelle erhöhte Aufmerksamkeit und ein besonderes Maß an Vorsicht nötig sind. Neben Kindern können hier natürlich auch Erwachsene plötzlich zwischen den geparkten Fahrzeugen auf die Fahrbahn treten und so ein starkes Abbremsen erfordern.",
+    "text_ar": "ما الذي يجب توقعه؟",
+    "options_ar": [
+      "قد يسير مشاة بالغون على الطريق",
+      "قد يظهر أطفال من بين السيارات",
+      "قد تصبح الفرملة الشديدة ضرورية"
+    ],
+    "correctAnswers_ar": [
+      "قد يسير مشاة بالغون على الطريق",
+      "قد يظهر أطفال من بين السيارات",
+      "قد تصبح الفرملة الشديدة ضرورية"
+    ],
+    "explanation_ar": "توضح علامة الخطر \"الأطفال\" الموجودة على الجانب الأيمن أنه من الضروري في هذه المنطقة زيادة الاهتمام وضرورة توخي الحذر بشكل خاص، فإلى جانب الأطفال قد يخرج بعض البالغين فجأة من بين المركبات المتوقفة عابرا الطريق، وبالتالي تتطلب فرملة شديدة"
+  },
+  {
+    "id": "1.1.02-126",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why are older pedestrians at more risk than younger ones from road traffic?",
+    "options": [
+      "They frequently have poorer sight and hearing",
+      "They frequently react more slowly and are less mobile",
+      "They frequently misjudge the speed of vehicles"
+    ],
+    "correctAnswers": [
+      "They frequently have poorer sight and hearing",
+      "They frequently react more slowly and are less mobile",
+      "They frequently misjudge the speed of vehicles"
+    ],
+    "explanation": "Older road users see less well, hear less well, react more slowly and misjudge the speed of vehicles. Be prepared for these people to recognise dangers too late and react too late or not at all.",
+    "text_de": "Warum sind ältere Fußgänger im Verkehr mehr gefährdet als jüngere?",
+    "options_de": [
+      "Sie sehen und hören oft schlechter",
+      "Sie reagieren oft langsamer und sind weniger beweglich",
+      "Sie schätzen die Geschwindigkeit von Fahrzeugen oft falsch ein"
+    ],
+    "correctAnswers_de": [
+      "Sie sehen und hören oft schlechter",
+      "Sie reagieren oft langsamer und sind weniger beweglich",
+      "Sie schätzen die Geschwindigkeit von Fahrzeugen oft falsch ein"
+    ],
+    "explanation_de": "Ältere Verkehrsteilnehmer sehen schlechter, hören schlechter, reagieren langsamer und schätzen Geschwindigkeiten von Fahrzeugen falsch ein. Stellen Sie sich darauf ein, dass von diesen Personen Gefahren zu spät erkannt werden und sie zu spät oder gar nicht reagieren.",
+    "text_ar": "لماذا يكون المشاة كبار السن أكثر عرضة للخطر في حركة المرور من المشاة الأصغر سناً؟",
+    "options_ar": [
+      "لأنهم كثيرا ما يسمعون و يرون بشكل أسوأ",
+      "لأن كثيرا ما تكون استجابتهم أبطأ و حركتهم أقل خفة",
+      "لأنهم كثيرا ما يخطؤن تقدير سرعة المركبات"
+    ],
+    "correctAnswers_ar": [
+      "لأنهم كثيرا ما يسمعون و يرون بشكل أسوأ",
+      "لأن كثيرا ما تكون استجابتهم أبطأ و حركتهم أقل خفة",
+      "لأنهم كثيرا ما يخطؤن تقدير سرعة المركبات"
+    ],
+    "explanation_ar": "يعتبر مستخدمو الطرق الأقدم سناً أضعف من ناحية البصر والسمع ، ويتفاعلون ببطء كما يخطئون في تقديرهم لسرعة المركبات. لك أن تتخيل أن هؤلاء الأشخاص يتعرفون على الأخطار بعد فوات الأوان كما تأتي ردود أفعالهم متأخرة تبعاً لذلك أو قد لا يتفاعلون من الأساس."
+  },
+  {
+    "id": "1.1.02-127",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you be aware of in residential areas with low traffic volumes?",
+    "options": [
+      "That children playing run onto the road",
+      "That cyclists are inattentive",
+      "That all adults obey the road traffic regulations"
+    ],
+    "correctAnswers": [
+      "That children playing run onto the road",
+      "That cyclists are inattentive"
+    ],
+    "explanation": "In residential areas, low traffic levels often give children and adults a feeling of high safety. Some road users are thoughtless here, which often leads to inappropriate traffic behaviour. In such areas, always expect children playing, inattentive cyclists and pedestrians suddenly entering the road. Drive particularly carefully and attentively, as children in particular are unable to properly assess the dangers of road traffic.",
+    "text_de": "Womit müssen Sie in Wohnvierteln mit geringem Verkehr rechnen?",
+    "options_de": [
+      "Dass spielende Kinder auf die Fahrbahn laufen",
+      "Dass Radfahrer unaufmerksam sind",
+      "Dass alle Erwachsenen sich verkehrsgerecht verhalten"
+    ],
+    "correctAnswers_de": [
+      "Dass spielende Kinder auf die Fahrbahn laufen",
+      "Dass Radfahrer unaufmerksam sind"
+    ],
+    "explanation_de": "In Wohnvierteln gibt ein geringer Verkehr Kindern und Erwachsenen oft ein Gefühl hoher Sicherheit. Manche Verkehrsteilnehmer sind hier gedankenlos unterwegs, was häufig zu einem nicht verkehrsgerechten Verhalten führt. Rechnen Sie in solchen Gebieten stets mit spielenden Kindern, unaufmerksamen Radfahrern und plötzlich die Straße betretenden Fußgängern. Fahren Sie besonders vorsichtig und aufmerksam, da gerade Kinder die Gefahren des Straßenverkehrs nicht richtig einschätzen können.",
+    "text_ar": "ماذا يجب أن تتوقع في المناطق السكنية التي تكون فيها حركة المرور خفيفة؟",
+    "options_ar": [
+      "أطفالا يسيرون على الطريق أثناء لعبهم",
+      "عدم انتباه راكبي الدراجات الهوائية",
+      "جميع البالغين يتصرفون بشكل يراعى قوانين حركة المرور"
+    ],
+    "correctAnswers_ar": [
+      "أطفالا يسيرون على الطريق أثناء لعبهم",
+      "عدم انتباه راكبي الدراجات الهوائية"
+    ],
+    "explanation_ar": "غالبًا ما يعطي انخفاض حركة المرور في المناطق السكنيةللأطفال والبالغين شعورًا بالمزيد من الأمان . فبعض مستخدمي الطرق يسيرون على الطريق وهم شاردين مما يؤدي غالبًا إلى سلوك مخالف لحركة المرور. يجب أن تتوقع في مثل هذه المناطق الأطفال يلعبون وقائدي الدراجات غير المهتمين والمشاة الذين ينطلقون فجأة في الشارع , فكن حذرا أثناء القيادة ، لأن الأطفال غير قادرين على تقديرمخاطر حركة المرور بشكل صحيح"
+  },
+  {
+    "id": "1.1.02-128",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What actions should you anticipate from persons at the pedestrian crossing?",
+    "options": [
+      "They will look neither left nor right",
+      "They will unexpectedly walk onto the road",
+      "Sometimes they turn back half-way across"
+    ],
+    "correctAnswers": [
+      "They will look neither left nor right",
+      "They will unexpectedly walk onto the road",
+      "Sometimes they turn back half-way across"
+    ],
+    "explanation": "Zebra crossings have a protective function for pedestrians. They give them priority over other road users. Some pedestrians thoughtlessly trust this protection and cross the roadway without paying attention to the traffic. At zebra crossings, be aware that pedestrians and especially elderly or vulnerable people may enter the roadway without looking left and right. It is also possible that pedestrians will turn halfway around when the traffic lights turn red.",
+    "text_de": "Mit welchem Verhalten muss bei Personen am Fußgängerüberweg gerechnet werden?",
+    "options_de": [
+      "Sie blicken weder nach links noch nach rechts",
+      "Sie betreten unerwartet die Fahrbahn",
+      "Sie kehren manchmal auf halbem Wege um"
+    ],
+    "correctAnswers_de": [
+      "Sie blicken weder nach links noch nach rechts",
+      "Sie betreten unerwartet die Fahrbahn",
+      "Sie kehren manchmal auf halbem Wege um"
+    ],
+    "explanation_de": "Zebrastreifen haben eine Schutzfunktion für Fußgänger. Sie räumen ihnen Vorrang vor anderen Verkehrsteilnehmern ein. Manche Fußgänger vertrauen diesem Schutz gedankenlos und überqueren die Fahrbahn, ohne auf den Verkehr zu achten. Beachten Sie an Überwegen, dass Fußgänger und gerade ältere oder hilfsbedürftige Menschen die Fahrbahn betreten könnten, ohne nach links und rechts zu schauen. Möglich ist auch, dass Fußgänger bei einer auf Rot springenden Ampel auf halbem Weg umkehren.",
+    "text_ar": "ماهو التصرف الذي يجب توقعه لدى أشخاص يعبرون ممر المشاة؟",
+    "options_ar": [
+      "هم لاينظرون إلى اليمين ولا إلى اليسار",
+      "هم يطيئون على طريق السير فجأة",
+      "أحياناً يعودون في منتصف الطريق من حيث أتوا"
+    ],
+    "correctAnswers_ar": [
+      "هم لاينظرون إلى اليمين ولا إلى اليسار",
+      "هم يطيئون على طريق السير فجأة",
+      "أحياناً يعودون في منتصف الطريق من حيث أتوا"
+    ],
+    "explanation_ar": "من وظيفة طرق المشاة لعبور الطريق حماية المشاة , فهي تمنحهم الأولوية مقابل مستخدمي الطريق الآخرين. ويثق بعض المشاة في هذه الحماية دون تفكير ويعبرون الممر دون الانتباه إلى حركة المرور. إنتبه لتلك الممرات التي يمكن أن يعبرها المشاة وكبار السن أو ذوي الإحتياجات الخاصةدون النظر يساراً أويميناً, فمن الممكن أيضًا أن يرجع أحد المشاة وهو في منتصف الطريق عندما تصبح إشارة المرور حمراء."
+  },
+  {
+    "id": "1.1.02-129",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A pedestrian with a white stick wants to cross the road in front of you. What should you do?",
+    "options": [
+      "- reduce speed and stop if necessary",
+      "- give a warning signal",
+      "- continue driving at the same speed"
+    ],
+    "correctAnswers": [
+      "- reduce speed and stop if necessary"
+    ],
+    "explanation": "The white cane shows you that this road user is blind or at least severely visually impaired. The stick is also the sign that the person is allowed to participate in road traffic without an escort. You must always treat blind and visually impaired people with increased consideration. Reduce your speed and stop if necessary. Do not honk: you would frighten and unsettle the person.",
+    "text_de": "Ein Fußgänger mit einem weißen Stock möchte vor Ihnen die Fahrbahn überqueren. Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "- die Geschwindigkeit vermindern und nötigenfalls anhalten",
+      "- Warnzeichen geben",
+      "- mit gleichbleibender Geschwindigkeit weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "- die Geschwindigkeit vermindern und nötigenfalls anhalten"
+    ],
+    "explanation_de": "Der weiße Stock zeigt Ihnen, dass dieser Verkehrsteilnehmer blind oder zumindest stark sehbehindert ist. Der Stock ist auch das Kennzeichen dafür, dass die Person ohne Begleitung am Straßenverkehr teilnehmen darf. Blinden und Sehbehinderten müssen Sie stets mit erhöhter Rücksicht begegnen. Vermindern Sie die Geschwindigkeit und halten Sie falls nötig an. Hupen ist nicht angebracht: Sie würden die Person erschrecken und verunsichern.",
+    "text_ar": "يرغب شخص راجل متكئ على عصا بيضاء بعبور الطريق أمامك. كيف يجب أن تتصرف؟",
+    "options_ar": [
+      "- تخفيض السرعة والتوقف إن لزم الأمر",
+      "- إعطاء إشارة تحذيرية",
+      "- متابعة القيادة بنفس السرعة"
+    ],
+    "correctAnswers_ar": [
+      "- تخفيض السرعة والتوقف إن لزم الأمر"
+    ],
+    "explanation_ar": "توضح لك العصا البيضاء أن مستخدم الطريق هذا أعمى أو على الأقل ضعيف البصر. ,تعد تلك العصا ايضا مؤشرعلي السماح لهذا الشخص بالمشاركة في حركة المرور دون مرافقة./ن الواجب دائمًا مواجهة المكفوفين وضعاف البصر بعناية كبيرة. خفض السرعة وتوقف إذا لزم الأمر. استخدام الات التنبيه ليس مناسبًا: فإنها قد تثير الخوف والذعر في نفوسهم."
+  },
+  {
+    "id": "1.1.02-130-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-130-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-130-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you anticipate?",
+    "options": [
+      "That pedestrians will walk onto the road in front of me",
+      "That children will suddenly appear between the vehicles",
+      "That pedestrians will wait until I have driven past"
+    ],
+    "correctAnswers": [
+      "That pedestrians will walk onto the road in front of me",
+      "That children will suddenly appear between the vehicles"
+    ],
+    "explanation": "The \"Children\" danger sign on the right warns you to take extra care. With many parked vehicles, however, you must always assume that people will step onto the carriageway unexpectedly. Of course, in addition to children, adults can also fail to behave in a roadworthy manner and suddenly appear between the vehicles.",
+    "text_de": "Womit müssen Sie rechnen?",
+    "options_de": [
+      "Dass vor mir Fußgänger auf die Fahrbahn treten",
+      "Dass Kinder plötzlich zwischen den Fahrzeugen auftauchen",
+      "Dass Fußgänger warten werden, bis ich vorbeigefahren bin"
+    ],
+    "correctAnswers_de": [
+      "Dass vor mir Fußgänger auf die Fahrbahn treten",
+      "Dass Kinder plötzlich zwischen den Fahrzeugen auftauchen"
+    ],
+    "explanation_de": "Das rechts stehende Gefahrzeichen „Kinder“ mahnt hier zu erhöhter Vorsicht. Bei vielen geparkten Fahrzeugen müssen Sie allerdings immer davon ausgehen, dass Personen unerwartet auf die Fahrbahn treten. Selbstverständlich können sich neben Kindern auch Erwachsene nicht verkehrsgerecht verhalten und plötzlich zwischen den Fahrzeugen erscheinen.",
+    "text_ar": "ما الذي يجب عليك توقعه؟",
+    "options_ar": [
+      "ظهور مشاة أمامي على الطريق",
+      "ظهور أطفال فجأة من بين المركبات",
+      "سوف ينتظر المشاة ريثما أمر"
+    ],
+    "correctAnswers_ar": [
+      "ظهور مشاة أمامي على الطريق",
+      "ظهور أطفال فجأة من بين المركبات"
+    ],
+    "explanation_ar": "تحذرنا علامة التحذير \"الأطفال\" الموجودة على اليمين هنا من توخي الحذر الشديد. عليك أن تتوقع أنه عند المناطق حيث الكثيرمن المركبات المتوقفة قد يعبربعض الأشخاص الممر فجأة ، كما يفترض أنه إلى جانب الأطفال قد يتصرف أيضاً البالغون بصورة مخالفة للقانون كما أنهم يظهرون فجأة بين المركبات."
+  },
+  {
+    "id": "1.1.02-131",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-131.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-131.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you anticipate?",
+    "options": [
+      "That pedestrians will suddenly walk onto the road",
+      "That doors of vehicles will be opened",
+      "That vehicles will begin moving"
+    ],
+    "correctAnswers": [
+      "That pedestrians will suddenly walk onto the road",
+      "That doors of vehicles will be opened",
+      "That vehicles will begin moving"
+    ],
+    "explanation": "In a traffic situation with several parked vehicles and different road users, the parked vehicles impair your visibility. Pedestrians can be expected to emerge between cars to cross the road. It is also possible for people to get out of vehicles or for vehicles to drive off without paying attention to the current traffic situation.",
+    "text_de": "Womit müssen Sie rechnen?",
+    "options_de": [
+      "Dass Fußgänger plötzlich auf die Fahrbahn treten",
+      "Dass Fahrzeugtüren geöffnet werden",
+      "Dass Fahrzeuge anfahren"
+    ],
+    "correctAnswers_de": [
+      "Dass Fußgänger plötzlich auf die Fahrbahn treten",
+      "Dass Fahrzeugtüren geöffnet werden",
+      "Dass Fahrzeuge anfahren"
+    ],
+    "explanation_de": "In einer Verkehrssituation mit mehreren parkenden Fahrzeugen und unterschiedlichen Verkehrsteilnehmern beeinträchtigen die parkenden Fahrzeuge Ihre Sicht. Es ist damit zu rechnen, dass zwischen den Autos Fußgänger auftauchen, um die Straße zu überqueren. Auch ist es möglich, dass Personen aus Fahrzeugen aussteigen oder Fahrzeuge losfahren, ohne auf die aktuelle Verkehrssituation zu achten.",
+    "text_ar": "ما الذي يجب عليك توقعه؟",
+    "options_ar": [
+      "ظهور المشاة فجأة على الطريق",
+      "يتم فتح أبواب السيارات",
+      "مركبات تنطلق في السير"
+    ],
+    "correctAnswers_ar": [
+      "ظهور المشاة فجأة على الطريق",
+      "يتم فتح أبواب السيارات",
+      "مركبات تنطلق في السير"
+    ],
+    "explanation_ar": "في حالة الحركة المرورية مع وجود الكثير من السيارات المتوقفة و مسخدمي الطرق المختلفين . تؤثر السيارات المتوقفة علي وجهة نظرك . و من المتوقع ,ان يظهر المشاة بين السيارات لعبور الطريق, من الممكن أيضًا, ان يترجل الاشخاص من السيارات او يركبوها بدون الانتباة للوضع الحالي للحالة المرورية"
+  },
+  {
+    "id": "1.1.02-132",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-132.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-132.png"
+    ],
+    "videoUrls": [],
+    "text": "What is your assessment of this situation?",
+    "options": [
+      "The female pedestrian may walk unheedingly onto the road",
+      "The pedestrian with the moped may change direction suddenly",
+      "I can continue driving at the same speed"
+    ],
+    "correctAnswers": [
+      "The female pedestrian may walk unheedingly onto the road",
+      "The pedestrian with the moped may change direction suddenly"
+    ],
+    "explanation": "You should only pass the waiting pedestrian at the side of the road with an appropriate safe distance and very carefully. The same applies to a moped rider who is properly pushing his moped on the right-hand side of the road. If necessary, you can also change to the left lane.",
+    "text_de": "Wie schätzen Sie die Situation ein?",
+    "options_de": [
+      "Die Fußgängerin kann unachtsam die Fahrbahn betreten",
+      "Der Fußgänger mit dem Mofa kann plötzlich die Richtung ändern",
+      "Ich kann unvermindert weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Die Fußgängerin kann unachtsam die Fahrbahn betreten",
+      "Der Fußgänger mit dem Mofa kann plötzlich die Richtung ändern"
+    ],
+    "explanation_de": "An der wartenden Fußgängerin am Straßenrand sollten Sie nur mit einem angemessenen Sicherheitsabstand und sehr vorsichtig vorbeifahren. Dasselbe gilt für einen Mofafahrer, der sein Mofa ordnungsgemäß am rechten Straßenrand schiebt. Bei Bedarf können Sie auch auf den linken Fahrstreifen wechseln.",
+    "text_ar": "كيف تقيم الوضع؟",
+    "options_ar": [
+      "قد تسير المرأة الماشية على طريق السير بدون انتباه",
+      "قذ يغير الرجل الماشي مع دراجته الصغيرة ذات المحرك الاتجاه فجأة",
+      "استطيع متابعة القيادة بدون تخفيض السرعة"
+    ],
+    "correctAnswers_ar": [
+      "قد تسير المرأة الماشية على طريق السير بدون انتباه",
+      "قذ يغير الرجل الماشي مع دراجته الصغيرة ذات المحرك الاتجاه فجأة"
+    ],
+    "explanation_ar": "منطقة انتظار المشاة علي جانب الطريق , يجب عليك ان تعبر بحرص شديد و بهامش امانمعقول.ينطبق الامر نفسه علي سائق الدراجة البخارية الذي يدفع دراجته البخارية بشكل صحيح علي الجانب الايمن من الطريق . وإذا لزم الامر يمكنك أيضًا الانتقال إلي الجانب الأيسر."
+  },
+  {
+    "id": "1.1.02-133",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A person at the side of the road is wearing a yellow armband with three black spots. What does this armband indicate?",
+    "options": [
+      "The wearer is disabled",
+      "I am obliged to behave in a particular way towards this person",
+      "This person belongs to a particular profession"
+    ],
+    "correctAnswers": [
+      "The wearer is disabled",
+      "I am obliged to behave in a particular way towards this person"
+    ],
+    "explanation": "If you see a person at the side of the road wearing a yellow armband with three black dots, this means for you: the principle of trust has been suspended. You now have an increased duty of care. This is because the armband indicates a physical limitation in the form of a severe visual impairment. If visually impaired persons wear this armband and/or a white stick, they are allowed to move in traffic without an escort.",
+    "text_de": "Eine Person am Straßenrand trägt eine gelbe Armbinde mit drei schwarzen Punkten. Worauf weist diese Armbinde hin?",
+    "options_de": [
+      "Auf eine behinderte Person",
+      "Auf eine besondere Verhaltenspflicht gegenüber dieser Person",
+      "Auf die Zugehörigkeit zu einer Berufsgruppe"
+    ],
+    "correctAnswers_de": [
+      "Auf eine behinderte Person",
+      "Auf eine besondere Verhaltenspflicht gegenüber dieser Person"
+    ],
+    "explanation_de": "Erblicken Sie am Straßenrand eine Person, die eine gelbe Armbinde mit drei schwarzen Punkten trägt, bedeutet das für Sie: Der Vertrauensgrundsatz ist außer Kraft gesetzt. Für Sie gilt nun eine erhöhte Sorgfaltspflicht. Denn die Armbinde weist auf eine körperliche Einschränkung in Form einer schweren Sehbehinderung hin. Tragen Sehbehinderte diese Armbinde und/oder einen weißen Stock, dürfen sie sich ohne Begleitung im Verkehr bewegen.",
+    "text_ar": "هناك شخص على حافة الطريق يحمل شارة ذراع صفراء بثلاث نقاط سوداء على ذراعه. على ماذا تدل هذه الشارة؟",
+    "options_ar": [
+      "تدل على شخص معاق",
+      "تدل على التزام سلوكي خاص تجاه هذا الشخص",
+      "تدل على الانتماء إلى مجموعة مهنية"
+    ],
+    "correctAnswers_ar": [
+      "تدل على شخص معاق",
+      "تدل على التزام سلوكي خاص تجاه هذا الشخص"
+    ],
+    "explanation_ar": "إذا رأيت شخصًا يرتدي شارة صفراء مع ثلاث نقاط سوداء على جانب الطريق,فهذا يعني بالنسبة لك أن: تم تجاوز مبدأ الثقة. و هذا يعني ارتفاع العناية الواجبة عليك, بسبب ان أن الشارة المذكورة سابقا تشير إلى وجود قيود جسمانية في شكل ضعف بصري شديد. يرتدون ضعاف البصر هذه الشارة او يستخدمون عصاة بيضاء , بإمكانهم في تلك الحالة التحرك بلا مرافق في الحركة المرور"
+  },
+  {
+    "id": "1.1.02-134-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-134-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-134-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-134-M.mp4"
+    ],
+    "text": "Why do you have to reduce your speed here?",
+    "options": [
+      "- child",
+      "- motorbike",
+      "- [SUV]"
+    ],
+    "correctAnswers": [
+      "- child"
+    ],
+    "explanation": "If a van is parked in front of a house and a child runs out of the house, the child may run into the road directly in front of the van. Children rarely pay attention to traffic. Therefore, you should be able to brake immediately in an emergency. To do this, you should reduce your driving speed.",
+    "text_de": "Warum müssen Sie hier die Geschwindigkeit verringern?",
+    "options_de": [
+      "- Kindes",
+      "- Motorrads",
+      "- [Geländewagens]"
+    ],
+    "correctAnswers_de": [
+      "- Kindes"
+    ],
+    "explanation_de": "Wenn ein Transporter vor einem Haus parkt und aus diesem Haus ein Kind herausläuft, wird es womöglich direkt vor dem Transporter auf die Straße rennen. Kinder achten selten auf den Verkehr. Deshalb sollten Sie im Ernstfall sofort bremsen können. Dafür sollten Sie Ihr Fahrtempo senken.",
+    "text_ar": "لم عليك تخفيض السرعة هنا؟",
+    "options_ar": [
+      "- الطفل",
+      "- الدراجة النارية",
+      "- [سيارة الدفع الرباعي]"
+    ],
+    "correctAnswers_ar": [
+      "- الطفل"
+    ],
+    "explanation_ar": "إذا توقفت شاحنة امام احد المنازل متوقفة أمام أحد المنازل وكان أحد الأطفال يجري من داخل المنزل إلي الخارج ، فمن الممكن أن يجري إلى الشارع أمام الشاحنة مباشرة. الأطفال نادرا ما يعطوا اهتماما لحركة المرور. لذلك ، يجب أن تكون قادرًا على استخدام الفرامل فورًا في حالة الطوارئ. لذلك يجب عليك خفض سرعة القيادة الخاصة بك."
+  },
+  {
+    "id": "1.1.02-135",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you anticipate when pedestrians are crossing the road?",
+    "options": [
+      "- be inattentive",
+      "- come to a sudden stop",
+      "- turn back, after half-way"
+    ],
+    "correctAnswers": [
+      "- be inattentive",
+      "- come to a sudden stop",
+      "- turn back, after half-way"
+    ],
+    "explanation": "When a pedestrian crosses the roadway, it is not certain that he will continue this action to the opposite side of the road. It is also quite possible that he will stop, turn around or continue with a delay.",
+    "text_de": "Womit müssen Sie rechnen, wenn Fußgänger die Fahrbahn überqueren?",
+    "options_de": [
+      "- unachtsam sein",
+      "- plötzlich stehen bleiben",
+      "- auf halbem Wege umkehren"
+    ],
+    "correctAnswers_de": [
+      "- unachtsam sein",
+      "- plötzlich stehen bleiben",
+      "- auf halbem Wege umkehren"
+    ],
+    "explanation_de": "Wenn ein Fußgänger die Fahrbahn überquert, ist es nicht sicher, ob er diese Handlung bis zur gegenüberliegenden Straßenseite fortsetzt. Es ist auch gut möglich, dass er stehenbleibt, umkehrt oder erst mit Verzögerung weitergeht.",
+    "text_ar": "ما الذي عليك وضعه في الحسبان عندما يعبر المشاة الطريق؟",
+    "options_ar": [
+      "- يكونوا غير حريصين",
+      "- يتوقفوا فجأة",
+      "- يرجعوا أدراجهم في منتصف الطريق"
+    ],
+    "correctAnswers_ar": [
+      "- يكونوا غير حريصين",
+      "- يتوقفوا فجأة",
+      "- يرجعوا أدراجهم في منتصف الطريق"
+    ],
+    "explanation_ar": "إذا قام أحد المشاة بعبورالطريق، فإنه ليس من المؤكد أنه سيواصل هذا الإجراء إلى الجانب الآخر من الطريق. من الممكن أيضًا أن يتوقف أو يعكس اتجاه أو يتحرك مع تأخير"
+  },
+  {
+    "id": "1.1.02-136-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.1.02-136-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.1.02-136-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.1.02-136-M.mp4"
+    ],
+    "text": "Why must you drive slowly now, and be ready to brake?",
+    "options": [
+      "Because of the pedestrian",
+      "Because the bus is moving off",
+      "Because [of the cyclist]"
+    ],
+    "correctAnswers": [
+      "Because of the pedestrian"
+    ],
+    "explanation": "You must drive slowly and be ready to brake because passengers can cross the road in front of the bus.",
+    "text_de": "Warum müssen Sie jetzt langsam und bremsbereit fahren?",
+    "options_de": [
+      "Wegen des Fußgängers",
+      "Weil der Bus anfährt",
+      "Wegen [der Radfahrerin]"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Fußgängers"
+    ],
+    "explanation_de": "Du musst langsam und bremsbereit fahren, da Fahrgäste vor dem Bus die Fahrbahn überqueren könnten.",
+    "text_ar": "لماذا يجب عليك الآن القيادة ببطء وباستعداد للفرملة؟",
+    "options_ar": [
+      "بسبب المُترجل",
+      "لأن الأتوبيس يتحرك",
+      "بسبب [قائدة الدراجة]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب المُترجل"
+    ],
+    "explanation_ar": "يجب أن تقود ببطء وأن تكون مستعدًا للفرملة ، حيث يمكن للركاب عبور الممر أمام الحافلة."
+  },
+  {
+    "id": "1.1.02-137-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.1.02-137-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.1.02-137-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.1.02-137-M.mp4"
+    ],
+    "text": "Why are you required to brake here?",
+    "options": [
+      "- child",
+      "- cyclist",
+      "- [green] vehicle"
+    ],
+    "correctAnswers": [
+      "- child"
+    ],
+    "explanation": "A child is behind the parked vehicle and will probably cross the road in the next moment.",
+    "text_de": "Warum müssen Sie hier bremsen?",
+    "options_de": [
+      "- Kindes",
+      "- Radfahrers",
+      "- [grünen] Fahrzeugs"
+    ],
+    "correctAnswers_de": [
+      "- Kindes"
+    ],
+    "explanation_de": "Ein Kind befindet sich hinter dem parkenden Fahrzeug und wird höchstwahrscheinlich im nächsten Moment die Straße überqueren.",
+    "text_ar": "لماذا يجب عليك الفرملة هنا؟",
+    "options_ar": [
+      "- الطفل",
+      "- قائد الدراجة",
+      "- المركبة [الخضراء]"
+    ],
+    "correctAnswers_ar": [
+      "- الطفل"
+    ],
+    "explanation_ar": "يوجد طفل خلف السيارة المتوقفة ومن المرجح أن يعبر الشارع في اللحظة التالية."
+  },
+  {
+    "id": "1.1.02-138-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/1.1.02-138-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/1.1.02-138-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/1.1.02-138-M.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I reduce my speed",
+      "Ich ready myself for an emergency braking manoeuvre",
+      "I continue driving as before"
+    ],
+    "correctAnswers": [
+      "I reduce my speed",
+      "Ich ready myself for an emergency braking manoeuvre"
+    ],
+    "explanation": "Since the dog, most likely, will run onto the street from the left, you have to reduce your speed and prepare for a braking for danger.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich reduziere meine Geschwindigkeit",
+      "Ich stelle mich auf eine Gefahrbremsung ein",
+      "Ich fahre gleichmäßig weiter"
+    ],
+    "correctAnswers_de": [
+      "Ich reduziere meine Geschwindigkeit",
+      "Ich stelle mich auf eine Gefahrbremsung ein"
+    ],
+    "explanation_de": "Da der Hund, höchstwahrscheinlich, von der linken Seite aus auf die Straße rennen wird, musst du deine Geschwindigkeit reduzieren und dich auf eine Gefahrenbremsung vorbereiten.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أقلل من سرعتي",
+      "أستعد للفرملة في حالة الخطر",
+      "أواصل السير بنفس الوتيرة"
+    ],
+    "correctAnswers_ar": [
+      "أقلل من سرعتي",
+      "أستعد للفرملة في حالة الخطر"
+    ],
+    "explanation_ar": "نظرًا لأن الكلب ، على الأرجح ، سوف يركض إلى الشارع من اليسار ، يجب عليك تقليل سرعتك والاستعداد لخطر الخطر."
+  },
+  {
+    "id": "1.1.02-201-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-201-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-201-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-201-M.mp4"
+    ],
+    "text": "Why are you required to stop here?",
+    "options": [
+      "Because [a pedestrian] wants to cross the road from the left",
+      "Because a pedestrian wants to cross the road from the right",
+      "Because [a cyclist] wants to cross the road from the left"
+    ],
+    "correctAnswers": [
+      "Because [a pedestrian] wants to cross the road from the left",
+      "Because a pedestrian wants to cross the road from the right"
+    ],
+    "explanation": "You should stop here because there are 2 pedestrians in front of the bus and they want to cross the road. One from the right and one from the left.",
+    "text_de": "Warum müssen Sie hier anhalten?",
+    "options_de": [
+      "Weil [eine Fußgängerin] die Fahrbahn von links überqueren möchte",
+      "Weil ein Fußgänger die Fahrbahn von rechts überqueren möchte",
+      "Weil [eine Radfahrerin] die Fahrbahn von links überqueren möchte"
+    ],
+    "correctAnswers_de": [
+      "Weil [eine Fußgängerin] die Fahrbahn von links überqueren möchte",
+      "Weil ein Fußgänger die Fahrbahn von rechts überqueren möchte"
+    ],
+    "explanation_de": "Du solltest hier anhalten, weil sich 2 Fußgänger vor dem Bus befinden und die Fahrbahn überqueren möchten. Einer von rechts und eine Fußgängerin von links.",
+    "text_ar": "لماذا يجب عليك التوقف هنا؟",
+    "options_ar": [
+      "لأن [إحدى المشاة] ترغب في عبور طريق السير من اليسار",
+      "لأن أحد المشاة يرغب في عبور طريق السير من اليمين",
+      "لأن [إحدى قائدات الدراجات الهوائية] ترغب في عبور طريق السير من اليسار"
+    ],
+    "correctAnswers_ar": [
+      "لأن [إحدى المشاة] ترغب في عبور طريق السير من اليسار",
+      "لأن أحد المشاة يرغب في عبور طريق السير من اليمين"
+    ],
+    "explanation_ar": "يجب أن نتوقف هنا لاثنين من المارة هي في مقدمة الحافلة ويريدون عبور الطريق. وحق والمشاة من الناحية اليسرى."
+  },
+  {
+    "id": "1.1.02-202-M",
+    "categoryId": "1.1.02",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-202-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-202-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.02-202-M.mp4"
+    ],
+    "text": "Why are you required to brake now?",
+    "options": [
+      "Because of the child",
+      "Because of the [green] car",
+      "Because of [the cyclist]"
+    ],
+    "correctAnswers": [
+      "Because of the child"
+    ],
+    "explanation": "The child could run onto the roadway at any moment. Brake to avoid an accident.",
+    "text_de": "Warum müssen Sie jetzt bremsen?",
+    "options_de": [
+      "Wegen des Kindes",
+      "Wegen des [grünen] Pkws",
+      "Wegen [des Radfahrers]"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Kindes"
+    ],
+    "explanation_de": "Das Kind könnte jeden Moment auf die Fahrbahn laufen. Bremsen Sie um einen Unfall zu vermeiden.",
+    "text_ar": "لماذا يجب عليك الفرملة الآن؟",
+    "options_ar": [
+      "بسبب الطفل",
+      "بسبب سيارة الركوب [الخضراء]",
+      "بسبب [قائد الدراجة]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الطفل"
+    ],
+    "explanation_ar": "يمكن للطفل الركض على الطريق في أي لحظة. الفرامل لتجنب وقوع حادث."
+  }
+]

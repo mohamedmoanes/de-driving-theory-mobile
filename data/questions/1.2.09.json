@@ -1,0 +1,2164 @@
+[
+  {
+    "id": "1.2.09-006",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to turn left. When must you check for traffic behind?",
+    "options": [
+      "Before getting into lane and again immediately before turning",
+      "Only once before turning"
+    ],
+    "correctAnswers": [
+      "Before getting into lane and again immediately before turning"
+    ],
+    "explanation": "If you want to turn left, you must indicate this in a first step by pressing the direction-indictor control in order to make it clear for the follow-up traffic. Both before merge into the lane and immediately before the turn, you should make sure that the follow-up traffic has registered your intention by looking into the rearview mirror and looking over the shoulder.",
+    "text_de": "Sie wollen nach links abbiegen. Wann haben Sie auf den nachfolgenden Verkehr zu achten?",
+    "options_de": [
+      "Vor dem Einordnen und noch einmal unmittelbar vor dem Abbiegen",
+      "Lediglich einmal vor dem Abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Vor dem Einordnen und noch einmal unmittelbar vor dem Abbiegen"
+    ],
+    "explanation_de": "Wenn Sie links abbiegen möchten, müssen Sie dies in einem ersten Schritt durch Betätigen des Blinkhebels andeuten, um dies für den Nachfolgeverkehr klar ersichtlich zu machen. Sowohl vor dem Einordnen auf die linke Spur als auch unmittelbar vor dem Abbiegevorgang sollten Sie sich durch einen Blick in den Rückspiegel und einen Schulterblick vergewissern, dass der Folgeverkehr Ihre Absicht registriert hat.",
+    "text_ar": "تريد أن تنعطف إلى اليسار، متى يجب عليك الانتباه إلى حركة السير التالية؟",
+    "options_ar": [
+      "قبل الدخول في الصف ومباشرة قبل الانعطاف مرة أخرى",
+      "فقط مرة واحدة قبل الانعطاف"
+    ],
+    "correctAnswers_ar": [
+      "قبل الدخول في الصف ومباشرة قبل الانعطاف مرة أخرى"
+    ],
+    "explanation_ar": "في حالة رغبتك في الانتقال إلى الحارة المرورية اليسرى، ينبغي أولا الإشارة إلى ذلك باستخدام إشارة الوميض لنوضيح ذلك لمستخدمي الطريق الآخرين. وسواء قبل الاصطفاف في الحارة اليسرى أو مباشرة قبل الانعطاف يجب عليك النظر في المرآة الداخلية والنظر بمحاذاة الكتف للتأكد من ملاحظة المركبات الأخرى لهذا التصرف."
+  },
+  {
+    "id": "1.2.09-009",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Two vehicles are approaching each other. Both want to turn left. What must they do as a rule?",
+    "options": [
+      "They turn in front of each other",
+      "They pass each other in a wide arc and turn behind each other"
+    ],
+    "correctAnswers": [
+      "They turn in front of each other"
+    ],
+    "explanation": "Oncoming vehicles, each of which want to turn left from their direction of travel, have to turn in front of each other. This traffic situation is called tangent turns. This is the required rule. There are exceptional situations at narrow intersections or intersections with safety islands, which allow a turn in a wider arc.",
+    "text_de": "Zwei Fahrzeuge kommen sich entgegen und wollen beide links abbiegen. Wie müssen sie sich im Regelfall verhalten?",
+    "options_de": [
+      "Sie biegen voreinander ab",
+      "Sie fahren einen weiten Bogen und biegen hintereinander ab"
+    ],
+    "correctAnswers_de": [
+      "Sie biegen voreinander ab"
+    ],
+    "explanation_de": "Entgegenkommende Fahrzeuge, die jeweils aus ihrer Fahrtrichtung nach links abbiegen wollen, müssen voreinander abbiegen. Man nennt diese Verkehrssituation tangentiales Abbiegen. Das ist der vorgeschriebene Regelfall. Es gibt Ausnahmesituationen bei engen Kreuzungen oder Kreuzungen mit Verkehrsinseln, die ein Abbiegen im weiten Bogen gestatten.",
+    "text_ar": "مركبتان, تأتي كل واحدة منها من الإتجاه المعاكس للأخرى وكلتاهما تريدان الانعطاف يساراً. فكيف على السائقين التصرف عادةً؟",
+    "options_ar": [
+      "ينعطفان أمام بعضهما البعض",
+      "يسيران بشكل قوس واسع وينعطفان خلف بعضهما البعض"
+    ],
+    "correctAnswers_ar": [
+      "ينعطفان أمام بعضهما البعض"
+    ],
+    "explanation_ar": "في حالة وجود مركبتين متقابلتين، كل منهما تريد الانعطاف يسارًا من اتجاهها، يجب عليهما الانعطاف أمام بعضهما. وتسمى تلك العملية بالانعطاف التماسي. وتلك هي صورتها المنصوص عليها. وتوجد بعض الحالات الخاصة في التقاطعات الضيقة أو التقاطعات التي تحتوي على جزيرة مرورية والتي تسمح بالانعطاف بقوس واسع."
+  },
+  {
+    "id": "1.2.09-010",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Two vehicles are approaching each other. Both want to turn left. In which cases are you not allowed to turn left in front of each other?",
+    "options": [
+      "When you notice that the approaching vehicle wanting to turn left wishes to turn behind your vehicle",
+      "When this is forbidden by lane markings",
+      "When the approaching vehicle wanting to turn left stops just before the middle of the crossroads"
+    ],
+    "correctAnswers": [
+      "When you notice that the approaching vehicle wanting to turn left wishes to turn behind your vehicle",
+      "When this is forbidden by lane markings"
+    ],
+    "explanation": "As a rule, you have to turn left before the oncoming vehicle (tangent turning). However, drive in a wide arc behind the other vehicle if this is prescribed by lane markings on the lane. If the driving style of the other vehicle driver indicates that he wants to turn behind you, you also have to do without a turn in front of each other.",
+    "text_de": "Zwei Fahrzeuge kommen sich entgegen und wollen beide links abbiegen. In welchen Fällen müssen Sie darauf verzichten, voreinander links abzubiegen?",
+    "options_de": [
+      "Wenn Sie erkennen, dass der entgegenkommende Linksabbieger hinter Ihnen abbiegen will",
+      "Wenn Markierungen auf der Fahrbahn es verbieten",
+      "Wenn der entgegenkommende Linksabbieger kurz vor der Kreuzungsmitte anhält"
+    ],
+    "correctAnswers_de": [
+      "Wenn Sie erkennen, dass der entgegenkommende Linksabbieger hinter Ihnen abbiegen will",
+      "Wenn Markierungen auf der Fahrbahn es verbieten"
+    ],
+    "explanation_de": "In der Regel müssen Sie beim Linksabbiegen vor dem entgegenkommenden Fahrzeug abbiegen (tangentiales Abbiegen). Fahren Sie jedoch im weiten Bogen hinter dem anderen Fahrzeug herum, wenn dies durch Fahrbahnmarkierung auf der Abbiegespur vorgeschrieben ist. Sollte die Fahrweise des anderen Fahrzeugführers erkennen lassen, dass er hinter Ihnen abbiegen möchte, müssen Sie ebenfalls auf ein Abbiegen voreinander verzichten.",
+    "text_ar": "سيارتان قادمتان في الاتجاه المقابل لبعضهما وتريدان الانعطاف يسارا، في أي حالات يجب عليهما تجنب الانعطاف يسارا أمام بعضهما؟",
+    "options_ar": [
+      "عندما تلاحظ أن السيارة القادمة في الاتجاه المعاكس والمتجهة يسارا تريد الانعطاف خلفك",
+      "عندما تمنع علامات التشوير فوق الطريق ذلك",
+      "عندما تقوم السيارة القادمة في الاتجاه المعاكس والمتجهة يسارا بالتوقف مباشرة قبل منتصف التقاطع بقليل"
+    ],
+    "correctAnswers_ar": [
+      "عندما تلاحظ أن السيارة القادمة في الاتجاه المعاكس والمتجهة يسارا تريد الانعطاف خلفك",
+      "عندما تمنع علامات التشوير فوق الطريق ذلك"
+    ],
+    "explanation_ar": "في المعتاد يجب عليك عند الانعطاف يسارًا القيام بذلك أمام المركبة المقابلة (الانعطاف التماسي). وقم بالانعطاف على شكل قوس واسع خلف المركبة الأخرى، إذا كان ذلك مقررًا عن طرق علامات الطريق الخاصة بالانعطاف. وإذا اتضح من سلوك قائد المركبة الأخر أنه يريد الانعطاف من خلفك، ينبغي عليك التخلي عن فكرة الانعطاف من الأمام."
+  },
+  {
+    "id": "1.2.09-012-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.2.09-012-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.2.09-012-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the right course of action?",
+    "options": [
+      "I have to allow [the yellow vehicle] to pass through",
+      "I may make the turn before the [yellow vehicle]"
+    ],
+    "correctAnswers": [
+      "I have to allow [the yellow vehicle] to pass through"
+    ],
+    "explanation": "If you want to turn left, you have to give the oncoming vehicles right of way. The oncoming vehicles have right of way, even cyclists.",
+    "text_de": "Welches Verhalten ist richtig?",
+    "options_de": [
+      "Ich muss [das gelbe Fahrzeug] durchfahren lassen",
+      "Ich darf vor dem [gelben Fahrzeug] abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Ich muss [das gelbe Fahrzeug] durchfahren lassen"
+    ],
+    "explanation_de": "Wenn Sie links abbiegen möchten, haben Sie den entgegenkommenden Fahrzeugen Vorfahrt zu gewähren. Die entgegenkommenden Fahrzeuge haben Vorfahrt, auch Radfahrer.",
+    "text_ar": "أي تصرف يكون صحيحاً؟",
+    "options_ar": [
+      "يجب أن أسمح [للسيارة الصفراء] بالمرور",
+      "يسمح لي بالانعطاف قبل [السيارة الصفراء]"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أسمح [للسيارة الصفراء] بالمرور"
+    ],
+    "explanation_ar": "في حالة رغبتك في الانعطاف يسارًا، يجب عليك ضمان أولوية مرور المركبات المقابلة. حيث إن السيارات المقابلة لها أولوية المرور، وكذلك الدراجات."
+  },
+  {
+    "id": "1.2.09-013-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.2.09-013-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.2.09-013-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What driving line should you maintain up to the left turn?",
+    "options": [
+      "The right",
+      "The left"
+    ],
+    "correctAnswers": [
+      "The right"
+    ],
+    "explanation": "Left-turning drivers get themselves up to the middle of the roadway. The vehicle must not protrude into the lane of oncoming traffic and thereby hinder the flow of traffic. In one-way streets driving on the left lane side is allowed.",
+    "text_de": "Welche Fahrlinie müssen Sie zum Linksabbiegen einhalten?",
+    "options_de": [
+      "Die rechte",
+      "Die linke"
+    ],
+    "correctAnswers_de": [
+      "Die rechte"
+    ],
+    "explanation_de": "Linksabbieger ordnen sich bis zur Mitte der Fahrbahn ein. Das Fahrzeug darf nicht in die Fahrbahn des Gegenverkehrs hineinragen und den Verkehrsfluss dadurch behindern. In Einbahnstraßen ist das Fahren auf der linken Fahrbahnseite erlaubt.",
+    "text_ar": "بأي خط سير عليك أن تلتزم عند الإنعطاف يسارا؟",
+    "options_ar": [
+      "الأيمن",
+      "الأيسر"
+    ],
+    "correctAnswers_ar": [
+      "الأيمن"
+    ],
+    "explanation_ar": "يصطف راغبو الانعطاف يسارًا حتى منتصف الحارة المرورية. ولا يُسمح للمركبة بالدخول في حارة المركبات المقابلة وإعاقة حركة المرور. وفي الطرق ذات اتجاه واحد يُسمح بالمرور في جانب الطريق الأيسر."
+  },
+  {
+    "id": "1.2.09-016",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to turn left. When must you pay attention to the traffic following behind you?",
+    "options": [
+      "Before selecting the appropriate lane",
+      "Before taking the turn",
+      "After taking the turn"
+    ],
+    "correctAnswers": [
+      "Before selecting the appropriate lane",
+      "Before taking the turn"
+    ],
+    "explanation": "When turning left, you should be aware of following traffic before turning and before merging.",
+    "text_de": "Sie möchten nach links abbiegen. Wann müssen Sie auf den nachfolgenden Verkehr achten?",
+    "options_de": [
+      "Vor dem Einordnen",
+      "Vor dem Abbiegen",
+      "Nach dem Abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Vor dem Einordnen",
+      "Vor dem Abbiegen"
+    ],
+    "explanation_de": "Beim links abbiegen, solltest du vor dem Abbiegen auf nachfolgenden Verkehr achten und vor dem Einordnen.",
+    "text_ar": "ترغب في الانعطاف جهة اليسار. متي يجب عليك الانتباه إلى حركة السير التالية لك؟",
+    "options_ar": [
+      "قبل الاصطفاف",
+      "قبل الانعطاف",
+      "بعد الانعطاف"
+    ],
+    "correctAnswers_ar": [
+      "قبل الاصطفاف",
+      "قبل الانعطاف"
+    ],
+    "explanation_ar": "اتجه إلى اليسار في اليسار، يجب عليك أن تنظر قبل تشغيل حركة المرور وراء وقبل تحميلها."
+  },
+  {
+    "id": "1.2.09-017",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Two vehicles approach one another at an intersection. Both vehicles want to turn left. In what exceptional case do they have to turn one after the other?",
+    "options": [
+      "If the road traffic situation demands it",
+      "If the layout of the intersection demands it",
+      "If the vehicles are crossing over an equal priority intersection"
+    ],
+    "correctAnswers": [
+      "If the road traffic situation demands it",
+      "If the layout of the intersection demands it"
+    ],
+    "explanation": "Always turn in front of each other. If the traffic situation or the design of the intersection, e.g. lane markings, requires it, you must turn one behind the other.",
+    "text_de": "Zwei Fahrzeuge kommen sich auf einer Kreuzung entgegen. Beide Fahrzeuge möchten jeweils nach links abbiegen. In welchem Ausnahmefall müssen sie hintereinander abbiegen?",
+    "options_de": [
+      "Wenn die Verkehrslage es erfordert",
+      "Wenn die Gestaltung der Kreuzung es erfordert",
+      "Wenn eine gleichrangige Kreuzung befahren wird"
+    ],
+    "correctAnswers_de": [
+      "Wenn die Verkehrslage es erfordert",
+      "Wenn die Gestaltung der Kreuzung es erfordert"
+    ],
+    "explanation_de": "Es wird grundsätzlich voreinander abgebogen. Erfordert es die Verkehrslage oder die Gestaltung der Kreuzung durch z.B. Fahrbahnmarkierungen muss hintereinander abgebogen werden.",
+    "text_ar": "تتقابل مركبتان في تقاطع طريق. وترغب المركبتان في الانعطاف نحو اليسار. في أي ظرف استثنائي يجب عليهما الانعطاف وراء بعضهما البعض؟",
+    "options_ar": [
+      "عندما تتطلب ظروف حركة المرور هذا",
+      "عندما يتطلب تصميم التقاطع هذا",
+      "عندما تكون القيادة في تقاطع بنفس الدرجة"
+    ],
+    "correctAnswers_ar": [
+      "عندما تتطلب ظروف حركة المرور هذا",
+      "عندما يتطلب تصميم التقاطع هذا"
+    ],
+    "explanation_ar": "يتم إيقاف تشغيله دائمًا أمام بعضنا البعض. إذا كانت حالة المرور أو تصميم التقاطع ، على سبيل المثال علامات الحارة ، تتطلب ذلك ، فيجب عليك إيقاف تشغيله واحدة تلو الأخرى."
+  },
+  {
+    "id": "1.2.09-018",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Two vehicles approach one another at an intersection. Both vehicles want to turn left. What must both drivers do in the normal case?",
+    "options": [
+      "- turn in front of one another",
+      "- turn behind one another",
+      "- communicate with one another to agree the mode of turning"
+    ],
+    "correctAnswers": [
+      "- turn in front of one another"
+    ],
+    "explanation": "If two left-turning vehicles come towards each other, they turn in front of each other (tangentially).",
+    "text_de": "Zwei Fahrzeuge kommen sich auf einer Kreuzung entgegen. Beide Fahrzeuge möchten jeweils nach links abbiegen. Wie müssen sich die beiden Fahrer im Regelfall verhalten?",
+    "options_de": [
+      "- voreinander abbiegen",
+      "- hintereinander abbiegen",
+      "- sich über die Art des Abbiegens verständigen"
+    ],
+    "correctAnswers_de": [
+      "- voreinander abbiegen"
+    ],
+    "explanation_de": "Es wird grundsätzlich voreinander abgebogen.",
+    "text_ar": "تتقابل مركبتان في تقاطع طريق. وترغب المركبتان في الانعطاف نحو اليسار. كيف يجب على السائقين التصرف في الْمُعْتَاد؟",
+    "options_ar": [
+      "- الانعطاف أمام بعضهما البعض",
+      "- الانعطاف خلف بعضهما البعض",
+      "- الاتفاق بينهما على طريقة الانعطاف"
+    ],
+    "correctAnswers_ar": [
+      "- الانعطاف أمام بعضهما البعض"
+    ],
+    "explanation_ar": "إذا اقتربت مركبتان متجهتان إلى اليسار باتجاه بعضهما البعض ، فإنهما تستديران أمام بعضهما البعض (بشكل عرضي)."
+  },
+  {
+    "id": "1.2.09-019-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-019-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-019-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to turn left. What driving line should you maintain?",
+    "options": [
+      "The right driving line",
+      "The left driving line",
+      "Both driving lines are possible"
+    ],
+    "correctAnswers": [
+      "The right driving line"
+    ],
+    "explanation": "Use the right-hand driving line. The left-hand driving line is intended for oncoming traffic.",
+    "text_de": "Sie möchten nach links abbiegen. Welche Fahrlinie müssen Sie einhalten?",
+    "options_de": [
+      "Die rechte Fahrlinie",
+      "Die linke Fahrlinie",
+      "Beide Fahrlinien sind möglich"
+    ],
+    "correctAnswers_de": [
+      "Die rechte Fahrlinie"
+    ],
+    "explanation_de": "Verwenden Sie die rechte Fahrlinie. Die linke Fahrlinie ist für den Gegenverkehr vorgesehen.",
+    "text_ar": "ترغب في الانعطاف جهة اليسار. ما هو مسار السير الذي يجب عليك الالتزام به؟",
+    "options_ar": [
+      "خط السير الأيمن",
+      "خط السير الأيسر",
+      "كل من خطي السير ممكن"
+    ],
+    "correctAnswers_ar": [
+      "خط السير الأيمن"
+    ],
+    "explanation_ar": "استخدم خط القيادة الصحيح. خط المرور الأيسر مخصص لحركة المرور القادمة."
+  },
+  {
+    "id": "1.2.09-020-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.2.09-020-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.2.09-020-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.2.09-020-M.mp4"
+    ],
+    "text": "To which road user must you give way here?",
+    "options": [
+      "[The pedestrian]",
+      "[The cyclist]",
+      "The bus"
+    ],
+    "correctAnswers": [
+      "[The pedestrian]",
+      "[The cyclist]"
+    ],
+    "explanation": "When turning, you must give priority to oncoming traffic and cross traffic - in this case cyclists and pedestrians.\nAlthough your traffic lights are green, you must wait until the pedestrian has crossed the road. Pedestrians have priority over turning vehicles.",
+    "text_de": "Welchem Verkehrsteilnehmer müssen Sie hier Vorrang gewähren?",
+    "options_de": [
+      "[Der Fußgängerin]",
+      "[Dem Radfahrer]",
+      "Dem Bus"
+    ],
+    "correctAnswers_de": [
+      "[Der Fußgängerin]",
+      "[Dem Radfahrer]"
+    ],
+    "explanation_de": "Beim Abbiegen musst du dem Gegenverkehr und Querverkehr – hier dem Radfahrer und dem Fußgänger – Vorrang gewähren.\nObwohl deine Ampel Grün zeigt, musst du warten, bis die Fußgängerin die Straße überquert hat. Fußgänger haben Vorrang vor abbiegenden Fahrzeugen.",
+    "text_ar": "من هو مستخدم الطريق الذي يجب عليك منحه أولوية المرور هنا؟",
+    "options_ar": [
+      "[السائرة على الأقدام]",
+      "[قائد الدراجة]",
+      "الأتوبيس"
+    ],
+    "correctAnswers_ar": [
+      "[السائرة على الأقدام]",
+      "[قائد الدراجة]"
+    ],
+    "explanation_ar": "عند الدوران ، يجب عليك منح حركة المرور القادمة وحركة المرور - هنا الدراج والمشاة.\nعلى الرغم من أن إشارات المرور الخاصة بك تظهر باللون الأخضر ، عليك الانتظار حتى يعبر المشاة الشارع. للمشاة الأولوية أمام مركبات الدوران."
+  },
+  {
+    "id": "1.2.09-021-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/1.2.09-021-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/1.2.09-021-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to leave the roundabout at this exit. What is the right thing to do?",
+    "options": [
+      "I must allow [the pedestrian] to cross the road",
+      "I must allow [the cyclist] to cross the road",
+      "I have priority over the road users crossing the road"
+    ],
+    "correctAnswers": [
+      "I must allow [the pedestrian] to cross the road",
+      "I must allow [the cyclist] to cross the road"
+    ],
+    "explanation": "When leaving the roundabout, crossing walkers and cyclists have priority.\nYou must therefore allow cyclists and walkers to cross the carriageway.",
+    "text_de": "Sie möchten den Kreisverkehr an dieser Ausfahrt verlassen. Was ist richtig?",
+    "options_de": [
+      "Ich muss [die Fußgängerin] die Fahrbahn überqueren lassen",
+      "Ich muss [den Radfahrer] die Fahrbahn überqueren lassen",
+      "Ich habe Vorrang vor den die Fahrbahn überquerenden Verkehrsteilnehmern"
+    ],
+    "correctAnswers_de": [
+      "Ich muss [die Fußgängerin] die Fahrbahn überqueren lassen",
+      "Ich muss [den Radfahrer] die Fahrbahn überqueren lassen"
+    ],
+    "explanation_de": "Bei der Ausfahrt aus dem Kreisverkehr haben überquerende Fußgänger und Radfahrer Vorrang.\nDu musst also den Radfahrer und den Fußgänger die Fahrbahn überqueren lassen.",
+    "text_ar": "تريد مغادرة دائرة تقاطع المرور عند هذا المخرج. ما هو الصحيح؟",
+    "options_ar": [
+      "يجب أن أترك [المترجلة] تعبر الطريق",
+      "يجب أن أترك [قائد الدراجة] يعبر الطريق",
+      "لي الأولوية قبل مستخدمي الطريق الذين يعبرون الطريق"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أترك [المترجلة] تعبر الطريق",
+      "يجب أن أترك [قائد الدراجة] يعبر الطريق"
+    ],
+    "explanation_ar": "تكون الأولوية لعبور المشاة وراكبي الدراجات عند الخروج من الدوار.\nلذلك عليك أن تسمح لراكب الدراجة والمشاة بعبور الطريق."
+  },
+  {
+    "id": "1.2.09-022-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.2.09-022-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.2.09-022-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to turn right here. What is correct?",
+    "options": [
+      "I have to let both [pedestrians] cross the road",
+      "I only have to let [the oncoming pedestrian] cross the road",
+      "I have right of way over both [pedestrians]"
+    ],
+    "correctAnswers": [
+      "I have to let both [pedestrians] cross the road"
+    ],
+    "explanation": "You must let both pedestrians cross the road. They do not change their direction of movement and therefore have priority over you.",
+    "text_de": "Sie möchten hier nach rechts abbiegen. Was ist richtig?",
+    "options_de": [
+      "Ich muss beide [Fußgänger] die Fahrbahn überqueren lassen",
+      "Ich muss nur [den entgegenkommenden Fußgänger] die Fahrbahn überqueren lassen",
+      "Ich habe Vorrang vor beiden [Fußgängern]"
+    ],
+    "correctAnswers_de": [
+      "Ich muss beide [Fußgänger] die Fahrbahn überqueren lassen"
+    ],
+    "explanation_de": "Du musst beide Fußgänger die Fahrbahn überqueren lassen. Sie ändern ihre Bewegungsrichtung nicht und haben deshalb Vorrang vor dir.",
+    "text_ar": "أنت تريد الانعطاف يمينًا هنا. ما الصواب؟",
+    "options_ar": [
+      "يجب أن أسمح للشخصين [السائرين] بعبور الطريق",
+      "يجب أن أسمح للشخص [السائر القادم من الاتجاه المعاكس] فقط بعبور الطريق",
+      "لديّ أولوية المرور على الشخصين [السائرين]"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أسمح للشخصين [السائرين] بعبور الطريق"
+    ],
+    "explanation_ar": "يجب عليك السماح لكلا المشاة بعبور الطريق. إنهم لا يغيرون اتجاه حركتهم وبالتالي لديهم الأولوية عليك."
+  },
+  {
+    "id": "1.2.09-101",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can give rise to particularly dangerous situations where several lanes turn off?",
+    "options": [
+      "Driving too fast",
+      "Changing lanes while performing the turn",
+      "Keeping exactly to your lane"
+    ],
+    "correctAnswers": [
+      "Driving too fast",
+      "Changing lanes while performing the turn"
+    ],
+    "explanation": "Drive at moderate speed into multi-lane turns. At too fast a pace you could get out of your lane and get into the lane of parallel driving vehicles. Avoid a lane change within this turning situation. There is a risk that a vehicle is directly behind you in your blind spot.",
+    "text_de": "Was kann bei mehrspurigem Abbiegen zu besonders gefährlichen Situationen führen?",
+    "options_de": [
+      "Zu schnelles Fahren",
+      "Fahrstreifenwechsel während des Abbiegens",
+      "Genaues Einhalten des Fahrstreifens"
+    ],
+    "correctAnswers_de": [
+      "Zu schnelles Fahren",
+      "Fahrstreifenwechsel während des Abbiegens"
+    ],
+    "explanation_de": "Fahren Sie mit gemäßigtem Tempo in mehrspurige Abbiegesituationen. Bei zu schnellem Tempo könnten Sie aus Ihrer Fahrspur geraten und in die Fahrspur der parallel fahrenden Fahrzeuge gelangen. Vermeiden Sie einen Spurwechsel innerhalb dieser Abbiegesituation. Es besteht die Gefahr, dass sich ein Fahrzeug direkt hinter Ihnen in Ihrem toten Winkel befindet.",
+    "text_ar": "ما الشيء الذي يمكن أن يؤدي إلى مواقف خطيرة عند الانعطاف في طريق متعدد المسارات؟",
+    "options_ar": [
+      "قيادة السيارة بسرعة عالية",
+      "تغيير مسار السير خلال الانعطاف",
+      "التزام تام بموضعك على المسار"
+    ],
+    "correctAnswers_ar": [
+      "قيادة السيارة بسرعة عالية",
+      "تغيير مسار السير خلال الانعطاف"
+    ],
+    "explanation_ar": "قم بالقيادة بسرعة معتدلة في مواقف الانعطاف في حارات مختلفة. في حالة القيادة بسرعة عالية قد تجد نفسك خارج حارتك المرورية والدخول في الحارة المجاورة. وفي موقف الانعطاف هذا تجنب تغيير الحارة المرورية لتفادي خطر وقوع السيارة التي خلفك مباشرة في الزاوية العمياء."
+  },
+  {
+    "id": "1.2.09-103-B",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-103-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-103-B.png"
+    ],
+    "videoUrls": [],
+    "text": "All three vehicles want to turn left. Which is in the correct lane?",
+    "options": [
+      "The yellow car",
+      "The truck",
+      "The green car"
+    ],
+    "correctAnswers": [
+      "The yellow car"
+    ],
+    "explanation": "Only the yellow car merged into the lane correctly. He passed right, as it says on the road sign on the safety island, in order to then get in proper lane as left as possible to prepare his turn to the left. The green car is completely wrong on the rails; In this situation, the truck may only drive straight ahead or turn right.",
+    "text_de": "Alle drei Fahrzeuge wollen links abbiegen. Wer hat sich richtig eingeordnet?",
+    "options_de": [
+      "Der gelbe Pkw",
+      "Der Lkw",
+      "Der grüne Pkw"
+    ],
+    "correctAnswers_de": [
+      "Der gelbe Pkw"
+    ],
+    "explanation_de": "Korrekt hat sich nur der gelbe Pkw eingeordnet. Er ist, wie es das Verkehrsschild „rechts vorbeifahren“ vorgibt, rechts an der Verkehrsinsel vorbeigefahren, um sich dann möglichst weit links einzuordnen und so seinen Abbiegevorgang nach links vorzubereiten. Der grüne Pkw steht auf den Schienen völlig falsch; der Lkw darf in dieser Situation nur geradeaus fahren oder rechts abbiegen.",
+    "text_ar": "جميع المركبات الثلاث تريد الإنعطاف يسارا. أية مركبة إنتظمت بشكل صحيح؟",
+    "options_ar": [
+      "السيارة الصفراء",
+      "الشاحنة",
+      "السيارة الخضراء"
+    ],
+    "correctAnswers_ar": [
+      "السيارة الصفراء"
+    ],
+    "explanation_ar": "بالطبع اصطفت السيارة الصفراء فقط بشكل صحيح. حيث قامت السيارة، كما تنص علامة \"المرور يمينًا\"، بالمرور يمين جزيرة المرور، وذلك للاصطفاف أقصى اليسار والتحضير لعملية الانعطاف يسارًا. السيارة الخضراء تقف على القضبان بشكل خاطئ تمامًا، والشاحنة يُسمح لها فقط في هذا الموقف بالسير للأمام أو الانعطاف يمينًا."
+  },
+  {
+    "id": "1.2.09-104-B",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-104-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-104-B.png"
+    ],
+    "videoUrls": [],
+    "text": "After turning left, you want to turn immediately right. How should you position your vehicle?",
+    "options": [
+      "- the red car",
+      "- the green car",
+      "- the blue car"
+    ],
+    "correctAnswers": [
+      "- the red car"
+    ],
+    "explanation": "If you want to turn right again immediately after turning left, you get in proper lane on the right, if there are two lanes for turning left. Otherwise, keep as far to the right as possible. This is the only way you can turn right after a left turn without hindering other road users.",
+    "text_de": "Nach dem Linksabbiegen wollen Sie sofort rechts abbiegen. Wie ordnen Sie sich ein?",
+    "options_de": [
+      "- rote Pkw",
+      "- grüne Pkw",
+      "- blaue Pkw"
+    ],
+    "correctAnswers_de": [
+      "- rote Pkw"
+    ],
+    "explanation_de": "Wenn Sie nach dem Linksabbiegen gleich wieder rechts abbiegen möchten, ordnen Sie sich, sofern für das Linksabbiegen zwei Spuren vorhanden sind, in den rechten Fahrstreifen ein. Ansonsten halten Sie sich möglichst weit rechts. Nur so können Sie nach dem Linksabbiegen gleich rechts abbiegen, ohne andere Verkehrsteilnehmer zu behindern.",
+    "text_ar": "بعد الانعطاف يساراً تريد الانعطاف فوراً إلى اليمين. كيف تنظم مسارك؟",
+    "options_ar": [
+      "- السيارة الحمراء",
+      "- السيارة الخضراء",
+      "- السيارة الزرقاء"
+    ],
+    "correctAnswers_ar": [
+      "- السيارة الحمراء"
+    ],
+    "explanation_ar": "في حالة رغبتك في الانعطاف يمينًا بعد قيامك بالانعطاف يسارًا، قم بالاصطفاف يمينًا لتوفر حارتين للانعطاف يسارًا. ويمكنك بدلا من ذلك سلك أقصى اليمين، وبذلك يمكنك الانعطاف يمينًا بعد الانعطاف يسارًا، دون إعاقة مستخدي الطريق الآخرين."
+  },
+  {
+    "id": "1.2.09-107-B",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-107-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-107-B.png"
+    ],
+    "videoUrls": [],
+    "text": "Who must signal a change of direction here?",
+    "options": [
+      "The motorcycle",
+      "I myself",
+      "No one"
+    ],
+    "correctAnswers": [
+      "The motorcycle"
+    ],
+    "explanation": "The change of direction must indicate who changes it. This is true regardless of the importance of the road. So, the motorcyclist who follows the course of the turning priority road has to indicate. You continue straight ahead and do not indicate.",
+    "text_de": "Wer muss die Fahrtrichtungsänderung anzeigen?",
+    "options_de": [
+      "Das Motorrad",
+      "Ich selbst",
+      "Keiner"
+    ],
+    "correctAnswers_de": [
+      "Das Motorrad"
+    ],
+    "explanation_de": "Die Änderung der Fahrtrichtung muss anzeigen, wer sie ändert. Das gilt unbesehen von der Bedeutung der Straße. So hat der Motorradfahrer, der dem Verlauf der abknickenden Vorfahrtstraße folgt, zu blinken. Sie fahren weiter geradeaus und blinken nicht.",
+    "text_ar": "من يجب عليه أن يعلن عن تغير اتجاه سيره؟",
+    "options_ar": [
+      "الدراجة النارية",
+      "أنا",
+      "لا أحد"
+    ],
+    "correctAnswers_ar": [
+      "الدراجة النارية"
+    ],
+    "explanation_ar": "عند تغيير اتجاه السير يجب أولا إظهار ذلك. ويتوقف ذلك بالطبع على أهمية الطريق. لذلك يجب على سائق الدراجة النارية الذي يسير في طريق منحنى باستخدام إشارة الوميض. قم بالسير للأمام ولا تستخدم الوميض."
+  },
+  {
+    "id": "1.2.09-109",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are on a roundabout. What should you remember?",
+    "options": [
+      "You can only drive over a central island if this is unavoidable because of your vehicle's size",
+      "You are not allowed to stop on the roadway in a roundabout",
+      "You must indicate to leave the roundabout"
+    ],
+    "correctAnswers": [
+      "You can only drive over a central island if this is unavoidable because of your vehicle's size",
+      "You are not allowed to stop on the roadway in a roundabout",
+      "You must indicate to leave the roundabout"
+    ],
+    "explanation": "In a roundabout you may only stop if this is unavoidable due to traffic, for example due to a traffic jam. Indicate when leaving the roundabout. You can only drive over paved or asphalted central islands if it is unavoidable due to the size of the vehicle. Always give priority to cyclists traveling on your right side and remaining in the roundabout.",
+    "text_de": "Sie befinden sich im Kreisverkehr. Was ist zu beachten?",
+    "options_de": [
+      "Eine Mittelinsel darf nur überfahren werden, wenn dies aufgrund der Fahrzeuggröße unvermeidbar ist",
+      "Im Kreisverkehr ist das Halten auf der Fahrbahn verboten",
+      "Das Verlassen des Kreises muss durch Blinken angezeigt werden"
+    ],
+    "correctAnswers_de": [
+      "Eine Mittelinsel darf nur überfahren werden, wenn dies aufgrund der Fahrzeuggröße unvermeidbar ist",
+      "Im Kreisverkehr ist das Halten auf der Fahrbahn verboten",
+      "Das Verlassen des Kreises muss durch Blinken angezeigt werden"
+    ],
+    "explanation_de": "Im Kreisverkehr dürfen Sie nur anhalten, wenn dies aufgrund des Verkehrs unvermeidbar ist, beispielsweise durch einen Stau. Blinken Sie, wenn Sie den Kreisverkehr verlassen wollen. Über gepflasterte oder asphaltierte Mittelinseln dürfen Sie nur fahren, wenn es wegen der Fahrzeuggröße unumgänglich ist. Gewähren Sie rechts neben Ihnen fahrenden und im Kreisverkehr verbleibenden Radfahrer stets Vorrang.",
+    "text_ar": "إنك تتواجد داخل حركة مرور دائرية (دوار). ما الذي يجب الانتباه إليه؟",
+    "options_ar": [
+      "لا يسمح لك بالاجتياز فوق جزيرة المرور في وسط الدوار إلا إذا كان هذا أمر لا بد منه بسبب حجم السيارة",
+      "التوقف على الطريق داخل حركة المرور الدائرية أمر ممنوع",
+      "عندما تريد ترك حركة السير الدائرية يجب عليك الإعلان عن ذلك بواسطة الوامض الضوئي"
+    ],
+    "correctAnswers_ar": [
+      "لا يسمح لك بالاجتياز فوق جزيرة المرور في وسط الدوار إلا إذا كان هذا أمر لا بد منه بسبب حجم السيارة",
+      "التوقف على الطريق داخل حركة المرور الدائرية أمر ممنوع",
+      "عندما تريد ترك حركة السير الدائرية يجب عليك الإعلان عن ذلك بواسطة الوامض الضوئي"
+    ],
+    "explanation_ar": "عند الدوران المركزي يُسمح لك بالتوقف فقط إذا تحتم عليك فعل ذلك بسبب حركة المرور، كالزحام على سبيل المثال. واستخدم إشارة الوميض في حالة عدم رغبنك في الدوران. يمكنك السير على الجزيرة المرصوفة أو الأسفلتية فقط إذا اضطررت لفعل ذلك بسبب حجم سيارتك. واحرص على مراعاة أولوية مرور الدراجات يمينك والدراجات في الدوران المركزي."
+  },
+  {
+    "id": "1.2.09-111",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In what situation is it especially dangerous to perform a turn?",
+    "options": [
+      "Before the crest of a hill",
+      "Before bends in the road",
+      "In foggy conditions"
+    ],
+    "correctAnswers": [
+      "Before the crest of a hill",
+      "Before bends in the road",
+      "In foggy conditions"
+    ],
+    "explanation": "When turning in poor visibility (fog), dangerous situations can arise. The same applies when turning in curves and before crests.",
+    "text_de": "In welcher Situation ist Wenden besonders gefährlich?",
+    "options_de": [
+      "Vor Kuppen",
+      "Vor Kurven",
+      "Bei Nebel"
+    ],
+    "correctAnswers_de": [
+      "Vor Kuppen",
+      "Vor Kurven",
+      "Bei Nebel"
+    ],
+    "explanation_de": "Beim Wenden kann es bei schlechter Sicht (Nebel) zu gefährlichen Situationen kommen. Gleiches gilt auch beim Wenden in Kurven und auch vor Kuppen.",
+    "text_ar": "في أي موقف تُصبح الاستدارة خطرًا كبيرًا؟",
+    "options_ar": [
+      "قبل الربوات",
+      "قبل المنعطفات",
+      "عند الضباب"
+    ],
+    "correctAnswers_ar": [
+      "قبل الربوات",
+      "قبل المنعطفات",
+      "عند الضباب"
+    ],
+    "explanation_ar": "عندما تحول، وأنها يمكن أن تؤدي إلى حالات خطرة مع ضعف الرؤية (الضباب). وينطبق الشيء نفسه عندما تحول إلى منحنيات وأيضا قبل التلال."
+  },
+  {
+    "id": "1.2.09-112-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-112-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-112-M.png"
+    ],
+    "videoUrls": [],
+    "text": "Who is required to indicate?",
+    "options": [
+      "Me",
+      "[The blue truck]",
+      "[The red car]"
+    ],
+    "correctAnswers": [
+      "Me",
+      "[The blue truck]"
+    ],
+    "explanation": "Changing the direction of travel must always be indicated by pressing the indicator. If you stay on a turning priority road you should also indicate that. Therefore, the blue truck must indicate. You, who's turning left, must also indicate.",
+    "text_de": "Wer muss blinken?",
+    "options_de": [
+      "Ich selbst",
+      "[Der blaue Lkw]",
+      "[Der rote Pkw]"
+    ],
+    "correctAnswers_de": [
+      "Ich selbst",
+      "[Der blaue Lkw]"
+    ],
+    "explanation_de": "Das Ändern der Fahrtrichtung ist stets durch Betätigung des Fahrtrichtungsanzeigers, des Blinkers, anzuzeigen. Der Verbleib auf einer abknickenden Vorfahrtstraße ist ebenfalls durch Blinken anzuzeigen. Daher muss der blaue Lkw blinken. Sie als Linksabbieger müssen ebenfalls blinken.",
+    "text_ar": "من يجب عليه أن يومض؟",
+    "options_ar": [
+      "أنا",
+      "[الشاحنة الزرقاء]",
+      "[السيارة الحمراء]"
+    ],
+    "correctAnswers_ar": [
+      "أنا",
+      "[الشاحنة الزرقاء]"
+    ],
+    "explanation_ar": "يجب إظهار الرغبة في تغيير الاتجاه للآخرين عن طريق استخدام مبين تغيير الاتجاه، إشارة الوميض. كما يجب استخدام إشارة الوميض عند الوقوف في طريق منحنى. ولذلك يلزم استخدام الشاحنة الزرقاء للوميض، واستخدامك أنت أيضًا للوميض عند قيامك بالانعطاف يسارًا."
+  },
+  {
+    "id": "1.2.09-113-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-113-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-113-M.png"
+    ],
+    "videoUrls": [],
+    "text": "Who is required to indicate a change of driving direction here?",
+    "options": [
+      "Me",
+      "[The red car]",
+      "[The motorbike]"
+    ],
+    "correctAnswers": [
+      "Me",
+      "[The red car]",
+      "[The motorbike]"
+    ],
+    "explanation": "The change of the direction of travel must always be indicated early enough. All three drivers intend to turn. Therefore, all three vehicles must indicate.",
+    "text_de": "Wer muss hier die Fahrtrichtungsänderung anzeigen?",
+    "options_de": [
+      "Ich selbst",
+      "[Der rote Pkw]",
+      "[Das Motorrad]"
+    ],
+    "correctAnswers_de": [
+      "Ich selbst",
+      "[Der rote Pkw]",
+      "[Das Motorrad]"
+    ],
+    "explanation_de": "Die Änderung der Fahrtrichtung ist stets frühzeitig mit dem Fahrtrichtungsanzeiger anzuzeigen. Alle drei Fahrer beabsichtigen, abzubiegen. Daher müssen alle drei Fahrzeuge blinken.",
+    "text_ar": "من يتوجب عليه هنا الإشارة إلى تغيير إتجاه السير؟",
+    "options_ar": [
+      "أنا",
+      "[السيارة الحمراء]",
+      "[الدراجة النارية]"
+    ],
+    "correctAnswers_ar": [
+      "أنا",
+      "[السيارة الحمراء]",
+      "[الدراجة النارية]"
+    ],
+    "explanation_ar": "يجب استخدام إشارة الوميض عند الرغبة في تغيير الاتجاه. وفي حالة رغبة السائقين الثلاثة في الانعطاف، يلزم لذلك قيامهم جميعًا باستخدام إشارة الوميض."
+  },
+  {
+    "id": "1.2.09-116-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.2.09-116-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.2.09-116-M.png"
+    ],
+    "videoUrls": [],
+    "text": "Who is required to indicate a change of driving direction here?",
+    "options": [
+      "Me",
+      "The oncoming [car]"
+    ],
+    "correctAnswers": [
+      "Me",
+      "The oncoming [car]"
+    ],
+    "explanation": "The intention to change the direction of travel must be announced at an early stage by indicating. You follow the turning priority road; this change of direction needs to be indicated.",
+    "text_de": "Wer muss die Fahrtrichtungsänderung anzeigen?",
+    "options_de": [
+      "Ich selbst",
+      "Der entgegenkommende [Pkw]"
+    ],
+    "correctAnswers_de": [
+      "Ich selbst",
+      "Der entgegenkommende [Pkw]"
+    ],
+    "explanation_de": "Die Absicht, die Fahrtrichtung zu ändern, muss frühzeitig mit dem Fahrtrichtungsanzeiger, sprich Blinker, angekündigt werden. Sie folgen der abknickenden Vorfahrtstraße, auch diese Änderung der Fahrtrichtung ist mit dem Blinker anzuzeigen.",
+    "text_ar": "من يجب عليه الإشارة إلى تغيير اتجاه سيره؟",
+    "options_ar": [
+      "أنا",
+      "[السيارة] القادمة من الجهة المقابلة"
+    ],
+    "correctAnswers_ar": [
+      "أنا",
+      "[السيارة] القادمة من الجهة المقابلة"
+    ],
+    "explanation_ar": "يجب استخدام إشارة الوميض مبكرًا عند الرغبة في تغيير الاتجاه. وأيضا عند السير في طريق منحنى يجب استخدام إشارة الوميض."
+  },
+  {
+    "id": "1.2.09-117",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When do have you to indicate a change in direction?",
+    "options": [
+      "Before turning into a junction or a property lot",
+      "If I want to continue following a priority road that changes direction",
+      "If I want to continue straight on, thereby leaving a priority road that changes direction"
+    ],
+    "correctAnswers": [
+      "Before turning into a junction or a property lot",
+      "If I want to continue following a priority road that changes direction"
+    ],
+    "explanation": "If you want to turn into a T-junction or a property, you have to indicate. The same applies if you follow a turning priority road - here, too, the change of the direction of travel must be indicated.",
+    "text_de": "In welchen Fällen müssen Sie eine Änderung der Fahrtrichtung anzeigen?",
+    "options_de": [
+      "Vor dem Abbiegen in eine Einmündung oder in ein Grundstück",
+      "Wenn ich dem Verlauf einer abknickenden Vorfahrtstraße folgen will",
+      "Wenn ich eine abknickende Vorfahrtstraße in gerader Richtung verlassen will"
+    ],
+    "correctAnswers_de": [
+      "Vor dem Abbiegen in eine Einmündung oder in ein Grundstück",
+      "Wenn ich dem Verlauf einer abknickenden Vorfahrtstraße folgen will"
+    ],
+    "explanation_de": "Der Blinker muss generell immer dann betätigt werden, sobald sich die Fahrtrichtung ändert. Das geschieht in der Regel beim Abbiegen auf eine andere Straße, wie beim Folgen einer abknickenden Vorfahrstraße oder auch beim Abbiegen in eine Einmündung oder in ein Grundstück.",
+    "text_ar": "في أي الحالات يجب عليك الإشارة إلى تغيير اتجاه السير؟",
+    "options_ar": [
+      "قبل الانعطاف إلى طريق فرعية أو إلى قطعة أرض",
+      "عندما أنوي متابعة السير على طريق رئيسي ينعطف",
+      "عندما أنوي الخروج في اتجاه مستقيم من شارع رئيسي منعطف"
+    ],
+    "correctAnswers_ar": [
+      "قبل الانعطاف إلى طريق فرعية أو إلى قطعة أرض",
+      "عندما أنوي متابعة السير على طريق رئيسي ينعطف"
+    ],
+    "explanation_ar": "عند الانعطاف لوجود تقاطع طرق أو مبنى، ينبغي عليك استخدام إشارة الوميض. ويسري ذلك أيضا عند السير في طريق منحنى - وفي تلك الحالة أيضا يجب استخدام إشارة الوميض عند تغيير اتجاه السير."
+  },
+  {
+    "id": "1.2.09-119",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-119_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-119_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-119.mp4"
+    ],
+    "text": "Why are you required to stop now?",
+    "options": [
+      "- cyclist",
+      "- green vehicle",
+      "- red vehicle"
+    ],
+    "correctAnswers": [
+      "- cyclist",
+      "- green vehicle"
+    ],
+    "explanation": "Drivers who turn need to wait for vehicles from the opposite direction, even for cyclists. The red car has to wait until the green car and the cyclist are gone.",
+    "text_de": "Warum müssen Sie jetzt warten?",
+    "options_de": [
+      "- Radfahrers",
+      "- grünen Fahrzeugs",
+      "- roten Fahrzeugs"
+    ],
+    "correctAnswers_de": [
+      "- Radfahrers",
+      "- grünen Fahrzeugs"
+    ],
+    "explanation_de": "Abbieger haben zuvor Fahrzeuge aus der Gegenrichtung vorbeizulassen, auch Fahrradfahrer. Der rote Pkw muss warten, bis der grüne Pkw und der Fahrradfahrer vorbei sind.",
+    "text_ar": "لماذا يجب أن تنتظر الآن؟",
+    "options_ar": [
+      "- راكب الدراجة الهوائية",
+      "- المركبة الخضراء",
+      "- المركبة الحمراء"
+    ],
+    "correctAnswers_ar": [
+      "- راكب الدراجة الهوائية",
+      "- المركبة الخضراء"
+    ],
+    "explanation_ar": "يلزم على راغبي الانعطاف منح الأولوية للمركبات المقابلة، والدراجات. فالسيارة الحمراء يجب عليها انتظار مرور السيارة الخضراء والدراجة الهوائية."
+  },
+  {
+    "id": "1.2.09-120",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to turn left. In what sequence do you prepare to take the left turn?",
+    "options": [
+      "Observe traffic behind you, indicate the direction of turn, enter the lane",
+      "Indicate the direction of turn, enter the lane, observe traffic behind you",
+      "Enter the lane, indicate the direction of turn, observe traffic behind you"
+    ],
+    "correctAnswers": [
+      "Observe traffic behind you, indicate the direction of turn, enter the lane"
+    ],
+    "explanation": "If you want to turn left, prepare the turn in the following order: 1. look, 2. indicate, 3. arrange. Looking means that you are observing follow-up traffic in the mirror and over your shoulder. Then press the indicator to the left side. Only if you can rule out danger for other road users, you may merge left in order to turn.",
+    "text_de": "Sie möchten links abbiegen. In welcher Reihenfolge bereiten Sie das Abbiegen vor?",
+    "options_de": [
+      "Nachfolgenden Verkehr beobachten, Fahrtrichtung anzeigen, einordnen",
+      "Fahrtrichtung anzeigen, einordnen, nachfolgenden Verkehr beobachten",
+      "Einordnen, Fahrtrichtung anzeigen, nachfolgenden Verkehr beobachten"
+    ],
+    "correctAnswers_de": [
+      "Nachfolgenden Verkehr beobachten, Fahrtrichtung anzeigen, einordnen"
+    ],
+    "explanation_de": "Wenn Sie links abbiegen wollen, bereiten Sie das Abbiegen in folgender Reihenfolge vor: 1. schauen, 2. blinken, 3. einordnen. Schauen bedeutet, dass Sie den Nachfolgeverkehr im Spiegel und per Schulterblick beobachten. Anschließend betätigen Sie den Fahrtrichtungsanzeiger für die linke Seite. Erst wenn Sie eine Gefährdung anderer Verkehrsteilnehmer ausschließen können, dürfen Sie sich zum Abbiegen nach links einordnen.",
+    "text_ar": "أنت ترغب بالانعطاف يساراً. في أي تسلسل تحضر لعملية الانعطاف؟",
+    "options_ar": [
+      "مراقبة حركة المرور ورائي، الإشارة إلى اتجاه السير، أخذ المسار المناسب",
+      "الإشارة إلى اتجاه السير، أخذ المسار المناسب، مراقبة حركة المرور ورائي",
+      "أخذ المسار المناسب، الإشارة إلى اتجاه السير، مراقبة حركة المرور ورائي"
+    ],
+    "correctAnswers_ar": [
+      "مراقبة حركة المرور ورائي، الإشارة إلى اتجاه السير، أخذ المسار المناسب"
+    ],
+    "explanation_ar": "عند رغبتك في الانعطاف يسارًا،قم بالتحضير لذلك بالترتيب التالي: 1. النظر، 2. الوميض، 3. الاصطفاف. ويقصد بالنظر رؤية المركبات التي تسير خلفك والنظر بمحاذاة الكتف. ثم استخدم إشارة الوميض اليسرى. وبعد التأكد من عدم وجود خطر على السيارات الاخرى قم بالاصطفاف يسارًا."
+  },
+  {
+    "id": "1.2.09-121",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-121.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-121.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the right course of action?",
+    "options": [
+      "I have to wait at the stop line",
+      "I have to allow the cyclist to pass through",
+      "I may make the turn in front of the cyclist"
+    ],
+    "correctAnswers": [
+      "I have to wait at the stop line",
+      "I have to allow the cyclist to pass through"
+    ],
+    "explanation": "In front of the traffic sign \"Stop! Give way!\", colloquially also called stop sign, you must always stop. Mostly there is a stop line. The wheels must be stationary for at least a short amount of time. The cross traffic has right of way - then the cyclists on the opposite side. As a driver turning left, you have to grant him the right of way.",
+    "text_de": "Welches Verhalten ist richtig?",
+    "options_de": [
+      "Ich muss an der Haltlinie anhalten",
+      "Ich muss den Radfahrer durchfahren lassen",
+      "Ich darf vor dem Radfahrer abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Ich muss an der Haltlinie anhalten",
+      "Ich muss den Radfahrer durchfahren lassen"
+    ],
+    "explanation_de": "Vor dem Verkehrszeichen \"Halt! Vorfahrt gewähren!\", umgangssprachlich Stoppschild, muss stets angehalten werden. Meistens ist eine Haltelinie vorhanden. Die Räder müssen zumindest kurz stillstehen. Der Querverkehr hat Vorfahrt - als Nächstes der Radfahrer auf der gegenüberliegenden Seite. Als Linksabbieger haben Sie ihm Vorfahrt zu gewähren.",
+    "text_ar": "أي تصرف يكون صحيحاً؟",
+    "options_ar": [
+      "يجب أن أتوقف عند خط التوقف",
+      "يجب أن أدع راكب الدراجة الهوائية يمر",
+      "يسمح لي بالانعطاف قبل راكب الدراجة الهوائية"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أتوقف عند خط التوقف",
+      "يجب أن أدع راكب الدراجة الهوائية يمر"
+    ],
+    "explanation_ar": "يجب عليك التوقف عند رؤية علامة \"توقف! منح الأولوية\"، بالعامية علامة التوقف\"، وغالبا ما يوجد خط توقف. كما يجب على الدراجات الهوائية أيضًا الالتزام بذلك. فالمرور المتقاطع له الأولوية - وبعد ذلك الدراجات المقابلة. حيث يجب عليك انتظارها قبل انعطافك يسارًا."
+  },
+  {
+    "id": "1.2.09-122",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-122.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-122.png"
+    ],
+    "videoUrls": [],
+    "text": "How should you behave?",
+    "options": [
+      "Give way to both cyclists",
+      "Only give way to the cyclist travelling in the same direction",
+      "Sound your horn and take the turn before the two cyclists"
+    ],
+    "correctAnswers": [
+      "Give way to both cyclists"
+    ],
+    "explanation": "Turning drivers generally have to wait for oncoming vehicles. These include cyclists. Cyclists who drive in their own direction on or next to the lane you also need to let pass.",
+    "text_de": "Wie haben Sie sich zu verhalten?",
+    "options_de": [
+      "Beide Radfahrer durchfahren lassen",
+      "Nur den Radfahrer in gleicher Richtung durchfahren lassen",
+      "Hupen und vor beiden Radfahrern abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Beide Radfahrer durchfahren lassen"
+    ],
+    "explanation_de": "Abbieger müssen generell erst entgegenkommende Fahrzeuge vorbeilassen. Dazu zählen auch Fahrradfahrer. Fahrradfahrer, die in der eigenen Fahrtrichtung auf oder neben der Fahrbahn fahren, sind ebenfalls vor dem Abbiegen vorbeizulassen.",
+    "text_ar": "كيف يجب أن تتصرف؟",
+    "options_ar": [
+      "أسمح لكلي راكبي الدراجات الهوائية بالمرور",
+      "أسمح فقط لراكب الدراجة الهوائية الذي يسير بنفس الاتجاه بالمرور",
+      "التزمير والانعطاف قبل كلي راكبي الدراجات الهوائية"
+    ],
+    "correctAnswers_ar": [
+      "أسمح لكلي راكبي الدراجات الهوائية بالمرور"
+    ],
+    "explanation_ar": "يجب على راغبي الانعطاف انتظار المركبات المقابلة والدراجات الهوائية. والدراجات الهوائية التي تسير في حارتها لها أولوية المرور قبل الانعطاف."
+  },
+  {
+    "id": "1.2.09-123",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to turn left. To whom must you give priority?",
+    "options": [
+      "Oncoming cyclists",
+      "Oncoming vehicles",
+      "Pedestrians seeking to cross the road into which I am turning"
+    ],
+    "correctAnswers": [
+      "Oncoming cyclists",
+      "Oncoming vehicles",
+      "Pedestrians seeking to cross the road into which I am turning"
+    ],
+    "explanation": "The oncoming traffic when turning left, has always right of way. This also applies to cyclists; they are granted priority. If pedestrians cross the street you want to turn into, the pedestrians have priority too.",
+    "text_de": "Sie möchten nach links abbiegen. Wem müssen Sie Vorrang gewähren?",
+    "options_de": [
+      "Entgegenkommenden Radfahrern",
+      "Entgegenkommenden Kraftfahrzeugen",
+      "Fußgängern, welche die Straße überqueren wollen, in die ich einbiege"
+    ],
+    "correctAnswers_de": [
+      "Entgegenkommenden Radfahrern",
+      "Entgegenkommenden Kraftfahrzeugen",
+      "Fußgängern, welche die Straße überqueren wollen, in die ich einbiege"
+    ],
+    "explanation_de": "Der einem Linksabbieger entgegenkommende Verkehr hat immer Vorfahrt. Das gilt auch für Radfahrer, ihnen ist ebenso Vorfahrt zu gewähren. Überqueren Fußgänger die Straße, in die Sie abbiegen möchten, so haben auch die Fußgänger Vorrang.",
+    "text_ar": "ترغب بالانعطاف يساراً. من يجب عليك أن تمنحه أولوية السير؟",
+    "options_ar": [
+      "راكبي الدراجات الهوائية القادمين من الجهة المقابلة",
+      "المركبات القادمة من الجهة المقابلة",
+      "المشاة الذين يريدون عبور الشارع الذي أنعطف إليه"
+    ],
+    "correctAnswers_ar": [
+      "راكبي الدراجات الهوائية القادمين من الجهة المقابلة",
+      "المركبات القادمة من الجهة المقابلة",
+      "المشاة الذين يريدون عبور الشارع الذي أنعطف إليه"
+    ],
+    "explanation_ar": "المركبات المقابلة لراغب الانعطاف لها الأولوية دائمًا، ويسري ذلك أيضًا على الدراجات، حي يجب انتظارها أيضًا. وفي حالة مرور مترجلين على الطريق بشكل متقاطع يجب منحهم الأولوية أيضًا."
+  },
+  {
+    "id": "1.2.09-124",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to turn left. What difficulties could arise here?",
+    "options": [
+      "Visibility restrictions caused by oncoming vehicles",
+      "Misunderstandings with oncoming traffic turning left",
+      "Traffic turning left can come dangerously close"
+    ],
+    "correctAnswers": [
+      "Visibility restrictions caused by oncoming vehicles",
+      "Misunderstandings with oncoming traffic turning left",
+      "Traffic turning left can come dangerously close"
+    ],
+    "explanation": "When turning left, vehicles approaching each other have to turn in front of each other (tangent turning). This can lead to poor visibility of the straight-ahead traffic. Especially left-turning trucks can lead to massive obstructions and make it safer to turn in a wide arc (turning behind each other). There may be misunderstandings between drivers when one wants to turn behind and the other in front.",
+    "text_de": "Sie wollen links abbiegen. Welche Schwierigkeiten können dabei auftreten?",
+    "options_de": [
+      "Sichteinschränkungen durch Entgegenkommende",
+      "Missverständnisse mit entgegenkommenden Linksabbiegern",
+      "Linksabbieger können sich gefährlich nahekommen"
+    ],
+    "correctAnswers_de": [
+      "Sichteinschränkungen durch Entgegenkommende",
+      "Missverständnisse mit entgegenkommenden Linksabbiegern",
+      "Linksabbieger können sich gefährlich nahekommen"
+    ],
+    "explanation_de": "Beim Linksabbiegen müssen einander entgegenkommende Fahrzeuge voreinander abbiegen (tangentiales Abbiegen). Hierbei kann es zu schlechter Sichtbarkeit des geradeaus fahrenden Verkehrs kommen. Gerade bei links abbiegenden Lastzügen kann es zu massiven Sichtbehinderungen kommen, die ein Abbiegen in weitem Bogen (hintereinander Abbiegen) sicherer machen. Zwischen Fahrzeugführern kann es zu Missverständnissen kommen, wenn einer hintereinander und der andere tangential abbiegen möchte.",
+    "text_ar": "أنت تريد الانعطاف يساراً. ماهي الصعوبات التي يمكن أن تظهر؟",
+    "options_ar": [
+      "إعاقة الرؤية بسبب القادمين من الجهة المقابلة",
+      "سوء فهم مع القادمين من الجهة المقابلة والذين ينعطفون يساراً",
+      "يمكن أن يقترب المنعطفون يساراً إلى بعضهما البعض إلى حد خطير"
+    ],
+    "correctAnswers_ar": [
+      "إعاقة الرؤية بسبب القادمين من الجهة المقابلة",
+      "سوء فهم مع القادمين من الجهة المقابلة والذين ينعطفون يساراً",
+      "يمكن أن يقترب المنعطفون يساراً إلى بعضهما البعض إلى حد خطير"
+    ],
+    "explanation_ar": "عند الانعطاف يسارًا يجب على السيارات المتقابلة الانعطاف أمام بعضهم (الانعطاف التماسي). وقد يحدث عند ذلك انعدام رؤية السيارات التي تسير في طريقها المستقيم. وعند وجود شاحنة بمقطورة تنعطف يسارًا يمكن أن تنعدم الرؤية بشكل كبير، وهو ما يجعل الانعطاف بقوس واسع أكثر أمانًا (الانعطاف من الخلف). وقد يحدث سوء فهم بين السائقين عند رغبة أحدهم في الانعطاف من الخلف والآخر يريد تطبيق الانعطاف التماسي."
+  },
+  {
+    "id": "1.2.09-125",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-125_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-125_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-125.mp4"
+    ],
+    "text": "Why are you required to stop now?",
+    "options": [
+      "Because of the tram",
+      "Because of the cyclist",
+      "Because of the white car"
+    ],
+    "correctAnswers": [
+      "Because of the tram"
+    ],
+    "explanation": "You are on a priority road and therefore you're allowed to drive before the white car coming from the right. However, as a driver who wants to turn, you have a subordinate position to traffic driving straight-ahead, in this case the tram. You have to stop.",
+    "text_de": "Warum müssen Sie jetzt anhalten?",
+    "options_de": [
+      "Wegen der Straßenbahn",
+      "Wegen des Radfahrers",
+      "Wegen des weißen Pkws"
+    ],
+    "correctAnswers_de": [
+      "Wegen der Straßenbahn"
+    ],
+    "explanation_de": "Sie befinden sich auf einer Vorfahrtsstraße und haben deshalb Vorrang gegenüber dem von rechts kommenden weißen Pkw. Allerdings haben Sie als Abbieger Nachrang gegenüber dem geradeaus fahrenden Verkehr, in diesem Falle der Straßenbahn. Sie müssen anhalten.",
+    "text_ar": "لماذا يجب أن تتوقف الآن؟",
+    "options_ar": [
+      "بسبب الترام",
+      "بسبب راكب الدراجة الهوائية",
+      "بسبب السيارة البيضاء"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الترام"
+    ],
+    "explanation_ar": "عند وجودك في طريق ذو أولوية وتكون لك أولوية المرور عن السيارةالبيضاء التي عن يمينك. وتكون لك أولوية الانعطاف عن السيارة التي تسير بشكل مستقيم، في تلك الحالة الترام. ينبغي عليك التوقف."
+  },
+  {
+    "id": "1.2.09-126",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-126_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-126_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-126.mp4"
+    ],
+    "text": "What is the right course of action here?",
+    "options": [
+      "- not overtake the moped before the rail crossing",
+      "- overtake the moped, while allowing sufficient space to the side",
+      "- overtake the moped before the rail crossing once the cyclist is out of the way"
+    ],
+    "correctAnswers": [
+      "- not overtake the moped before the rail crossing"
+    ],
+    "explanation": "You must not overtake the moped before the level crossing. In general, no vehicles may be overtaken at level crossings from signs 151, 156 to the rails.",
+    "text_de": "Wie verhalten Sie sich hier richtig?",
+    "options_de": [
+      "- nicht vor dem Bahnübergang überholen",
+      "- jetzt mit ausreichendem Seitenabstand überholen",
+      "- vor dem Bahnübergang überholen, sobald der Radfahrer weg ist"
+    ],
+    "correctAnswers_de": [
+      "- nicht vor dem Bahnübergang überholen"
+    ],
+    "explanation_de": "Sie dürfen das Mofa nicht vor dem Bahnübergang überholen. Generell dürfen an Bahnübergängen vom Bahnübergangsschild mit Bake bis zu den Schienen keine Fahrzeuge überholt werden.",
+    "text_ar": "كيف تتصرف هنا بشكل صحيح؟",
+    "options_ar": [
+      "- غير مسموح لي قبل معبر السكك الحديدية",
+      "- مسموح لي الآن مع الإحتفاظ بمساحة جانبية كافية",
+      "- مسموح لي قبل معبر السكك الحديدية، حالما يبتعد راكب الدراجة الهوائية"
+    ],
+    "correctAnswers_ar": [
+      "- غير مسموح لي قبل معبر السكك الحديدية"
+    ],
+    "explanation_ar": "يجب عدم تخطي مزلقان القطار بالدراجة النارية.وبصفة عامة لا يُسمح بمرور المركبات من المزلقانات أرقام 151 و156 وحتى القضبان."
+  },
+  {
+    "id": "1.2.09-127",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-127_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-127_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-127.mp4"
+    ],
+    "text": "Why are you required to brake now?",
+    "options": [
+      "Because of the motorbike",
+      "Because of the van",
+      "Because of the cyclist"
+    ],
+    "correctAnswers": [
+      "Because of the motorbike"
+    ],
+    "explanation": "The motorcyclist comes from the left at high speed. He probably did not see you because of the oncoming vehicle. Although you have the right of way, you have to slow down, as otherwise an accident will occur.",
+    "text_de": "Warum müssen Sie jetzt bremsen?",
+    "options_de": [
+      "Wegen des Motorrads",
+      "Wegen des Transporters",
+      "Wegen der Radfahrerin"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Motorrads"
+    ],
+    "explanation_de": "Der Motorradfahrer kommt mit hoher Geschwindigkeit von links. Wahrscheinlich hat er Sie wegen des entgegenkommenden Fahrzeugs nicht gesehen. Obwohl Sie Vorfahrt haben, müssen Sie abbremsen, da es sonst zu einem Unfall kommt.",
+    "text_ar": "لماذا يجب عليك الفرملة الآن؟",
+    "options_ar": [
+      "بسبب الدراجة النارية",
+      "بسبب سيارة النقل",
+      "بسبب راكبة الدراجة الهوائية"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الدراجة النارية"
+    ],
+    "explanation_ar": "سائق الدراجة النارية قادم من اليسار بسرعة عالية، وفي الغالب لم يتمكن من رؤيتك بسبب المركبة المقابلة. في تلك الحالة يجب عليك تخفيض السرعة بالرغم من تمتعك بأولوية المرور، وذلك حتى تتفادى وقوع حادث."
+  },
+  {
+    "id": "1.2.09-128-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-128-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-128-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-128-M.mp4"
+    ],
+    "text": "Why do you have to wait before turning right?",
+    "options": [
+      "Because of [the pedestrian]",
+      "Because of [the cyclist]",
+      "Because of [the black car]"
+    ],
+    "correctAnswers": [
+      "Because of [the pedestrian]",
+      "Because of [the cyclist]"
+    ],
+    "explanation": "If you want to turn, you must give priority to road users traveling straight ahead. In this case, you have lower priority to the pedestrian and the cyclist and must allow them a safe crossing.",
+    "text_de": "Warum müssen Sie vor dem Rechtsabbiegen warten?",
+    "options_de": [
+      "Wegen [der Fußgängerin]",
+      "Wegen [der Radfahrerin]",
+      "Wegen [des schwarzen Pkws]"
+    ],
+    "correctAnswers_de": [
+      "Wegen [der Fußgängerin]",
+      "Wegen [der Radfahrerin]"
+    ],
+    "explanation_de": "Wenn Sie abbiegen möchten, müssen Sie den Verkehrsteilnehmern, die geradeaus unterwegs sind, Vorrang gewähren. In diesem Fall haben Sie Nachrang gegenüber der Fußgängerin sowie der Radfahrerin und müssen diesen eine gefahrlose Überquerung ermöglichen.",
+    "text_ar": "لم عليك الإنتظار قبل الإنعطاف يمينا؟",
+    "options_ar": [
+      "بسبب [المرأة الراجلة]",
+      "بسبب [راكبة الدراجة الهوائية]",
+      "بسبب [السيارة السوداء]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب [المرأة الراجلة]",
+      "بسبب [راكبة الدراجة الهوائية]"
+    ],
+    "explanation_ar": "عند رغبتك في الانعطاف يجب منح الأولوية للسيارات التي تسير في مسارها بشكل مستقيم. وفي تلك الحالة يجب مراعاة المارة المترجلين بشكل متقاطع والدراجات وضمان مرورهم بشكل آمن."
+  },
+  {
+    "id": "1.2.09-129",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-129_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-129_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-129.mp4"
+    ],
+    "text": "What must you be aware of here?",
+    "options": [
+      "- continue to brake",
+      "- give the car right of way",
+      "- indicate when entering the roundabout"
+    ],
+    "correctAnswers": [
+      "- continue to brake",
+      "- give the car right of way"
+    ],
+    "explanation": "Since the blue car is already in the roundabout, you have to slow down. Only when leaving the roundabout, you must indicate.",
+    "text_de": "Was müssen Sie hier beachten?",
+    "options_de": [
+      "- weiter abbremsen",
+      "- dem Pkw die Vorfahrt gewähren",
+      "- bei Einfahrt in den Kreisverkehr blinken"
+    ],
+    "correctAnswers_de": [
+      "- weiter abbremsen",
+      "- dem Pkw die Vorfahrt gewähren"
+    ],
+    "explanation_de": "Da sich der blaue Pkw bereits im Kreisverkehr befindet, haben Sie ihm gegenüber Nachrang und müssen abbremsen. Lediglich bei Verlassen des Kreisverkehrs müssen Sie blinken.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه هنا؟",
+    "options_ar": [
+      "- أواصل الفرملة",
+      "- أمنح سيارة الركاب أسبقية المرور",
+      "- أومض أثناء الدخول في حركة سير الدوران"
+    ],
+    "correctAnswers_ar": [
+      "- أواصل الفرملة",
+      "- أمنح سيارة الركاب أسبقية المرور"
+    ],
+    "explanation_ar": "بسبب وجود السيارة الزرقاء في تقاطع مروري، لذلك تجدها أمامك وينبغي عليك الكبح. كما ينبغي عليك استخدام الوميض فقط عند مغادرة التقاطع المروري."
+  },
+  {
+    "id": "1.2.09-130-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-130-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-130-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to turn left. What driving line should you maintain?",
+    "options": [
+      "The left-hand one",
+      "The central one",
+      "The right-hand one"
+    ],
+    "correctAnswers": [
+      "The left-hand one"
+    ],
+    "explanation": "Since you are on a one-way street, you don't need to fear oncoming traffic. Indicate in time. Then merge left and stay on the left lane until you reach the turn.",
+    "text_de": "Sie möchten nach links abbiegen. Welche Fahrlinie müssen Sie einhalten?",
+    "options_de": [
+      "Die linke Fahrlinie",
+      "Die mittlere Fahrlinie",
+      "Die rechte Fahrlinie"
+    ],
+    "correctAnswers_de": [
+      "Die linke Fahrlinie"
+    ],
+    "explanation_de": "Da Sie sich auf einer Einbahnstraße befinden, müssen Sie keinen Gegenverkehr befürchten. Setzen Sie rechtzeitig den Blinker links. Ordnen Sie sich dann links ein und halten Sie die linke Fahrlinie bis zum Abbiegen.",
+    "text_ar": "ترغب في الانحناء جهة اليسار. ما هو خط السير الذي يجب عليك الالتزام به؟",
+    "options_ar": [
+      "خط السير الأيسر",
+      "خط السير الأوسط",
+      "خط السير الأيمن"
+    ],
+    "correctAnswers_ar": [
+      "خط السير الأيسر"
+    ],
+    "explanation_ar": "بسبب وجودك في طريق ذو اتجاه واحد، فلا داعي للقلق من المركبات المقابلة. استخدم الوميض الأيسر في الوقت الصحيح، وقم بالاصطفاف يسارًا، واستمر في خط السير الأيسر حتى الانعطاف."
+  },
+  {
+    "id": "1.2.09-131-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-131-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-131-M.png"
+    ],
+    "videoUrls": [],
+    "text": "[The cyclist] wants to continue straight ahead. What is the right course of action here?",
+    "options": [
+      "I remain behind [the cyclist]",
+      "I overtake [the cyclist]"
+    ],
+    "correctAnswers": [
+      "I remain behind [the cyclist]"
+    ],
+    "explanation": "Vehicles that want to turn need to let bicycles pass that drive in their direction on or next to the road, before turning. It does not matter if their wheels are motorized or not.",
+    "text_de": "[Der Radfahrer] möchte geradeaus fahren. Wie verhalten Sie sich hier richtig?",
+    "options_de": [
+      "Ich bleibe hinter [dem Radfahrer]",
+      "Ich überhole [den Radfahrer]"
+    ],
+    "correctAnswers_de": [
+      "Ich bleibe hinter [dem Radfahrer]"
+    ],
+    "explanation_de": "Fahrzeuge, die abbiegen möchten, haben Fahrräder, die in eigener Fahrtrichtung auf oder neben der Fahrbahn fahren, vor dem Abbiegen vorbeizulassen. Dabei ist es egal, ob die Räder motorisiert sind oder nicht.",
+    "text_ar": "[قائد الدراجة] يرغب في القيادة إلى الأمام مباشرة. كيف تتصرف هنا بالشكل الصحيح؟",
+    "options_ar": [
+      "أظل خلف [قائد الدراجة]",
+      "أتخطى [قائد الدراجة]"
+    ],
+    "correctAnswers_ar": [
+      "أظل خلف [قائد الدراجة]"
+    ],
+    "explanation_ar": "يجب على المركبات التي ترغب في الانعطاف السماح للدراجات الهوائية التي تسير في مسارها الخاص في الطريق أو بجانبه بالمرور أولا قبل القيام بالانعطاف. سواء أكانت الدراجة هوائية أو بخارية."
+  },
+  {
+    "id": "1.2.09-132-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-132-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-132-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-132-M.mp4"
+    ],
+    "text": "Why must you wait before taking a turn in this situation?",
+    "options": [
+      "Because of the motorbike",
+      "Because of the truck",
+      "Because of [the pedestrian]"
+    ],
+    "correctAnswers": [
+      "Because of the motorbike",
+      "Because of the truck"
+    ],
+    "explanation": "Because of the truck and the motorcycle. Here you have to pay attention to the turning rules. Wait for the vehicles to complete the maneuver and then continue turning.",
+    "text_de": "Warum müssen Sie in dieser Situation mit dem Abbiegen warten?",
+    "options_de": [
+      "Wegen des Motorrads",
+      "Wegen des Lkws",
+      "Wegen [der Fußgängerin]"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Motorrads",
+      "Wegen des Lkws"
+    ],
+    "explanation_de": "Hier musst du auf die Abbiege Regeln achten. Warte wegen des Lkws und wegen des Motorrads bevor du abbiegst.",
+    "text_ar": "لماذا يجب عليك في هذا الموقف الانتظار قبل الانعطاف؟",
+    "options_ar": [
+      "بسبب الدراجة النارية",
+      "بسبب الشاحنة",
+      "بسبب [المُترَجِّلة]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الدراجة النارية",
+      "بسبب الشاحنة"
+    ],
+    "explanation_ar": "هنا لديك لجعل القواعد المتعلقة بدوره. في انتظار الشاحنات وبسبب دراجة نارية قبل abbiegst."
+  },
+  {
+    "id": "1.2.09-133-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-133-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-133-M.png"
+    ],
+    "videoUrls": [],
+    "text": "Who has to indicate in this situation?",
+    "options": [
+      "Me",
+      "[The blue car]",
+      "[The red car]"
+    ],
+    "correctAnswers": [
+      "Me",
+      "[The blue car]"
+    ],
+    "explanation": "You and the blue car are changing direction for this reason you must indicate the change of direction.",
+    "text_de": "Wer muss in dieser Situation blinken?",
+    "options_de": [
+      "Ich selbst",
+      "[Der blaue Pkw]",
+      "[Der rote Pkw]"
+    ],
+    "correctAnswers_de": [
+      "Ich selbst",
+      "[Der blaue Pkw]"
+    ],
+    "explanation_de": "Sie und der blaue Pkw ändern die Fahrrichtung aus diesem Grund müssen Sie die Fahrtrichtungsänderung anzeigen.",
+    "text_ar": "من الذي يجب عليه أن يومض في هذا الموقف؟",
+    "options_ar": [
+      "أنا نفسي",
+      "[سيارة الركوب الزرقاء]",
+      "[سيارة الركوب الحمراء]"
+    ],
+    "correctAnswers_ar": [
+      "أنا نفسي",
+      "[سيارة الركوب الزرقاء]"
+    ],
+    "explanation_ar": "التغيير وسيارة زرقاء، اتجاه السفر لهذا السبب يجب عرض التغيير في الاتجاه.\n\nchange and the blue car, the direction of travel for this reason you must view the change in direction.\n\nSie und der blaue Pkw ändern die Fahrrichtung aus diesem Grund müssen Sie die Fahrtrichtungsänderung anzeigen."
+  },
+  {
+    "id": "1.2.09-134-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.2.09-134-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.2.09-134-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.2.09-134-M.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I brake",
+      "I continue on the right-hand lane for now",
+      "I move without delay into the left-hand lane"
+    ],
+    "correctAnswers": [
+      "I brake",
+      "I continue on the right-hand lane for now"
+    ],
+    "explanation": "The motorbike behind you has already changed to the left lane and will overtake you on the left. In order to merge into the left-turning lane in time, you must slow down.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich bremse ab",
+      "Ich bleibe zunächst auf dem rechten Fahrstreifen",
+      "Ich wechsle umgehend auf den linken Fahrstreifen"
+    ],
+    "correctAnswers_de": [
+      "Ich bremse ab",
+      "Ich bleibe zunächst auf dem rechten Fahrstreifen"
+    ],
+    "explanation_de": "Das Motorrad hinter dir hat bereits auf den linken Fahrstreifen gewechselt und wird dich links überholen. Um noch rechtzeitig auf die Linksabbiegerspur einfädeln zu können, musst du abbremsen.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أفرمل",
+      "أظل بداية في حارة السير اليمنى",
+      "أنتقل على الفور إلى حارة السير اليسرى"
+    ],
+    "correctAnswers_ar": [
+      "أفرمل",
+      "أظل بداية في حارة السير اليمنى"
+    ],
+    "explanation_ar": "لقد تغيرت الدراجة النارية التي تسير خلفك بالفعل إلى الحارة اليسرى وستتجاوزك على اليسار. من أجل الاندماج في المسار الذي يتجه إلى اليسار في الوقت المناسب ، يجب أن تبطئ سرعتك."
+  },
+  {
+    "id": "1.2.09-135-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.2.09-135-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.2.09-135-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.2.09-135-M.mp4"
+    ],
+    "text": "Why are you not allowed to take the turn now?",
+    "options": [
+      "- [yellow] car",
+      "- [red] vehicle",
+      "- [green] car"
+    ],
+    "correctAnswers": [
+      "- [yellow] car"
+    ],
+    "explanation": "At an intersection, drivers going straight ahead have the right of way. You must wait to turn until the yellow car has crossed the intersection.",
+    "text_de": "Warum dürfen Sie jetzt nicht abbiegen?",
+    "options_de": [
+      "- [gelben] Pkws",
+      "- [roten] Fahrzeugs",
+      "- [grünen Pkws]"
+    ],
+    "correctAnswers_de": [
+      "- [gelben] Pkws"
+    ],
+    "explanation_de": "Auf einer Kreuzung haben Geradeausfahrer Vorfahrt. Du musst mit dem Abbiegen warten, bis der gelbe Pkw die Kreuzung überquert hat.",
+    "text_ar": "لماذا لا يُسمح لك بالانعطاف الآن؟",
+    "options_ar": [
+      "- سيارة الركوب [الصفراء]",
+      "- المركبة [الحمراء]",
+      "- [سيارة الركوب الخضراء]"
+    ],
+    "correctAnswers_ar": [
+      "- سيارة الركوب [الصفراء]"
+    ],
+    "explanation_ar": "عند التقاطع ، يحق للسائقين المتجهين للأمام مباشرة المرور. يجب عليك الانتظار للانعطاف حتى تعبر السيارة الصفراء التقاطع."
+  },
+  {
+    "id": "1.2.09-136-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-136-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-136-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-136-M.mp4"
+    ],
+    "text": "What must you anticipate in this situation?",
+    "options": [
+      "[The blue car] will drive straight onwards",
+      "The [red] bus will begin to move immediately",
+      "[The pedestrian] will wait"
+    ],
+    "correctAnswers": [
+      "[The blue car] will drive straight onwards"
+    ],
+    "explanation": "The blue car drives past the stopping bus and may want to continue straight on, even though it is in the turning lane. Since you turn left, he has right of way.",
+    "text_de": "Womit müssen Sie in dieser Situation rechnen?",
+    "options_de": [
+      "[Der blaue Pkw] fährt geradeaus",
+      "Der [rote] Bus fährt sofort an",
+      "[Der Fußgänger] wird warten"
+    ],
+    "correctAnswers_de": [
+      "[Der blaue Pkw] fährt geradeaus"
+    ],
+    "explanation_de": "Der blaue Pkw fährt an dem haltenden Bus vorbei und will eventuell gerade aus weiterfahren, obwohl er auf der Abbiegespur ist. Da du links abbiegst, hat er Vorfahrt.",
+    "text_ar": "ما الذي يجب عليك توقعه في هذا الموقف؟",
+    "options_ar": [
+      "[سيارة الركوب الزرقاء] تسير إلى الأمام",
+      "الحافلة [الحمراء] تتحرك على الفور",
+      "[السائر على الأقدام] سوف ينتظر"
+    ],
+    "correctAnswers_ar": [
+      "[سيارة الركوب الزرقاء] تسير إلى الأمام"
+    ],
+    "explanation_ar": "تتخطى السيارة الزرقاء الحافلة المتوقفة وقد ترغب في الاستمرار في السير مباشرة ، حتى لو كانت في حارة الالتفاف. منذ أن انعطفت إلى اليسار ، لديه حق الطريق."
+  },
+  {
+    "id": "1.2.09-137-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-137-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-137-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-137-M.mp4"
+    ],
+    "text": "Why are you required to stop now?",
+    "options": [
+      "Because of the electric scooter",
+      "Because of the pedestrians",
+      "Because of the tram"
+    ],
+    "correctAnswers": [
+      "Because of the electric scooter"
+    ],
+    "explanation": "There is an electric scooter in the blind spot, so you must stop to avoid endangering it.",
+    "text_de": "Warum müssen Sie jetzt anhalten?",
+    "options_de": [
+      "Wegen des Elektrorollers",
+      "Wegen der Fußgänger",
+      "Wegen der Straßenbahn"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Elektrorollers"
+    ],
+    "explanation_de": "Im tote Winkel befindet sich ein Elektroroller, daher musst du anhalten, um ihn nicht zu gefährden.",
+    "text_ar": "لماذا يجب عليك التوقف الآن؟",
+    "options_ar": [
+      "بسبب السكوتر الكهربائي",
+      "بسبب السائرين على الأقدام",
+      "بسبب الترام"
+    ],
+    "correctAnswers_ar": [
+      "بسبب السكوتر الكهربائي"
+    ],
+    "explanation_ar": "يوجد سكوتر كهربائي في البقعة العمياء ، لذلك يجب التوقف لتجنب تعريضه للخطر."
+  },
+  {
+    "id": "1.2.09-138-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.09-138-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.09-138-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.09-138-M.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I allow [the cyclist] to pass through",
+      "I glance over my right shoulder",
+      "I take the turn ahead of the electric scooter"
+    ],
+    "correctAnswers": [
+      "I allow [the cyclist] to pass through",
+      "I glance over my right shoulder"
+    ],
+    "explanation": "The straight ahead traffic always has priority, whether the cyclist is riding on the road or on a cycle path. To make sure that no other cyclist is approaching, you must look over your shoulder to the right.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich lasse [den Radfahrer] durchfahren",
+      "Ich führe den Schulterblick nach rechts durch",
+      "Ich biege vor dem Elektroroller ab"
+    ],
+    "correctAnswers_de": [
+      "Ich lasse [den Radfahrer] durchfahren",
+      "Ich führe den Schulterblick nach rechts durch"
+    ],
+    "explanation_de": "Der Geradeausverkehr hat immer Vorrang, egal ob der Fahrradfahrer auf der Straße oder auf einem Radweg fährt. Um sicherzustellen das sich kein weiterer Radfahrer nährt, musst du einen Schulterblick nach rechts durchführen.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أترك [قائد الدراجة] يمر",
+      "أقوم بالنظر عبر الكتف نحو اليمين",
+      "أنعطف قبل السكوتر الكهربائي"
+    ],
+    "correctAnswers_ar": [
+      "أترك [قائد الدراجة] يمر",
+      "أقوم بالنظر عبر الكتف نحو اليمين"
+    ],
+    "explanation_ar": "تكون الأولوية دائمًا لحركة المرور في الأمام ، بغض النظر عما إذا كان راكب الدراجة يركب في الشارع أو على مسار دراجات. للتأكد من عدم اقتراب أي راكب دراجة آخر ، عليك إلقاء نظرة سريعة على الكتف إلى اليمين."
+  },
+  {
+    "id": "1.2.09-201-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-201-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-201-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-201-M.mp4"
+    ],
+    "text": "Why are you required to stop now?",
+    "options": [
+      "Because of the tram",
+      "Because of [the cyclist]",
+      "Because of the [yellow] car"
+    ],
+    "correctAnswers": [
+      "Because of the tram"
+    ],
+    "explanation": "Because you want to turn left, you should wait for the tram before turning.",
+    "text_de": "Warum müssen Sie jetzt warten?",
+    "options_de": [
+      "Wegen der Straßenbahn",
+      "Wegen [des Radfahrers]",
+      "Wegen des [gelben] Pkws"
+    ],
+    "correctAnswers_de": [
+      "Wegen der Straßenbahn"
+    ],
+    "explanation_de": "Weil du nach links abbiegen möchtest, solltest du wegen der Straßenbahn warten, bevor du abbiegst.",
+    "text_ar": "لماذا يجب عليك الانتظار الآن؟",
+    "options_ar": [
+      "بسبب الترام",
+      "بسبب [قائد الدراجة الهوائية]",
+      "بسبب سيارة الركاب [الصفراء]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الترام"
+    ],
+    "explanation_ar": "لأنك تريد أن يسارا، يجب عليك الانتظار لالترام قبل abbiegst."
+  },
+  {
+    "id": "1.2.09-202-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-202-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-202-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-202-M.mp4"
+    ],
+    "text": "In this situation, why do you have to wait before turning right?",
+    "options": [
+      "Because of [the pedestrian]",
+      "Because of the [cyclist]",
+      "Because of the [blue car]"
+    ],
+    "correctAnswers": [
+      "Because of [the pedestrian]",
+      "Because of the [cyclist]"
+    ],
+    "explanation": "When turning, you must give priority to longitudinal traffic, for this reason you must wait for pedestrians and cyclists to pass.",
+    "text_de": "Warum müssen Sie in dieser Situation mit dem Rechtsabbiegen warten?",
+    "options_de": [
+      "Wegen [der Fußgängerin]",
+      "Wegen [der Radfahrerin]",
+      "Wegen des [blauen Pkws]"
+    ],
+    "correctAnswers_de": [
+      "Wegen [der Fußgängerin]",
+      "Wegen [der Radfahrerin]"
+    ],
+    "explanation_de": "Beim Abbiegen müssen Sie dem Längsverkehr Vorrang gewähren, aus diesem Grund müssen Sie auf das Vorbeifahren/-gehen ds Fußgängers und Radfahrers warten.",
+    "text_ar": "لماذا يجب عليك في هذا الموقف الانتظار قبل الانعطاف إلى اليمين؟",
+    "options_ar": [
+      "بسبب [المُترجلة]",
+      "بسبب [قائدة الدراجة]",
+      "بسبب [سيارة الركوب الزرقاء]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب [المُترجلة]",
+      "بسبب [قائدة الدراجة]"
+    ],
+    "explanation_ar": "عند الانعطاف ، عليك إعطاء الأولوية لحركة المرور الطولية ، ولهذا السبب عليك انتظار مرور المشاة وراكبي الدراجات."
+  },
+  {
+    "id": "1.2.09-203-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-203-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-203-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-203-M.mp4"
+    ],
+    "text": "Why can you not turn off the road here?",
+    "options": [
+      "- [red] car",
+      "- [yellow] truck",
+      "- [blue] tractor"
+    ],
+    "correctAnswers": [
+      "- [red] car"
+    ],
+    "explanation": "The red car is still overtaking you and is travelling at a much higher speed than you. Wait for the red car to pass.",
+    "text_de": "Warum dürfen Sie jetzt nicht abbiegen?",
+    "options_de": [
+      "- [roten] Pkws",
+      "- [gelben] Lkws",
+      "- [blauen] Traktors"
+    ],
+    "correctAnswers_de": [
+      "- [roten] Pkws"
+    ],
+    "explanation_de": "Der rote Pkw befindet sich noch in seinem Überholvorgang und hat eine deutlich höhere Geschwindigkeit als Sie selbst. Warten Sie bis auf das Vorbeifahren des roten Pkws.",
+    "text_ar": "لماذا لا يُسمح لك بالانعطاف الآن؟",
+    "options_ar": [
+      "- سيارة الركوب [الحمراء]",
+      "- الشاحنة [الصفراء]",
+      "- الجرار [الأزرق]"
+    ],
+    "correctAnswers_ar": [
+      "- سيارة الركوب [الحمراء]"
+    ],
+    "explanation_ar": "السيارة الحمراء ما زالت تتخطى وهي تسير بسرعة أعلى بكثير منك انتظر حتى تمر السيارة الحمراء."
+  },
+  {
+    "id": "1.2.09-204-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-204-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-204-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-204-M.mp4"
+    ],
+    "text": "In this situation, why do you have to wait before turning left?",
+    "options": [
+      "Because of the tram",
+      "Because of the [red car]",
+      "Because of the [yellow vehicle]"
+    ],
+    "correctAnswers": [
+      "Because of the tram"
+    ],
+    "explanation": "You are changing the direction of travel, so you must give the tram priority.",
+    "text_de": "Warum müssen Sie in dieser Situation vor dem Linksabbiegen warten?",
+    "options_de": [
+      "Wegen der Straßenbahn",
+      "Wegen des [roten Pkws]",
+      "Wegen des [gelben Fahrzeugs]"
+    ],
+    "correctAnswers_de": [
+      "Wegen der Straßenbahn"
+    ],
+    "explanation_de": "Sie ändern die Fahrtrichtung, daher müssen Sie der Straßenbahn Vorrang gewähren.",
+    "text_ar": "لماذا يجب عليك في هذا الموقف الانتظار قبل الانعطاف نحو اليسار؟",
+    "options_ar": [
+      "بسبب الترام",
+      "بسبب [سيارة الركوب الحمراء]",
+      "بسبب [المركبة الصفراء]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الترام"
+    ],
+    "explanation_ar": "أنت تقوم بتغيير اتجاه السفر ، لذا يجب إعطاء أولوية الترام."
+  },
+  {
+    "id": "1.2.09-205-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-205-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-205-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.09-205-M.mp4"
+    ],
+    "text": "In this situation, why do you have to wait before turning left?",
+    "options": [
+      "Because of the motorbike",
+      "Because of the [red] car",
+      "Because of the [cyclist]"
+    ],
+    "correctAnswers": [
+      "Because of the motorbike"
+    ],
+    "explanation": "A motorbike is driving behind a red car; due to your change of direction, you must give the motorcyclist priority.",
+    "text_de": "Warum müssen Sie in dieser Situation vor dem Linksabbiegen warten?",
+    "options_de": [
+      "Wegen des Motorrads",
+      "Wegen des [roten] Pkws",
+      "Wegen [der Radfahrerin]"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Motorrads"
+    ],
+    "explanation_de": "Ein Motorrad fährt hinter dem roten Pkw, aufgrund Ihrer Fahrtrichtungsänderung müssen Sie dem Motorradfahrer Vorrang gewähren.",
+    "text_ar": "لماذا يجب عليك في هذا الموقف الانتظار قبل الانعطاف نحو اليسار؟",
+    "options_ar": [
+      "بسبب الدراجة النارية",
+      "بسبب سيارة الركوب [الحمراء]",
+      "بسبب [قائدة الدراجة]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الدراجة النارية"
+    ],
+    "explanation_ar": "دراجة نارية تسير خلف سيارة حمراء. نظرًا لتغيير اتجاهك ، يجب أن تعطي الأولوية لسائق الدراجة النارية."
+  },
+  {
+    "id": "1.2.09-206-M",
+    "categoryId": "1.2.09",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-206-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-206-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.2.09-206-M.mp4"
+    ],
+    "text": "Why are you required to wait now?",
+    "options": [
+      "- cyclist",
+      "- [blue] vehicle",
+      "- [yellow] car"
+    ],
+    "correctAnswers": [
+      "- cyclist",
+      "- [blue] vehicle"
+    ],
+    "explanation": "The blue car and the cyclist are both going straight ahead, so they have the right of way, even if the cyclist is riding on the pavement.",
+    "text_de": "Warum müssen Sie jetzt warten?",
+    "options_de": [
+      "- Radfahrers",
+      "- [blauen] Fahrzeugs",
+      "- [gelben] Pkws"
+    ],
+    "correctAnswers_de": [
+      "- Radfahrers",
+      "- [blauen] Fahrzeugs"
+    ],
+    "explanation_de": "Der blaue Pkw und der Radfahrer fahren beide geradeaus, somit haben sie Vorfahrt, auch wenn der Radfahrer auf dem Gehweg fährt.",
+    "text_ar": "لماذا يجب عليك الانتظار الآن؟",
+    "options_ar": [
+      "- قائد الدراجة",
+      "- المركبة [الزرقاء]",
+      "- سيارة الركوب [الصفراء]"
+    ],
+    "correctAnswers_ar": [
+      "- قائد الدراجة",
+      "- المركبة [الزرقاء]"
+    ],
+    "explanation_ar": "تسير السيارة الزرقاء وراكب الدراجة إلى الأمام مباشرة ، لذا فإن لهما حق المرور ، حتى لو كان راكب الدراجة يركب على الرصيف."
+  }
+]

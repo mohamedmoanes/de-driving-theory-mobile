@@ -1,0 +1,1303 @@
+[
+  {
+    "id": "2.6.03-001",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the correct response if, when reversing a combination vehicle the view to the rear is impeded?",
+    "options": [
+      "If the line-of-sight is broken to the person directing, the vehicle must be stopped",
+      "A person directing is only required when driving into a priority road",
+      "A person directing is not needed when on a factory premises"
+    ],
+    "correctAnswers": [
+      "If the line-of-sight is broken to the person directing, the vehicle must be stopped"
+    ],
+    "explanation": "If you drive backwards with a vehicle combination and your view is restricted to the rear, you must make sure that you do not endanger other road users. You should therefore be advised into traffic. This also applies to factory premises.",
+    "text_de": "Was ist beim Rückwärtsfahren mit einer Fahrzeugkombination richtig, wenn die Sicht nach hinten beeinträchtigt ist?",
+    "options_de": [
+      "Wenn die Sichtverbindung zur einweisenden Person abreißt, muss angehalten werden",
+      "Nur beim Einfahren in eine Vorfahrtstraße ist Einweisung erforderlich",
+      "Auf einem Betriebsgelände kann auf Einweisung verzichtet werden"
+    ],
+    "correctAnswers_de": [
+      "Wenn die Sichtverbindung zur einweisenden Person abreißt, muss angehalten werden"
+    ],
+    "explanation_de": "Fahren Sie mit einer Fahrzeugkombination rückwärts und ist Ihre Sicht nach hinten eingeschränkt, müssen Sie darauf achten, dass Sie andere Verkehrsteilnehmer nicht gefährden. Sie sollten sich daher in den Straßenverkehr einweisen lassen. Das gilt auch für das Betriebsgelände.",
+    "text_ar": "ما الصحيح عند القيادة إلى الخلف بوجود مقطورة عندما تكون الرؤية إلى الوراء محدودة؟",
+    "options_ar": [
+      "يجب التوقف عندما تنحجب الرؤية بينك وبين الشخص الذي يرشدك",
+      "الإرشاد ضروري فقط عند الدخول في شارع له أولوية المرور",
+      "يمكن الاستغناء عن الإرشاد ضمن المنطقة الصناعية"
+    ],
+    "correctAnswers_ar": [
+      "يجب التوقف عندما تنحجب الرؤية بينك وبين الشخص الذي يرشدك"
+    ],
+    "explanation_ar": "في حالة قيادتك لمركبة مع مقطورة للخلف وعجزك عن رؤية الطريق خلفك، يجب عليك الانتباه لعدم تعريض مستخدمي الطريق الآخرين للخطر. يجب عليك الحرص على التدريب على ذلك، ويسري ذلك أيضا على المركبات المملوكة للشركات."
+  },
+  {
+    "id": "2.6.03-002",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the period of validity of the authorisation for other occasional passenger services (national) with motor vehicles?",
+    "options": [
+      "Maximum 5 years",
+      "Maximum 10 years",
+      "Maximum 2 years"
+    ],
+    "correctAnswers": [
+      "Maximum 5 years"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche Gültigkeitsdauer besitzt die Genehmigung für sonstigen Gelegenheitsverkehr (national) mit Kraftfahrzeugen?",
+    "options_de": [
+      "Höchstens 5 Jahre",
+      "Höchstens 10 Jahre",
+      "Höchstens 2 Jahre"
+    ],
+    "correctAnswers_de": [
+      "Höchstens 5 Jahre"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي مدة صلاحية تصريح القيادة في الحركة المرورية الأخرى غير المدرجة (ضمن البلد) بالنسبة للمركبات؟",
+    "options_ar": [
+      "5 سنوات كحد أقصى",
+      "10 سنوات كحد أقصى",
+      "سنتان كحد أقصى"
+    ],
+    "correctAnswers_ar": [
+      "5 سنوات كحد أقصى"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.03-101",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum number of trailers allowed to be towed by a class B truck?",
+    "options": [],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "Only one trailer may be carried behind motor vehicles (class B). However, none for passenger transport (bus trailer).",
+    "text_de": "Wie viele Anhänger dürfen hinter einem Lkw der Klasse B mitgeführt werden?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "1"
+    ],
+    "explanation_de": "Es darf hinter Kraftfahrzeugen (Klasse B) nur ein Anhänger mitgeführt werden. Allerdings nicht zur Personenbeförderung (Omnibusanhänger).",
+    "text_ar": "كم مقطورة يُسمح لشاحنة من الفئة B سحبها؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "1"
+    ],
+    "explanation_ar": "يمكن حمل مقطورة واحدة فقط خلف المركبات (فئة ب)، وليس ذلك لنقل الركاب (الحافلة ذي المقطورة)."
+  },
+  {
+    "id": "2.6.03-102",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving on a road with potholes and your trailer starts \"jumping\". What must you do?",
+    "options": [
+      "Reduce speed in order to avoid skidding",
+      "Accelerate to keep the combination of vehicles straight",
+      "Proceed at the same speed and avoid potholes"
+    ],
+    "correctAnswers": [
+      "Reduce speed in order to avoid skidding"
+    ],
+    "explanation": "You should not accelerate any further as this would cause the trailer to build up vibrations. Brake slightly instead. A reduced speed brings the trailer back under control.",
+    "text_de": "Auf einer Straße mit Schlaglöchern kommt Ihr Anhänger ins \"Springen\". Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "Geschwindigkeit vermindern, um Schleudern zu verhindern",
+      "Beschleunigen, um den Zug gestreckt zu halten",
+      "Mit gleich bleibender Geschwindigkeit den Schlaglöchern ausweichen"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit vermindern, um Schleudern zu verhindern"
+    ],
+    "explanation_de": "Sie sollten nicht weiter beschleunigen, da dadurch der Anhänger aufschaukeln würde. Bremsen Sie stattdessen leicht ab. Eine verringerte Geschwindigkeit bringt den Anhänger wieder unter Kontrolle.",
+    "text_ar": "\"تقفز\" مقطورتك على شارع ذي حفر. كيف يجب عليك التصرف؟",
+    "options_ar": [
+      "تخفيف السرعة لتفادي فقدان السيطرة على المركبة",
+      "الإسراع للحفاظ على امتداد القاطرة والمقطورة",
+      "تفادي الحفر بسرعة ثابتة"
+    ],
+    "correctAnswers_ar": [
+      "تخفيف السرعة لتفادي فقدان السيطرة على المركبة"
+    ],
+    "explanation_ar": "للا يجب عليك مواصلة التسارع لأن المقطورة قد تتأرجح. قم بالكبح الخفيفن لأن تقليل السرعة يساعد على إعادة التحكم في المقطورة."
+  },
+  {
+    "id": "2.6.03-105",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you remember when you want to use a trailer with overrun brakes behind your car?",
+    "options": [
+      "The actual total mass of the trailer must not exceed the towed load permitted for the car",
+      "The breakaway cable is connected to the towing vehicle",
+      "The permissible maximum speed for this combination of vehicles is 60 km/h, including on autobahns"
+    ],
+    "correctAnswers": [
+      "The actual total mass of the trailer must not exceed the towed load permitted for the car",
+      "The breakaway cable is connected to the towing vehicle"
+    ],
+    "explanation": "Make sure that the breakaway cable is properly fastened. It has the effect that, in case of detachment, the trailer brake will automatically tighten and bring the trailer to a halt. The overrun brake has nothing to do with the maximum permissible speed.",
+    "text_de": "Worauf müssen Sie achten, wenn Sie hinter Ihrem Pkw einen Anhänger mit Auflaufbremse mitführen wollen?",
+    "options_de": [
+      "Dass die tatsächliche Gesamtmasse des Anhängers nicht größer ist als die für den Pkw zugelassene Anhängelast",
+      "Dass das Abreißseil mit dem Zugfahrzeug verbunden ist",
+      "Dass die zulässige Höchstgeschwindigkeit dieses Zuges auch auf Autobahnen 60 km/h beträgt"
+    ],
+    "correctAnswers_de": [
+      "Dass die tatsächliche Gesamtmasse des Anhängers nicht größer ist als die für den Pkw zugelassene Anhängelast",
+      "Dass das Abreißseil mit dem Zugfahrzeug verbunden ist"
+    ],
+    "explanation_de": "Achten Sie darauf, dass das Abreißseil ordnungsgemäß befestigt ist. Es bewirkt, dass im Falle des Ablösens die Bremse des Anhängers automatisch anzieht und den Anhänger zum Stehen bringt. Die Auflaufbremse hat mit der zulässigen Höchstgeschwindigkeit nichts zu tun.",
+    "text_ar": "علام يجب الانتباه إليه عندما تريد سحب مقطورة مزودة بفرامل ذاتية (مكابح عطالة المقطورة) خلف سيارتك الشخصية؟",
+    "options_ar": [
+      "ألا يكون الوزن الكلي الفعلي للمقطورة أكبر من حِمل القطر المرخّص للسيارة",
+      "أن يكون حبل الانفصال مربوطا بالسيارة",
+      "أن تبلغ السرعة القصوى المسموح بها لهذه القاطرة والمقطورة 60 كيلومتر/ساعة حتى على الطريق السريع"
+    ],
+    "correctAnswers_ar": [
+      "ألا يكون الوزن الكلي الفعلي للمقطورة أكبر من حِمل القطر المرخّص للسيارة",
+      "أن يكون حبل الانفصال مربوطا بالسيارة"
+    ],
+    "explanation_ar": "انتبه إلى تثبيت كابل السلامة طبقا للمقرر. فقد يحدث في حالة التحرير أن يتم شد مكبح المقطورة مما يجبرها على التوقف. ولا علاقة لمكبح الطجين بالسرعة المقررة."
+  },
+  {
+    "id": "2.6.03-106",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is designated as towed load?",
+    "options": [
+      "The actual load being towed",
+      "The permissible total mass of the trailer",
+      "The useful load of the trailer"
+    ],
+    "correctAnswers": [
+      "The actual load being towed"
+    ],
+    "explanation": "Only the actually dragged load is called trailer load, in other words the weight of the trailer. The manufacturer sets this value for carrying a trailer.",
+    "text_de": "Was bezeichnet man als Anhängelast?",
+    "options_de": [
+      "Die tatsächlich gezogene Last",
+      "Die zulässige Gesamtmasse des Anhängers",
+      "Die Nutzlast des Anhängers"
+    ],
+    "correctAnswers_de": [
+      "Die tatsächlich gezogene Last"
+    ],
+    "explanation_de": "Als Anhängelast wird nur die tatsächlich gezogene Last bezeichnet, also das Gewicht des Anhängers. Der Hersteller legt diesen Wert fest für das Mitführen eines Anhängers.",
+    "text_ar": "ما المقصود ب (قدرة السحب)؟",
+    "options_ar": [
+      "الحِمل المسحوب فعلياً",
+      "الوزن الكلي المرخّص للمقطورة",
+      "وزن الاستفادة من المقطورة (وزن الحمولة)"
+    ],
+    "correctAnswers_ar": [
+      "الحِمل المسحوب فعلياً"
+    ],
+    "explanation_ar": "يقصد بحمولة المقطورة الحمولة التي يتم جرها فقط، أي وزن المقطورة أيضا. ويجب على الجهة الصانعة أن تقوم بتحديد تلك القيمة لاصطحاب مقطورة."
+  },
+  {
+    "id": "2.6.03-111",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to pull a trailer. When do additional rear-view mirrors have be to attached to your motor vehicle?",
+    "options": [
+      "If it is not possible to observe all relevant road traffic situations without additional rear-view mirrors",
+      "If the load platform of the trailer exceeds a width of 1.5 m and a height of 1 m",
+      "If you are pulling a caravan or a trailer used in agriculture and forestry"
+    ],
+    "correctAnswers": [
+      "If it is not possible to observe all relevant road traffic situations without additional rear-view mirrors"
+    ],
+    "explanation": "As a car driver you are responsible for a sufficient view of the vehicle. If visibility is compromised by a trailer and the prescribed mirrors are no longer sufficient, you will need to install additional mirrors.",
+    "text_de": "Sie möchten einen Anhänger mitführen. Wann müssen zusätzliche Rückspiegel an Ihrem Kraftfahrzeug angebracht werden?",
+    "options_de": [
+      "Wenn nicht alle wesentlichen Verkehrsvorgänge ohne zusätzliche Rückspiegel beobachtet werden können",
+      "Wenn die Ladefläche des Anhängers eine Breite von 1,5 m und eine Höhe von 1 m überschreitet",
+      "Wenn es sich um einen Wohnanhänger oder um einen land- und forstwirtschaftlich genutzten Anhänger handelt"
+    ],
+    "correctAnswers_de": [
+      "Wenn nicht alle wesentlichen Verkehrsvorgänge ohne zusätzliche Rückspiegel beobachtet werden können"
+    ],
+    "explanation_de": "Sie als Kfz-FahrerIn sind für ausreichende Sicht am Fahrzeug verantwortlich. Wird die Sicht durch einen Anhänger beeinträchtigt und reichen die vorgeschriebenen Spiegel nicht mehr aus, müssen Sie zusätzliche Spiegel anbringen.",
+    "text_ar": "في حال وددتم سحب مقطورة. متى يجب عليكم تركيب مرآة إضافية على سيارتكم للرؤية الخلفية؟",
+    "options_ar": [
+      "عند عدم المقدرة على مراقبة جميع وقائع الطريق الأساسية بدون إستعمال مرآة إضافية",
+      "عندما يكون عرض سطح المقطورة يزيد عن 1,5 متر وإرتفاعه يزيد عن 1 متر",
+      "عندما يتعلّق الموضوع بكرافان أو مقطورة مخصصة للاستعمال الزراعي وشؤون الغابات"
+    ],
+    "correctAnswers_ar": [
+      "عند عدم المقدرة على مراقبة جميع وقائع الطريق الأساسية بدون إستعمال مرآة إضافية"
+    ],
+    "explanation_ar": "تعتبر كقائد مركبة مسؤولا عن الرؤية الكافية للمركبة. في حالة عجزك عن الرؤية بسبب المقطورة وعجز المرايا المقررة عن تحقيق تلك الرؤية، يجب عليك الاستعانة بمرايا إضافية."
+  },
+  {
+    "id": "2.6.03-112",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to tow a brake-equipped trailer. Where can you find details or guidelines on the permissible towable mass of your car?",
+    "options": [
+      "In the registration certificate Part I of my car",
+      "In the registration certificate Part I of my trailer",
+      "In the insurance certificate"
+    ],
+    "correctAnswers": [
+      "In the registration certificate Part I of my car"
+    ],
+    "explanation": "The information on how much weight a towing vehicle can tow can be found in the registration certificate (part 1) and in the vehicle owner's manual.",
+    "text_de": "Sie möchten einen gebremsten Anhänger mitführen. Wo finden Sie Angaben bzw. Hinweise zur zulässigen Anhängelast Ihres Pkws?",
+    "options_de": [
+      "In der Zulassungsbescheinigung Teil I meines Pkws",
+      "In der Zulassungsbescheinigung Teil I meines Anhängers",
+      "Im Versicherungsschein"
+    ],
+    "correctAnswers_de": [
+      "In der Zulassungsbescheinigung Teil I meines Pkws"
+    ],
+    "explanation_de": "Die Information, wie viel Anhängelast ein Zugfahrzeug ziehen kann, befindet sich in der Zulassungsbescheinigung (1. Teil) und in der Betriebsanleitung des Fahrzeugs.",
+    "text_ar": "ترغب في اصطحاب مقطورة بمكابح معك. أين تجد البيانات أو التعليمات الخاصة بالحمل المسموح به للمقطورة التي تجرها سيارة الركاب الخاصة بك؟",
+    "options_ar": [
+      "في وثيقة القبول الجزء I لسيارة الركاب الخاصة بي",
+      "في وثيقة القبول الجزء I للمقطورة الخاصة بي",
+      "في وثيقة التأمين"
+    ],
+    "correctAnswers_ar": [
+      "في وثيقة القبول الجزء I لسيارة الركاب الخاصة بي"
+    ],
+    "explanation_ar": "تجد المعلومة الخاصة بحمل المقطورة التي يمكن للمركبة جرها في رخصة تسيير المركبة (الجزء 1) وفي دليل التشغيل الخاص بالمركبة."
+  },
+  {
+    "id": "2.6.03-113",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to couple a trailer to your car. Where will you find details about the maximum permissible vertical loading of your car?",
+    "options": [
+      "- operating manual",
+      "- registration certificate Part I",
+      "- registration certificate Part II"
+    ],
+    "correctAnswers": [
+      "- operating manual",
+      "- registration certificate Part I"
+    ],
+    "explanation": "Information about the permissible trailer load can be found in part 1 in the certificate of registration of the car towing vehicle and in its operating instructions.",
+    "text_de": "Sie möchten an Ihren Pkw einen Anhänger ankuppeln. Wo können Sie die Angabe über die zulässige Stützlast Ihres Pkws finden?",
+    "options_de": [
+      "- Betriebsanleitung",
+      "- Zulassungsbescheinigung Teil I",
+      "- Zulassungsbescheinigung Teil II"
+    ],
+    "correctAnswers_de": [
+      "- Betriebsanleitung",
+      "- Zulassungsbescheinigung Teil I"
+    ],
+    "explanation_de": "Informationen über die zulässige Anhängelast finden Sie in Teil 1 der Zulassungsbescheinigung des Pkws als Zufahrzeug und in dessen Betriebsanleitung.",
+    "text_ar": "ترغب في توصيل مقطورة بسيارة الركاب الخاصة بك. أين يمكنك العثور على البيان الخاص بالعربية المفصلية المسموح بها لسيارتك؟",
+    "options_ar": [
+      "- دليل التشغيل",
+      "- رخصة السير الجزء I",
+      "- رخصة السير الجزء II"
+    ],
+    "correctAnswers_ar": [
+      "- دليل التشغيل",
+      "- رخصة السير الجزء I"
+    ],
+    "explanation_ar": "تجد المعلومات الخاصة بحمولة القطر المقررة في الجزء 1 برخصة تسيير السيارة وفي دليل التشغيل الخاص بها."
+  },
+  {
+    "id": "2.6.03-114",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to pull a trailer. What must you be aware of?",
+    "options": [
+      "- towable weight of the towing vehicle",
+      "- vertical load of the hitch",
+      "- load of the trailer"
+    ],
+    "correctAnswers": [
+      "- towable weight of the towing vehicle",
+      "- vertical load of the hitch",
+      "- load of the trailer"
+    ],
+    "explanation": "The manufacturer specifies how high the maximum drawbar load, the payload and the trailer load may be. If the values are not adhered to, it can have an effect on the driving behaviour and thus lead to an accident.",
+    "text_de": "Sie möchten einen Anhänger mitführen. Was müssen Sie beachten?",
+    "options_de": [
+      "- Anhängelast des Zugfahrzeugs",
+      "- Stützlast an der Anhängekupplung",
+      "- Zuladung des Anhängers"
+    ],
+    "correctAnswers_de": [
+      "- Anhängelast des Zugfahrzeugs",
+      "- Stützlast an der Anhängekupplung",
+      "- Zuladung des Anhängers"
+    ],
+    "explanation_de": "Der Hersteller gibt vor wir hoch die maximale Stützlast, die Zuladung und die Anhängelast sein darf. Werden die Werte nicht eingehalten kann es Auswirkungen auf das Fahrverhalten haben und somit zu einem Unfall führen.",
+    "text_ar": "ترغب في اصطحاب مقطورة معك. ما الذي يجب عليك الانتباه إليه؟",
+    "options_ar": [
+      "- سعة الجر بالمركبة المقطورة",
+      "- حِمل قضيب الجر بقارنة المقطورة",
+      "- تحميل المقطورة"
+    ],
+    "correctAnswers_ar": [
+      "- سعة الجر بالمركبة المقطورة",
+      "- حِمل قضيب الجر بقارنة المقطورة",
+      "- تحميل المقطورة"
+    ],
+    "explanation_ar": "تحدد الشركة المصنعة مدى ارتفاع الحمل الرأسي الأقصى والحمولة الصافية وحمل المقطورة. إذا لم يتم الالتزام بالقيم ، فقد يكون لذلك تأثير على سلوك القيادة وبالتالي يؤدي إلى وقوع حادث."
+  },
+  {
+    "id": "2.6.03-115",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving with a trailer on a road with potholes. Your combination vehicle begins to swing up. What must you do now?",
+    "options": [
+      "- reduce my speed to avoid skidding",
+      "- accelerate to keep the combination vehicle in a straight line",
+      "- counter-steer quickly to prevent skidding"
+    ],
+    "correctAnswers": [
+      "- reduce my speed to avoid skidding"
+    ],
+    "explanation": "By reducing the speed, you can prevent skidding.",
+    "text_de": "Sie fahren mit einem Anhänger auf einer Straße mit Schlaglöchern. Ihre Fahrzeugkombination schaukelt sich auf. Wie müssen Sie sich jetzt verhalten?",
+    "options_de": [
+      "- die Geschwindigkeit verringern, um ein Schleudern zu verhindern",
+      "- beschleunigen, um die Fahrzeugkombination gestreckt zu halten",
+      "- schnell gegenlenken, um ein Schleudern zu verhindern"
+    ],
+    "correctAnswers_de": [
+      "- die Geschwindigkeit verringern, um ein Schleudern zu verhindern"
+    ],
+    "explanation_de": "Durch das Verringern der Geschwindigkeit kannst du das Schleudern verhindern.",
+    "text_ar": "تقود بمقطورة بطريق به حُفر. وتهتز مركبتك مع المقطورة. كيف يجب عليك أن تتصرف الآن؟",
+    "options_ar": [
+      "- أقلل السرعة من أجل تقليل التأرجح",
+      "- أزيد السرعة للحفاظ على تمدد المركبة بالمقطورة",
+      "- أتحرك بالجهة المعاكسة من أجل تقليل التأرجح"
+    ],
+    "correctAnswers_ar": [
+      "- أقلل السرعة من أجل تقليل التأرجح"
+    ],
+    "explanation_ar": "عن طريق تقليل السرعة ، يمكنك منع الانزلاق."
+  },
+  {
+    "id": "2.6.03-116",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What number of trailers may be towed behind a car?",
+    "options": [],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "According to StVZO § 32 a Carrying trailers: Only one trailer may be carried behind vehicles, but not for passenger transport (bus trailer).",
+    "text_de": "Wie viele Anhänger dürfen hinter einem Pkw mitgeführt werden?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "1"
+    ],
+    "explanation_de": "Laut  StVZO § 32 a Mitführen von Anhängern: Hinter Kraftfahrzeugen darf nur ein Anhänger, jedoch nicht zur Personenbeförderung (Omnibusanhänger), mitgeführt werden.",
+    "text_ar": "كم عدد المقطورات التي يجوز قطرها خلف سيارة الركوب؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "1"
+    ],
+    "explanation_ar": "وفقًا لـ StVZO § 32a ، نقل المقطورات: يجوز نقل مقطورة واحدة فقط خلف المركبات الآلية ، ولكن ليس لنقل الركاب (مقطورة الحافلة)."
+  },
+  {
+    "id": "2.6.03-117",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to hitch a trailer with a maximum authorised mass over 750 kg to your car. What must you ensure in this situation?",
+    "options": [
+      "That the handle of the ball coupling must be visually and mechanically checked",
+      "The breakaway cable is properly fitted",
+      "Following coupling, that the proper functioning of the trailer’s lighting system is checked"
+    ],
+    "correctAnswers": [
+      "That the handle of the ball coupling must be visually and mechanically checked",
+      "The breakaway cable is properly fitted",
+      "Following coupling, that the proper functioning of the trailer’s lighting system is checked"
+    ],
+    "explanation": "In order for the trailer to be properly connected, the clutch claw must completely enclose the ball head. If the fuse snaps in, it is guaranteed that the clutch claw cannot dissolve independently. Check this with hand and eye. In addition, trailers with a permissible total mass of over 750 kg must also be secured with a tear -off rope. Check before driving as to whether it is appropriate.\nAfter you have checked all the connections, you must also check the lighting before starting drive.",
+    "text_de": "Sie möchten einen Anhänger mit einer zulässigen Gesamtmasse über 750 kg mit Ihrem Pkw verbinden. Was müssen Sie dabei beachten?",
+    "options_de": [
+      "Der Handgriff der Zugkugelkupplung muss mechanisch und optisch überprüft werden",
+      "Das Abreißseil muss sachgerecht angebracht sein",
+      "Die Beleuchtungseinrichtung des Anhängers muss nach dem Ankuppeln auf ihre Funktion hin überprüft werden"
+    ],
+    "correctAnswers_de": [
+      "Der Handgriff der Zugkugelkupplung muss mechanisch und optisch überprüft werden",
+      "Das Abreißseil muss sachgerecht angebracht sein",
+      "Die Beleuchtungseinrichtung des Anhängers muss nach dem Ankuppeln auf ihre Funktion hin überprüft werden"
+    ],
+    "explanation_de": "Damit der Anhänger richtig angeschlossen ist, muss die Kupplungsklaue den Kugelkopf vollständig umschließen. Wenn die Sicherung einrastet, ist gewährleistet, dass sich die Kupplungsklaue nicht selbstständig lösen kann. Prüfe dies mit Hand und Auge. Zusätzlich müssen Anhänger mit einer zulässigen Gesamtmasse von über 750 kg zusätzlich mit einem Abreißseil gesichert werden. Prüfe vor Fahrtantritt, ob es sachgerecht angebracht ist. \nNachdem du alle Verbindungen geprüft hast, musst du vor Fahrtantritt auch noch die Beleuchtung kontrollieren.",
+    "text_ar": "ترغب في قطر مقطورة يزيد وزن الكتلة الإجمالية لها عن 750 كيلو جرام بسيارة الركوب الخاصة بك. ما الذي يجب عليك الانتباه إليه حينها؟",
+    "options_ar": [
+      "يجب فحص مقبض وصلة القاطرة الكروية ميكانيكيًا وبصريًا",
+      "يجب توصيل كابل السلامة بشكل ملائم",
+      "يجب فحص وحدة الإضاءة بالمقطورة بعد التوصيل والتأكد من أدائها وظيفتها"
+    ],
+    "correctAnswers_ar": [
+      "يجب فحص مقبض وصلة القاطرة الكروية ميكانيكيًا وبصريًا",
+      "يجب توصيل كابل السلامة بشكل ملائم",
+      "يجب فحص وحدة الإضاءة بالمقطورة بعد التوصيل والتأكد من أدائها وظيفتها"
+    ],
+    "explanation_ar": "من أجل توصيل المقطورة بشكل صحيح ، يجب أن يرفق مخلب القابض رأس الكرة بالكامل. إذا كان الصمامات يستقر ، فمن المضمون أن لا يمكن أن يذوب مخلب القابض بشكل مستقل. تحقق من هذا باليد والعين. بالإضافة إلى ذلك ، يجب أيضًا تأمين المقطورات ذات الكتلة الكلية المسموح بها التي تزيد عن 750 كجم بحبل تدمير. تحقق قبل القيادة فيما إذا كان ذلك مناسبًا.\nبعد قيامك بفحص جميع الاتصالات ، يجب عليك أيضًا التحقق من الإضاءة قبل بدء تشغيل محرك الأقراص."
+  },
+  {
+    "id": "2.6.03-118",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a car with a fully loaded trailer equipped with overrun braking. What special aspect should be noted here?",
+    "options": [
+      "Longer downhill drives can cause the trailer brakes to overheat",
+      "The overrun brake system is ineffective on a vehicle combination in an uphill stationary position",
+      "The trailer’s parking brake must be activated before separating the vehicle combination"
+    ],
+    "correctAnswers": [
+      "Longer downhill drives can cause the trailer brakes to overheat",
+      "The overrun brake system is ineffective on a vehicle combination in an uphill stationary position",
+      "The trailer’s parking brake must be activated before separating the vehicle combination"
+    ],
+    "explanation": "So that the trailer does not roll away when you separate it from the towing vehicle, you should put on the pendant's parking brake. The trailer brake can overheat during longer downhill rides. In this case, you may have to take breaks when you leave.\nThe brake brake is only activated when the trailer on the towing vehicle. If you drive uphill, this may not be the case when braking, depending on how strong you brake.",
+    "text_de": "Sie fahren einen Pkw mit einem voll beladenen auflaufgebremsten Anhänger. Welche Besonderheit ist zu beachten?",
+    "options_de": [
+      "Bei längeren Bergabfahrten kann es zur Überhitzung der Anhängerbremse kommen",
+      "Die Auflaufbremse ist bei einer bergauf stehenden Fahrzeugkombination unwirksam",
+      "Vor dem Trennen der Fahrzeugkombination muss die Feststellbremse des Anhängers angezogen werden"
+    ],
+    "correctAnswers_de": [
+      "Bei längeren Bergabfahrten kann es zur Überhitzung der Anhängerbremse kommen",
+      "Die Auflaufbremse ist bei einer bergauf stehenden Fahrzeugkombination unwirksam",
+      "Vor dem Trennen der Fahrzeugkombination muss die Feststellbremse des Anhängers angezogen werden"
+    ],
+    "explanation_de": "Damit der Anhänger nicht wegrollt, wenn du ihn vom Zugfahrzeug trennst, solltest du die Feststellbremse des Anhängers anziehen. Die Anhängerbremse kann bei längeren Bergabfahrten überhitzen. Möglicherweise musst du in dem Fall Pausen bei der Abfahrt einlegen.\nDie Auflaufbremse wird nur aktiviert, wenn der Anhänger auf das Zugfahrzeug aufläuft. Wenn du bergauf fährst, ist das beim Bremsen möglicherweise nicht der Fall, je nachdem wie stark du bremst.",
+    "text_ar": "تقود سيارة ركوب بها مقطورة محملة بشكل كامل ومزودة بفرامل القصور الذاتي. ما هو الأمر الخاص الذي يجب الانتباه إليه؟",
+    "options_ar": [
+      "يمكن في المنحدرات الجبلية الطويلة سخونة فرامل المقطورة بشكل مفرط",
+      "تكون فرامل القصور الذاتي غير فاعلة عند وقوف المركبة بالمقطورة في اتجاه الصعود",
+      "قبل فصل المقطورة عن المركبة يجب تشغيل فرملة تثبيت المقطورة"
+    ],
+    "correctAnswers_ar": [
+      "يمكن في المنحدرات الجبلية الطويلة سخونة فرامل المقطورة بشكل مفرط",
+      "تكون فرامل القصور الذاتي غير فاعلة عند وقوف المركبة بالمقطورة في اتجاه الصعود",
+      "قبل فصل المقطورة عن المركبة يجب تشغيل فرملة تثبيت المقطورة"
+    ],
+    "explanation_ar": "بحيث لا تتدحرج المقطع الدعائي عند فصلها عن مركبة القطر ، يجب عليك وضع فرامل انتظار القلادة. يمكن لفرامل المقطورة ارتفاع درجة حرارة أثناء ركوب السفن الطويلة. في هذه الحالة ، قد تضطر إلى أخذ فترات راحة عند المغادرة.\nيتم تنشيط الفرامل الفرامل فقط عند المقطورة على مركبة القطر. إذا كنت تقود صعودًا ، فقد لا يكون هذا هو الحال عند الكبح ، اعتمادًا على مدى قوة الفرامل."
+  },
+  {
+    "id": "2.6.03-119",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you note when driving a car after coupling a trailer caravan to it?",
+    "options": [
+      "- the overtaking distance is extended",
+      "- the acceleration capacity decreases",
+      "- when taking a left or right turn, the necessary cornering radius is reduced"
+    ],
+    "correctAnswers": [
+      "- the overtaking distance is extended",
+      "- the acceleration capacity decreases"
+    ],
+    "explanation": "When overtaking, your overtaking path is extended by the length of the residential trailer. Since your vehicle accelerates less than the weight of the residential trailer, the overtaking path is also extended.",
+    "text_de": "Was ist beim Führen eines Pkws zu beachten, nachdem Sie einen Wohnanhänger angekuppelt haben?",
+    "options_de": [
+      "- verlängert sich der Überholweg",
+      "- verschlechtert sich das Beschleunigungsvermögen",
+      "- verkleinert sich der benötigte Kurvenradius beim Abbiegen"
+    ],
+    "correctAnswers_de": [
+      "- verlängert sich der Überholweg",
+      "- verschlechtert sich das Beschleunigungsvermögen"
+    ],
+    "explanation_de": "Beim Überholen verlängert sich dein Überholweg um die Länge des Wohnanhängers. Da dein Fahrzeug durch das Gewicht des Wohnanhängers schlechter beschleunigt, verlängert sich der Überholweg zusätzlich.",
+    "text_ar": "ما الذي يجب الانتباه إليه أثناء قيادة سيارة ركوب بعد قطر بيت متنقل بها؟",
+    "options_ar": [
+      "- يطيل من مسافة التجاوز",
+      "- يضعف من قوة التسريع",
+      "- يقلل من نصف قطر الانعطاف المطلوب خلال الانعطاف"
+    ],
+    "correctAnswers_ar": [
+      "- يطيل من مسافة التجاوز",
+      "- يضعف من قوة التسريع"
+    ],
+    "explanation_ar": "عند التجاوز ، يمتد مسار التجاوز بطول المقطورة السكنية. نظرًا لأن سيارتك تتسارع أقل من وزن المقطورة السكنية ، فإن مسار التجاوز يمتد أيضًا."
+  },
+  {
+    "id": "2.6.03-120",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You hold a Class B driving licence. What trailer are you allowed to tow?",
+    "options": [
+      "- up to 750 kg",
+      "- over 750 kg, if the maximum authorised mass of the vehicle combination does not exceed 3,500 kg",
+      "- of 3,500 kg"
+    ],
+    "correctAnswers": [
+      "- up to 750 kg",
+      "- over 750 kg, if the maximum authorised mass of the vehicle combination does not exceed 3,500 kg"
+    ],
+    "explanation": "Drivers with a category B driving licence may carry a trailer with a maximum permissible mass of 750 kg. As long as the maximum authorised mass of the vehicle combination does not exceed 3,500 kg, the maximum authorised mass of your trailer may also be greater than 750 kg.",
+    "text_de": "Sie besitzen eine Fahrerlaubnis der Klasse B. Welchen Anhänger dürfen Sie mitführen?",
+    "options_de": [
+      "- bis 750 kg",
+      "- über 750 kg, wenn die zulässige Gesamtmasse der Fahrzeugkombination 3.500 kg nicht überschreitet",
+      "- von 3.500 kg"
+    ],
+    "correctAnswers_de": [
+      "- bis 750 kg",
+      "- über 750 kg, wenn die zulässige Gesamtmasse der Fahrzeugkombination 3.500 kg nicht überschreitet"
+    ],
+    "explanation_de": "Fahrer mit der Führerscheinklasse B dürfen einen Anhänger mit einer zulässigen Gesamtmasse von 750 kg mitführen. Solange die zulässige Gesamtmasse der Fahrzeugkombination 3.500 kg nicht überschreitet, darf die zulässige Gesamtmasse deines Anhängers auch größer als 750 kg sein.",
+    "text_ar": "تمتلك رخصة قيادة من النوع B. ما هي المقطورة التي يجوز لك قيادتها مع مركبتك؟",
+    "options_ar": [
+      "- حتى 750 كجم",
+      "- تزيد عن 750 كجم، إذا كانت الكتلة الإجمالية المسموح بها لمجموعة المركبة لا تتجاوز 3500 كجم",
+      "- 3500 كجم"
+    ],
+    "correctAnswers_ar": [
+      "- حتى 750 كجم",
+      "- تزيد عن 750 كجم، إذا كانت الكتلة الإجمالية المسموح بها لمجموعة المركبة لا تتجاوز 3500 كجم"
+    ],
+    "explanation_ar": "يُسمح للسائقين مع فئة رخصة القيادة B بحمل مقطورة مع كتلة إجمالية مسموح بها 750 كجم. طالما أن الكتلة الإجمالية المسموح بها لمجموعة المركبات لا تتجاوز 3500 كجم ، فقد تكون الكتلة الإجمالية المسموح بها من مقطورةك أكبر من 750 كجم."
+  },
+  {
+    "id": "2.6.03-121",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can affect the driving stability of a towed trailer?",
+    "options": [
+      "A centre of gravity that is far back in the trailer",
+      "Insufficient tyre pressure in the trailer tyres",
+      "A leaking shock absorber"
+    ],
+    "correctAnswers": [
+      "A centre of gravity that is far back in the trailer",
+      "Insufficient tyre pressure in the trailer tyres",
+      "A leaking shock absorber"
+    ],
+    "explanation": "The load of a trailer should be distributed so that the center of gravity is as close as possible to the axle of the trailer. This ensures optimal driving stability and controllability of the trailer.\nA load center of gravity that is far back can have a serious impact on the driving stability of your trailer. This can cause the trailer to sway more easily during sudden steering movements or at higher speeds, increasing the risk of an accident.\nIf the tire pressure on your trailer is too low, it can affect the driving stability of your trailer. On the one hand, low tire pressure leads to poorer road grip, which makes your trailer more uncontrollable when cornering. On the other hand, low tire pressure leads to increased tire wear, which increases the risk of tire damage while driving.\nA shock absorber that is already leaking can also have a negative impact on the driving stability of your trailer. The leaking shock absorber on your trailer loses its damping properties, which can lead to unstable driving behavior and dangerous situations that are difficult to control.",
+    "text_de": "Was kann die Fahrstabilität eines mitgeführten Anhängers beeinträchtigen?",
+    "options_de": [
+      "Ein weit hinten im Anhänger liegender Ladungsschwerpunkt",
+      "Ein zu niedriger Reifenfülldruck der Anhängerreifen",
+      "Ein undichter Stoßdämpfer"
+    ],
+    "correctAnswers_de": [
+      "Ein weit hinten im Anhänger liegender Ladungsschwerpunkt",
+      "Ein zu niedriger Reifenfülldruck der Anhängerreifen",
+      "Ein undichter Stoßdämpfer"
+    ],
+    "explanation_de": "Die Ladung eines Anhängers sollte so verteilt sein, dass der Ladungsschwerpunkt möglichst nah an der Achse des Anhängers liegt. Das sorgt für eine optimale Fahrstabilität und Kontrollierbarkeit des Anhängers.\nEin weit hinten liegender Ladungsschwerpunkt kann die Fahrstabilität deines Anhängers stark beeinträchtigen. Dadurch kann der Anhänger bei plötzlichen Lenkbewegungen oder höheren Geschwindigkeiten leichter ins Schlingern geraten und die Unfallgefahr erhöhen.\nEin zu niedriger Reifendruck beim Anhänger kann die Fahrstabilität deines Anhängers beeinträchtigen. Zum einen führt der niedrige Reifendruck zu einer schlechteren Straßenhaftung, was deinen Anhänger in Kurven unkontrollierbarer macht. Zum anderen führt der niedrige Reifendruck zu einem erhöhtem Reifenverschleiß, welcher Reifenschäden während der Fahrt begünstigt.\nAuch ein bereits undichter Stoßdämpfer kann die Fahrstabilität deines Anhängers negativ beeinflussen. Der undichte Stoßdämpfer an deinem Anhänger verliert seine Dämpfungseigenschaft, was zu einem unruhigen Fahrverhalten und zu schwer kontrollierbaren Gefahrensituationen führen kann.",
+    "text_ar": "ما الذي يمكن أن يؤثر سلبًا على ثبات قيادة مقطورة مرفقة؟",
+    "options_ar": [
+      "مركز ثقل الحمولة يقع بعيدًا في نهاية المقطورة",
+      "ضغط إطارات المقطورة منخفض جدًا",
+      "مُمتصّ الصدمات غير محكم"
+    ],
+    "correctAnswers_ar": [
+      "مركز ثقل الحمولة يقع بعيدًا في نهاية المقطورة",
+      "ضغط إطارات المقطورة منخفض جدًا",
+      "مُمتصّ الصدمات غير محكم"
+    ],
+    "explanation_ar": "ينبغي توزيع حمولة المقطورة بحيث يكون مركز الثقل أقرب ما يمكن إلى محور المقطورة. وهذا يضمن استقرار القيادة الأمثل وسهولة التحكم في المقطورة.\nيمكن أن يكون لمركز ثقل التحميل الموجود في الخلف تأثير خطير على ثبات مقطورتك أثناء القيادة. وقد يتسبب ذلك في تأرجح المقطورة بسهولة أكبر أثناء حركات التوجيه المفاجئة أو عند السرعات العالية، مما يزيد من خطر وقوع حادث.\nإذا كان ضغط الإطارات في مقطورتك منخفضًا جدًا، فقد يؤثر ذلك على ثبات قيادة مقطورتك. من ناحية، يؤدي انخفاض ضغط الإطارات إلى ضعف السيطرة على الطريق، مما يجعل المقطورة الخاصة بك غير قابلة للتحكم عند المنعطفات. ومن ناحية أخرى، يؤدي انخفاض ضغط الإطارات إلى زيادة تآكل الإطارات، مما يزيد من خطر تلف الإطارات أثناء القيادة.\nيمكن أيضًا أن يكون لممتص الصدمات الذي يتسرب بالفعل تأثير سلبي على ثبات قيادة المقطورة الخاصة بك. يفقد ممتص الصدمات المتسرب الموجود في المقطورة خصائصه التخميدية، مما قد يؤدي إلى سلوك قيادة غير مستقر ومواقف خطيرة يصعب السيطرة عليها."
+  },
+  {
+    "id": "2.6.03-301",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum permissible weight of a trailer behind a truck of 10 t permissible total mass with continuous brake system?",
+    "options": [
+      "15 t",
+      "10 t",
+      "20 t"
+    ],
+    "correctAnswers": [
+      "15 t"
+    ],
+    "explanation": "A trailer behind a truck with 10 tons maximum permissible weight with a continuous braking system must not exceed 15 tons weigh.",
+    "text_de": "Wie schwer darf ein Anhänger hinter einem Lkw mit 10 t zulässiger Gesamtmasse bei durchgehender Bremsanlage höchstens sein?",
+    "options_de": [
+      "15 t",
+      "10 t",
+      "20 t"
+    ],
+    "correctAnswers_de": [
+      "15 t"
+    ],
+    "explanation_de": "Ein Anhänger hinter einem Lkw mit 10 t zulässiger Gesamtmasse mit einer durchgehender Bremsanlage darf höchstens 15 t wiegen.",
+    "text_ar": "ما هو الحد الأقصى المسموح به لمقطورة تجرها شاحنة يبلغ وزنها الكلي المرخّص به 10 طن عند توافر نظام مستمر للفرملة؟",
+    "options_ar": [
+      "15 طن",
+      "10 طن",
+      "20 طن"
+    ],
+    "correctAnswers_ar": [
+      "15 طن"
+    ],
+    "explanation_ar": "ومقطورة وراء شاحنة مع 10 ألف طن الوزن الأقصى المسموح به مع نظام الكبح المستمر يجب ألا يتجاوز 15 طن وزن. - A trailer behind a truck with 10 tons maximum permissible weight with a continuous braking system must not exceed 15 tons weigh. - Ein Anhänger hinter einem Lkw mit 10 t zulässiger Gesamtmasse mit einer durchgehender Bremsanlage darf höchstens 15 t wiegen."
+  },
+  {
+    "id": "2.6.03-302",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which masses (weights) must be applied in a ratio for the calculation of the maximum permissible towed load behind a truck (continuous brake system)?",
+    "options": [
+      "Ratio of the permissible total mass of the truck to the actual mass of the trailer",
+      "Ratio of the actual mass of the truck to the permissible total mass of the trailer",
+      "Ratio of the permissible total mass of the truck to the permissible total mass of the trailer"
+    ],
+    "correctAnswers": [
+      "Ratio of the permissible total mass of the truck to the actual mass of the trailer"
+    ],
+    "explanation": "Here you have to calculate the maximum authorized mass of the truck to the actual mass of the trailer.",
+    "text_de": "Welche Massen (Gewichte) sind für die Berechnung der höchstzulässigen Anhängelast hinter einem Lkw (durchgehende Bremsanlage) ins Verhältnis zu setzen?",
+    "options_de": [
+      "Zulässige Gesamtmasse des Lkws zur tatsächlichen Masse des Anhängers",
+      "Tatsächliche Masse des Lkws zur zulässigen Gesamtmasse des Anhängers",
+      "Zulässige Gesamtmasse des Lkws zur zulässigen Gesamtmasse des Anhängers"
+    ],
+    "correctAnswers_de": [
+      "Zulässige Gesamtmasse des Lkws zur tatsächlichen Masse des Anhängers"
+    ],
+    "explanation_de": "Hier musst du die zulässige Gesamtmasse des Lkw zur tatsächlichen Masse des Anhängers berechnen.",
+    "text_ar": "أي كتل (أوزان) يجب وضعها في العلاقة النسبية لحساب قدرة السحب القصوى المرخّص بها للشاحنة (نظام مستمر للفرملة)؟",
+    "options_ar": [
+      "الوزن الكلي المرخّص للشاحنة على الوزن الفعلي للمقطورة",
+      "الوزن الفعلي للشاحنة على الوزن الكلي المرخّص للمقطورة",
+      "الوزن الكلي المرخّص للشاحنة على الوزن الكلي المرخّص للمقطورة"
+    ],
+    "correctAnswers_ar": [
+      "الوزن الكلي المرخّص للشاحنة على الوزن الفعلي للمقطورة"
+    ],
+    "explanation_ar": "هنا لديك لحساب الحد الأقصى للكتلة معتمد من الشاحنة إلى الكتلة الفعلية للمقطورة. - Here you have to calculate the maximum authorized mass of the truck to the actual mass of the trailer. - Hier musst du die zulässige Gesamtmasse des Lkw zur tatsächlichen Masse des Anhängers berechnen."
+  },
+  {
+    "id": "2.6.03-303",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum permissible towed load behind a truck (continuous brake system)?",
+    "options": [
+      "Not more than 1.5 times the permissible total mass of the truck",
+      "Not more than the permissible total mass of the truck",
+      "Not more than the empty mass of the truck"
+    ],
+    "correctAnswers": [
+      "Not more than 1.5 times the permissible total mass of the truck"
+    ],
+    "explanation": "The towable behind a truck must not be greater than 1.5 times the maximum mass of the truck to be.",
+    "text_de": "Wie groß darf die Anhängelast hinter einem Lkw (durchgehende Bremsanlage) höchstens sein?",
+    "options_de": [
+      "Nicht größer als das 1,5-Fache der zulässigen Gesamtmasse des Lkws",
+      "Nicht größer als die zulässige Gesamtmasse des Lkws",
+      "Nicht größer als die Leermasse des Lkws"
+    ],
+    "correctAnswers_de": [
+      "Nicht größer als das 1,5-Fache der zulässigen Gesamtmasse des Lkws"
+    ],
+    "explanation_de": "Die Anhängelast hinter einem Lkw darf nicht größer als das 1,5 fache der zulässigen Gesamtmasse des Lkw sein.",
+    "text_ar": "ما هي القيمة القصوى لقدرة سحب الشاحنة (حِمل مقطورة الشاحنة) (نظام مستمر للفرملة)؟",
+    "options_ar": [
+      "ليس أكثر من 1,5 ضعف من الوزن الكلي المرخّص للشاحنة",
+      "ليس أكثر من الوزن الكلي المرخّص للشاحنة",
+      "ليس أكثر من الوزن الفارغ للشاحنة"
+    ],
+    "correctAnswers_ar": [
+      "ليس أكثر من 1,5 ضعف من الوزن الكلي المرخّص للشاحنة"
+    ],
+    "explanation_ar": "وTOWABLE وراء الشاحنة يجب ألا تكون أكبر من 1.5 مرات كتلة القصوى من الشاحنة أن يكون. - The towable behind a truck must not be greater than 1.5 times the maximum mass of the truck to be. - Die Anhängelast hinter einem Lkw darf nicht größer als das 1,5 fache der zulässigen Gesamtmasse des Lkw sein."
+  },
+  {
+    "id": "2.6.03-304",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum permissible towed load behind a truck with a permissible total mass of 15 t (continuous brake system)?",
+    "options": [],
+    "correctAnswers": [
+      "22,5"
+    ],
+    "explanation": "The trailer load must not weigh more than 22.5 t, when you drive a truck with a gross vehicle weight of 15 tonnes.",
+    "text_de": "Wie groß darf die Anhängelast hinter einem Lkw mit einer zulässigen Gesamtmasse von 15 t (durchgehende Bremsanlage) höchstens sein?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "22,5"
+    ],
+    "explanation_de": "Die Anhängerlast darf höchstens 22,5 t wiegen, wenn du einen Lkw mit einer zulässigen Gesamtmasse von 15 t fährst.",
+    "text_ar": "ما هي القيمة القصوى لحِمل مقطورة شاحنة (قدرة السحب) عندما يبلغ الوزن الكلي المرخّص به للشاحنة 15 طن (نظام مستمر للفرملة)؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "22,5"
+    ],
+    "explanation_ar": "الحمل مقطورة يجب ألا يزيد وزنها عن 22.5 طن، عندما كنت تقود شاحنة مع سيارة الوزن الإجمالي من 15 طنا. - The trailer load must not weigh more than 22.5 t, when you drive a truck with a gross vehicle weight of 15 tonnes. - Die Anhängerlast darf höchstens 22,5 t wiegen, wenn du einen Lkw mit einer zulässigen Gesamtmasse von 15 t fährst."
+  },
+  {
+    "id": "2.6.03-306",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the special features of semi-trailer trucks with short coupling systems?",
+    "options": [
+      "The cornering characteristics of these units are different from conventional articulated trucks",
+      "The coupling device is subject to a higher level of wear",
+      "The useful loading area is bigger than that of an articulated truck with a conventional coupling device"
+    ],
+    "correctAnswers": [
+      "The cornering characteristics of these units are different from conventional articulated trucks",
+      "The coupling device is subject to a higher level of wear",
+      "The useful loading area is bigger than that of an articulated truck with a conventional coupling device"
+    ],
+    "explanation": "Here you have to consider all the special features. The cornering characteristics of these trains differ from conventional road trains. The connecting device is subject to greater wear and the useful loading area is greater than in a comparable articulated with conventional connecting means.",
+    "text_de": "Welche Besonderheiten weisen Lastzüge mit Kurzkuppelsystemen auf?",
+    "options_de": [
+      "Die Kurvenlaufeigenschaften dieser Züge unterscheiden sich von denen herkömmlicher Gliederzüge",
+      "Die Verbindungseinrichtung unterliegt einem höheren Verschleiß",
+      "Die nutzbare Ladefläche ist größer als bei einem vergleichbaren Gliederzug mit herkömmlicher Verbindungseinrichtung"
+    ],
+    "correctAnswers_de": [
+      "Die Kurvenlaufeigenschaften dieser Züge unterscheiden sich von denen herkömmlicher Gliederzüge",
+      "Die Verbindungseinrichtung unterliegt einem höheren Verschleiß",
+      "Die nutzbare Ladefläche ist größer als bei einem vergleichbaren Gliederzug mit herkömmlicher Verbindungseinrichtung"
+    ],
+    "explanation_de": "Hier musst du alle Besonderheiten beachten. Die Kurvenlaufeigenschaften dieser Züge unterscheiden sich von denen herkömmlicher Gliederzüge. Die Verbindungseinrichtung unterliegt einem höheren Verschleiß und die nutzbare Ladefläche ist größer als bei einem vergleichbaren Gliederzug mit herkömmlicher Verbindungseinrichtung.",
+    "text_ar": "ما هي الخواص التي تتميز بها الشاحنات ذات المقطورتين بنظام القطر القصير؟",
+    "options_ar": [
+      "خواص الحركة في المنعرجات بهذا القطارات تختلف عن مثيلاتها في القاطرات الاقتصادية",
+      "تتعرض وحدة التوصيل للاستهلاك الشديد",
+      "مساحة الشحن القابلة للاستخدام أكبر من تلك الموجودة في مثيلاتها في القاطرات الاقتصادية"
+    ],
+    "correctAnswers_ar": [
+      "خواص الحركة في المنعرجات بهذا القطارات تختلف عن مثيلاتها في القاطرات الاقتصادية",
+      "تتعرض وحدة التوصيل للاستهلاك الشديد",
+      "مساحة الشحن القابلة للاستخدام أكبر من تلك الموجودة في مثيلاتها في القاطرات الاقتصادية"
+    ],
+    "explanation_ar": "هنا لديك للنظر في جميع السمات الخاصة. خصائص الاستحواذ هذه القطارات تختلف عن القطارات الطريق التقليدية. وجهاز اتصال غير خاضعة لارتداء أكبر ومنطقة التحميل المفيدة أكبر مما كانت عليه في مقارنة مفصلية مع وسائل ربط التقليدية. - Here you have to consider all the special features. The cornering characteristics of these trains differ from conventional road trains. The connecting device is subject to greater wear and the useful loading area is greater than in a comparable articulated with conventional connecting means. - Hier musst du alle Besonderheiten beachten. Die Kurvenlaufeigenschaften dieser Züge unterscheiden sich von denen herkömmlicher Gliederzüge. Die Verbindungseinrichtung unterliegt einem höheren Verschleiß und die nutzbare Ladefläche ist größer als bei einem vergleichbaren Gliederzug mit herkömmlicher Verbindungseinrichtung."
+  },
+  {
+    "id": "2.6.03-307",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to couple on a multiple-axle trailer. What must you ensure?",
+    "options": [
+      "The trailer must be secured against rolling away",
+      "No one may be allowed to remain between the motor vehicle and the trailer",
+      "The brake lines must be connected just before docking"
+    ],
+    "correctAnswers": [
+      "The trailer must be secured against rolling away",
+      "No one may be allowed to remain between the motor vehicle and the trailer"
+    ],
+    "explanation": "If you want to Hitch a multiaxial trailer, you need the trailer from rolling away and there must be no people between the motor vehicle and trailer.",
+    "text_de": "Sie möchten einen mehrachsigen Anhänger ankuppeln. Worauf müssen Sie achten?",
+    "options_de": [
+      "Der Anhänger muss gegen Wegrollen gesichert werden",
+      "Es dürfen sich keine Personen zwischen Kraftfahrzeug und Anhänger befinden",
+      "Die Bremsanschlüsse müssen bereits kurz vor dem Ankuppeln verbunden werden"
+    ],
+    "correctAnswers_de": [
+      "Der Anhänger muss gegen Wegrollen gesichert werden",
+      "Es dürfen sich keine Personen zwischen Kraftfahrzeug und Anhänger befinden"
+    ],
+    "explanation_de": "Wenn du einen mehrachsigen Anhänger ankuppeln möchtest, musst du den Anhänger gegen Wegrollen sichern und es dürfen sich keine Personen zwischen Kraftfahrzeug und Anhänger befinden.",
+    "text_ar": "ترغب في قطر مقطورة متعددة المحاور. ما الذي يجب عليك الانتباه إليه؟",
+    "options_ar": [
+      "يجب تأمين المقطورة ضد التدحرج",
+      "لا يُسمح بتواجد أشخاص بيت المركبة والمقطورة",
+      "يجب توصيل وصلات الفرملة قبل القطر"
+    ],
+    "correctAnswers_ar": [
+      "يجب تأمين المقطورة ضد التدحرج",
+      "لا يُسمح بتواجد أشخاص بيت المركبة والمقطورة"
+    ],
+    "explanation_ar": "إذا كنت تريد أن عقبة مقطورة عديد المحاور، كنت في حاجة إلى مقطورة من المتداول بعيدا ويجب أن يكون هناك شخص بين سيارات ومقطورة. - If you want to Hitch a multiaxial trailer, you need the trailer from rolling away and there must be no people between the motor vehicle and trailer. - Wenn du einen mehrachsigen Anhänger ankuppeln möchtest, musst du den Anhänger gegen Wegrollen sichern und es dürfen sich keine Personen zwischen Kraftfahrzeug und Anhänger befinden."
+  },
+  {
+    "id": "2.6.03-308",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to tow a trailer. What must you note regarding the electric cable between the towing vehicle and the trailer?",
+    "options": [
+      "The electric coupling devices may not be damaged",
+      "The onboard voltage of the towing vehicle and trailer must match one another",
+      "The proper functioning of the lighting systems of the combination vehicle must be checked prior to the journey"
+    ],
+    "correctAnswers": [
+      "The electric coupling devices may not be damaged",
+      "The onboard voltage of the towing vehicle and trailer must match one another",
+      "The proper functioning of the lighting systems of the combination vehicle must be checked prior to the journey"
+    ],
+    "explanation": "",
+    "text_de": "Sie möchten einen Anhänger mitführen. Was müssen Sie hinsichtlich der elektrischen Verbindung zwischen Zugfahrzeug und Anhänger beachten?",
+    "options_de": [
+      "Die elektrischen Verbindungseinrichtungen dürfen nicht beschädigt sein",
+      "Die Bordspannung von Zugfahrzeug und Anhänger muss aufeinander abgestimmt sein",
+      "Die Funktion der Beleuchtungseinrichtungen der Fahrzeugkombination muss vor Fahrtantritt überprüft werden"
+    ],
+    "correctAnswers_de": [
+      "Die elektrischen Verbindungseinrichtungen dürfen nicht beschädigt sein",
+      "Die Bordspannung von Zugfahrzeug und Anhänger muss aufeinander abgestimmt sein",
+      "Die Funktion der Beleuchtungseinrichtungen der Fahrzeugkombination muss vor Fahrtantritt überprüft werden"
+    ],
+    "explanation_de": "",
+    "text_ar": "ترغب في اصطحاب مقطورة معك. ما الذي يجب عليك الانتباه إليه بخصوص التوصيلة الكهربائية بين السيارة القاطرة والمقطورة؟",
+    "options_ar": [
+      "يجب ألا تكون التوصيلات الكهربائية تالفة",
+      "يجب أن يكون الجهد الكهربي للمركبة للسيارة القاطرة والمقطورة متوائمين مع بعضهما البعض",
+      "يجب فحص وظيفة معدات إضاءة قافلة القطر قبل البدء بالرحلة"
+    ],
+    "correctAnswers_ar": [
+      "يجب ألا تكون التوصيلات الكهربائية تالفة",
+      "يجب أن يكون الجهد الكهربي للمركبة للسيارة القاطرة والمقطورة متوائمين مع بعضهما البعض",
+      "يجب فحص وظيفة معدات إضاءة قافلة القطر قبل البدء بالرحلة"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.6.03-401",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum number of trailers with overrun brakes and speed signs of 25 km/h you may tow with a truck tractor having a maximum speed of 32 km/h determined by its construction?",
+    "options": [],
+    "correctAnswers": [
+      "2"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie viele Anhänger mit Auflaufbremse und mit Geschwindigkeitsschildern für 25 km/h dürfen Sie höchstens hinter einer Zugmaschine mitführen, deren bauartbestimmte Höchstgeschwindigkeit nicht mehr als 32 km/h beträgt?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "2"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو العدد الأقصى من المقطورات المجهزة بفرامل ذاتية (مكابح عطالة المقطورة) والتي تحمل لوحات سرعة 25 كيلومتر/ساعة يُسمح لك بسحبها خلف قاطرة سرعتها القصوى المتعلقة بنوع المركبة لا تتجاوز 32 كيلومتر/ساعة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "2"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.03-402",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you may drive with a combination of vehicles which consists of a truck and two trailers with overrun brakes?",
+    "options": [],
+    "correctAnswers": [
+      "25"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie schnell dürfen Sie mit einem Zug höchstens fahren, der aus einer Zugmaschine und 2 Anhängern mit Auflaufbremse besteht?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "25"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي السرعة القصوى التي يُسمح لك بها قيادة قاطرة تجر خلفها مقطورتين مزودتين بفرامل ذاتية (مكابح عطالة المقطورة)؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "25"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.03-403",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You wish to tow two trailers with overrun brakes, which are exempt from registration, with your agricultural truck tractor having a maximum speed of 32 km/h determined by its construction. What must you remember?",
+    "options": [
+      "'Every trailer must have a speed sign \"25\"'",
+      "Every trailer must have an official registration plate",
+      "The maximum permitted speed for this combination of vehicles is 32 km/h"
+    ],
+    "correctAnswers": [
+      "'Every trailer must have a speed sign \"25\"'"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie wollen hinter Ihrer landwirtschaftlichen Zugmaschine mit einer bauartbestimmten Höchstgeschwindigkeit von 32 km/h zwei zulassungsfreie Anhänger mit Auflaufbremse mitführen. Was müssen Sie dabei beachten?",
+    "options_de": [
+      "Jeder Anhänger muss mit einem Geschwindigkeitsschild \"25\" gekennzeichnet sein",
+      "Jeder Anhänger muss ein amtliches Kennzeichen haben",
+      "Die zulässige Höchstgeschwindigkeit für diesen Zug ist 32 km/h"
+    ],
+    "correctAnswers_de": [
+      "Jeder Anhänger muss mit einem Geschwindigkeitsschild \"25\" gekennzeichnet sein"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "تريد سحب مقطورتين مزودتين بفرامل ذاتية (مكابح عطالة المقطورة) وغير ملزمتين بالترخيص خلف قاطرة زراعية سرعتها القصوى المتعلقة بنوعها تعادل 32 كيلومتر/ساعة. علام يجب عليك الإنتباه؟",
+    "options_ar": [
+      "'يجب أن تتم الإشارة لكل مقطورة بلوحة سرعة \"25\"'",
+      "يجب أن تحمل كل مقطورة لوحة أرقام رسمية",
+      "تبلغ السرعة القصوى المرخّصة لهذه القاطرة مع المقطورات 32 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "'يجب أن تتم الإشارة لكل مقطورة بلوحة سرعة \"25\"'"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.03-404",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum number of trailers with overrun brakes, exempt from registration, you may tow with a truck tractor having a maximum speed of 32 km/h determined by its construction?",
+    "options": [
+      "'Two trailers, if equipped with speed signs \"25\"'",
+      "One trailer, if the speed of 32 km/h is not exceeded",
+      "Two trailers, if the speed of 32 km/h is not exceeded"
+    ],
+    "correctAnswers": [
+      "'Two trailers, if equipped with speed signs \"25\"'"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie viele zulassungsfreie Anhänger mit Auflaufbremse dürfen hinter einer Zugmaschine mit einer bauartbestimmten Höchstgeschwindigkeit von 32 km/h höchstens mitgeführt werden?",
+    "options_de": [
+      "Zwei Anhänger, wenn diese mit Geschwindigkeitsschildern \"25\" gekennzeichnet sind",
+      "Ein Anhänger, wenn nicht schneller als 32 km/h gefahren wird",
+      "Zwei Anhänger, wenn nicht schneller als 32 km/h gefahren wird"
+    ],
+    "correctAnswers_de": [
+      "Zwei Anhänger, wenn diese mit Geschwindigkeitsschildern \"25\" gekennzeichnet sind"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو العدد الأقصى من المقطورات التي لا تحتاج ترخيصاً والمجهزة بفرامل ذاتية (مكابح عطالة المقطورة) يُسمح بسحبها خلف قاطرة سرعتها القصوى المتعلقة بنوع المركبة لا تتجاوز 32 كيلومتر/ساعة؟",
+    "options_ar": [
+      "'مقطورتين، عندما يُشار إليها بلوحات سرعة \"25\"'",
+      "مقطورة واحدة، عندما تتم القيادة بسرعة لا تتجاوز 32 كيلومتر/ساعة",
+      "مقطورتين، عندما تتم القيادة بسرعة لا تتجاوز 32 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "'مقطورتين، عندما يُشار إليها بلوحات سرعة \"25\"'"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.03-405",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum number of trailers with overrun brakes are you allowed to tow with a truck tractor when you intend to drive the truck/trailer combination at a speed of more than 25 km/h?",
+    "options": [],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie viele Anhänger mit Auflaufbremse dürfen hinter einer Zugmaschine höchstens mitgeführt werden, wenn die Zugkombination mit mehr als 25 km/h gefahren werden soll?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "1"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو العدد الأقصى من المقطورات المجهزة بفرامل ذاتية (مكابح عطالة المقطورة) يُسمح لك بسحبها عندما تتم قيادة القاطرة مع المقطورات بسرعة تزيد عن 25 كيلومتر/ساعة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "1"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.03-406",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A single-axle trailer has an actual gross weight of 600 kg. What is the minimum possible vertical load?",
+    "options": [
+      "24 kg (= 4%)",
+      "60 kg (= 10%)",
+      "90 kg (= 15%)"
+    ],
+    "correctAnswers": [
+      "24 kg (= 4%)"
+    ],
+    "explanation": "The bearing load is the mass that rests on the coupling device of the towing vehicle. To determine it, the car driver can place a piece of wood or a pipe underneath the coupling point of the trailer and place a bathroom scale underneath. The bearing load is displayed. The minimum load to be carried by the towing vehicle shall not be less than 4% of the trailer's total weight for trailers with a gross vehicle weight of not more than 3.5 tons. However, a minimum load of 25 kg is sufficient. In this example, the minimum support load is 24 kg. When loading the trailer, you, as a car driver, must be careful not to undercut or exceed the minimum and maximum permitted load. By shifting the load, you can influence the bearing load.",
+    "text_de": "Ein einachsiger Anhänger hat eine tatsächliche Gesamtmasse von 600 kg. Wie groß muss die Stützlast mindestens sein?",
+    "options_de": [
+      "24 kg (= 4 %)",
+      "60 kg (= 10 %)",
+      "90 kg (= 15 %)"
+    ],
+    "correctAnswers_de": [
+      "24 kg (= 4 %)"
+    ],
+    "explanation_de": "Stützlast ist diejenige Masse, die auf der Anhängerkupplung des ziehenden Fahrzeugs aufliegt. Um sie zu ermitteln, kann der/die Kfz-FahrerIn unter den Kupplungspunkt des waagerecht stehenden Anhängers ein Holzstück oder ein Rohr stellen und darunter eine Personenwaage platzieren. Angezeigt wird dann die Stützlast. Die vom Zugfahrzeug aufzunehmende Mindeststützlast darf bei Anhängern mit einem zulässigen Gesamtgewicht von nicht mehr als 3,5 Tonnen nicht weniger als 4 % des Gesamtgewichts des Anhängers betragen. Eine Mindeststützlast von 25 kg ist jedoch ausreichend. In diesem Beispiel beträgt die Mindeststützlast 24 kg. Wenn Sie den Anhänger beladen, müssen Sie als Kfz-FahrerIn darauf achten, die minimal und maximal zulässige Stützlast nicht zu unter- bzw. zu überschreiten. Durch das Verschieben der Ladung können Sie die Stützlast beeinflussen.",
+    "text_ar": "يبلغ الوزن الكلي الفعلي لمقطورة ذات محور واحد 600 كيلوغرام. كم يجب أن يكون مقدار حمل الإتكاء على الأقل؟",
+    "options_ar": [
+      "24 كيلوغرام (= 4 %)",
+      "60 كيلوغرام (= 10 %)",
+      "90 كيلوغرام (= 15 %)"
+    ],
+    "correctAnswers_ar": [
+      "24 كيلوغرام (= 4 %)"
+    ],
+    "explanation_ar": "يقصد بالحمل على وصلات الاقتران الكتلة الكاملة التي تتحملها قارنة المقطورة بالمركبة التي تقوم بالجر. ولتحديد تلك الكتلة يمكن لقائد المركبة أن يقوم بوضع قطعة خشبية أو أنبوب أسفل نقطة الاقتران بالمقطورة المتوقفة بشكل أفقي ووضع ميزان حمام أسفلها. يتم حينها عرض الحمل على وصلات الاقتران. يجب أن يكون الحمل الزائد لوصلات الاقتران بعربة الجر المزودة بمقطورة لا يزيد عن وزن الحمولة المقررة والتي تقدر بـ 3,5 طن ليس أقل من 4% من الوزن الإجمالي للمقطورة. ويكون أيضا مسموحا بـ 25 كجم كأقل وزن لحمل وصلات الاقتران. في هذا المثال يبلغ أقل وزن لحمل وصلات الاقتران 24 كجم. إذا قمت بتحميل المقطورة، يجب عليك كقائد مركبة الانتباه إلى عدم تجاوز الحد الأقصى أو الانخفاض عن الحد الأدنىلوزن لالحمل المقرر. وعن طريق إزاحة الحمولة يمكنك التأثير على حمل وصلات الاقتران."
+  },
+  {
+    "id": "2.6.03-408",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving an agricultural tractor with a maximum design speed of 40 km/h. You want to tow a type-approval-exempt trailer behind this tractor. What must you bear in mind here?",
+    "options": [
+      "The maximum permissible speed for this combination vehicle is 25 km/h",
+      "A “25” speed sign must be displayed on the trailer",
+      "The trailer must have its own registered licence plate"
+    ],
+    "correctAnswers": [
+      "The maximum permissible speed for this combination vehicle is 25 km/h",
+      "A “25” speed sign must be displayed on the trailer"
+    ],
+    "explanation": "To increase the transport capacity, two trailers can be driven behind one tractor. The maximum permitted speed must not exceed 25 km/h and the trailers must be marked with a speed sign \"25\".",
+    "text_de": "Sie fahren eine landwirtschaftliche Zugmaschine mit einer bauartbestimmten Höchstgeschwindigkeit von 40 km/h. Hinter dieser Zugmaschine möchten Sie einen zulassungsfreien Anhänger mitführen. Was müssen Sie dabei beachten?",
+    "options_de": [
+      "Die zulässige Höchstgeschwindigkeit für diese Fahrzeugkombination beträgt 25 km/h",
+      "Der Anhänger muss mit einem Geschwindigkeitsschild „25“ gekennzeichnet sein",
+      "Der Anhänger muss ein eigenes amtliches Kennzeichen haben"
+    ],
+    "correctAnswers_de": [
+      "Die zulässige Höchstgeschwindigkeit für diese Fahrzeugkombination beträgt 25 km/h",
+      "Der Anhänger muss mit einem Geschwindigkeitsschild „25“ gekennzeichnet sein"
+    ],
+    "explanation_de": "Zur Erhöhung der Transportkapazitäten können zwei Anhänger hinter einer Zugmaschine gefahren werden. Die zulässige Höchstgeschwindigkeit darf 25 km/h nicht überschreiben und die Anhänger müssen mit einem Geschwindigkeitsschild „25“ gekennzeichnet sein.",
+    "text_ar": "تقود جرارًا زراعيًا بسرعة قصوى طرازية قدرها 40 كلم/س. وترغب في جر مقطورة مُعفاة من الرخصة خلف هذا الجرار. ما الذي يجب عليك الانتباه إليه حينها؟",
+    "options_ar": [
+      "تبلغ السرعة القصوى المسموح بها للجرار بالمقطورة 25 كلم/س",
+      "يجب وضع علامة على المقطورة تشير إلى \"السرعة القصوى 25\"",
+      "يجب أن تحمل المقطورة لوحة مرورية رمية خاصة بها"
+    ],
+    "correctAnswers_ar": [
+      "تبلغ السرعة القصوى المسموح بها للجرار بالمقطورة 25 كلم/س",
+      "يجب وضع علامة على المقطورة تشير إلى \"السرعة القصوى 25\""
+    ],
+    "explanation_ar": "لزيادة قدرة النقل ، يمكن قيادة مقطورتين خلف جرار واحد. يجب ألا تتجاوز السرعة القصوى المسموح بها 25 كم / ساعة ويجب أن يتم تمييز المقطورات بعلامة السرعة \"25\"."
+  },
+  {
+    "id": "2.6.03-409",
+    "categoryId": "2.6.03",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving an agricultural tractor with a maximum design speed of 40 km/h. You are permitted to tow what maximum number of trailers that have a maximum permissible speed of 25 km/h?",
+    "options": [],
+    "correctAnswers": [
+      "2"
+    ],
+    "explanation": "To increase the transport capacity, two trailers can be driven behind one tractor. The maximum permitted speed must not exceed 25 km/h and the trailers must be marked with a speed sign \"25\".",
+    "text_de": "Sie fahren eine landwirtschaftliche Zugmaschine mit einer bauartbedingten Höchstgeschwindigkeit von 40 km/h. Wie viele Anhänger mit einer zulässigen Höchstgeschwindigkeit von 25 km/h dürfen Sie höchstens mitführen?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "2"
+    ],
+    "explanation_de": "Zur Erhöhung der Transportkapazitäten können zwei Anhänger hinter einer Zugmaschine gefahren werden. Die zulässige Höchstgeschwindigkeit darf 25 km/h nicht überschreiben und die Anhänger müssen mit einem Geschwindigkeitsschild „25“ gekennzeichnet sein.",
+    "text_ar": "تقود جرارًا زراعيًا بسرعة قصوى صناعية مشروطة قدرها 40 كلم/س. ما هو العدد الأقصى للمقطورات التي يمكنك جرها بالسرعة القصوى المسموح بها وقدرها 25 كلم/س؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "2"
+    ],
+    "explanation_ar": "لزيادة قدرة النقل ، يمكن قيادة مقطورتين خلف جرار واحد. يجب ألا تتجاوز السرعة القصوى المسموح بها 25 كم / ساعة ويجب أن يتم تمييز المقطورات بعلامة السرعة \"25\"."
+  }
+]

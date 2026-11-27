@@ -1,0 +1,693 @@
+[
+  {
+    "id": "1.1.01-001",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you understand by defensive driving?",
+    "options": [
+      "Not insisting on your rights",
+      "Allowing for other people's mistakes",
+      "Stopping as a precaution at every crossroads"
+    ],
+    "correctAnswers": [
+      "Not insisting on your rights",
+      "Allowing for other people's mistakes"
+    ],
+    "explanation": "Defensive driving means that, on the one hand, you do not insist on your right of way in road traffic and, on the other hand, you also take into account potential mistakes made by other road users. Therefore, you do not have to drive over-cautiously - this could in turn pose a danger of its own and impede the flow of traffic. Driving defensively means preparing yourself as well as possible for dangers emanating from yourself or from outside and thus averting them in good time. You can achieve this, for example, by braking early enough to avoid a rear-end collision in front of traffic lights. Generally driving slower protects you against drivers who misjudge a traffic light phase in the heat of the moment or confuse left and right.",
+    "text_de": "Was versteht man unter defensivem Fahren?",
+    "options_de": [
+      "Nicht auf dem eigenen Recht bestehen",
+      "Mit Fehlern anderer rechnen",
+      "Vorsorglich an jeder Kreuzung anhalten"
+    ],
+    "correctAnswers_de": [
+      "Nicht auf dem eigenen Recht bestehen",
+      "Mit Fehlern anderer rechnen"
+    ],
+    "explanation_de": "Defensives Fahren bedeutet, dass Sie im Straßenverkehr einerseits nicht auf Ihrem Vorrecht beharren und andererseits auch potenzielle Fehler der anderen Verkehrsteilnehmer in Betracht ziehen. Deshalb müssen Sie nicht übervorsichtig fahren – dies könnte wiederum eine eigene Gefahr darstellen und den Verkehrsfluss behindern. Defensiv zu fahren heißt, sich auf Gefahren, die von Ihnen selbst ausgehen oder von außen drohen, bestmöglich vorzubereiten und sie so rechtzeitig abzuwenden. Dies erreichen Sie zum Beispiel, indem Sie früh genug bremsen, um einen Auffahrunfall vor einer Ampel zu vermeiden. Generell langsamer zu fahren, schützt Sie gegenüber Fahrern, die im Eifer des Gefechts eine Ampelphase falsch beurteilen oder links und rechts verwechseln.",
+    "text_ar": "ماذا تعني السياقة الوقائية؟",
+    "options_ar": [
+      "عدم التمسك بالحق الشخصي",
+      "توقع أخطاء الآخرين",
+      "التوقف عند كل تقاطع من باب الاحتياط"
+    ],
+    "correctAnswers_ar": [
+      "عدم التمسك بالحق الشخصي",
+      "توقع أخطاء الآخرين"
+    ],
+    "explanation_ar": "تعني القيادة الدفاعية ، من ناحية ، أنك لا تصر على امتيازك على الطريق ، ومن ناحية أخرى ، يمكنك أيضًا التفكير في الأخطاء المحتملة التي يرتكبها مستخدمو الطريق الآخرون. لهذا السبب ليس من الضروري أن تكون مفرطًا في الحذر - فقد يكون ذلك بمثابة مسؤوليتك الخاصة ويعيق تدفق حركة المرور. القيادة الدفاعية تعني الاستعداد للمخاطر التي تأتي من نفسك أو التي تهددك من الخارج وتجنبها في الوقت المناسب. يمكن تحقيق ذلك ، على سبيل المثال ، عن طريق الكبح مبكرًا بما يكفي لتجنب الاصطدام الخلفي أمام إشارة المرور. يقودك القيادة الأبطأ بشكل عام إلى حمايتك من السائقين الذين يسيئون تقدير مرحلة إشارة المرور في حرارة اللحظة أو يخلطونها بين اليسار واليمين."
+  },
+  {
+    "id": "1.1.01-002",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can be the causes of rear-end collisions?",
+    "options": [
+      "Unexpectedly heavy braking",
+      "Inattentiveness",
+      "Driving too close behind the vehicle in front"
+    ],
+    "correctAnswers": [
+      "Unexpectedly heavy braking",
+      "Inattentiveness",
+      "Driving too close behind the vehicle in front"
+    ],
+    "explanation": "There are several possible scenarios that lead to rear-end collisions. If someone brakes too suddenly and unexpectedly, a collision can occur. Tailgating is also a common cause of rear-end collisions, especially if the driver behind is distracted and unfocused. A sufficiently large safety distance can help to avoid such risks.",
+    "text_de": "Was kann zu Auffahrunfällen führen?",
+    "options_de": [
+      "Unerwartet starkes Bremsen",
+      "Unaufmerksamkeit",
+      "Zu dichtes Auffahren"
+    ],
+    "correctAnswers_de": [
+      "Unerwartet starkes Bremsen",
+      "Unaufmerksamkeit",
+      "Zu dichtes Auffahren"
+    ],
+    "explanation_de": "Es gibt mehrere mögliche Szenarien, die zu Auffahrunfällen führen. Bremst jemand zu plötzlich und überraschend, kann es zu einem Zusammenstoß kommen. Zu dichtes Auffahren ist ebenfalls ein häufiger Grund für Auffahrunfälle, besonders wenn der hintere Fahrer abgelenkt und unkonzentriert ist. Ein genügend großer Sicherheitsabstand kann helfen, solche Risiken zu vermeiden.",
+    "text_ar": "ما الذي يمكن أن يتسبب في حوادث اصطدامات خلفية؟",
+    "options_ar": [
+      "فرملة قوية غير متوقعة",
+      "عدم الانتباه",
+      "تزاحم شديد للسيارات"
+    ],
+    "correctAnswers_ar": [
+      "فرملة قوية غير متوقعة",
+      "عدم الانتباه",
+      "تزاحم شديد للسيارات"
+    ],
+    "explanation_ar": "هناك العديد من السيناريوهات المحتملة التي تؤدي إلى الاصطدامات الخلفية. إذا كان شخص ما الفرامل فجأة وبشكل مفاجئ ، يمكن أن يحدث تصادم. القيادة القريبة جدًا هي أيضًا سبب شائع للاصطدامات الخلفية ، خاصةً إذا كان السائق الخلفي مشتتا وغير مركز. يمكن أن يساعد هامش أمان كبير بدرجة كافية على تجنب مثل هذه المخاطر."
+  },
+  {
+    "id": "1.1.01-003",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which of these is a good example of \"anticipatory driving\"?",
+    "options": [
+      "I respond as soon as possible to probable changes in the road traffic situation",
+      "I attempt to identify the intentions of other road users, as soon as possible",
+      "I limit my observation of road traffic as much as possible on the vehicle travelling directly in front of me"
+    ],
+    "correctAnswers": [
+      "I respond as soon as possible to probable changes in the road traffic situation",
+      "I attempt to identify the intentions of other road users, as soon as possible"
+    ],
+    "explanation": "Driving with foresight is essential when it comes to road safety. You should always keep an eye on cars directly in front of you so that you can react immediately if necessary. The same applies to all road users in your vicinity.",
+    "text_de": "Welches Verhalten ist beispielhaft für „Vorausschauendes Fahren“?",
+    "options_de": [
+      "Ich reagiere möglichst frühzeitig auf wahrscheinliche Veränderungen der Verkehrssituation",
+      "Ich versuche, die Absichten anderer Verkehrsteilnehmer möglichst frühzeitig zu erkennen",
+      "Ich beschränke die Verkehrsbeobachtung möglichst auf das direkt vor mir fahrende Fahrzeug"
+    ],
+    "correctAnswers_de": [
+      "Ich reagiere möglichst frühzeitig auf wahrscheinliche Veränderungen der Verkehrssituation",
+      "Ich versuche, die Absichten anderer Verkehrsteilnehmer möglichst frühzeitig zu erkennen"
+    ],
+    "explanation_de": "Vorausschauend zu fahren ist wesentlich, wenn es um die Sicherheit im Straßenverkehr geht. Dabei sollten Sie direkt vor Ihnen fahrende Autos stets im Auge behalten, um gegebenenfalls sofort reagieren zu können. Dasselbe gilt auch für sämtliche Verkehrsteilnehmer in Ihrer Umgebung.",
+    "text_ar": "ما هو التصرف المثالي من أجل \"قيادة ذات رؤية مستقبلية\"؟",
+    "options_ar": [
+      "يكون رد فعلي بشكل مبكر قد الإمكان على التغيرات المحتملة في حالة السير",
+      "أحاول التعرف بشكل مبكر قدر الإمكان على نوايا المشاركين الآخرين في طريق السير",
+      "أقتصر في مراقبة السير بالطريق قدر الإمكان على السيارة التي تسير أمامي فقط"
+    ],
+    "correctAnswers_ar": [
+      "يكون رد فعلي بشكل مبكر قد الإمكان على التغيرات المحتملة في حالة السير",
+      "أحاول التعرف بشكل مبكر قدر الإمكان على نوايا المشاركين الآخرين في طريق السير"
+    ],
+    "explanation_ar": "القيادة إلى الأمام أمر ضروري عندما يتعلق الأمر بالسلامة على الطرق. يجب عليك دائمًا مراقبة السيارات الموجودة أمامك حتى تتمكن من الرد فورًا إذا لزم الأمر. الأمر نفسه ينطبق على جميع مستخدمي الطرق في منطقتك."
+  },
+  {
+    "id": "1.1.01-004",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are to drive a motor vehicle with which you are unfamiliar. Why do you have to be particularly careful to begin with?",
+    "options": [
+      "- of the arrangement and the function of the controls",
+      "- of its braking characteristics",
+      "- of its manoeuvrability"
+    ],
+    "correctAnswers": [
+      "- of the arrangement and the function of the controls",
+      "- of its braking characteristics",
+      "- of its manoeuvrability"
+    ],
+    "explanation": "Every driver is accustomed to the driving behaviour and characteristics of his or her motor vehicle. Every vehicle has different handling characteristics due to its particular centre of gravity, dimensions and weight. Even the clutch, cornering behaviour and braking distance of the same models can differ. The driver must familiarise himself carefully with these characteristics, as well as with the controls of the instruments.",
+    "text_de": "Sie sollen ein Ihnen unbekanntes Kraftfahrzeug fahren. Warum müssen Sie dabei zunächst besonders vorsichtig sein?",
+    "options_de": [
+      "- in der Anordnung und der Funktion der Bedienelemente",
+      "- im Bremsverhalten",
+      "- im Lenkverhalten"
+    ],
+    "correctAnswers_de": [
+      "- in der Anordnung und der Funktion der Bedienelemente",
+      "- im Bremsverhalten",
+      "- im Lenkverhalten"
+    ],
+    "explanation_de": "Jeder Fahrer ist an Fahrverhalten und Eigenschaften seines Kraftfahrzeugs gewöhnt. Jedes Fahrzeug hat ein unterschiedliches Fahrverhalten, bedingt durch seinen speziellen Schwerpunkt, seine Abmessungen und sein Gewicht. Selbst Kupplung, Kurvenverhalten und Bremsweg gleicher Modelle können sich unterscheiden. Mit diesen Eigenschaften hat sich der Fahrer vorsichtig vertraut zu machen, ebenso mit den Bedienelementen der Armaturen.",
+    "text_ar": "عليك أن تقود سيارة غير معروفة لك. لماذا يتعين عليك الحذر في البداية بشكل خاص؟",
+    "options_ar": [
+      "- في ترتيب ووظيفة عناصر التشغيل",
+      "- في السلوك الفرملي",
+      "- في سلوك التوجيه"
+    ],
+    "correctAnswers_ar": [
+      "- في ترتيب ووظيفة عناصر التشغيل",
+      "- في السلوك الفرملي",
+      "- في سلوك التوجيه"
+    ],
+    "explanation_ar": "يستخدم كل سائق لقيادة سلوك وخصائص سيارته. لكل سيارة سلوك قيادة مختلف ، بسبب مركز الثقل الخاص بها ، وأبعادها ووزنها. قد تختلف حتى القابض ، والسلوك المنعطف ومسافة الكبح من نفس النماذج. يجب أن يكون السائق حذراً مع هذه الخصائص ، وكذلك عناصر التحكم في المعدَات."
+  },
+  {
+    "id": "1.1.01-101",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving in a built-up area behind a vehicle with number plates that are not local. What could happen?",
+    "options": [
+      "- could brake unexpectedly",
+      "- may switch on the direction indicators too late before turning",
+      "- could stop unexpectedly to ask the way"
+    ],
+    "correctAnswers": [
+      "- could brake unexpectedly",
+      "- may switch on the direction indicators too late before turning",
+      "- could stop unexpectedly to ask the way"
+    ],
+    "explanation": "If you identify a non-local road user from the number plate, you must expect unexpected manoeuvres due to their lack of knowledge of the area. For example, the driver in question could stop in an open lane to ask a passer-by for directions. It is also possible that the non-local driver may be late in recognising the correct route and therefore brake or signal late before bends, junctions and exits.",
+    "text_de": "Sie fahren innerorts hinter einem Fahrzeug mit ortsfremdem Kennzeichen. Was könnte geschehen?",
+    "options_de": [
+      "- bremst unerwartet",
+      "- betätigt den Blinker vor dem Abbiegen zu spät",
+      "- hält unerwartet an, um nach dem Weg zu fragen"
+    ],
+    "correctAnswers_de": [
+      "- bremst unerwartet",
+      "- betätigt den Blinker vor dem Abbiegen zu spät",
+      "- hält unerwartet an, um nach dem Weg zu fragen"
+    ],
+    "explanation_de": "Sollten Sie anhand des Kennzeichens einen ortsfremden Verkehrsteilnehmer identifizieren, müssen Sie aufgrund dessen fehlender Ortskenntnis mit unerwarteten Manövern rechnen. Beispielsweise könnte der entsprechende Fahrer auf offener Fahrbahn anhalten, um sich bei einem Passanten nach dem Weg zu erkundigen. Ferner wäre es möglich, dass der Ortsfremde den richtigen Fahrweg verspätet erkennt und daher vor Kurven, Kreuzungen und Ausfahrten erst spät bremst oder blinkt.",
+    "text_ar": "إنك تقود سيارتك داخل ا المجال الحضري خلف سيارة تحمل لوحة أرقام لا تنتمي إلى هذه المدينة. ما الذي يمكن أن يحدث؟",
+    "options_ar": [
+      "- سيفرمل بشكل مفاجئ",
+      "- سيتأخر في تشغيل الوامض الضوئي قبل الانعطاف",
+      "- سيتوقف بشكل مفاجئ ليستعلم عن الطريق"
+    ],
+    "correctAnswers_ar": [
+      "- سيفرمل بشكل مفاجئ",
+      "- سيتأخر في تشغيل الوامض الضوئي قبل الانعطاف",
+      "- سيتوقف بشكل مفاجئ ليستعلم عن الطريق"
+    ],
+    "explanation_ar": "إذا كنت تعرف على مستخدمي الطرق غير المحليين باستخدام علامة، يجب أن نتوقع المناورات غير متوقعة نظرا لعدم وجود المعرفة المحلية. على سبيل المثال ،يمكن للسائق أن يتوقف على طريق مفتوح ليطلب من أحد المارة المرور. علاوة على ذلك, سيكون من الممكن أن غير المقيمين بالكشف عن المسار الصحيح في وقت متأخر وبالتالي قبل الانحناءات, التقاطعات ومخارج الفرامل أو ومضات في وقت متأخر."
+  },
+  {
+    "id": "1.1.01-102",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can cause unnecessary obstructions?",
+    "options": [
+      "Stalling the engine in dense traffic",
+      "Vehicles proceeding too slowly for no good reason",
+      "Motor vehicles breaking down because they have run out of fuel"
+    ],
+    "correctAnswers": [
+      "Stalling the engine in dense traffic",
+      "Vehicles proceeding too slowly for no good reason",
+      "Motor vehicles breaking down because they have run out of fuel"
+    ],
+    "explanation": "One avoidable obstruction to road traffic is stalling the engine. This is especially a beginner's mistake, which in the worst case can result in a rear-end collision. However, this can be easily remedied by appropriate practice on secluded roads. In addition, according to road traffic regulations, every vehicle must be refuelled in good time to prevent stalling. Finally, it is also part of your duty as a motorist to drive at an appropriate speed, i.e. never drive so slowly for no reason that you could obstruct traffic and provoke an accident.",
+    "text_de": "Was sind vermeidbare Behinderungen im fließenden Verkehr?",
+    "options_de": [
+      "Abwürgen des Motors",
+      "Langsamfahren ohne triftigen Grund",
+      "Liegenbleiben wegen Kraftstoffmangels"
+    ],
+    "correctAnswers_de": [
+      "Abwürgen des Motors",
+      "Langsamfahren ohne triftigen Grund",
+      "Liegenbleiben wegen Kraftstoffmangels"
+    ],
+    "explanation_de": "Eine vermeidbare Behinderung des Straßenverkehrs ist zum einen das Abwürgen des Motors. Dies ist vor allem ein Anfängerfehler, der im schlimmsten Fall einen Auffahrunfall nach sich ziehen kann. Durch entsprechendes Üben auf abgelegenen Straßen lässt sich dies jedoch leicht beheben. Zudem muss laut Straßenverkehrsordnung jedes Fahrzeug rechtzeitig aufgetankt werden, um ein Liegenbleiben zu verhindern. Schließlich gehört es auch zu Ihrer Pflicht als Autofahrer, in angemessenem Tempo zu fahren, also auch niemals grundlos so langsam, dass Sie dadurch den Verkehr behindern und einen Unfall provozieren könnten.",
+    "text_ar": "ما هي العراقيل التي يمكن تجنبها في حالة انسياب حركة المرور؟",
+    "options_ar": [
+      "توقف المحرك",
+      "قيادة السيارة ببطء دون وجود أي سبب يستدعي ذلك",
+      "التوقف بسبب نقص الوقود"
+    ],
+    "correctAnswers_ar": [
+      "توقف المحرك",
+      "قيادة السيارة ببطء دون وجود أي سبب يستدعي ذلك",
+      "التوقف بسبب نقص الوقود"
+    ],
+    "explanation_ar": "من ناحية ، تعطل المحرك. هذا خطأ مبتدئ بشكل خاص ، والذي في أسوأ الحالات يمكن أن يؤدي إلى حادث من الخلف. ومع ذلك ، فمن السهل تصحيح هذا الوضع عن طريق الممارسة على الطرق النائية. وبالإضافة إلى ذلك، وفقا لقانون الطرق السريعة، يجب إعادة تزويد كل مركبة بالوقود في الوقت المناسب من أجل منع الاستلقاءبعد كل شيء، فمن واجبك أيضا كسائق سيارة قيادة بسرعة مناسبة ، لذا أبدا بدون سبب بطيء جدا."
+  },
+  {
+    "id": "1.1.01-103",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why must you not drive extra slowly for no good reason?",
+    "options": [
+      "Because it obstructs the flow of traffic",
+      "Because it increases the danger of rear-end collisions",
+      "Because it encourages vehicle drivers behind to overtake dangerously"
+    ],
+    "correctAnswers": [
+      "Because it obstructs the flow of traffic",
+      "Because it increases the danger of rear-end collisions",
+      "Because it encourages vehicle drivers behind to overtake dangerously"
+    ],
+    "explanation": "Road traffic regulations prohibit unnecessary slow driving, as it impedes the flow of traffic and greatly increases the risk of accidents: it tempts following road users to make risky overtaking manoeuvres at blind spots. In addition, the risk of rear-end collisions increases drastically due to the resulting speed differences.",
+    "text_de": "Warum darf man nicht unnötig langsam fahren?",
+    "options_de": [
+      "Weil der Verkehrsfluss behindert wird",
+      "Weil die Gefahr von Auffahrunfällen erhöht wird",
+      "Weil Nachfolgende zu gefährlichem Überholen verleitet werden"
+    ],
+    "correctAnswers_de": [
+      "Weil der Verkehrsfluss behindert wird",
+      "Weil die Gefahr von Auffahrunfällen erhöht wird",
+      "Weil Nachfolgende zu gefährlichem Überholen verleitet werden"
+    ],
+    "explanation_de": "Die Straßenverkehrsordnung verbietet unnötiges Langsamfahren, da es den Verkehrsfluss behindert und das Unfallrisiko stark erhöht: Es verleitet nachfolgende Verkehrsteilnehmer zu riskanten Überholmanövern an unübersichtlichen Stellen. Zudem steigt die Gefahr von Auffahrunfällen durch die entstehenden Geschwindigkeitsunterschiede drastisch.",
+    "text_ar": "لماذا لا يُسمَح بقيادة السيارة بسرعة منخفضة عندما لا تستدعي الضرورة ذلك؟",
+    "options_ar": [
+      "لأن هذا الأمر يتسبب في عرقلة حركة السير",
+      "لأن هذا الأمر يزيد من خطر وقوع حوادث الاصطدامات الخلفية",
+      "لأن هذا الأمر يدفع السائقين القادمين من بعدك إلى تجاوزك بشكل خطير"
+    ],
+    "correctAnswers_ar": [
+      "لأن هذا الأمر يتسبب في عرقلة حركة السير",
+      "لأن هذا الأمر يزيد من خطر وقوع حوادث الاصطدامات الخلفية",
+      "لأن هذا الأمر يدفع السائقين القادمين من بعدك إلى تجاوزك بشكل خطير"
+    ],
+    "explanation_ar": "يحظر قانون الطرق السريعة القيادة البطيئة غير الضرورية ، لأنه يعيق تدفق حركة المرور ويزيد بشكل كبير من خطر وقوع الحوادث: إنه يجذب مستخدمي الطريق إلى المناورات التجريبية المحفوفة بالمخاطر في المناطق المربكة. بالإضافة إلى ذلك ، يزيد خطر الاصطدامات الخلفية بشكل كبير بسبب اختلافات السرعة الناتجة."
+  },
+  {
+    "id": "1.1.01-104",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can present a danger?",
+    "options": [
+      "Worn tyres",
+      "Headlights set too high",
+      "Vehicle in a spectacular colour"
+    ],
+    "correctAnswers": [
+      "Worn tyres",
+      "Headlights set too high"
+    ],
+    "explanation": "Safety risks include incorrectly adjusted headlamps. If they are set too low, they create poor visibility for the driver. Lights that are set too high can lead to extreme glare from oncoming traffic and cause serious accidents. The tread depth of the tires is an important safety factor. Worn tires have a much longer braking distance on wet roads. The legally prescribed tread depth of 1.6 millimeters is not sufficient in terms of safety. At this tread depth, the risk of aquaplaning is already very high. With aquaplaning, the vehicle slips uncontrollably.",
+    "text_de": "Wodurch kann eine Gefährdung entstehen?",
+    "options_de": [
+      "Durch abgefahrene Reifen",
+      "Durch zu hoch eingestellte Scheinwerfer",
+      "Durch auffällige Lackierung des Fahrzeugs"
+    ],
+    "correctAnswers_de": [
+      "Durch abgefahrene Reifen",
+      "Durch zu hoch eingestellte Scheinwerfer"
+    ],
+    "explanation_de": "Zu Sicherheitsrisiken zählen falsch eingestellte Scheinwerfer. Sind sie zu tief eingestellt, schaffen sie schlechte Sichtverhältnisse für den Fahrer. Zu hoch eingestellte Scheinwerfer können zu extremen Blendungen des Gegenverkehrs führen und schwere Unfälle verursachen. Die Profiltiefe der Reifen ist ein wichtiger Sicherheitsfaktor. Abgefahrene Reifen haben bei regennasser Fahrbahn einen viel längeren Bremsweg. Die gesetzlich vorgeschriebene Profiltiefe von 1,6 Millimetern reicht sicherheitstechnisch nicht aus. Bei dieser Profiltiefe ist die Gefahr des Aquaplanings bereits sehr hoch. Bei Aquaplaning rutscht das Fahrzeug unkontrollierbar.",
+    "text_ar": "ما الأشياء التي يمكن أن تتسبب في حدوث خطر ما؟",
+    "options_ar": [
+      "بسبب العجلات المتهالكة",
+      "ضبط المصابيح الأمامية للسيارة إلى الأعلى أكثر من اللازم",
+      "طلاء السيارة بشكل ملفت للنظر"
+    ],
+    "correctAnswers_ar": [
+      "بسبب العجلات المتهالكة",
+      "ضبط المصابيح الأمامية للسيارة إلى الأعلى أكثر من اللازم"
+    ],
+    "explanation_ar": "وتشمل المخاطر الأمنية المصابيح الأمامية المعدلة بشكل غير صحيح. إذا تم تعيينها منخفضة جداً، فإنها تخلق ظروف رؤية رديئة لبرنامج التشغيل. يمكن أن تؤدي المصابيح الأمامية الزائدة إلى وهج شديد من حركة المرور القادمة وتسبب حوادث خطيرة. عمق فقي الإطارات هو عامل أمان مهم. الإطارات المنهكة لها مسافة كبح أطول بكثير في الظروف الرطبة. ولا يكفي عمق الملامح القانونية الذي تبلغ 1.6 ملليمتر من وجهة نظر السلامة. في هذا العمق الشخصي، خطر aquaplaning بالفعل عالية جدا. Aquaplaning يعني أن السيارة تنزلق بشكل لا يمكن السيطرة عليه."
+  },
+  {
+    "id": "1.1.01-107",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you tell that you are getting tired while you are driving?",
+    "options": [
+      "Heavy eyelids",
+      "Frequent yawning",
+      "Quicker reaction time"
+    ],
+    "correctAnswers": [
+      "Heavy eyelids",
+      "Frequent yawning"
+    ],
+    "explanation": "Fatigue leads to prolonged reaction times as well as reduced attention while driving. Its signs include excessive yawning. You can also recognise sleep deprivation by the fact that you find it increasingly difficult to keep your eyes open.",
+    "text_de": "Welche Anzeichen warnen während der Fahrt vor aufkommender Müdigkeit?",
+    "options_de": [
+      "Schwere Augenlider",
+      "Häufiges Gähnen",
+      "Verkürzte Reaktionszeit"
+    ],
+    "correctAnswers_de": [
+      "Schwere Augenlider",
+      "Häufiges Gähnen"
+    ],
+    "explanation_de": "Müdigkeit führt während der Autofahrt zu verlängerten Reaktionszeiten sowie zu verminderter Aufmerksamkeit. Zu ihren Anzeichen gehört unter anderem übermäßiges Gähnen. Ferner erkennen Sie Schlafmangel daran, dass es Ihnen zunehmend schwerer fällt, Ihre Augen offen zu halten.",
+    "text_ar": "ما هي العلامات التي تنذرك أثناء القيادة من التعب؟",
+    "options_ar": [
+      "ثقل الجفن",
+      "التثاؤب المتكرر",
+      "مدة التجاوب القصيرة"
+    ],
+    "correctAnswers_ar": [
+      "ثقل الجفن",
+      "التثاؤب المتكرر"
+    ],
+    "explanation_ar": "يؤدي التعب إلى أوقات رد فعل طويلة وتقليل الانتباه أثناء القيادة. وتشمل علاماتها التثاؤب المفرط. ستتعرف أيضًا على قلة النوم لأنه من الصعب عليك أن تبقي عينيك مفتوحتين."
+  },
+  {
+    "id": "1.1.01-108",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can happen if you ignore signs of tiredness?",
+    "options": [
+      "Microsleep",
+      "Lack of concentration",
+      "Driving mistakes"
+    ],
+    "correctAnswers": [
+      "Microsleep",
+      "Lack of concentration",
+      "Driving mistakes"
+    ],
+    "explanation": "You should never ignore the first signs of tiredness, such as dwindling concentration, because you may be overcome by microsleep as a result. This in turn often leads to serious, sometimes even life-threatening driving errors.",
+    "text_de": "Welche Folgen kann die Missachtung von Müdigkeitsanzeichen nach sich ziehen?",
+    "options_de": [
+      "Sekundenschlaf",
+      "Konzentrationsmangel",
+      "Fahrfehler"
+    ],
+    "correctAnswers_de": [
+      "Sekundenschlaf",
+      "Konzentrationsmangel",
+      "Fahrfehler"
+    ],
+    "explanation_de": "Erste Anzeichen von Müdigkeit wie zum Beispiel schwindende Konzentrationsfähigkeit sollten Sie keinesfalls ignorieren, denn es kann passieren, dass Sie in der Folge von Sekundenschlaf überwältigt werden. Dieser wiederum führt häufig zu gravierenden, mitunter sogar lebensgefährlichen Fahrfehlern.",
+    "text_ar": "ما هي العواقب الناتجة عن تجاهل علامات التعب؟",
+    "options_ar": [
+      "النوم لثواني",
+      "نقص في التركيز",
+      "أخطاء في القيادة"
+    ],
+    "correctAnswers_ar": [
+      "النوم لثواني",
+      "نقص في التركيز",
+      "أخطاء في القيادة"
+    ],
+    "explanation_ar": "يجب ألا تتجاهل العلامات الأولى للتعب مثل التركيز المتناقص ، لأنه قد يحدث أن تغمرك آثار المايكروسليب. وهذا بدوره يؤدي في كثير من الأحيان إلى أخطاء القيادة الخطيرة التي تهدد الحياة في بعض الأحيان."
+  },
+  {
+    "id": "1.1.01-109",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you do if you start feeling tired while driving?",
+    "options": [
+      "Take a break straightaway",
+      "Get out of the car and move around in the fresh air",
+      "Listen to stimulating music"
+    ],
+    "correctAnswers": [
+      "Take a break straightaway",
+      "Get out of the car and move around in the fresh air"
+    ],
+    "explanation": "Since tiredness can lead to dangerous situations during car journeys, you should plan sufficient breaks for longer journeys. During this recovery phase, a walk in the fresh air is recommended to get your circulation going again.",
+    "text_de": "Was ist zu tun, wenn Sie während der Fahrt Anzeichen von Müdigkeit spüren?",
+    "options_de": [
+      "Unverzüglich eine Pause einlegen",
+      "Sich an frischer Luft bewegen",
+      "Anregende Musik hören"
+    ],
+    "correctAnswers_de": [
+      "Unverzüglich eine Pause einlegen",
+      "Sich an frischer Luft bewegen"
+    ],
+    "explanation_de": "Da Müdigkeit während der Autofahrt zu gefährlichen Situationen führen kann, sollten Sie bei längeren Strecken ausreichend Pausen einplanen. Während dieser Erholungsphase empfiehlt sich ein Spaziergang an der frischen Luft, um den Kreislauf wieder in Schwung zu bringen.",
+    "text_ar": "ماذا عليك القيام به إن شعرت بالتعب أثناء القيادة؟",
+    "options_ar": [
+      "أخذ استراحة على الفور",
+      "المشي في الهواء الطلق",
+      "الاستماع إلى موسيقى منشطة"
+    ],
+    "correctAnswers_ar": [
+      "أخذ استراحة على الفور",
+      "المشي في الهواء الطلق"
+    ],
+    "explanation_ar": "نظرًا لأن التعب أثناء القيادة يمكن أن يؤدي إلى مواقف خطيرة ، يجب عليك التخطيط لقضاء فترات راحة كافية لرحلات أطول. خلال هذه المرحلة من الانتعاش ، يُنصح بالسير في الهواء الطلق لإعادة الدورة الدموية إلى الحركة."
+  },
+  {
+    "id": "1.1.01-110",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How does tiredness affect your driving?",
+    "options": [
+      "Decreases alertness",
+      "Limits awareness",
+      "Delays reactions"
+    ],
+    "correctAnswers": [
+      "Decreases alertness",
+      "Limits awareness",
+      "Delays reactions"
+    ],
+    "explanation": "Fatigue at the wheel increases the risk of accidents for the following reasons: concentration and attention noticeably decreases; perception is limited, reaction is significantly delayed.",
+    "text_de": "Wie wirkt sich Müdigkeit beim Fahren aus?",
+    "options_de": [
+      "Nachlassende Aufmerksamkeit",
+      "Eingeschränkte Wahrnehmung",
+      "Verzögerte Reaktionen"
+    ],
+    "correctAnswers_de": [
+      "Nachlassende Aufmerksamkeit",
+      "Eingeschränkte Wahrnehmung",
+      "Verzögerte Reaktionen"
+    ],
+    "explanation_de": "Durch Müdigkeit am Steuer steigt das Unfallrisiko aus folgenden Gründen: Mit der Konzentration lässt die Aufmerksamkeit spürbar nach; die Wahrnehmung ist eingeschränkt, die Reaktion deutlich verzögert.",
+    "text_ar": "ما تأثير التعب على القيادة؟",
+    "options_ar": [
+      "ضعف التركيز",
+      "التحديد من الإدراك الحسي",
+      "استجابة متباطئة"
+    ],
+    "correctAnswers_ar": [
+      "ضعف التركيز",
+      "التحديد من الإدراك الحسي",
+      "استجابة متباطئة"
+    ],
+    "explanation_ar": "يزيد التعب في عجلة القيادة من خطر الحوادث للأسباب التالية: التركيز يؤدي إلى انخفاض ملحوظ في التركيز ؛ الإدراك محدود ، يتأخر التفاعل بشكل كبير."
+  },
+  {
+    "id": "1.1.01-111",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How could a dangerous situation arise?",
+    "options": [
+      "Through vehicles at a standstill",
+      "Through failure to maintain suitable speed",
+      "By having lights turned on during day"
+    ],
+    "correctAnswers": [
+      "Through vehicles at a standstill",
+      "Through failure to maintain suitable speed"
+    ],
+    "explanation": "A major cause of danger in road traffic is driving too fast. This is especially true for beginners, who then easily lose control of their vehicle. Other road users are often not prepared for an unexpectedly high speed. But driving too slowly can also be a hazard, as risky overtaking manoeuvres and rear-end collisions become more frequent in this case. In addition, stationary vehicles can become a dangerous obstacle. To be seen better by other drivers, it helps to switch on your vehicle's lights even during the day.",
+    "text_de": "Wodurch kann eine gefährliche Situation entstehen?",
+    "options_de": [
+      "Durch liegen gebliebene Fahrzeuge",
+      "Durch nicht angepasste Geschwindigkeit",
+      "Durch eingeschaltete Beleuchtung am Tage"
+    ],
+    "correctAnswers_de": [
+      "Durch liegen gebliebene Fahrzeuge",
+      "Durch nicht angepasste Geschwindigkeit"
+    ],
+    "explanation_de": "Ein Hauptgrund für eine Gefährdung im Straßenverkehr ist zu schnelles Fahren. Dies gilt insbesondere für Anfänger, die dann leicht die Kontrolle über ihr Fahrzeug verlieren. Andere Verkehrsteilnehmer sind auf eine unerwartet hohe Geschwindigkeit oft nicht vorbereitet. Doch auch ein zu geringes Fahrtempo kann eine Gefährdung darstellen, da sich in diesem Fall riskante Überholmanöver und Auffahrunfälle häufen. Darüber hinaus können stehen gebliebene Fahrzeuge zu einem gefährlichen Hindernis werden. Um von anderen Fahrern besser gesehen zu werden, hilft es, die Beleuchtung Ihres Fahrzeugs auch tagsüber einzuschalten.",
+    "text_ar": "ما هي الأمور التي قد تتسبب في حدوث مواقف خطيرة؟",
+    "options_ar": [
+      "مركبات توقفت عن السير",
+      "سرعة غير مناسبة للظروف",
+      "تشغيل الأضواء في النهار"
+    ],
+    "correctAnswers_ar": [
+      "مركبات توقفت عن السير",
+      "سرعة غير مناسبة للظروف"
+    ],
+    "explanation_ar": "والسبب الرئيسي في وجود خطر على الطريق هو القيادة بسرعة كبيرة. وينطبق هذا بصفة خاصة على المبتدئين الذين يفقدون بسهولة السيطرة على مركباتهم. وكثيرا ما لا يكون مستخدمو الطرق الآخرون مستعدين لسرعة عالية غير متوقعة. ولكن حتى السرعات المنخفضة يمكن أن تشكل خطرا ، كما هو الحال في هذه الحالة ، تجاوز محفوف بالمخاطر والحوادث الخلفية. وبالإضافة إلى ذلك ، يمكن أن تصبح المركبات الدائمة عقبة خطيرة. لكي ترى بشكل أفضل من قبل السائقين الآخرين ، فإنه يساعد على تشغيل إضاءة سيارتك حتى خلال النهار."
+  },
+  {
+    "id": "1.1.01-112",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What could cause the vehicle to leave the road?",
+    "options": [
+      "Distraction",
+      "Inattention",
+      "Tiredness"
+    ],
+    "correctAnswers": [
+      "Distraction",
+      "Inattention",
+      "Tiredness"
+    ],
+    "explanation": "Drivers often drift off the road due to inattention or lack of concentration. Distractions, such as talking on a mobile phone, can also lead to such driving errors. A third cause of leaving the road is fatigue combined with microsleep.",
+    "text_de": "Was kann zum Abkommen von der Fahrbahn führen?",
+    "options_de": [
+      "Ablenkung",
+      "Unaufmerksamkeit",
+      "Müdigkeit"
+    ],
+    "correctAnswers_de": [
+      "Ablenkung",
+      "Unaufmerksamkeit",
+      "Müdigkeit"
+    ],
+    "explanation_de": "Häufig kommen Fahrer durch Unaufmerksamkeit oder Unkonzentriertheit von der Fahrbahn ab. Auch Ablenkungen, etwa das Telefonieren mit dem Handy, können zu solchen Fahrfehlern führen. Eine dritte Ursache für das Abkommen von der Straße ist Müdigkeit in Verbindung mit Sekundenschlaf.",
+    "text_ar": "ما الذي قد يتسبب في الخروج عن الطريق؟",
+    "options_ar": [
+      "الالتهاء",
+      "السهو",
+      "التعب"
+    ],
+    "correctAnswers_ar": [
+      "الالتهاء",
+      "السهو",
+      "التعب"
+    ],
+    "explanation_ar": "غالبًا ما ينطلق السائقون من المسار بسبب عدم الانتباه أو التركيز. الانحرافات ، مثل إجراء مكالمة هاتفية مع هاتفك المحمول ، يمكن أن تؤدي إلى مثل هذه الأخطاء في القيادة. والسبب الثالث لاتفاق الطريق هو التعب إلى جانب ثانية من النوم."
+  },
+  {
+    "id": "1.1.01-113",
+    "categoryId": "1.1.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is a frequent cause of serious accidents?",
+    "options": [
+      "Failure to pay attention to other road traffic",
+      "Driving too close to the vehicle in front",
+      "Failure to adjust speed accordingly"
+    ],
+    "correctAnswers": [
+      "Failure to pay attention to other road traffic",
+      "Driving too close to the vehicle in front",
+      "Failure to adjust speed accordingly"
+    ],
+    "explanation": "Serious accidents often result: from risky overtaking manoeuvres and rear-end collisions due to unnecessary slow driving, from fatigue and delayed reactions, and from children acting unpredictably and rashly.",
+    "text_de": "Was führt häufig zu schweren Unfällen?",
+    "options_de": [
+      "Eine mangelhafte Beobachtung des Verkehrs",
+      "Ein Fahren mit zu geringem Abstand",
+      "Eine unangepasste Geschwindigkeit"
+    ],
+    "correctAnswers_de": [
+      "Eine mangelhafte Beobachtung des Verkehrs",
+      "Ein Fahren mit zu geringem Abstand",
+      "Eine unangepasste Geschwindigkeit"
+    ],
+    "explanation_de": "Schwere Unfälle resultieren häufig: durch riskante Überholmanöver und Auffahrunfälle durch unnötiges Langsamfahren, durch Müdigkeit und verzögerte Reaktionen sowie durch Kinder, die unvorhersehbar und unüberlegt handeln.",
+    "text_ar": "ما الذي يؤدي غالباً إلى حوادث خطيرة؟",
+    "options_ar": [
+      "قصور في مراقبة حركة السير",
+      "القيادة بمسافة تباعد قليلة جداً",
+      "السرعة الغير ملائمة"
+    ],
+    "correctAnswers_ar": [
+      "قصور في مراقبة حركة السير",
+      "القيادة بمسافة تباعد قليلة جداً",
+      "السرعة الغير ملائمة"
+    ],
+    "explanation_ar": "وكثيرا ً ما تنتج الحوادث الشديدة: عن مناورات التجاوز المحفوفة بالمخاطر والاصطدامات الخلفية بسبب القيادة البطيئة غير الضرورية، والتعب، وردود الفعل المتأخرة، ومن جانب الأطفال الذين يتصرفون بشكل غير متوقع وغير مدروس."
+  }
+]

@@ -1,0 +1,3951 @@
+[
+  {
+    "id": "1.4.41-001",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-001.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-001.png"
+    ],
+    "videoUrls": [],
+    "text": "When must you wait at this traffic sign?",
+    "options": [
+      "When a railway employee is waving a white-red-white flag",
+      "When the level crossing cannot be crossed without having to stop on it",
+      "When a rail vehicle is approaching"
+    ],
+    "correctAnswers": [
+      "When a railway employee is waving a white-red-white flag",
+      "When the level crossing cannot be crossed without having to stop on it",
+      "When a rail vehicle is approaching"
+    ],
+    "explanation": "The diagonal cross in front of a railroad crossing signals the right of way for rail traffic. When a rail vehicle approaches, you have to wait in front of the sign. The same applies if railway staff waves a white-red-white flag. If you are in danger of comingThe diagonal cross in front of a railroad crossing signals the right of way for rail traffic. When a rail vehicle approaches, you have to wait in front of the sign. The same applies if railway staff waves a white-red-white flag. If you are in danger of coming to a stop on the railroad crossing due to traffic jams, you must also wait in front of the diagonal cross until you can quickly cross the railroad crossing.\nto a stop on the railroad crossing due to traffic jams, you must also wait in front of the diagonal cross until you can quickly cross the railroad crossing.",
+    "text_de": "In welchem Fall müssen Sie vor diesem Verkehrszeichen warten?",
+    "options_de": [
+      "Wenn ein Bahnbediensteter eine weiß-rot-weiße Fahne schwenkt",
+      "Wenn Sie den Übergang nicht überqueren können, ohne auf ihm anhalten zu müssen",
+      "Wenn sich ein Schienenfahrzeug nähert"
+    ],
+    "correctAnswers_de": [
+      "Wenn ein Bahnbediensteter eine weiß-rot-weiße Fahne schwenkt",
+      "Wenn Sie den Übergang nicht überqueren können, ohne auf ihm anhalten zu müssen",
+      "Wenn sich ein Schienenfahrzeug nähert"
+    ],
+    "explanation_de": "Das Andreaskreuz vor einem Bahnübergang signalisiert Vorfahrt für den Schienenverkehr. Nähert sich ein Schienenfahrzeug, haben Sie vor dem Zeichen zu warten. Dasselbe gilt, wenn ein Bahnbediensteter eine weiß-rot-weiße Fahne schwenkt. Besteht die Gefahr, dass Sie aufgrund eines Staus auf dem Bahnübergang zum Stehen kommen, haben Sie ebenfalls vor dem Andreaskreuz zu warten, bis Sie den Bahnübergang zügig überqueren können.",
+    "text_ar": "في أي حالة يجب عليك الانتظار أمام هذه الإشارة المرورية؟",
+    "options_ar": [
+      "عندما يلوِّح عامل السكة الحديدية بعلم ذو لون أبيض-أحمر-أبيض",
+      "عندما لا يمكنك عبور المزلقان دون التوقف أمامه",
+      "عندما تقترب عربة السكة الحديدية"
+    ],
+    "correctAnswers_ar": [
+      "عندما يلوِّح عامل السكة الحديدية بعلم ذو لون أبيض-أحمر-أبيض",
+      "عندما لا يمكنك عبور المزلقان دون التوقف أمامه",
+      "عندما تقترب عربة السكة الحديدية"
+    ],
+    "explanation_ar": "تشير إشارات القديس أندرو الموجودة أمام معبر السكك الحديدية إلى أولوية المرور لمركبات السكك الحديدية. فعندما تقترب مركبة السكك الحديدية ، عليك الانتظار أمام العلامة. وينطبق الشيء نفسه إذا كان موظف السكك الحديدية يلوح بالعلم ذي الألوان الأبيض والأحمر. إذا كنت تتعرض لخطر التوقف عند معبر السكة الحديد بسبب الاختناقات المرورية ، فيجب عليك أيضًا الانتظار أمام إشارات القديس أندرو حتى تتمكن من عبور سكة الحديد بسرعة."
+  },
+  {
+    "id": "1.4.41-004",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-004.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-004.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "You must indicate right",
+      "You may only proceed to the right",
+      "You may not turn right"
+    ],
+    "correctAnswers": [
+      "You must indicate right",
+      "You may only proceed to the right"
+    ],
+    "explanation": "The traffic sign \"Turn right here in front of the sign\" only allows you to drive to the right. Even if there is only this one option, the change of the direction of travel needs to be indicated.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Sie müssen die Fahrtrichtungsänderung nach rechts anzeigen",
+      "Sie dürfen nur nach rechts weiterfahren",
+      "Sie dürfen nicht nach rechts abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Sie müssen die Fahrtrichtungsänderung nach rechts anzeigen",
+      "Sie dürfen nur nach rechts weiterfahren"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Vorgeschriebene Fahrtrichtung rechts“ gestattet nur das Weiterfahren nach rechts. Auch wenn es nur diese eine Option gibt, ist die Änderung der Fahrtrichtung mit dem Fahrtrichtungsanzeiger, dem Blinker, zu signalisieren.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "يجب أن تعلن عن تغيير اتجاه سيرك إلى اليمين",
+      "مسموح لك بمواصلة السير إلى اليمين فقط",
+      "لا يسمح لك بالانعطاف يمينا"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تعلن عن تغيير اتجاه سيرك إلى اليمين",
+      "مسموح لك بمواصلة السير إلى اليمين فقط"
+    ],
+    "explanation_ar": "لا تسمح علامة المرور \"الاتجاه المحدد يمينًا\" سوى إلى اليمين. حتى لو لم يكن هناك سوى خيار واحد ، فيجب عليك الإشارة إلى ذلك بمؤشر الاتجاه ، إشارة الدوران."
+  },
+  {
+    "id": "1.4.41-005",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-005.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-005.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "You must indicate left",
+      "You may only proceed to the left",
+      "You may not proceed to the left"
+    ],
+    "correctAnswers": [
+      "You must indicate left",
+      "You may only proceed to the left"
+    ],
+    "explanation": "The traffic sign \"Turn left here in front of the sign\" only allows to continue the drive to the left. Although there is only this one option, the change of the direction of travel needs to be indicated.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Sie müssen die Fahrtrichtungsänderung nach links anzeigen",
+      "Sie dürfen nur nach links weiterfahren",
+      "Sie dürfen nicht nach links weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Sie müssen die Fahrtrichtungsänderung nach links anzeigen",
+      "Sie dürfen nur nach links weiterfahren"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Vorgeschriebene Fahrtrichtung hier links“ erlaubt nur, die Fahrt in Richtung links fortzusetzen. Obwohl es nur diese eine Option gibt, ist die Fahrtrichtungsänderung links mit dem Blinker anzuzeigen.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "يجب أن تعلن عن تغيير اتجاه سيرك إلى اليسار",
+      "يسمح لك بمواصلة السير إلى اليسار فقط",
+      "لا يسمح لك بالانعطاف يسارا"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تعلن عن تغيير اتجاه سيرك إلى اليسار",
+      "يسمح لك بمواصلة السير إلى اليسار فقط"
+    ],
+    "explanation_ar": "لا تسمح علامة المرور \"الاتجاه المحدد للسفريساراً\" إلا بمواصلة السير في اتجاه اليسار. حتى لو لم يكن هناك سوى خيار واحد ، فيجب عليك الإشارة إلى ذلك بمؤشر الاتجاه ، إشارة الدوران ."
+  },
+  {
+    "id": "1.4.41-006",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-006.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-006.png"
+    ],
+    "videoUrls": [],
+    "text": "In which directions may you proceed?",
+    "options": [
+      "Straight ahead",
+      "To the right",
+      "To the left"
+    ],
+    "correctAnswers": [
+      "Straight ahead",
+      "To the right"
+    ],
+    "explanation": "The traffic sign \"You must go straight or turn right\" prohibits turning to the left. Allowed are only the other directions straight ahead and right. If you turn to the right, you must indicate the change of direction.",
+    "text_de": "In welche Richtungen dürfen Sie weiterfahren?",
+    "options_de": [
+      "Geradeaus",
+      "Nach rechts",
+      "Nach links"
+    ],
+    "correctAnswers_de": [
+      "Geradeaus",
+      "Nach rechts"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Vorgeschriebene Fahrtrichtung geradeaus und rechts“ verbietet das Abbiegen nach links. Erlaubt sind nur die weiteren Fahrtrichtungen geradeaus und rechts. Biegen Sie nach rechts ab, müssen Sie dies mit dem Fahrtrichtungsanzeiger, dem Blinker, signalisieren.",
+    "text_ar": "في أي الاتجاهات مسموح لك مواصلة السير؟",
+    "options_ar": [
+      "إلى الأمام",
+      "إلى اليمين",
+      "إلى اليسار"
+    ],
+    "correctAnswers_ar": [
+      "إلى الأمام",
+      "إلى اليمين"
+    ],
+    "explanation_ar": "تحظر إشارة المرور \"الاتجاه المحدد للأمام مباشرة ويميناً\" الانتقال إلى اليسار. المسموح بها فقط هو الاتجاه إلى الأمام مباشرة وإلى اليمين. إذا أنعطفت إلى اليمين ، فيجب عليك الإشارة إلى ذلك بمؤشر الاتجاه ، إشارة الدوران."
+  },
+  {
+    "id": "1.4.41-007",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-007.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-007.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you do when you see this traffic sign?",
+    "options": [
+      "You must pass on the right of traffic islands",
+      "You are obliged to turn right",
+      "You may not turn left in front of this sign"
+    ],
+    "correctAnswers": [
+      "You must pass on the right of traffic islands"
+    ],
+    "explanation": "The traffic sign \"Keep right of traffic\" indicates that you have to drive past an obstacle on the right. These include traffic islands, construction sites or bus stops. If there is an intersection or T-junction before the marked point, you may turn right as well as left. If you swing out while driving around an obstacle, you have to indicate that.",
+    "text_de": "Wie müssen Sie sich bei diesem Verkehrszeichen verhalten?",
+    "options_de": [
+      "Sie müssen an Verkehrsinseln rechts vorbeifahren",
+      "Sie sind verpflichtet, nach rechts abzubiegen",
+      "Sie dürfen vor diesem Zeichen nicht nach links abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Sie müssen an Verkehrsinseln rechts vorbeifahren"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Vorgeschriebene Vorbeifahrt“ zeigt an, dass Sie rechts an einem Hindernis vorbeifahren müssen. Dazu gehören Verkehrsinseln, Baustellen oder Haltestelleninseln. Wenn sich vor der gekennzeichneten Stelle eine Kreuzung oder Einmündung befindet, dürfen Sie sowohl rechts als auch links abbiegen. Wenn Sie zum Umfahren des Hindernisses ausscheren, müssen Sie blinken.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "يجب عليك المرور يمينا على فاصل الطريق",
+      "أنت ملزم بالانعطاف يمينا",
+      "لا يسمح لك بالانعطاف يسارا قبل هذه الإشارة"
+    ],
+    "correctAnswers_ar": [
+      "يجب عليك المرور يمينا على فاصل الطريق"
+    ],
+    "explanation_ar": "تشير علامة المرور \"إلزامية التجاوز المروري\" إلى أنه يجب عليك تجاوز عقبة ناحيةاليمين. وتشمل هذه العقبات الدوران المروري ، ومواقع البناء أو محطات الحافلات. إذا كان هناك تقاطع أو مفترق طرق قبل النقطة المحددة ، فيمكنك الانعطاف إلى اليمين أو إلى اليسار. إذا انعطفت لتفادي العقبة ، يجب أن تصدر إشارة وميض."
+  },
+  {
+    "id": "1.4.41-008",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-008.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-008.png"
+    ],
+    "videoUrls": [],
+    "text": "You are approaching a bus stop marked like this. What do you do if you see children there?",
+    "options": [
+      "Reduce your speed and be ready to brake",
+      "A reduction in speed is only necessary when a school bus is stopping there",
+      "Speed must not be reduced when a bus stops at a stopping bay"
+    ],
+    "correctAnswers": [
+      "Reduce your speed and be ready to brake"
+    ],
+    "explanation": "This stop is a bus stop where school buses operate at the times indicated. If you approach this stop, you will have to expect children who suddenly run onto the road; the principle of trust does not apply in this case. If a school bus is in the passenger bay or on the street, you have to be able to brake as a car driver; You may only drive past at walking speed.",
+    "text_de": "Sie nähern sich einer so gekennzeichneten Haltestelle. Wie verhalten Sie sich, wenn Sie dort Kinder sehen?",
+    "options_de": [
+      "Geschwindigkeit vermindern und bremsbereit bleiben",
+      "Eine Verminderung der Geschwindigkeit ist nur erforderlich, wenn dort ein Schulbus hält",
+      "Die Geschwindigkeit muss nicht vermindert werden, wenn ein Bus in einer Haltebucht hält"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit vermindern und bremsbereit bleiben"
+    ],
+    "explanation_de": "Bei dieser Haltestelle handelt es sich um eine Bus-Haltestelle, an der zu den angegebenen Zeiten Schulbusse verkehren. Wenn Sie sich dieser Haltestelle nähern, müssen Sie mit Kindern rechnen, die plötzlich auf die Fahrbahn laufen; der Vertrauens-Grundsatz gilt in diesem Fall nicht. Steht ein Schulbus in der Haltebucht oder an der Straße, müssen Sie als Kfz-FahrerIn bremsbereit sein; Sie dürfen nur in Schrittgeschwindigkeit vorbeifahren.",
+    "text_ar": "أنت تقترب من محطة وقوف بهذه الإشارة. كيف تتصرف عندما ترى أطفالا هناك؟",
+    "options_ar": [
+      "أخفض السرعة و أبقى جاهزاً للفرملة",
+      "خفض السرعة يكون ضرورياً فقط عند توقف حافلة مدرسية هناك",
+      "لا حاجة لخفض السرعة عند توقف حافلة ما في منطقة التوقف"
+    ],
+    "correctAnswers_ar": [
+      "أخفض السرعة و أبقى جاهزاً للفرملة"
+    ],
+    "explanation_ar": "هذه المحطة هي محطة للحافلات حيث تعمل الحافلات المدرسية في الأوقات المحددة. فإذا اقتربت من هذا الموقف ، فسيتعين عليك توقع أطفال قد يركضون فجأة على الطريق ؛ ف في هذه الحالة لا ينطبق مبدأ الثقة. إذا توقفت حافلة مدرسية في الموقف أو في الشارع ، فيجب عليك كقائد سيارة تكون قادرًا على إستخدام الفرامل ؛ يمكنك فقط القيادة بالسرعة التي تعادل سرعة المشي."
+  },
+  {
+    "id": "1.4.41-010",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-010.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-010.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you remember when you see this traffic sign?",
+    "options": [
+      "You may not drive a motor vehicle in this pedestrian precinct",
+      "You may drive a motor vehicle at walking speed in this pedestrian precinct",
+      "Residents may drive motor vehicles in this pedestrian precinct"
+    ],
+    "correctAnswers": [
+      "You may not drive a motor vehicle in this pedestrian precinct"
+    ],
+    "explanation": "The traffic sign \"pedestrian area\" prohibits motor vehicles entering this area, even walking speed is prohibited. This also applies to residents. In shopping areas, additional signs often allow entry at certain times. That is not given here.",
+    "text_de": "Was müssen Sie bei diesem Verkehrszeichen beachten?",
+    "options_de": [
+      "Diese Fußgängerzone dürfen Sie mit einem Kraftfahrzeug nicht befahren",
+      "In dieser Fußgängerzone dürfen Sie mit einem Kraftfahrzeug mit Schrittgeschwindigkeit fahren",
+      "Als Anlieger dürfen Sie in dieser Fußgängerzone mit Kraftfahrzeugen fahren"
+    ],
+    "correctAnswers_de": [
+      "Diese Fußgängerzone dürfen Sie mit einem Kraftfahrzeug nicht befahren"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Fußgängerzone“ verbietet Kraftfahrzeugen die Einfahrt in diesen Bereich, auch Schrittgeschwindigkeit ist verboten. Dies gilt auch für Anlieger. In Einkaufszonen erlauben häufig Zusatzschilder die Einfahrt zu bestimmten Zeiten. Das ist aber hier nicht gegeben.",
+    "text_ar": "ما الذي يجب الانتباه له عند علامة المرور هاته؟",
+    "options_ar": [
+      "لا يسمح لك بدخول منطقة الراجلين هاته بسيارتك",
+      "يسمح لك بدخول منطقة الراجلين هاته بسيارتك والسياقة بسرعة المشي",
+      "يسمح لك بسياقة سيارتك في منطقة الراجلين هاته لكونك تقطن هنا"
+    ],
+    "correctAnswers_ar": [
+      "لا يسمح لك بدخول منطقة الراجلين هاته بسيارتك"
+    ],
+    "explanation_ar": "تحظر إشارة المرور \"منطقة المشاة\" دخول السيارات إلى هذه المنطقة ، كما تحظر حتى السرعة التي تعادل سرعة المشي. وهذا ينطبق أيضا على السكان. ولكن في مناطق التسوق غالبًا ما تسمح بعض العلامات الإضافية بالدخول في أوقات معينة. لكن هذا الأمرغير متوفر هنا."
+  },
+  {
+    "id": "1.4.41-012",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-012.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-012.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are not allowed to drive here?",
+    "options": [
+      "Motorized bicycle",
+      "Small motorcycles",
+      "Light motorcycles"
+    ],
+    "correctAnswers": [
+      "Motorized bicycle"
+    ],
+    "explanation": "The traffic sign \"No Motorbikes Permitted\" only applies to mopeds. It does not apply to mopeds and light motorcycles. The low speed of motorbikes would hinder the flow of traffic on this road.",
+    "text_de": "Womit darf man hier nicht fahren?",
+    "options_de": [
+      "Mit Mofas",
+      "Mit Kleinkrafträdern",
+      "Mit Leichtkrafträdern"
+    ],
+    "correctAnswers_de": [
+      "Mit Mofas"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Verbot für Mofas“ gilt nur für Mofas. Es gilt nicht für Kleinkrafträder und Leichtkrafträder. Die geringe Geschwindigkeit von Mofas würde auf dieser Straße den Verkehrsfluss behindern.",
+    "text_ar": "ما هو الشيء الذي لا يسمح لك بقيادته هنا؟",
+    "options_ar": [
+      "الدراجات الهوائية ذات المحرك الخفيف",
+      "الدراجات النارية الصغيرة",
+      "الدراجات النارية الخفيفة"
+    ],
+    "correctAnswers_ar": [
+      "الدراجات الهوائية ذات المحرك الخفيف"
+    ],
+    "explanation_ar": "تسري إشارة المرور \"ممنوع الدراجات\" فقط على الدراجات النارية. لا ينطبق على الدراجات الصغيرة والدراجات الخفيفة. لأن السرعة المنخفضة للدراجات النارية ستعيق تدفق حركة المرور على هذا الطريق."
+  },
+  {
+    "id": "1.4.41-013",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-013.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-013.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you remember when you see this traffic sign?",
+    "options": [
+      "Vehicles may come out of this road",
+      "You may not enter this road",
+      "You may enter this road"
+    ],
+    "correctAnswers": [
+      "Vehicles may come out of this road",
+      "You may not enter this road"
+    ],
+    "explanation": "The traffic sign \"Do not enter\" forbids the entrance to the street or road without exception for all vehicles including bicycles. Bicycles may only enter if permitted by an additional sign. Vehicles come out of this lane. It always appears at the exit of a one-way street or the end of a motorway exit.",
+    "text_de": "Was müssen Sie bei diesem Verkehrszeichen beachten?",
+    "options_de": [
+      "Aus dieser Straße können Fahrzeuge kommen",
+      "Sie dürfen nicht in diese Straße einfahren",
+      "Sie dürfen in diese Straße einfahren"
+    ],
+    "correctAnswers_de": [
+      "Aus dieser Straße können Fahrzeuge kommen",
+      "Sie dürfen nicht in diese Straße einfahren"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Verbot der Einfahrt“ verbietet die Einfahrt in die Straße oder Fahrbahn ausnahmslos für alle Fahrzeuge inklusive Fahrräder. Fahrräder dürfen nur einfahren, wenn dies durch ein Zusatzschild erlaubt ist. Fahrzeuge kommen aus dieser Fahrbahn heraus. Es steht immer am Ausgang einer Einbahnstraße oder Ende einer Autobahnausfahrt.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "يمكن أن تاتي سيارات من هذا الشارع",
+      "غير مسموح لك بالسير في هذا الشارع",
+      "مسموح لك بالسير في هذا الشارع"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن تاتي سيارات من هذا الشارع",
+      "غير مسموح لك بالسير في هذا الشارع"
+    ],
+    "explanation_ar": "تحظر إشارة المرور \"ممنوع الدخول\" دخول الشارع أو الطريق دون استثناء لجميع المركبات بما في ذلك الدراجات. قد يسمح بدخول الدراجات فقط عند وجود علامة إضافية بذلك. فالمركبات تخرج من هذا الممر. و دائمًا ما تقف عند مخرج شارع ذي اتجاه واحد أو نهاية مخرج طريق سريع."
+  },
+  {
+    "id": "1.4.41-014",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-014.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-014.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you remember when you see this traffic sign?",
+    "options": [
+      "You may not stop",
+      "You may stop for loading and unloading",
+      "You may stop to let passengers out"
+    ],
+    "correctAnswers": [
+      "You may not stop"
+    ],
+    "explanation": "The traffic sign \"Absolutely no stopping\" prohibits drivers to wait or stop, unless it is due to the traffic situation, such as a red traffic light or another compelling traffic situation. It's prohibited to let people enter or exit or to load/unload the vehicle.",
+    "text_de": "Was haben Sie bei diesem Verkehrszeichen zu beachten?",
+    "options_de": [
+      "Sie dürfen nicht halten",
+      "Sie dürfen halten zum Be- oder Entladen",
+      "Sie dürfen halten, um Mitfahrer aussteigen zu lassen"
+    ],
+    "correctAnswers_de": [
+      "Sie dürfen nicht halten"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Absolutes Haltverbot“ verbietet jegliches Halten des/der Kfz-FahrerIn, sofern es nicht durch die Verkehrslage, wie bspw. eine rote Ampel oder eine andere zwingende Verkehrssituation, bedingt ist. Halten, um Personen ein- und aussteigen zu lassen oder das Fahrzeug zu be- oder entladen, ist verboten.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "غير مسموح لك بالتوقف",
+      "مسموح لك بالتوقف من أجل الشحن أو التفريغ",
+      "مسموح لك بالتوقف لكي يتمكن المرافقون لك من النزول"
+    ],
+    "correctAnswers_ar": [
+      "غير مسموح لك بالتوقف"
+    ],
+    "explanation_ar": "ستمنع علامة المرور \"ممنوع الوقوف قطعا \" أي توقف لأي قائد مركبة ، ما لم يكن ذلك بسبب حالة المرور ، على سبيل المثال ، إشارة مرور حمراء أو حالة مرورية أخرى تجبره على الوقوف. كما يحظر الوقوف من أجل أن يستقل الأشخاص السيارة أو يرتجلوا منهاأو من أجلتحميل أو تفريغ السيارة."
+  },
+  {
+    "id": "1.4.41-015",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-015.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-015.png"
+    ],
+    "videoUrls": [],
+    "text": "What is allowed at this traffic sign?",
+    "options": [
+      "Stopping for loading or unloading, for alighting or boarding vehicles",
+      "Waiting up to 3 minutes",
+      "Parking, provided a parking disc is used"
+    ],
+    "correctAnswers": [
+      "Stopping for loading or unloading, for alighting or boarding vehicles",
+      "Waiting up to 3 minutes"
+    ],
+    "explanation": "The sign \"No parking. Waiting is allowed.\" sign allows you to wait for up to three minutes. Situations of loading and unloading or getting in and out of the car may also take longer. The car driver must be in the immediate vicinity of the vehicle.",
+    "text_de": "Was ist bei diesem Verkehrszeichen erlaubt?",
+    "options_de": [
+      "Das Halten zum Be- oder Entladen sowie zum Ein- oder Aussteigen",
+      "Das Halten bis zu 3 Minuten",
+      "Das Parken, wenn eine Parkscheibe benutzt wird"
+    ],
+    "correctAnswers_de": [
+      "Das Halten zum Be- oder Entladen sowie zum Ein- oder Aussteigen",
+      "Das Halten bis zu 3 Minuten"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Eingeschränktes Haltverbot“ gestattet das Halten von bis zu drei Minuten. Situationen des Be- und Entladens oder des Ein- und Aussteigens dürfen auch länger dauern. Der/die Kfz-FahrerIn muss sich dabei in unmittelbarer Nähe des Fahrzeugs befinden.",
+    "text_ar": "ما الذي يعتبر مسموحا عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "التوقف من أجل الشحن أو التفريغ وكذلك من أجل الصعود أو النزول",
+      "التوقف لمدة 3 دقائق",
+      "ركن السيارة، إذا تم استعمال قرص تحديد مدة ركن السيارة"
+    ],
+    "correctAnswers_ar": [
+      "التوقف من أجل الشحن أو التفريغ وكذلك من أجل الصعود أو النزول",
+      "التوقف لمدة 3 دقائق"
+    ],
+    "explanation_ar": "تسمح علامة المرور\" الوقوف هنا مقيد\" بما يصل إلى ثلاث دقائق. وقد تستغرق حالات التحميل والتفريغ أو صعود الركاب ونزولهم وقتًا أطول.لذا يجب أن يلزم قائد السيارة في المنطقة المجاورة مباشرة للسيارة."
+  },
+  {
+    "id": "1.4.41-016",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-016.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-016.png"
+    ],
+    "videoUrls": [],
+    "text": "What is permitted where you see these traffic signs?",
+    "options": [
+      "Severely disabled persons with the appropriate numbered parking permit may park here",
+      "Anyone is allowed to stop to pick up or drop passengers",
+      "With a parking ticket from a parking-ticket machine (Parkscheinautomat), anyone is allowed to park here for an unlimited period"
+    ],
+    "correctAnswers": [
+      "Severely disabled persons with the appropriate numbered parking permit may park here",
+      "Anyone is allowed to stop to pick up or drop passengers"
+    ],
+    "explanation": "The sign \"No parking. Waiting is allowed.\" allows you to stop in order to let people get in and out, or to load and unload. The parking lot is reserved for a car driver with a disability card and a personalized parking card. Only these people have the right to park in this place and are allowed to let illegally parked vehicles be towed away.",
+    "text_de": "Was ist bei diesen Verkehrszeichen erlaubt?",
+    "options_de": [
+      "Schwerbehinderte mit entsprechend nummeriertem Parkausweis dürfen hier parken",
+      "Das Halten zum Ein- oder Aussteigen für jeden",
+      "Mit einem Parkschein aus einem Parkscheinautomaten darf hier jeder unbegrenzt parken"
+    ],
+    "correctAnswers_de": [
+      "Schwerbehinderte mit entsprechend nummeriertem Parkausweis dürfen hier parken",
+      "Das Halten zum Ein- oder Aussteigen für jeden"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Eingeschränktes Halteverbot“ erlaubt das Halten, um Personen ein- und aussteigen zu lassen oder zum Be- und Entladen. Der Parkplatz ist für eine/n Kfz-FahrerIn mit Behindertenausweis und personalisiertem Parkausweis reserviert. Nur diese Person hat das Recht, auf diesem Platz zu parken und kann widerrechtlich parkende Fahrzeuge abschleppen lassen.",
+    "text_ar": "ما الذي يعتبر مسموحا عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "الأشخاص ذوي الإعاقة المتوفرون على بطاقة مرقمة يسمح لهم بالركن هنا",
+      "التوقف من أجل الصعود أو النزول لكل واحد",
+      "مسموح لكل شخص وبشكل غير محدد أن يركن سيارته هنا بعد أن يسحب تذكرة من آلة التذاكر الخاصة بموقف السيارات"
+    ],
+    "correctAnswers_ar": [
+      "الأشخاص ذوي الإعاقة المتوفرون على بطاقة مرقمة يسمح لهم بالركن هنا",
+      "التوقف من أجل الصعود أو النزول لكل واحد"
+    ],
+    "explanation_ar": "تسمح علامة المرور\" الوقوف هنا مقيد\" للأشخاص بالركوب والنزول ، أو التحميل والتفريغ. كما يتم حجزموقف السيارات لقائدي المركبات بواسطة بطاقة إعاقة أوبطاقة شخصية كتصريح لوقوف السيارات . ولهذا الشخص فقط الحق في الوقوف في هذا المكان ويمكن سحب السيارات المتوقفة بشكل غير قانوني."
+  },
+  {
+    "id": "1.4.41-017",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-017.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-017.png"
+    ],
+    "videoUrls": [],
+    "text": "What is true in the case of this traffic sign combination?",
+    "options": [
+      "- watching out for cyclists coming from the left and right",
+      "- watching out for electric scooter traffic coming from the left and right",
+      "- only watching out for motor vehicle traffic coming from the left and right on the priority road"
+    ],
+    "correctAnswers": [
+      "- watching out for cyclists coming from the left and right",
+      "- watching out for electric scooter traffic coming from the left and right"
+    ],
+    "explanation": "The additional sign indicates that cycle traffic could be coming from the left and right. Therefore, even if you only want to turn right, pay attention to both directions. Electric scooters are becoming more common, they ride on the cycle path, so watch out for scooter riders as well.",
+    "text_de": "Was gilt bei dieser Verkehrszeichenkombination?",
+    "options_de": [
+      "- den Radverkehr von links und rechts beachten",
+      "- den Verkehr mit Elektrorollern von links und rechts beachten",
+      "- nur den Kraftfahrzeugverkehr auf der Vorfahrtstraße von links und rechts beachten"
+    ],
+    "correctAnswers_de": [
+      "- den Radverkehr von links und rechts beachten",
+      "- den Verkehr mit Elektrorollern von links und rechts beachten"
+    ],
+    "explanation_de": "Das Zusatzzeichen zeigt, dass Radverkehr von links und recht kommen könnte. Achten Sie deshalb auch wenn Sie nur rechts abbiegen möchten auf beide Richtungen. Elektroroller werden immer häufiger genutzt, diese fahren auf dem Radweg, achten Sie zusätzlich auf Rollerfahrer.",
+    "text_ar": "ما الواجب فعله عند رؤية مجموعة إشارات المرور هذه؟",
+    "options_ar": [
+      "- بالانتباه إلى حركة مرور الدراجات من اليمين واليسار",
+      "- بالانتباه إلى حركة مرور الدراجات الكهرباية من اليمين واليسار",
+      "- بالانتباه فقط إلى حركة مرور السيارات في الشارع ذو أولوية المرور من اليمين واليسار"
+    ],
+    "correctAnswers_ar": [
+      "- بالانتباه إلى حركة مرور الدراجات من اليمين واليسار",
+      "- بالانتباه إلى حركة مرور الدراجات الكهرباية من اليمين واليسار"
+    ],
+    "explanation_ar": "رمز إضافي يشير إلى أن حركة مرور الدراجات من اليسار، ويمكن أن يأتي الحق. تأكد أيضا إذا كنت تريد أن تتحول فقط الحق في كلا الاتجاهين. وتستخدم دراجات كهربائية أكثر وأكثر في كثير من الأحيان، وهذا ركوب الدراجة على الطريق، بالإضافة إلى جعل الدراجين سكوتر.\n\nThe additional symbol indicates that bicycle traffic from the left and could come right. Be sure you also if you want to only turn right on both directions. Electric scooters are used more and more frequently, this ride on the bike path, make addition to scooter riders.\n\nDas Zusatzzeichen zeigt, dass Radverkehr von links und recht kommen könnte. Achten Sie deshalb auch wenn Sie nur rechts abbiegen möchten auf beide Richtungen. Elektroroller werden immer häufiger genutzt, diese fahren auf dem Radweg, achten Sie zusätzlich auf Rollerfahrer."
+  },
+  {
+    "id": "1.4.41-018",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-018.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-018.png"
+    ],
+    "videoUrls": [],
+    "text": "What vehicles may enter a cycle highway that has this sign?",
+    "options": [
+      "All vehicles driven by residents",
+      "All mopeds with a maximum design speed less than 25 km/h",
+      "All cars, provided they travel at walking speed"
+    ],
+    "correctAnswers": [
+      "All vehicles driven by residents"
+    ],
+    "explanation": "Vehicular traffic other than cyclists is not allowed to use cycle lanes unless permitted by additional signs. The additional sign allows residents to enter the cycle lane.",
+    "text_de": "Welche Fahrzeuge dürfen in eine so gekennzeichnete Fahrradstraße einfahren?",
+    "options_de": [
+      "Alle Fahrzeuge, die von Anliegern gefahren werden",
+      "Alle Mofas mit bauartbedingter Höchstgeschwindigkeit unter 25 km/h",
+      "Alle Pkws, wenn sie Schrittgeschwindigkeit fahren"
+    ],
+    "correctAnswers_de": [
+      "Alle Fahrzeuge, die von Anliegern gefahren werden"
+    ],
+    "explanation_de": "Anderer Fahrzeugverkehr als Radverkehr darf Fahrradstraßen nicht benutzen, es sei denn, dies ist durch Zusatzzeichen erlaubt. Das Zusatzzeichen erlaubt es Anliegern in die Fahrradstraße hineinzufahren.",
+    "text_ar": "ما هي المركبات التي يُسمح لها بالدخول إلى طريق الدراجات الذي يحمل هذه العلامات؟",
+    "options_ar": [
+      "جميع المركبات التي يقودها سكان العقار",
+      "جميع الدراجات التي تعمل بمحرك والتي تقل سرعتها حسب المنشأ عن 25 كم/س",
+      "جميع المركبات بشرط أن تسير بسرعة المشي على الأقدام"
+    ],
+    "correctAnswers_ar": [
+      "جميع المركبات التي يقودها سكان العقار"
+    ],
+    "explanation_ar": "لا يُسمح لحركة مرور المركبات بخلاف راكبي الدراجات باستخدام ممرات الدراجات ما لم يُسمح بذلك بواسطة لافتات إضافية. تسمح العلامة الإضافية للمقيمين بدخول ممر الدراجات."
+  },
+  {
+    "id": "1.4.41-019",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is true in relation to yellow road markings?",
+    "options": [
+      "- are only applied temporarily (at construction sites for example)",
+      "- replace the validity of white road markings",
+      "- only apply to construction site traffic"
+    ],
+    "correctAnswers": [
+      "- are only applied temporarily (at construction sites for example)",
+      "- replace the validity of white road markings"
+    ],
+    "explanation": "Yellow lane markings are placed temporarily, e.g. to change the course of the lane due to a construction site. The white lane markings are replaced by the yellow ones.",
+    "text_de": "Was gilt bezüglich gelber Fahrbahnmarkierungen?",
+    "options_de": [
+      "- werden nur vorübergehend angebracht (zum Beispiel an Baustellen)",
+      "- ersetzen die Gültigkeit weißer Fahrbahnmarkierungen",
+      "- gelten nur für Baustellenfahrzeuge"
+    ],
+    "correctAnswers_de": [
+      "- werden nur vorübergehend angebracht (zum Beispiel an Baustellen)",
+      "- ersetzen die Gültigkeit weißer Fahrbahnmarkierungen"
+    ],
+    "explanation_de": "Gelbe Fahrbahnmarkierungen werden vorübergehend angebracht um z.B. den Fahrstreifenverlauf zu ändern aufgrund einer Baustelle. Die weißen Fahrbahnmarkierungen werden durch die gelben ersetzt.",
+    "text_ar": "ما الذي يسري فيما يتعلَّق بعلامات الطرق الصفراء؟",
+    "options_ar": [
+      "- تُوضع بشكل مؤقت فقط (في مواقع البناء مثلًا)",
+      "- تكون بديلة لصلاحية علامات الطرق البيضاء",
+      "- تُطبق فقط على المركبات العاملة في مواقع البناء"
+    ],
+    "correctAnswers_ar": [
+      "- تُوضع بشكل مؤقت فقط (في مواقع البناء مثلًا)",
+      "- تكون بديلة لصلاحية علامات الطرق البيضاء"
+    ],
+    "explanation_ar": "يتم وضع علامات الحارة الصفراء مؤقتًا ، على سبيل المثال لتغيير مسار المسلك بسبب موقع البناء. تم استبدال علامات الحارة البيضاء بالعلامات الصفراء."
+  },
+  {
+    "id": "1.4.41-020-M",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.4.41-020-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.4.41-020-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What is true in this situation?",
+    "options": [
+      "- not drive on the restricted zone",
+      "- use the restricted zone to make a turn",
+      "- use the restricted zone if there is a traffic jam"
+    ],
+    "correctAnswers": [
+      "- not drive on the restricted zone"
+    ],
+    "explanation": "A restricted area may not be driven on as a matter of principle.",
+    "text_de": "Was gilt in dieser Situation?",
+    "options_de": [
+      "- nicht befahren",
+      "- zum Wenden befahren",
+      "- bei einem Stau nutzen"
+    ],
+    "correctAnswers_de": [
+      "- nicht befahren"
+    ],
+    "explanation_de": "Eine Sperrfläche darf grundsätzlich nicht befahren werden.",
+    "text_ar": "ما الذي يسري في هذا الموقف؟",
+    "options_ar": [
+      "- لا يجوز لي القيادة بها",
+      "- يجوز لي القيادة بها بغرض الاستدارة",
+      "- يجوز لي استخدامها في حالة الازدحام المروري"
+    ],
+    "correctAnswers_ar": [
+      "- لا يجوز لي القيادة بها"
+    ],
+    "explanation_ar": "لا يجوز الدفع إلى منطقة محظورة كمسألة مبدأ."
+  },
+  {
+    "id": "1.4.41-021",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-021.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-021.png"
+    ],
+    "videoUrls": [],
+    "text": "What vehicles may enter a zone with this sign?",
+    "options": [
+      "Bicycles",
+      "Small electric vehicles",
+      "Vehicles driven by residents"
+    ],
+    "correctAnswers": [
+      "Bicycles",
+      "Small electric vehicles",
+      "Vehicles driven by residents"
+    ],
+    "explanation": "The traffic sign shows a bicycle zone with the additional sign \"Anleger frei\". In bicycle zones, the rule of \"right before left\" applies. Cyclists, very small electric vehicles and other authorised vehicles are allowed to travel at a maximum speed of 30 km/h in bicycle zones. Cyclists and very small electric vehicles may ride side by side in bicycle zones. The additional sign also allows residents to ride in the bicycle zone.",
+    "text_de": "Welche Fahrzeuge dürfen in eine so gekennzeichnete Zone einfahren?",
+    "options_de": [
+      "Fahrräder",
+      "Elektrokleinstfahrzeuge",
+      "Fahrzeuge, die von Anwohnern gefahren werden"
+    ],
+    "correctAnswers_de": [
+      "Fahrräder",
+      "Elektrokleinstfahrzeuge",
+      "Fahrzeuge, die von Anwohnern gefahren werden"
+    ],
+    "explanation_de": "Das Verkehrsschild zeigt eine Fahrradzone mit dem Zusatzschild Anlieger frei. In Fahrradzonen gilt “rechts vor links”. Radfahrer, Elektrokleinstfahrzeuge und andere zugelassene Fahrzeuge dürfen in Fahrradzonen höchstens 30 km/h fahren. Radfahrer und Elektrokleinstfahrzeuge dürfen in Fahrradzonen nebeneinander fahren. Durch das Zusatzzeichen dürfen auch Anwohner in die Fahrradzone fahren.",
+    "text_ar": "ما هي المركبات التي يُسمح لها بالدخول في المنطقة المحددة بهذه العلامات؟",
+    "options_ar": [
+      "الدراجات",
+      "السكوترات الكهربائية",
+      "المركبات التي يقودها سكان العقار"
+    ],
+    "correctAnswers_ar": [
+      "الدراجات",
+      "السكوترات الكهربائية",
+      "المركبات التي يقودها سكان العقار"
+    ],
+    "explanation_ar": "تُظهر لافتة المرور منطقة مخصصة للدراجات عليها العلامة الإضافية \"Anleger frei\". في مناطق ركوب الدراجات ، يتم تطبيق قاعدة \"اليمين قبل اليسار\". يُسمح لراكبي الدراجات والمركبات الكهربائية الصغيرة جدًا وغيرها من المركبات المصرح لها بالسفر بسرعة قصوى تبلغ 30 كم / ساعة في مناطق الدراجات. قد يركب راكبو الدراجات والمركبات الكهربائية الصغيرة جدًا جنبًا إلى جنب في مناطق الدراجات. تسمح العلامة الإضافية أيضًا للمقيمين بالركوب في منطقة الدراجات."
+  },
+  {
+    "id": "1.4.41-022",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-022.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-022.png"
+    ],
+    "videoUrls": [],
+    "text": "Within a built-up area, what should you note when driving on a road where this traffic sign combination is displayed?",
+    "options": [
+      "Cyclists may move in my direction",
+      "When overtaking cyclists, I have to maintain a minimum passing distance of 1.5 m",
+      "Cyclists have to use the footpaths to the left and right of the roadway"
+    ],
+    "correctAnswers": [
+      "Cyclists may move in my direction",
+      "When overtaking cyclists, I have to maintain a minimum passing distance of 1.5 m"
+    ],
+    "explanation": "The one-way street sign also applies to cyclists, but with this traffic sign combination they are allowed to ride in both directions. Please note, however, that when overtaking cyclists in built-up areas, a minimum lateral distance of 1.5 m must always be maintained.",
+    "text_de": "Was müssen Sie innerorts beim Befahren einer Straße mit dieser Verkehrszeichenkombination beachten?",
+    "options_de": [
+      "Radfahrer können mir entgegenkommen",
+      "Beim Überholen von Radfahrern muss ich einen seitlichen Mindestabstand von 1,5 m einhalten",
+      "Radfahrer müssen die Gehwege rechts und links der Fahrbahn nutzen"
+    ],
+    "correctAnswers_de": [
+      "Radfahrer können mir entgegenkommen",
+      "Beim Überholen von Radfahrern muss ich einen seitlichen Mindestabstand von 1,5 m einhalten"
+    ],
+    "explanation_de": "Das Einbahnstraßenschild gilt zwar grundsätzlich auch für Radfahrer, allerdings dürfen sie bei dieser Verkehrszeichenkombination in beide Richtungen fahren. Beachte aber das innerorts beim Überholen von Radfahrern immer einen seitlichen Mindestabstand von 1,5 m einhalten werden muss.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند القيادة في طريق بوسط المدينة يحمل هذه المجموعة من العلامات المرورية؟",
+    "options_ar": [
+      "يمكن أن يقابلني قائدو دراجات",
+      "يجب عليّ الالتزام بمسافة تباعد جانبية قدرها 1,5 متر على الأقل أثناء تجاوز قائدي الدراجات",
+      "يجب على قائدي الدراجات استخدام طرق المشاة الموجودة أيمن وأيسر حارة سير السيارات"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن يقابلني قائدو دراجات",
+      "يجب عليّ الالتزام بمسافة تباعد جانبية قدرها 1,5 متر على الأقل أثناء تجاوز قائدي الدراجات"
+    ],
+    "explanation_ar": "تنطبق علامة الشارع ذات الاتجاه الواحد أيضًا على راكبي الدراجات ، ولكن مع تركيبة إشارات المرور هذه ، يُسمح لهم بالركوب في كلا الاتجاهين. يرجى ملاحظة أنه عند تجاوز راكبي الدراجات في المناطق المبنية ، يجب دائمًا الحفاظ على مسافة جانبية لا تقل عن 1.5 متر."
+  },
+  {
+    "id": "1.4.41-023",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-023.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-023.png"
+    ],
+    "videoUrls": [],
+    "text": "This traffic sign is displayed on the right-hand kerbside. What does it mean?",
+    "options": [
+      "- not stop before it",
+      "- not stop after it",
+      "- park before it"
+    ],
+    "correctAnswers": [
+      "- not stop before it",
+      "- not stop after it"
+    ],
+    "explanation": "The traffic sign indicates an absolute no-stopping zone in the area in front of and behind the traffic sign. The arrow pointing to the left indicates that you are not allowed to stop after the sign, the arrow pointing to the right indicates that you are not allowed to stop in front of the sign.",
+    "text_de": "Dieses Verkehrszeichen ist am rechten Fahrbahnrand aufgestellt. Welche Bedeutung hat es?",
+    "options_de": [
+      "- davor nicht halten",
+      "- dahinter nicht halten",
+      "- davor parken"
+    ],
+    "correctAnswers_de": [
+      "- davor nicht halten",
+      "- dahinter nicht halten"
+    ],
+    "explanation_de": "Das Verkehrszeichen signalisiert absolutes Haltverbot im Bereich vor und hinter dem Verkehrsschild. Der Pfeil nach links zeigt an, dass du nach dem Schild nicht halten darfst, der Pfeil nach rechts zeigt an, dass du vor dem Schild nicht halten darfst.",
+    "text_ar": "هذه العلامة المرورية موجودة بالجهة اليمنى بحافة الطريق. ما الذي تعنيه؟",
+    "options_ar": [
+      "- لا يجوز لي الوقوف قبلها",
+      "- لا يجوز لي الوقوف بعدها",
+      "- يمكنني الركن قبلها"
+    ],
+    "correctAnswers_ar": [
+      "- لا يجوز لي الوقوف قبلها",
+      "- لا يجوز لي الوقوف بعدها"
+    ],
+    "explanation_ar": "تشير الشاخصة إلى منطقة ممنوع التوقف المطلقة أمام وخلف الشاخصة. يشير السهم الذي يشير إلى اليسار إلى أنه لا يُسمح لك بالتوقف بعد الإشارة ، بينما يشير السهم الذي يشير إلى اليمين إلى أنه لا يُسمح لك بالتوقف أمام الإشارة."
+  },
+  {
+    "id": "1.4.41-024",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-024.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-024.png"
+    ],
+    "videoUrls": [],
+    "text": "This traffic sign is displayed on the right-hand kerbside. What does it indicate?",
+    "options": [
+      "- the start of an absolute no-stopping zone",
+      "- the end of an absolute no-stopping zone",
+      "- the start of a limited prohibition of stopping zone"
+    ],
+    "correctAnswers": [
+      "- the start of an absolute no-stopping zone"
+    ],
+    "explanation": "The traffic sign signals the beginning of an absolute prohibition to stop from the traffic sign. The arrow pointing to the left shows that the prohibition of stopping begins from the sign.",
+    "text_de": "Dieses Verkehrszeichen ist am rechten Fahrbahnrand aufgestellt. Welche Bedeutung hat es?",
+    "options_de": [
+      "- den Beginn eines absoluten Haltverbots",
+      "- das Ende eines absoluten Haltverbots",
+      "- den Beginn eines eingeschränkten Haltverbots"
+    ],
+    "correctAnswers_de": [
+      "- den Beginn eines absoluten Haltverbots"
+    ],
+    "explanation_de": "Das Verkehrszeichen signalisiert den Beginn eines absoluten Haltverbots ab dem Verkehrsschild. Der Pfeil nach links zeigt, dass das Haltverbot ab dem Schild beginnt.",
+    "text_ar": "هذه العلامة المرورية موجودة بالجهة اليمنى بحافة الطريق. ما الذي تعنيه؟",
+    "options_ar": [
+      "- بداية حظر التوقف المُطلق",
+      "- نهاية حظر التوقف المُطلق",
+      "- بداية حظر التوقف المُقيد"
+    ],
+    "correctAnswers_ar": [
+      "- بداية حظر التوقف المُطلق"
+    ],
+    "explanation_ar": "تشير إشارة المرور إلى بداية المنع المطلق من التوقف عن الإشارة. السهم الذي يشير إلى اليسار يدل على أن النهي من التوقف يبدأ من الإشارة."
+  },
+  {
+    "id": "1.4.41-025",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-025.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-025.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to be aware of when you see with this traffic sign?",
+    "options": [
+      "- may not stop",
+      "- may stop to quickly load my vehicle",
+      "- may stop to allow passengers to exit my vehicle"
+    ],
+    "correctAnswers": [
+      "- may not stop"
+    ],
+    "explanation": "The traffic sign indicates an absolute no-stopping zone in this area. You are not allowed to stop there.",
+    "text_de": "Was müssen Sie bei diesem Verkehrszeichen beachten?",
+    "options_de": [
+      "- nicht halten",
+      "- zum kurzzeitigen Beladen halten",
+      "- halten, um Mitfahrer aussteigen zu lassen"
+    ],
+    "correctAnswers_de": [
+      "- nicht halten"
+    ],
+    "explanation_de": "Das Verkehrszeichen signalisiert ein absolutes Haltverbot in diesem Bereich. Du darfst dort nicht halten.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند وجود علامة المرور هذه؟",
+    "options_ar": [
+      "- لا يجوز لي التوقف",
+      "- يجوز لي التوقف للتحميل السريع",
+      "- يجوز لي التوقف للسماح للركاب بالنزول"
+    ],
+    "correctAnswers_ar": [
+      "- لا يجوز لي التوقف"
+    ],
+    "explanation_ar": "تشير إشارة المرور إلى منطقة ممنوع التوقف المطلقة في هذه المنطقة. لا يسمح لك بالتوقف عند هذا الحد."
+  },
+  {
+    "id": "1.4.41-026-M",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/1.4.41-026-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/1.4.41-026-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the right thing in this situation?",
+    "options": [
+      "- after the oncoming [car] has done so",
+      "- before the oncoming [car] has done so",
+      "- at walking speed only"
+    ],
+    "correctAnswers": [
+      "- after the oncoming [car] has done so"
+    ],
+    "explanation": "The sign indicates that you must give priority to oncoming traffic at the bottleneck. The vehicle coming towards you is already close to the bottleneck, so you must wait and may only drive after the car coming towards you.",
+    "text_de": "Was ist in dieser Situation richtig?",
+    "options_de": [
+      "- nach dem entgegenkommenden [Pkw] durchfahren",
+      "- vor dem entgegenkommenden [Pkw] durchfahren",
+      "- nur mit Schrittgeschwindigkeit durchfahren"
+    ],
+    "correctAnswers_de": [
+      "- nach dem entgegenkommenden [Pkw] durchfahren"
+    ],
+    "explanation_de": "Das Schild zeigt an, dass du dem Gegenverkehr an der Engstelle Vorrang gewähren musst. Das dir entgegenkommende Fahrzeug ist schon nah an der Engstelle, daher musst du warten und darfst erst nach dem dir entgegenkommenden Pkw fahren.",
+    "text_ar": "ما هو الصحيح في هذا الموقف؟",
+    "options_ar": [
+      "- عبور منطقة التضييق بعد [سيارة الركوب] المقابلة",
+      "- عبور منطقة التضييق قبل [سيارة الركوب] المقابلة",
+      "- عدم العبور إلا بسرعة المشي على الأقدام"
+    ],
+    "correctAnswers_ar": [
+      "- عبور منطقة التضييق بعد [سيارة الركوب] المقابلة"
+    ],
+    "explanation_ar": "تشير الإشارة إلى أنه يجب عليك إعطاء الأولوية لحركة المرور القادمة عند عنق الزجاجة. السيارة القادمة نحوك قريبة بالفعل من عنق الزجاجة، لذا عليك الانتظار ولا يُسمح لك بالقيادة إلا بعد السيارة القادمة نحوك."
+  },
+  {
+    "id": "1.4.41-027",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/1.4.41-027.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/1.4.41-027.png"
+    ],
+    "videoUrls": [],
+    "text": "When may you stop here?",
+    "options": [
+      "On Sundays",
+      "On public holidays",
+      "On Saturdays"
+    ],
+    "correctAnswers": [
+      "On Sundays",
+      "On public holidays"
+    ],
+    "explanation": "The absolute stopping ban only applies on working days. You are allowed to stop here on Sundays and public holidays.",
+    "text_de": "Wann dürfen Sie hier halten?",
+    "options_de": [
+      "An Sonntagen",
+      "An Feiertagen",
+      "An Samstagen"
+    ],
+    "correctAnswers_de": [
+      "An Sonntagen",
+      "An Feiertagen"
+    ],
+    "explanation_de": "Das absolute Halteverbot gilt nur an Werktagen. An Sonntagen und Feiertagen darfst du hier halten.",
+    "text_ar": "متى يجوز لك التوقف هنا؟",
+    "options_ar": [
+      "في أيام الأحد",
+      "في أيام العطلات",
+      "في أيام السبت"
+    ],
+    "correctAnswers_ar": [
+      "في أيام الأحد",
+      "في أيام العطلات"
+    ],
+    "explanation_ar": "ينطبق الحظر المطلق على مواقف السيارات فقط في أيام العمل. يمكنك التوقف هنا في أيام الأحد والعطلات الرسمية."
+  },
+  {
+    "id": "1.4.41-028-M",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-028-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-028-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What applies at this junction?",
+    "options": [
+      "- cross the junction",
+      "- turn right",
+      "- turn left"
+    ],
+    "correctAnswers": [
+      "- cross the junction"
+    ],
+    "explanation": "The blue traffic signs, with the white bicycle in the middle, indicate a bicycle street. This road may only be used by bicycles, unless otherwise expressly indicated by other traffic signs. In addition, the triangular traffic sign “Give way” indicates that cross traffic must be given priority.\nYou do not necessarily have to stop at the traffic sign “Give way” and you can cross the intersection carefully as there is no traffic visible from the right or left.",
+    "text_de": "Was gilt an dieser Kreuzung?",
+    "options_de": [
+      "- die Kreuzung überqueren",
+      "- nach rechts abbiegen",
+      "- nach links abbiegen"
+    ],
+    "correctAnswers_de": [
+      "- die Kreuzung überqueren"
+    ],
+    "explanation_de": "Die blauen Verkehrszeichen, mit dem weißen Fahrrad in der Mitte, weisen auf eine Fahrradstraße hin. Diese Straße darf ausschließlich von Fahrrädern befahren werden, außer es ist durch andere Verkehrszeichen ausdrücklich darauf hingewiesen. Zudem zeigt das dreieckige  Verkehrsschild „Vorfahrt gewähren“ an, dass dem Querverkehr Vorrang zu gewähren ist.\nDu musst nicht unbedingt am Verkehrsschild „Vorfahrt gewähren“ anhalten und darfst die Kreuzung vorsichtig überqueren, da kein Verkehr von rechts oder links zu sehen ist.",
+    "text_ar": "ما القواعد المطبقة في هذا التقاطع؟",
+    "options_ar": [
+      "- عبور التقاطع بحذر",
+      "- الانعطاف جهة اليمين بحذر",
+      "- الانعطاف جهة اليسار بحذر"
+    ],
+    "correctAnswers_ar": [
+      "- عبور التقاطع بحذر"
+    ],
+    "explanation_ar": "تشير إشارات المرور الزرقاء، والدراجة البيضاء في المنتصف، إلى شارع مخصص للدراجات. لا يجوز استخدام هذا الطريق إلا بالدراجات، ما لم تتم الإشارة إلى خلاف ذلك صراحةً من خلال إشارات المرور الأخرى. بالإضافة إلى ذلك، تشير إشارة المرور المثلثة \"أفسح المجال\" إلى ضرورة إعطاء الأولوية لحركة المرور المتقاطعة.\nليس من الضروري أن تتوقف عند الإشارة المرورية \"أفسح المجال\" ويمكنك عبور التقاطع بحذر حيث لا توجد حركة مرور مرئية من اليمين أو اليسار."
+  },
+  {
+    "id": "1.4.41-029",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-029.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-029.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this road sign indicate?",
+    "options": [
+      "- not drive",
+      "- drive at walking speed",
+      "- drive as residents"
+    ],
+    "correctAnswers": [
+      "- not drive"
+    ],
+    "explanation": "Basically, the traffic sign “Prohibited all types of vehicles” means that vehicles are not allowed to drive on the road. However, motorcycles or bicycles may be pushed.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "- nicht befahren",
+      "- mit Schrittgeschwindigkeit befahren",
+      "- als Anlieger befahren"
+    ],
+    "correctAnswers_de": [
+      "- nicht befahren"
+    ],
+    "explanation_de": "Grundsätzlich bedeutet das Verkehrsschild „Verbot für Fahrzeuge aller Art“, dass die Straße von Fahrzeugen nicht befahren werden darf. Motorräder oder Fahrräder dürfen jedoch geschoben werden.",
+    "text_ar": "إلى أي شيء تشير هذه العلامة المرورية؟",
+    "options_ar": [
+      "- غير مسموح لها بالمرور على هذا الطريق",
+      "- مسموح لها بالمرور بسرعة المشي",
+      "- مسموح للسكان فقط بالمرور"
+    ],
+    "correctAnswers_ar": [
+      "- غير مسموح لها بالمرور على هذا الطريق"
+    ],
+    "explanation_ar": "في الأساس، إشارة المرور \"ممنوع جميع أنواع المركبات\" تعني أنه لا يُسمح للمركبات بالقيادة على الطريق. ومع ذلك، قد يتم دفع الدراجات النارية أو الدراجات الهوائية."
+  },
+  {
+    "id": "1.4.41-030",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-030.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-030.png"
+    ],
+    "videoUrls": [],
+    "text": "You are driving on a one-way street with signposting. What is correct?",
+    "options": [
+      "I have to get as far to the left as possible in order to turn left",
+      "I may also park on the left-hand side of the road",
+      "I may park against the direction of traffic"
+    ],
+    "correctAnswers": [
+      "I have to get as far to the left as possible in order to turn left",
+      "I may also park on the left-hand side of the road"
+    ],
+    "explanation": "The direction of travel on a one-way street is always indicated by the white arrow on the traffic sign. If you are on your one-way street, you are allowed to park on the right or left side of the road in the direction of travel. \nIn order not to obstruct the traffic behind you when turning left, you must move as far to the left as possible. This leaves enough space for vehicles that want to go straight or turn right.",
+    "text_de": "Sie befahren eine so beschilderte Einbahnstraße. Was ist richtig?",
+    "options_de": [
+      "Ich muss mich zum Linksabbiegen möglichst weit links einordnen",
+      "Ich darf auch am linken Fahrbahnrand parken",
+      "Ich darf entgegen der Fahrtrichtung parken"
+    ],
+    "correctAnswers_de": [
+      "Ich muss mich zum Linksabbiegen möglichst weit links einordnen",
+      "Ich darf auch am linken Fahrbahnrand parken"
+    ],
+    "explanation_de": "Die Fahrtrichtung in einer Einbahnstraße wird immer durch den weißen Pfeil auf dem Verkehrsschild angezeigt. Wenn du dich in deiner Einbahnstraße befindest, darfst du am rechte wie auch am linken Fahrbahnrand in Fahrtrichtung parken. \nUm beim Linksabbiegen den nachfolgenden Verkehr hinter dir nicht zu behindern, musst du dich so weit wie möglich nach links einordnen. So lässt du genügend Platz für Fahrzeuge, die geradeaus fahren oder rechts abbiegen wollen.",
+    "text_ar": "أنت تقود سيارتك في طريق باتجاه واحد توجد به هذه العلامة المرورية. ما الصواب؟",
+    "options_ar": [
+      "يجب أن أصطف إلى أقصى اليسار قدر الإمكان حتى يمكنني الانعطاف يسارًا",
+      "يمكنني أيضًا ركن السيارة على جانب الطريق الأيسر",
+      "يمكنني ركن السيارة عكس اتجاه الطريق"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أصطف إلى أقصى اليسار قدر الإمكان حتى يمكنني الانعطاف يسارًا",
+      "يمكنني أيضًا ركن السيارة على جانب الطريق الأيسر"
+    ],
+    "explanation_ar": "يُشار دائمًا إلى اتجاه السفر في شارع ذو اتجاه واحد بواسطة السهم الأبيض الموجود على إشارة المرور. إذا كنت في شارع ذو اتجاه واحد، فيُسمح لك بالوقوف على الجانب الأيمن أو الأيسر من الطريق في اتجاه السفر. \nلكي لا تعيق حركة المرور خلفك عند الانعطاف إلى اليسار، عليك التحرك إلى أقصى اليسار قدر الإمكان. وهذا يترك مساحة كافية للمركبات التي تريد السير بشكل مستقيم أو الانعطاف إلى اليمين."
+  },
+  {
+    "id": "1.4.41-031",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-031_a1.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-031_a1.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-031_a2.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-031_a3.png"
+    ],
+    "videoUrls": [],
+    "text": "You are travelling on a main road. Which road sign ends your right of way?",
+    "options": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers": [
+      "A.",
+      "B."
+    ],
+    "explanation": "The traffic sign “End of priority road” signals to you that the right of way regulation has been lifted and the priority road ends here. \n\nIf you have previously been driving on a priority road, the traffic sign “Give way” tells you that this priority road now ends. You now have to give way to other road users.",
+    "text_de": "Sie befahren eine Vorfahrtstraße. Welches Verkehrszeichen beendet Ihre Vorfahrt?",
+    "options_de": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_de": [
+      "A.",
+      "B."
+    ],
+    "explanation_de": "Das Verkehrszeichen „Ende Vorfahrtsstraße“ signalisiert dir, dass die Vorfahrtsregelung aufgehoben ist und die Vorfahrtsstraße hier endet. \n\nWenn du bisher auf einer Vorfahrtsstraße gefahren bist, weißt dich das Verkehrszeichen „Vorfahrt gewähren“ darauf hin, dass diese Vorfahrtsstraße nun endet. Du musst anderen Verkehrsteilnehmern nun Vorfahrt gewähren.",
+    "text_ar": "أنت تمر في طريق له الأولوية. أي علامة مرورية تنهي أولويتك في المرور؟",
+    "options_ar": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_ar": [
+      "A.",
+      "B."
+    ],
+    "explanation_ar": "تشير إشارة المرور \"نهاية الطريق الرئيسي\" إلى أنه تم رفع تنظيم حق الطريق وأن الطريق الرئيسي ينتهي هنا. \n\nإذا كنت تقود في السابق على طريق رئيسي، فإن إشارة المرور \"أفسح المجال\" تخبرك أن هذا الطريق الرئيسي ينتهي الآن. عليك الآن أن تفسح المجال لمستخدمي الطريق الآخرين."
+  },
+  {
+    "id": "1.4.41-032",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-032_a1.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-032_a1.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-032_a2.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-032_a3.png"
+    ],
+    "videoUrls": [],
+    "text": "Which of the following rules of the road requires you to stop before turning right?",
+    "options": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers": [
+      "A.",
+      "B."
+    ],
+    "explanation": "The “stop sign” shows you that you must always stop at the stop line or line of sight. \n\nThe “green arrow” next to the red traffic light signals that you can turn right despite the red traffic light. But only after you have stopped at the stop or line of sight and made sure that you are not endangering anyone.",
+    "text_de": "Bei welcher Verkehrsregelung müssen Sie vor dem Rechtsabbiegen grundsätzlich anhalten?",
+    "options_de": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_de": [
+      "A.",
+      "B."
+    ],
+    "explanation_de": "Das „Stop-Schild“ zeigt dir an, dass du grundsätzlich an der Haltelinie oder Sichtlinie anhalten musst. \n\nDer „Grünpfeil“ neben dem roten Ampelsignal signalisiert dir, dass du trotz der roten Ampel nach rechts abbiegen darfst. Jedoch erst, nachdem du an der Halte- oder Sichtlinie angehalten und dich vergewissert hast, dass du niemanden gefährdest.",
+    "text_ar": "أي لائحة مرورية تجبرك على التوقف بشكل مبدئي قبل الانعطاف يمينًا؟",
+    "options_ar": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_ar": [
+      "A.",
+      "B."
+    ],
+    "explanation_ar": "توضح لك \"علامة التوقف\" أنه يجب عليك التوقف دائمًا عند خط التوقف أو خط الرؤية. \n\nيشير \"السهم الأخضر\" بجوار إشارة المرور الحمراء إلى أنه يمكنك الانعطاف يمينًا على الرغم من إشارة المرور الحمراء. ولكن فقط بعد أن تتوقف عند نقطة التوقف أو خط الرؤية وتتأكد من أنك لا تعرض أي شخص للخطر."
+  },
+  {
+    "id": "1.4.41-033",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-033_a1.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-033_a1.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-033_a2.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-033_a3.png"
+    ],
+    "videoUrls": [],
+    "text": "Which road sign forbids you from entering the signposted area?",
+    "options": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers": [
+      "A.",
+      "B."
+    ],
+    "explanation": "You are not allowed to enter a street with this traffic sign because it indicates a pedestrian zone. This may only be used by pedestrians. \n\nThe traffic sign means “Entry prohibited”. Driving into the signposted area is therefore prohibited.",
+    "text_de": "Welches Verkehrszeichen verbietet Ihnen das Einfahren in den beschilderten Bereich?",
+    "options_de": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_de": [
+      "A.",
+      "B."
+    ],
+    "explanation_de": "In eine Straße mit diesem Verkehrsschild darfst du nicht einfahren, da es eine Fußgängerzone anzeigt. Diese darf nur von Fußgängern benutzt werden. \n\nDas Verkehrsschild bedeutet „Einfahren verboten“. Das Einfahren in den beschilderten Bereich ist demnach verboten.",
+    "text_ar": "أي علامة مرورية تمنعك من الدخول إلى المنطقة المعلمة؟",
+    "options_ar": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_ar": [
+      "A.",
+      "B."
+    ],
+    "explanation_ar": "لا يُسمح لك بالدخول إلى شارع به هذه الإشارة المرورية لأنها تشير إلى منطقة للمشاة. لا يجوز استخدام هذا إلا من قبل المشاة. \n\nإشارة المرور تعني \"ممنوع الدخول\". لذلك يُحظر القيادة في المنطقة المشار إليها باللافتات."
+  },
+  {
+    "id": "1.4.41-102",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-102.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-102.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "You must give precedence to oncoming traffic",
+      "You are not allowed to turn",
+      "You take precedence over oncoming traffic"
+    ],
+    "correctAnswers": [
+      "You must give precedence to oncoming traffic"
+    ],
+    "explanation": "The road is too narrow for two lanes. The traffic sign regulates the right of way. The oncoming traffic is granted priority. If you are met by vehicles, you must stop early and allow oncoming traffic to pass.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Sie müssen dem Gegenverkehr Vorrang gewähren",
+      "Sie dürfen nicht abbiegen",
+      "Sie haben Vorrang vor dem Gegenverkehr"
+    ],
+    "correctAnswers_de": [
+      "Sie müssen dem Gegenverkehr Vorrang gewähren"
+    ],
+    "explanation_de": "Die Fahrbahn ist zu eng für zwei Fahrspuren. Das Verkehrszeichen regelt die Vorfahrt. Dem Gegenverkehr ist Vorfahrt zu gewähren. Kommen Ihnen Fahrzeuge entgegen, müssen Sie frühzeitig anhalten und den Gegenverkehr passieren lassen.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "يجب عليك أن تعطي الأسبقية لحركة المرور المعاكسة",
+      "غير مسموح لك بالانعطاف",
+      "لك الأسبقية قبل حركة المرور المعاكسة"
+    ],
+    "correctAnswers_ar": [
+      "يجب عليك أن تعطي الأسبقية لحركة المرور المعاكسة"
+    ],
+    "explanation_ar": "يعتبر الطريق ضيق للغاية بالنسبة لممرين. لذا تنظم علامة المرور الحق في أولوية الطريق. بحيث يتم منح الأولوية لحركة المرور المعاكسة. فعندما تقابلك بعض المركبات ، يجب عليك التوقف مبكرًا والسماح لها بالمرور."
+  },
+  {
+    "id": "1.4.41-106",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-106.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-106.png"
+    ],
+    "videoUrls": [],
+    "text": "In which directions are you allowed to continue?",
+    "options": [
+      "To the left",
+      "To the right",
+      "Straight ahead"
+    ],
+    "correctAnswers": [
+      "To the left",
+      "To the right"
+    ],
+    "explanation": "The traffic sign \"You\" only allows turning to the right or left\" only allows you to turn left or right. The desired direction of travel needs to be indicated. You are not allowed to drive straight ahead.",
+    "text_de": "In welche Richtungen dürfen Sie weiterfahren?",
+    "options_de": [
+      "Nach links",
+      "Nach rechts",
+      "Geradeaus"
+    ],
+    "correctAnswers_de": [
+      "Nach links",
+      "Nach rechts"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Vorgeschriebene Fahrtrichtung rechts und links“ erlaubt nur das Abbiegen nach rechts oder links. Die gewünschte Fahrtrichtung ist mit einem Fahrtrichtungsanzeiger, dem Blinker, anzuzeigen. Die Fahrtrichtung geradeaus ist nicht erlaubt.",
+    "text_ar": "في أي الاتجاهات يسمح لك بمتابعة السير؟",
+    "options_ar": [
+      "إلى اليسار",
+      "إلى اليمين",
+      "إلى الأمام"
+    ],
+    "correctAnswers_ar": [
+      "إلى اليسار",
+      "إلى اليمين"
+    ],
+    "explanation_ar": "لا تسمح علامة المرور \"الاتجاه المحدد للسفر يمينًا ويسارًا\" إلا بالانعطاف إلى اليمين أوإلى اليسار. كما يشار إلى الاتجاه المطلوب للسفر من خلال مؤشر الاتجاه. ولا يسمح بالاتجاه المستقيم مباشرة نحو الأمام."
+  },
+  {
+    "id": "1.4.41-109",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-109.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-109.png"
+    ],
+    "videoUrls": [],
+    "text": "A school bus is stopping on the roadway approximately 80 m in front of you. Can this be dangerous?",
+    "options": [
+      "Yes, because children frequently run across the road to catch the bus",
+      "Yes, because children do not always take the shortest route to cross the roadway",
+      "No, because school crossing patrols regulate traffic at every school bus stop"
+    ],
+    "correctAnswers": [
+      "Yes, because children frequently run across the road to catch the bus",
+      "Yes, because children do not always take the shortest route to cross the roadway"
+    ],
+    "explanation": "If a school bus stops in front of you on the road about 80 m away, you have to expect the following: Children could suddenly run on/off the road to reach the bus, for example, by the shortest route. This danger exists even if school crossing guards secure the traffic. You have to be ready to brake and you are only allowed to drive past the school bus at walking speed.",
+    "text_de": "Etwa 80 m vor Ihnen hält ein Schulbus auf der Fahrbahn. Können daraus Gefahren entstehen?",
+    "options_de": [
+      "Ja, weil Kinder häufig über die Straße rennen, um den Bus noch zu erreichen",
+      "Ja, weil Kinder nicht immer auf kürzestem Weg die Fahrbahn überqueren",
+      "Nein, weil an jeder Schulbushaltestelle Schülerlotsen den Verkehr sichern"
+    ],
+    "correctAnswers_de": [
+      "Ja, weil Kinder häufig über die Straße rennen, um den Bus noch zu erreichen",
+      "Ja, weil Kinder nicht immer auf kürzestem Weg die Fahrbahn überqueren"
+    ],
+    "explanation_de": "Wenn in rund 80 m Entfernung vor Ihnen ein Schulbus auf der Fahrbahn hält, müssen Sie mit folgender Gefahr rechnen: Kinder könnten plötzlich auf/über die Fahrbahn laufen, um beispielsweise auf kürzestem Weg den Bus zu erreichen. Diese Gefahr besteht auch dann, wenn Schülerlotsen den Verkehr sichern. Sie müssen bremsbereit sein und dürfen nur in Schrittgeschwindigkeit am Schulbus vorbeifahren.",
+    "text_ar": "تتوقف حافلة مدرسية على الطريق بحوالي 80 متر قبلك تقريباً. هل يمكن أن ينجم عن ذلك مخاطر؟",
+    "options_ar": [
+      "نعم، لأن كثيرا ما يركض الأطفال فوق الشارع للإلحاق بالحافلة",
+      "نعم، لأن الأطفال لا يعبرون الطريق دائماً بأقصر ممر",
+      "لا، لأنه يوجد على كل محطة توقف للحافلات المدرسية مرشدون للتلاميذ يقومون يتأمين حركة المرور"
+    ],
+    "correctAnswers_ar": [
+      "نعم، لأن كثيرا ما يركض الأطفال فوق الشارع للإلحاق بالحافلة",
+      "نعم، لأن الأطفال لا يعبرون الطريق دائماً بأقصر ممر"
+    ],
+    "explanation_ar": "إذا توقفت حافلة مدرسية أمامك على الطريق على بعد حوالي 80 مترًا ، فيجب أن تتوقع المخاطرة التالية: يمكن أن يركض الأطفال فجأة على / خارج الطريق للوصول إلى الحافلة ، على سبيل المثال ، عبر أقصر الطرق. وقد يوجد هذا الخطرأيضا حتى لو قام مرشدو الطريق للمدرسة بتأمين حركة المرور. لهذا يجب أن تكون مستعدًا لاستخدام الفرامل ولا يُسمح لك عند المرور عبر حافلة المدرسة سوى بسرعة تعادل سرعة المشي."
+  },
+  {
+    "id": "1.4.41-114",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-114.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-114.png"
+    ],
+    "videoUrls": [],
+    "text": "Who is allowed to drive a motor vehicle on this road?",
+    "options": [
+      "Persons delivering goods",
+      "Shoppers",
+      "Visitors"
+    ],
+    "correctAnswers": [
+      "Persons delivering goods"
+    ],
+    "explanation": "The street is a declared sidewalk, with the additional sign \"delivery vehicles only\". Therefore, this road may only be used by a distributor with a motor vehicle. The distributor must be able to prove that he has to deliver something in this street. He has to drive at walking speed, regardless of whether or not pedestrians pass the street. He has to take care of pedestrians.",
+    "text_de": "Wer darf auf dieser Straße mit einem Kraftfahrzeug fahren?",
+    "options_de": [
+      "Wer Waren liefern muss",
+      "Wer etwas einkaufen will",
+      "Wer jemanden besuchen will"
+    ],
+    "correctAnswers_de": [
+      "Wer Waren liefern muss"
+    ],
+    "explanation_de": "Die Straße ist ein ausgewiesener Gehweg, versehen mit dem Zusatzschild „Lieferverkehr frei“. Daher darf diese Straße nur von einem Lieferanten mit einem Kraftfahrzeug befahren werden. Der Lieferant muss nachweislich etwas in dieser Straße auszuliefern haben. Er muss Schrittgeschwindigkeit fahren, unabhängig davon, ob gerade Fußgänger die Straße passieren oder nicht. Auf Fußgänger hat er Rücksicht zu nehmen.",
+    "text_ar": "من الذي يسمح له بقيادة مركبة بمحرك في هذا الشارع؟",
+    "options_ar": [
+      "الشخص الذي يجب عليه توصيل بضاعة ما",
+      "الشخص الذي يريد أن يشتري شيئا ما",
+      "الشخص الذي يريد أن يقوم بزيارة أحد ما"
+    ],
+    "correctAnswers_ar": [
+      "الشخص الذي يجب عليه توصيل بضاعة ما"
+    ],
+    "explanation_ar": "الشارع عبارة عن رصيف مخصص ، مدعم بالإشارة الإضافية \"حركة مرور التسليم مجانية\". لذلك ، لا يجوز استخدام هذا الطريق إلا من قِبل مورد مع سيارة. يجب أن يكون على المورد تقديم شيء ما في هذا الشارع. عليه أن يسير بسرعة تعادل سرعة المشي ، بغض النظر عما إذا كان هناك مارة يعبرون إلى الشارع أم لا, عليه الإنتباه إلى المشاه ."
+  },
+  {
+    "id": "1.4.41-115",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-115.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-115.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are allowed to use the special lane marked like this?",
+    "options": [
+      "Regular buses",
+      "Trucks",
+      "Cars"
+    ],
+    "correctAnswers": [
+      "Regular buses"
+    ],
+    "explanation": "The lane shown here is intended for public buses. Only they are allowed to use this lane. For all other drivers the use of this lane is prohibited.",
+    "text_de": "Welche Fahrzeuge dürfen den so gekennzeichneten Sonderfahrstreifen benutzen?",
+    "options_de": [
+      "Linienbusse",
+      "Lkws",
+      "Pkws"
+    ],
+    "correctAnswers_de": [
+      "Linienbusse"
+    ],
+    "explanation_de": "Der hier dargestellte Sonderfahrstreifen ist für Linienomnibusse bestimmt. Nur diese dürfen den Sonderfahrstreifen benutzen. Für alle anderen Kfz-FahrerInnen ist die Benutzung des Sonderfahrstreifens verboten.",
+    "text_ar": "ما هي المركبات التي يسمح لها باستخدام المسار الخاص ذات هذه الإشارة؟",
+    "options_ar": [
+      "حافلات النقل",
+      "الشاحنات",
+      "السيارات الشخصية"
+    ],
+    "correctAnswers_ar": [
+      "حافلات النقل"
+    ],
+    "explanation_ar": "الحارة الخاصة الموضحة هنا مخصصة للحافلات المجدول رحلاتها. هذه فقط هي التي قد تستخدم تلك الحارة الخاصة. غير أنه يحظر على لجميع السائقين الآخرين استخدامهذة لحارة."
+  },
+  {
+    "id": "1.4.41-116",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-116.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-116.png"
+    ],
+    "videoUrls": [],
+    "text": "Who is allowed to enter a street sign-posted like this?",
+    "options": [
+      "Residents",
+      "People visiting residents",
+      "Through-traffic"
+    ],
+    "correctAnswers": [
+      "Residents",
+      "People visiting residents"
+    ],
+    "explanation": "The additional sign indicates that drivers who have to go on errands in this street privately, or for business reasons may enter. Residents and visitors are customers of shops, patients of medical practices as well as people who live in this street and their visitors. Through traffic is prohibited in this street.",
+    "text_de": "Wer darf in eine so beschilderte Straße einfahren?",
+    "options_de": [
+      "Bewohner",
+      "Besucher der Bewohner",
+      "Fahrzeuge im Durchgangsverkehr"
+    ],
+    "correctAnswers_de": [
+      "Bewohner",
+      "Besucher der Bewohner"
+    ],
+    "explanation_de": "Das Zusatzzeichen signalisiert, dass Kfz-FahrerInnen, die privat, geschäftlich oder dienstlich etwas in dieser Straße zu besorgen haben, einfahren dürfen. Als Anlieger werden die Kunden der Geschäfte, die Patienten der Arztpraxen sowie die Anwohner und deren Besucher bezeichnet. Durchgangsverkehr ist in dieser Straße verboten.",
+    "text_ar": "من يسمح له بدخول شارع بهذه الإشارة؟",
+    "options_ar": [
+      "سكان الشارع",
+      "زوار سكان الشارع",
+      "المركبات العابرة"
+    ],
+    "correctAnswers_ar": [
+      "سكان الشارع",
+      "زوار سكان الشارع"
+    ],
+    "explanation_ar": "تشير الإشارة الإضافية إلى أن قائدي السيارات الذين لهم حاجة يقضونها في هذا الشارع سواء خاصة بالعمل أو التجارة أو أمرا خاصا يسمح لهم بالدخول. يعتبرعملاء المتاجر ومرضى العيادات الطبية وكذلك السكان وزوارهم هم سكان المكان . لذا فالمرور من خلال هذا الشارع محظور."
+  },
+  {
+    "id": "1.4.41-118",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-118.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-118.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are not allowed to use a road sign-posted like this?",
+    "options": [
+      "Trucks",
+      "Cars",
+      "Motorcycles"
+    ],
+    "correctAnswers": [
+      "Trucks",
+      "Cars"
+    ],
+    "explanation": "Cars, but also other multi-lane motor vehicles, may not drive on a road with this sign. These include cars, trucks and buses. The ban does not apply to motorcycles, including side cars, and non-motorized vehicles.",
+    "text_de": "Welche Fahrzeuge dürfen eine so beschilderte Straße nicht befahren?",
+    "options_de": [
+      "Lkws",
+      "Pkws",
+      "Motorräder"
+    ],
+    "correctAnswers_de": [
+      "Lkws",
+      "Pkws"
+    ],
+    "explanation_de": "Kraftwagen, aber auch andere mehrspurige Kraftfahrzeuge, dürfen eine so beschilderte Straße nicht befahren. Dazu gehören Pkws, Lkws und Busse. Das Verbot gilt nicht für Motorräder, auch mit Beiwagen, und nicht motorisierte Fahrzeuge.",
+    "text_ar": "أية مركبات لا يسمح لها بالسير على شارع بهذه الإشارة؟",
+    "options_ar": [
+      "الشاحنات",
+      "السيارات الشخصية",
+      "الدراجات النارية"
+    ],
+    "correctAnswers_ar": [
+      "الشاحنات",
+      "السيارات الشخصية"
+    ],
+    "explanation_ar": "على مثل هذا الطريق المعلّم بتلك اللافتات لا يسمح لك بقيادة السيارات ، أو المركبات الآلية الأخرى ذات المسارات المتعددة ،. وتشمل هذه السيارات والشاحنات والحافلات. ولكن لا ينطبق هذا الحظر على الدراجات النارية ذي المقطورةوالمركبات غير الآلية."
+  },
+  {
+    "id": "1.4.41-119",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-119.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-119.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are not allowed to use a road sign-posted like this?",
+    "options": [
+      "Bicycles",
+      "Motorcycles",
+      "Cars"
+    ],
+    "correctAnswers": [
+      "Bicycles"
+    ],
+    "explanation": "This round road sign with the red border prohibits the passage for cyclists. It usually can be found on roads where you are allowed to drive fast and where a cyclist can get into dangerous situations due to his or her low speed. Motorized vehicles such as motorcycles and cars may continue here.",
+    "text_de": "Welche Fahrzeuge dürfen eine so beschilderte Straße nicht befahren?",
+    "options_de": [
+      "Fahrräder",
+      "Motorräder",
+      "Pkws"
+    ],
+    "correctAnswers_de": [
+      "Fahrräder"
+    ],
+    "explanation_de": "Dieses runde Verkehrsschild mit dem roten Rand verbietet die Durchfahrt für Radfahrer. Üblicherweise steht es an Straßen, wo schnell gefahren werden kann und ein Fahrrad wegen seiner geringen Geschwindigkeit in gefährliche Situationen geraten kann. Motorisierte Fahrzeuge wie Krafträder und Pkw dürfen hier weiterfahren.",
+    "text_ar": "أية مركبات لا يسمح لها بالسير على شارع بهذه الإشارة؟",
+    "options_ar": [
+      "الدراجات الهوائية",
+      "الدراجات النارية",
+      "السيارات الشخصية"
+    ],
+    "correctAnswers_ar": [
+      "الدراجات الهوائية"
+    ],
+    "explanation_ar": "تحظر علامة الطريق المستديرة هذه ذات الحدود الحمراء مرور قائدي الدراجات. عادة ما يحدث على بعض الطرق أن تتعرض دراجة ما للخطر بسبب سرعتها المنخفضة. هنا يسمحللمركبات الآلية مثل الدراجات النارية والسيارات أن تواصل السير."
+  },
+  {
+    "id": "1.4.41-120",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-120.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-120.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are not allowed to use a road sign-posted like this?",
+    "options": [
+      "Motorcycles",
+      "Cars",
+      "Trucks"
+    ],
+    "correctAnswers": [
+      "Motorcycles"
+    ],
+    "explanation": "A round traffic sign with a red border indicates a general traffic ban for vehicles. If the circle contains a symbol, the types of vehicles to which the traffic ban applies are specified more precisely. Here the road may not be used by motorcyclists.",
+    "text_de": "Welche Fahrzeuge dürfen eine so beschilderte Straße nicht befahren?",
+    "options_de": [
+      "Motorräder",
+      "Pkws",
+      "Lkws"
+    ],
+    "correctAnswers_de": [
+      "Motorräder"
+    ],
+    "explanation_de": "Ein rundes Verkehrsschild mit rotem Rand signalisiert ein allgemeines Verkehrsverbot für Fahrzeuge. Enthält der Kreis ein Symbol, so werden die Fahrzeugarten, für die das Verkehrsverbot gilt, genauer benannt. Hier darf die Straße nicht von MotorradfahrerInnen befahren werden.",
+    "text_ar": "أية مركبات لا يسمح لها بالسير على شارع بهذه الإشارة؟",
+    "options_ar": [
+      "الدراجات النارية",
+      "السيارة الشخصية",
+      "الشاحنات"
+    ],
+    "correctAnswers_ar": [
+      "الدراجات النارية"
+    ],
+    "explanation_ar": "تشير إشارة المرور المستديرة ذات الحدود الحمراء إلى حظر مروري عام للسيارات. إذا كانت الدائرة تحتوي على رمز ، فسيتم تحديد أنواع المركبات التي ينطبق عليها حظر حركة المرور بدقة أكبر. هنا قد لا يسمح لقائدي الدراجات النارية باستخدام الطريق."
+  },
+  {
+    "id": "1.4.41-121",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-121.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-121.png"
+    ],
+    "videoUrls": [],
+    "text": "What do these traffic signs indicate?",
+    "options": [
+      "No entry 100 m ahead",
+      "A one-way street 100 m long",
+      "A customs post 100 m ahead"
+    ],
+    "correctAnswers": [
+      "No entry 100 m ahead"
+    ],
+    "explanation": "The traffic sign \"Do not enter\" forbids car drivers to enter this road with vehicles of all kinds. The additional sign makes it clear that this prohibition applies only in 100 meters. It does not explicitly state for how long. Always expect that vehicles can come out of this road.",
+    "text_de": "Worauf weisen diese Verkehrszeichen hin?",
+    "options_de": [
+      "Auf das Verbot der Einfahrt in 100 m Entfernung",
+      "Auf eine Einbahnstraße von 100 m Länge",
+      "Auf eine Zollstelle in 100 m Entfernung"
+    ],
+    "correctAnswers_de": [
+      "Auf das Verbot der Einfahrt in 100 m Entfernung"
+    ],
+    "explanation_de": "Durch das Verkehrszeichen „Verbot der Einfahrt“ ist Kfz-FahrerInnen untersagt, mit Fahrzeugen aller Art in diese Straße hereinzufahren. Das Zusatzschild macht deutlich, dass dieses Verbot erst in einer Entfernung von 100 Metern gilt. Es gibt explizit nicht an, wie lang die Sperrung ist. Gehen Sie stets davon aus, dass Fahrzeuge aus dieser Straße herauskommen können.",
+    "text_ar": "إلام تشير الإشارات المرورية هذه؟",
+    "options_ar": [
+      "إلى حظر الدخول على بعد 100 متر",
+      "إلى طريق باتجاه واحد طوله 100 متر",
+      "إلى موقع جمارك على بعد 100 متر"
+    ],
+    "correctAnswers_ar": [
+      "إلى حظر الدخول على بعد 100 متر"
+    ],
+    "explanation_ar": "تمنع إشارة المرور \"ممنوع الدخول\" قائدي السيارات من الدخول إلى هذا الطريق بمركبات من جميع الأنواع. وتوضح العلامة الإضافية أن هذا الحظر لا ينطبق إلا على مسافة 100 متر. كما لا ينص بوضوح على مدة الحظر. افترض دائمًا أن السيارات يمكنها الخروج من هذا الطريق."
+  },
+  {
+    "id": "1.4.41-124",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-124.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-124.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "- a permitted maximum speed of 30 km/h",
+      "- an obligatory minimum speed of 30 km/h",
+      "- a recommended speed of 30 km/h"
+    ],
+    "correctAnswers": [
+      "- a permitted maximum speed of 30 km/h"
+    ],
+    "explanation": "The traffic sign indicates the beginning of a zone with a maximum speed of 30 km/h. It is often set up in residential areas and only once at the beginning. You are not allowed to drive faster than 30 km / h in the entire area. This speed limit is canceled with the \"End of the 30 km/h zone\" sign.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "- zulässigen Höchstgeschwindigkeit von 30 km/h",
+      "- vorgeschriebenen Mindestgeschwindigkeit von 30 km/h",
+      "- Richtgeschwindigkeit von 30 km/h"
+    ],
+    "correctAnswers_de": [
+      "- zulässigen Höchstgeschwindigkeit von 30 km/h"
+    ],
+    "explanation_de": "Das Verkehrszeichen zeigt den Beginn einer Tempo-30-Zone an. Es wird oft in Wohngebieten und nur einmal am Anfang aufgestellt. In dem gesamten Bereich darf nicht schneller als 30 km/h gefahren werden. Diese Geschwindigkeitsbegrenzung wird mit dem Zeichen „Ende Zone 30“ aufgehoben.",
+    "text_ar": "إلى ماذا تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "- السرعة القصوى المسموح بها 30 كلم/س",
+      "- السرعة الأدنى المفروضة هي 30 كلم/س",
+      "- السرعة الموصى بها هي 30 كلم/س"
+    ],
+    "correctAnswers_ar": [
+      "- السرعة القصوى المسموح بها 30 كلم/س"
+    ],
+    "explanation_ar": "تشير إشارة المرور إلى بداية سرعة المنطقة 30 كم / ساعة. غالبا ما يتم ذلك في المناطق السكنية ومرة واحدة فقط في البداية. حيث لا يسمح بتجاوز السرعة 30 كم / ساعة في المنطقة بأكملها. تم إلغاء حد السرعة هذا مع علامة \" نهاية منطقة ال30\"."
+  },
+  {
+    "id": "1.4.41-125",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-125.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-125.png"
+    ],
+    "videoUrls": [],
+    "text": "A traffic calmed commercial zone (verkehrsberuhigter Bereich) starts here. What must you do?",
+    "options": [
+      "You must specifically watch out for busy pedestrian traffic",
+      "You must pay attention to the allowed maximum parking time",
+      "You must observe a minimum speed of 20 km/h"
+    ],
+    "correctAnswers": [
+      "You must specifically watch out for busy pedestrian traffic",
+      "You must pay attention to the allowed maximum parking time"
+    ],
+    "explanation": "In a traffic calming zone with shops, road users are often distracted by the displays in the shop windows. You must therefore pay attention to rain and inattentive foot traffic. Your maximum speed is 20 km/h. This is a no parking, but waiting allowed zone and you're obliged to use your parking disc. To offer parking to many customers, the maximum parking time is two hours.",
+    "text_de": "Hier beginnt ein verkehrsberuhigter Geschäftsbereich. Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "Auf regen Fußgängerverkehr besonders achten",
+      "Höchstparkdauer beachten",
+      "Mindestgeschwindigkeit von 20 km/h einhalten"
+    ],
+    "correctAnswers_de": [
+      "Auf regen Fußgängerverkehr besonders achten",
+      "Höchstparkdauer beachten"
+    ],
+    "explanation_de": "In einem verkehrsberuhigten Geschäftsbereich sind Verkehrsteilnehmer oft durch die Auslagen in den Schaufenstern abgelenkt. Sie müssen daher auf regen und unaufmerksamen Fußgängerverkehr achten. Ihre maximale Geschwindigkeit beträgt 20 km/h. Es besteht eine eingeschränkte Halteverbotszone mit Parkscheibenpflicht. Um vielen Kunden eine Parkmöglichkeit zu bieten, beträgt die maximale Parkzeit zwei Stunden.",
+    "text_ar": "تبدأ هنا منطقة تجارية هادئة مرورياً. كيف يجب أن تتصرف؟",
+    "options_ar": [
+      "الانتباه بشكل خاص على حركة مشاة نشطة",
+      "الانتباه إلى الحد الأقصى لمدة ركن المركبة",
+      "المحافظة على الحد الأدنى للسرعة ومقداره 20 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "الانتباه بشكل خاص على حركة مشاة نشطة",
+      "الانتباه إلى الحد الأقصى لمدة ركن المركبة"
+    ],
+    "explanation_ar": "في حالة حركة المرور الهادئة في منطقة تجارية، غالبًا ما ينصرف انتباه مستخدمي الطريق إلى المعروضات. لذلك يجب الانتباه إلى حركة المرور المشاة القلقة والمتوترة غير الواعية وأقصى سرعة لك هي 20 كم / ساعة. هناك منطقة يحظر فيها وقوف السيارات مؤقتا وذلك عن طريق قرص تحديد مدة وقوف السيارات. ولتقديم مواقف سيارات للعديد من العملاء ، يبلغ الحد الأقصى لوقت وقوف السيارات ساعتين."
+  },
+  {
+    "id": "1.4.41-126",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-126.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-126.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "- a permitted maximum speed of 30 km/h",
+      "- an obligatory minimum speed of 30 km/h",
+      "- a recommended speed of 30 km/h"
+    ],
+    "correctAnswers": [
+      "- a permitted maximum speed of 30 km/h"
+    ],
+    "explanation": "This traffic sign indicates the end of an area in which the permitted speed was set to 30 km/h and thus cancels the maximum speed of 30 km/h.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "- zulässigen Höchstgeschwindigkeit von 30 km/h",
+      "- vorgeschriebenen Mindestgeschwindigkeit von 30 km/h",
+      "- Richtgeschwindigkeit von 30 km/h"
+    ],
+    "correctAnswers_de": [
+      "- zulässigen Höchstgeschwindigkeit von 30 km/h"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen zeigt das Ende eines Gebietes an, in dem die zulässige Geschwindigkeit auf Tempo 30 angesetzt war und hebt diese Höchstgeschwindigkeit von 30 km/h somit wieder auf.",
+    "text_ar": "إلى ماذا تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "- الحد الأقصى للسرعة المسموح بها 30 كيلومتر/ساعة",
+      "- الحد الأدنى للسرعة المنصوص عليها 30 كيلومتر/ساعة",
+      "- السرعة الموصى بها 30 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "- الحد الأقصى للسرعة المسموح بها 30 كيلومتر/ساعة"
+    ],
+    "explanation_ar": "تشير إشارة المرور هذه إلى نهاية المنطقة التي تم فيها ضبط السرعة المسموح بها على 30 كم / ساعة وبالتالي ترتفع هذه السرعة القصوى البالغة 30 كم / ساعة."
+  },
+  {
+    "id": "1.4.41-127",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-127.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-127.png"
+    ],
+    "videoUrls": [],
+    "text": "Are you allowed to drive at a speed faster than 60 km/h here?",
+    "options": [
+      "Yes, if the roadway is dry",
+      "Yes, if the roadway is wet"
+    ],
+    "correctAnswers": [
+      "Yes, if the roadway is dry"
+    ],
+    "explanation": "Due to the additional sign, the maximum permissible speed of 60 km/h applies only in wet conditions. Decrease the speed of your vehicle accordingly, if the entire roadway is covered with a thin film of water and therefore counts as wet. If the road is dry or only damp, you are also allowed to drive faster than 60 km/h as a car driver.",
+    "text_de": "Darf hier schneller als 60 km/h gefahren werden?",
+    "options_de": [
+      "Ja, wenn die Fahrbahn trocken ist",
+      "Ja, wenn die Fahrbahn nass ist"
+    ],
+    "correctAnswers_de": [
+      "Ja, wenn die Fahrbahn trocken ist"
+    ],
+    "explanation_de": "Aufgrund des Zusatzzeichens gilt die maximal zulässige Höchstgeschwindigkeit von 60 km/h nur bei Nässe. Verringern Sie die Geschwindigkeit Ihres Fahrzeugs entsprechend, wenn die gesamte Fahrbahn mit einem dünnen Wasserfilm überzogen ist und damit als nass gilt. Bei trockener oder nur feuchter Fahrbahn dürfen Sie als Kfz-FahrerIn auch schneller als 60 km/h fahren.",
+    "text_ar": "هل من المسموح هنا قيادة السيارة بسرعة تتجاوز 60 كلم/س؟",
+    "options_ar": [
+      "نعم، عندما تكون الطريق جافة",
+      "نعم، عندما تكون الطريق مبللة"
+    ],
+    "correctAnswers_ar": [
+      "نعم، عندما تكون الطريق جافة"
+    ],
+    "explanation_ar": "بسبب الإشارة الإضافية ، فإن السرعة القصوى المسموح بها والتي تبلغ 60 كم / ساعة تنطبق فقط في الظروف الرطبة. لذلك قم بتقليل سرعة سيارتك وفقًا لذلك ، إذا كان الطريق بالكامل مغطى بطبقة رقيقة من الماء وبالتالي يصير مبتلا. أما إذا كان الطريق جافًا أو فقط رطبا ، فيُسمح لك كقائد مركبة بقيادة السيارة بسرعة تزيد عن 60 كم / ساعة."
+  },
+  {
+    "id": "1.4.41-128",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-128.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-128.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "You must drive at least at a speed of 60 km/h, weather and traffic conditions permitting",
+      "You may not use this road if you cannot or are not allowed to drive at least 60 km/h",
+      "You are not allowed to drive faster than 60 km/h"
+    ],
+    "correctAnswers": [
+      "You must drive at least at a speed of 60 km/h, weather and traffic conditions permitting",
+      "You may not use this road if you cannot or are not allowed to drive at least 60 km/h"
+    ],
+    "explanation": "This traffic sign dictates that you have to drive here at least at a speed of 60 km/h. Driving slower is only allowed if traffic safety requires it. A car driver may not use this road if he/she cannot or is not allowed to drive that fast due to the vehicle or its load or due to lack of personal abilities.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Sie müssen mindestens mit 60 km/h fahren, sofern Sie nicht aus Gründen der Verkehrssicherheit langsamer fahren müssen",
+      "Sie dürfen diese Straße nicht benutzen, wenn Sie nicht mindestens 60 km/h fahren können oder dürfen",
+      "Sie dürfen nicht schneller als 60 km/h fahren"
+    ],
+    "correctAnswers_de": [
+      "Sie müssen mindestens mit 60 km/h fahren, sofern Sie nicht aus Gründen der Verkehrssicherheit langsamer fahren müssen",
+      "Sie dürfen diese Straße nicht benutzen, wenn Sie nicht mindestens 60 km/h fahren können oder dürfen"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen schreibt vor, dass Sie hier mindestens mit einer Geschwindigkeit von 60 km/h fahren müssen. Langsamer zu fahren ist nur dann erlaubt, wenn die Verkehrssicherheit dies erforderlich macht. Ein/eine Kfz-FahrerIn darf diese Straße nicht benutzen, wenn er/sie aufgrund des Fahrzeugs bzw. dessen Ladung oder aufgrund mangelnder persönlicher Fähigkeiten nicht so schnell fahren kann oder darf.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "يجب أن تقود سيارتك بسرعة 60 كلم/س على الأقل مادام أنه لا يجب عليك أن تسير بسرعة أبطأ لأسباب تتعلق بالسلامة المرورية",
+      "غير مسموح لك باستعمال هذا الشارع في حالة لم يكن ممكنا لك أو مسموحا لك بقيادة السيارة بسرعة 60 كلم/س على الاقل",
+      "غير مسموح لك بقيادة السيارة أسرع من 60 كلم/س"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تقود سيارتك بسرعة 60 كلم/س على الأقل مادام أنه لا يجب عليك أن تسير بسرعة أبطأ لأسباب تتعلق بالسلامة المرورية",
+      "غير مسموح لك باستعمال هذا الشارع في حالة لم يكن ممكنا لك أو مسموحا لك بقيادة السيارة بسرعة 60 كلم/س على الاقل"
+    ],
+    "explanation_ar": "تملي إشارة المرور هذه عليك أن تقود سيارتك هنا على الأقل بسرعة 60 كم / ساعة. لا يُسمح بالقيادة بصورة أبطأ إلا إذا كانت سلامة الطريق تتطلب ذلك. لا يجوز لقائد السيارة استخدام هذا الطريق إذا كان لا يمكنه أو لا يُسمح له بالسير بهذه السرعة بسبب السيارة أو حمولتها أو بسبب نقص القدرات الشخصية."
+  },
+  {
+    "id": "1.4.41-129",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-129.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-129.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are you allowed to overtake where you see this traffic sign?",
+    "options": [
+      "Motorcycle without sidecar",
+      "Motorcycle with sidecar",
+      "Car"
+    ],
+    "correctAnswers": [
+      "Motorcycle without sidecar"
+    ],
+    "explanation": "The restriction on overtaking prohibits a car driver from overtaking multi-lane vehicles such as cars, trucks or tractors and motorcycles with side cars. Motorcycles without a side car and bicycles are allowed to be overtaken, as these are single-lane vehicles.",
+    "text_de": "Welche Fahrzeuge dürfen Sie bei diesem Verkehrszeichen überholen?",
+    "options_de": [
+      "Motorrad ohne Beiwagen",
+      "Motorrad mit Beiwagen",
+      "Pkw"
+    ],
+    "correctAnswers_de": [
+      "Motorrad ohne Beiwagen"
+    ],
+    "explanation_de": "Durch das hier angezeigte Überholverbot ist es einer/einem Kfz-FahrerIn untersagt, mehrspurige Fahrzeuge wie Pkws, Lkws oder Traktoren sowie Motorräder mit Beiwagen zu überholen. Motorräder ohne Beiwagen sowie Fahrräder dürfen Sie überholen, da es sich hierbei um einspurige Fahrzeuge handelt.",
+    "text_ar": "ما هي أنواع المركبات المسموح لك تجاوزها انطلاقا من هذه الإشارة المرورية؟",
+    "options_ar": [
+      "دراجة نارية بدون عربة جانبية",
+      "دراجة نارية متصلة بعربة جانبية",
+      "سيارة"
+    ],
+    "correctAnswers_ar": [
+      "دراجة نارية بدون عربة جانبية"
+    ],
+    "explanation_ar": "من خلال حظر التجاوز المشار إليه هنا يمنع قائد السيارة من تجاوز المركبات متعددة المسارات مثل السيارات والشاحنات أو الجرارات والدراجات النارية ذي المقطورة. أما الدراجات البخارية التي لا تحتوي على مقطورة والدراجات العادية يُسمحلك بتجاوزها ، حيث إنها مركبات ذات مسار واحد."
+  },
+  {
+    "id": "1.4.41-130",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-130.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-130.png"
+    ],
+    "videoUrls": [],
+    "text": "What do these traffic signs indicate?",
+    "options": [
+      "No overtaking for 3 km",
+      "Start of a no-overtaking area 3 km ahead",
+      "Roadway with two lanes in one direction for 3 km"
+    ],
+    "correctAnswers": [
+      "No overtaking for 3 km"
+    ],
+    "explanation": "This traffic sign signals a restriction on overtaking on multi-lane motor vehicles or motorcycles with side car. The black arrows with the km indication indicate that the restriction on overtaking applies for 3 km. The restriction on overtaking comes into force starting from the traffic sign.",
+    "text_de": "Worauf weisen diese Verkehrszeichen hin?",
+    "options_de": [
+      "Auf eine Überholverbotsstrecke von 3 km Länge",
+      "Auf ein Überholverbot, das in 3 km Entfernung beginnt",
+      "Auf eine Fahrbahn mit zwei Fahrstreifen für eine Richtung von 3 km Länge"
+    ],
+    "correctAnswers_de": [
+      "Auf eine Überholverbotsstrecke von 3 km Länge"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen signalisiert ein Überholverbot von mehrspurigen Kraftfahrzeugen oder Krafträdern mit Beiwagen. Die schwarzen Pfeile mit der km-Angabe geben an, dass das Überholverbot auf einer 3 km langen Strecke gilt. Das Überholverbot tritt ab dem Verkehrszeichen in Kraft.",
+    "text_ar": "إلى ماذا تشير هذه الإشارات المرورية؟",
+    "options_ar": [
+      "خط متصل يمنع التجاوز طوله 3 كلم",
+      "خط متصل يمنع التجاوز يبدأ على بعد 3 كلم",
+      "طريق ذات مسارين في اتجاه واحد يبلغ طوله 3 كلم"
+    ],
+    "correctAnswers_ar": [
+      "خط متصل يمنع التجاوز طوله 3 كلم"
+    ],
+    "explanation_ar": "تشير إشارة المرور هذه إلى فرض حظر تجاوز السيارات ذات المسارات المتعددة أو الدراجات النارية ذي المقطورة. تشير الأسهم السوداء إلى أن حظر التجاوز ينطبق على طريق طوله 3 كم ويدخل حيز التنفيذ بدءً من علامة المرور."
+  },
+  {
+    "id": "1.4.41-131",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-131.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-131.png"
+    ],
+    "videoUrls": [],
+    "text": "What do these traffic signs indicate?",
+    "options": [
+      "Start of a no-overtaking area 200 m ahead",
+      "No overtaking for 200 m",
+      "End of a no-overtaking area 200 m ahead"
+    ],
+    "correctAnswers": [
+      "Start of a no-overtaking area 200 m ahead"
+    ],
+    "explanation": "With this traffic sign the car driver is prohibited to overtake multi-lane vehicles and motorcycles with side car. The additional sign prohibits overtaking in 200 meters. Since it contains no black arrows, it does not mean that you are not allowed to overtake in the next 200 meters.",
+    "text_de": "Worauf weisen diese Verkehrszeichen hin?",
+    "options_de": [
+      "Auf ein Überholverbot, das in 200 m Entfernung beginnt",
+      "Auf eine Überholverbotsstrecke von 200 m Länge",
+      "Auf ein Überholverbot, das nach 200 m endet"
+    ],
+    "correctAnswers_de": [
+      "Auf ein Überholverbot, das in 200 m Entfernung beginnt"
+    ],
+    "explanation_de": "Dem/der Kfz-FahrerIn wird durch dieses Verkehrszeichen das Überholen von mehrspurigen Fahrzeugen sowie von Motorrädern mit Beiwagen verboten. Durch das Zusatzzeichen beginnt das Überholverbot in einer Entfernung von 200 Metern. Da es keine schwarzen Pfeile enthält, bezieht es sich nicht auf eine Strecke von 200 Metern.",
+    "text_ar": "إلى ماذا تشير هذه الإشارات المرورية؟",
+    "options_ar": [
+      "منع التجاوز يبدأ على بعد 200 متر",
+      "خط متصل يمنع التجاوز يبلغ طوله 200 متر",
+      "منع التجاوز ينتهي بعد 200 متر"
+    ],
+    "correctAnswers_ar": [
+      "منع التجاوز يبدأ على بعد 200 متر"
+    ],
+    "explanation_ar": "يُحظر على قائد السيارة من خلال علامة المرور هذه تجاوز المركبات متعددة الممرات والدراجات النارية ذي المقطورة. تبدأ الإشارة الإضافية بحظر عملية التجاوز على مسافة 200 متر. ولكن نظرًا لأنها لا تحتوي على سهام سوداء ، فإنه لا تغطي مسافة 200 متر."
+  },
+  {
+    "id": "1.4.41-132",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-132.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-132.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "End of speed restriction",
+      "A prohibition to drive faster than 60 km/h",
+      "Start of speed restriction"
+    ],
+    "correctAnswers": [
+      "End of speed restriction"
+    ],
+    "explanation": "This traffic sign indicates the end of the speed limit of 60 km/h. The car driver may drive at the usual speed again.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf das Ende der Geschwindigkeitsbeschränkung",
+      "Auf ein Verbot, schneller als 60 km/h zu fahren",
+      "Auf den Anfang der Geschwindigkeitsbeschränkung"
+    ],
+    "correctAnswers_de": [
+      "Auf das Ende der Geschwindigkeitsbeschränkung"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen weist auf das Ende der Geschwindigkeitsbeschränkung von 60 km/h hin. Der/die Kfz-FahrerIn darf wieder mit der allgemein üblichen Geschwindigkeit fahren.",
+    "text_ar": "إلى ماذا تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "إلى نهاية تحديد السرعة",
+      "إلى حظر القيادة بسرعة تتجاوز 60 كيلومتر/ساعة",
+      "إلى بداية تحديد السرعة"
+    ],
+    "correctAnswers_ar": [
+      "إلى نهاية تحديد السرعة"
+    ],
+    "explanation_ar": "تشير إشارة المرور هذه إلى نهاية الحد الأقصى للسرعة البالغ 60 كم / ساعة. وبعدها يعود قائد السيارة للقيادة بالسرعة المعتادة مرة أخرى."
+  },
+  {
+    "id": "1.4.41-133",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-133.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-133.png"
+    ],
+    "videoUrls": [],
+    "text": "Which prohibitions cease to apply when you see this sign?",
+    "options": [
+      "No overtaking",
+      "Speed restrictions",
+      "No parking"
+    ],
+    "correctAnswers": [
+      "No overtaking",
+      "Speed restrictions"
+    ],
+    "explanation": "This traffic sign cancels all road restrictions. For example, road restrictions include restrictions on overtaking and speed limits. Stopping restrictions such as a parking ban are not covered by road restrictions.",
+    "text_de": "Welche Verbote werden mit diesem Verkehrszeichen aufgehoben?",
+    "options_de": [
+      "Überholverbote",
+      "Geschwindigkeitsbeschränkungen",
+      "Parkverbote"
+    ],
+    "correctAnswers_de": [
+      "Überholverbote",
+      "Geschwindigkeitsbeschränkungen"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen hebt sämtliche Streckenverbote auf. Zu den Streckenverboten zählen zum Beispiel Überholverbote und Geschwindigkeitsbeschränkungen. Halteverbote wie ein Parkverbot fallen jedoch nicht unter die Streckenverbote.",
+    "text_ar": "ماهي المحظورات التي يتم رفعها بهذه الإشارة المرورية؟",
+    "options_ar": [
+      "حظر التجاوز",
+      "تحديد السرعة",
+      "حظر ركن المركبات"
+    ],
+    "correctAnswers_ar": [
+      "حظر التجاوز",
+      "تحديد السرعة"
+    ],
+    "explanation_ar": "علامة المرور هذه تلغي جميع القود المفروضة على الطرق. فمنها على سبيل المثال ، حظر التجاوز وقيود السرعة. أما حظر التوقف كمنع وقوف السيارات لا تندرج تحت هذة القيود."
+  },
+  {
+    "id": "1.4.41-134",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-134.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-134.png"
+    ],
+    "videoUrls": [],
+    "text": "What do these traffic signs indicate?",
+    "options": [
+      "- on the roadway and the hard shoulder",
+      "- on the hard shoulder only",
+      "- for trucks only"
+    ],
+    "correctAnswers": [
+      "- on the roadway and the hard shoulder"
+    ],
+    "explanation": "The traffic sign signals the car driver that it is forbidden to come to a stop on the road. The additional sign extends the stopping restriction and also prohibits stopping on the side strip for all vehicles, not just for trucks.",
+    "text_de": "Worauf weisen diese Verkehrszeichen hin?",
+    "options_de": [
+      "- das auf der Fahrbahn und auch auf dem Seitenstreifen gilt",
+      "- das nur auf dem Seitenstreifen gilt",
+      "- das nur für Lkws gilt"
+    ],
+    "correctAnswers_de": [
+      "- das auf der Fahrbahn und auch auf dem Seitenstreifen gilt"
+    ],
+    "explanation_de": "Das Verkehrszeichen signalisiert dem/der Kfz-FahrerIn, dass es verboten ist, auf der Fahrbahn zu halten. Mit dem Zusatzzeichen wird das Halteverbot erweitert und verbietet auch das Anhalten auf dem Seitenstreifen für alle Fahrzeuge, nicht nur für Lkw.",
+    "text_ar": "إلى ماذا تشير هذه الإشارات المرورية؟",
+    "options_ar": [
+      "- يطبَّق على الطريق أو على المسارات الجانبية",
+      "- خاص فقط بالمسارات الجانبية",
+      "- خاص فقط بالشاحنات"
+    ],
+    "correctAnswers_ar": [
+      "- يطبَّق على الطريق أو على المسارات الجانبية"
+    ],
+    "explanation_ar": "تحظر إشارة المرور قائد السيارة من الوقوف على الطريق. كما تعمل العلامة الإضافية على تطوير حظر الإيقاف وتحظر أيضًا جميع المركبات من التوقف على حافة الطريق ، وليس فقط الشاحنات."
+  },
+  {
+    "id": "1.4.41-135",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-135.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-135.png"
+    ],
+    "videoUrls": [],
+    "text": "What is allowed in the zone which starts here?",
+    "options": [
+      "Stopping for up to 3 minutes",
+      "Stopping for loading or unloading as well as boarding or alighting",
+      "Parking, provided a parking disc is used"
+    ],
+    "correctAnswers": [
+      "Stopping for up to 3 minutes",
+      "Stopping for loading or unloading as well as boarding or alighting"
+    ],
+    "explanation": "With the traffic sign \"No parking. Waiting is allowed.\", there is a restricted stopping ban in an entire area without stopping signs being placed here in certain streets. As a car driver, you are allowed to wait up to three minutes throughout the entire zone. Situations of loading and unloading or getting in and out of the car may also take longer.",
+    "text_de": "Was ist in der hier beginnenden Zone erlaubt?",
+    "options_de": [
+      "Das Halten bis zu 3 Minuten",
+      "Das Halten zum Be- oder Entladen sowie zum Aus- oder Einsteigen",
+      "Das Parken, wenn eine Parkscheibe benutzt wird"
+    ],
+    "correctAnswers_de": [
+      "Das Halten bis zu 3 Minuten",
+      "Das Halten zum Be- oder Entladen sowie zum Aus- oder Einsteigen"
+    ],
+    "explanation_de": "Mit dem Verkehrszeichen „Eingeschränktes Halteverbot für eine Zone“ gilt ein eingeschränktes Halteverbot in einem gesamten Bereich, ohne dass Halteverbotsschilder hier in bestimmten Straßen aufgestellt sind. In der gesamten Zone dürfen Sie als Kfz-FahrerIn bis zu drei Minuten halten. Für das ohne Verzögerungen durchgeführte Be- und Entladen oder das Ein- und Aussteigen dürfen Sie auch mehr als drei Minuten benötigen.",
+    "text_ar": "ما هو المسموح به في المنطقة التي تبدأ هنا؟",
+    "options_ar": [
+      "التوقف لمدة أقصاها 3 دقائق",
+      "التوقف من أجل تحميل او تفريغ الحمولة وكذلك من أجل صعود أو نزول الركاب",
+      "الركن عندما يتم استخدام قرص تحديد مدة وقوف السيارة"
+    ],
+    "correctAnswers_ar": [
+      "التوقف لمدة أقصاها 3 دقائق",
+      "التوقف من أجل تحميل او تفريغ الحمولة وكذلك من أجل صعود أو نزول الركاب"
+    ],
+    "explanation_ar": "مع وجود إشارة المرور \"ممنوع الوقوف لمنطقة ما\" ، هناك حظر للوقوف في منطقة بأكملها دون الحاجة إلى وجود إشارات منع الوقوف في شوارع معينة. يمكنك التوقف كقائد سيارة لمدة تصل إلى ثلاث دقائق في جميع أنحاء المنطقة. ولكن قد تحتاج أيضًا بدون شك إلى أكثر من ثلاث دقائق لتحميل وتفريغ أو لركوب ونزول الركاب."
+  },
+  {
+    "id": "1.4.41-136",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-136.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-136.png"
+    ],
+    "videoUrls": [],
+    "text": "What ends here?",
+    "options": [
+      "A no-waiting area",
+      "A no-stopping area",
+      "All previous zonal prohibitions"
+    ],
+    "correctAnswers": [
+      "A no-waiting area"
+    ],
+    "explanation": "Here the no parking zone ends. Note that this traffic sign is often only on placed on the left side of the road and does not suspend the stopping restriction.",
+    "text_de": "Was endet hier?",
+    "options_de": [
+      "Eine Zone mit eingeschränktem Haltverbot",
+      "Eine Zone mit absolutem Haltverbot",
+      "Vorausgegangene Streckenverbote"
+    ],
+    "correctAnswers_de": [
+      "Eine Zone mit eingeschränktem Haltverbot"
+    ],
+    "explanation_de": "Hier endet das eingeschränkte Zonenhalteverbot (Parkverbot). Beachten Sie, dass dieses Verkehrszeichen oft nur am linken Fahrbahnrand steht und nicht das absolute Halteverbot aufhebt.",
+    "text_ar": "ماذا ينتهي هنا؟",
+    "options_ar": [
+      "منطقة يسريي فيها حظر توقف محدود",
+      "منطقة يسري فيها حظر توقف مطلق",
+      "محظورات الطريق التي كانت سارية إلى الآن"
+    ],
+    "correctAnswers_ar": [
+      "منطقة يسريي فيها حظر توقف محدود"
+    ],
+    "explanation_ar": "هنا تنتهي المنطقة المحظور فيها الوقوف مؤقتا (حظر وقوف السيارات). ولكن لاحظ أن علامة المرور هذه غالبًا ما تكون فقط على الجانب الأيسر من الطريق ولا تمنعحظر الوقوف المطلق."
+  },
+  {
+    "id": "1.4.41-140-B",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-140-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-140-B.png"
+    ],
+    "videoUrls": [],
+    "text": "When must you indicate?",
+    "options": [
+      "When you leave the roundabout",
+      "When you enter the roundabout"
+    ],
+    "correctAnswers": [
+      "When you leave the roundabout"
+    ],
+    "explanation": "If you enter the roundabout, you do not need to indicate this because the entrance to the circle is always to the right. On the other hand, if you leave the roundabout, you will need to indicate this to make it easier for other drivers to enter the circle.",
+    "text_de": "Wann müssen Sie blinken?",
+    "options_de": [
+      "Beim Verlassen des Kreisverkehrs",
+      "Beim Einfahren in den Kreisverkehr"
+    ],
+    "correctAnswers_de": [
+      "Beim Verlassen des Kreisverkehrs"
+    ],
+    "explanation_de": "Fahren Sie in den Kreisverkehr ein, müssen Sie nicht blinken, da die Einfahrt in den Kreis immer rechtsherum erfolgt. Verlassen Sie den Kreisverkehr hingegen, müssen Sie das durch Blinken anzeigen, um so anderen Kfz-FahrerInnen die Einfahrt in den Kreis zu erleichtern.",
+    "text_ar": "متى عليك استخدام الضوء الوامض؟",
+    "options_ar": [
+      "عند الخروج من الدوار",
+      "عند الدخول إلى الدوار"
+    ],
+    "correctAnswers_ar": [
+      "عند الخروج من الدوار"
+    ],
+    "explanation_ar": "إذا قمت بالقيادة داخل الدوار، فلن تحتاج إلى إصار وميض لأن مدخل الدوار دائمًا إلى اليمين. ولكن من ناحية أخرى عندما تترك الدوار ، فعليك أن تومض لتسهيل دخول القائدين الآخرين إلى الدوار."
+  },
+  {
+    "id": "1.4.41-141",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-141.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-141.png"
+    ],
+    "videoUrls": [],
+    "text": "You are approaching this combination of traffic signs. What must you remember?",
+    "options": [
+      "Vehicles in the roundabout have priority",
+      "You must indicate to leave the roundabout",
+      "You must indicate when entering the roundabout"
+    ],
+    "correctAnswers": [
+      "Vehicles in the roundabout have priority",
+      "You must indicate to leave the roundabout"
+    ],
+    "explanation": "Vehicles driving in the roundabout have right of way. Indicating when entering the roundabout is not necessary, as a roundabout is always entered from the right. Therefore, the answer \"Entering the roundabout must be indicated\" is wrong. You only indicate when you leave a roundabout. This makes sense because this makes it easier for vehicles to enter the roundabout.",
+    "text_de": "Sie nähern sich folgender Verkehrszeichen-Kombination. Was ist hier zu beachten?",
+    "options_de": [
+      "Die im Kreis befindlichen Fahrzeuge haben Vorfahrt",
+      "Das Verlassen des Kreises muss durch Blinken angezeigt werden",
+      "Beim Einfahren in den Kreis muss geblinkt werden"
+    ],
+    "correctAnswers_de": [
+      "Die im Kreis befindlichen Fahrzeuge haben Vorfahrt",
+      "Das Verlassen des Kreises muss durch Blinken angezeigt werden"
+    ],
+    "explanation_de": "Die im Kreis fahrenden Fahrzeuge haben Vorfahrt. Das Blinken beim Einfahren in den Kreis ist überflüssig, da in den Kreisverkehr immer nur rechts eingefahren werden darf. Daher ist die Antwort 'Beim Einfahren in den Kreis muss geblinkt werden' falsch. Im Kreisverkehr wird nur beim Verlassen des Kreises geblinkt. Das macht Sinn, weil diese Regelung Fahrzeugen das Einfahren in den Kreisverkehr erleichtert.",
+    "text_ar": "تقترب من مجموعة الإشارات المرورية التالية. ما الذي يدعو للانتباه هنا؟",
+    "options_ar": [
+      "السيارات التي تتواجد داخل المدار لها أسبقية المرور",
+      "يجب الإعلان عن الخروج من المدار عن طريق الوامض",
+      "عند الدخول في المدار يجب تشغيل الوامض الضوئي"
+    ],
+    "correctAnswers_ar": [
+      "السيارات التي تتواجد داخل المدار لها أسبقية المرور",
+      "يجب الإعلان عن الخروج من المدار عن طريق الوامض"
+    ],
+    "explanation_ar": "للمركبات داخل الدوار أولوية الطريق. فالوميض عند دخول الدائرة ليس ضروريا ، لأنه يلزم الدخول إلى الدوار من جانبه الأيمن. لذلك ، فإن الجواب الذي فيه \"عند دخول الدائرة يجب أن تومض\" هو جواب خطأ. فقط عند مغادرة الدوار يكون الوميض. ويعتبر هذا الأمر منطقيا لأنه يسهل على المركبات الدخول إلى الدوار."
+  },
+  {
+    "id": "1.4.41-142",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-142.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-142.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign mean?",
+    "options": [
+      "Stopping on the roundabout is forbidden",
+      "You must indicate when entering the roundabout",
+      "You are only allowed to drive at walking speed"
+    ],
+    "correctAnswers": [
+      "Stopping on the roundabout is forbidden"
+    ],
+    "explanation": "You have to give priority to the vehicles driving in the roundabout. In the roundabout there is always an absolute stopping restriction. You only indicate when you leave a roundabout. This helps other cars to enter the roundabout. A general driving with walking speed in the roundabout is not required.",
+    "text_de": "Was ist bei diesen Verkehrszeichen zu beachten?",
+    "options_de": [
+      "Das Halten auf der Kreisfahrbahn ist verboten",
+      "Beim Einfahren in den Kreis ist zu blinken",
+      "Es darf nur mit Schrittgeschwindigkeit gefahren werden"
+    ],
+    "correctAnswers_de": [
+      "Das Halten auf der Kreisfahrbahn ist verboten"
+    ],
+    "explanation_de": "Den im Kreis fahrenden Fahrzeugen haben Sie Vorfahrt zu gewähren. Im Kreisverkehr besteht stets absolutes Halteverbot. Bei einem Kreisverkehr wird nur beim Verlassen des Kreises geblinkt. Diese Regelung erleichtert Fahrzeugen das Einfahren in den Kreisverkehr. Ein generelles Fahren mit Schrittgeschwindigkeit im Kreisverkehr ist nicht gefordert.",
+    "text_ar": "ما الذي يجب الانتباه إليه عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "التوقف ممنوع على الدوار",
+      "عند الدخول في الدوار يجب تشغيل الوامض الضوئي",
+      "مسموح لك بقيادة السيارة فقط بسرعة المشي"
+    ],
+    "correctAnswers_ar": [
+      "التوقف ممنوع على الدوار"
+    ],
+    "explanation_ar": "عليك إعطاء الأولوية للمركبات داخل الدوار. فداخل الدوار يحظر دائما الوقوف المطلق. كما يصدر وميضا فقط عند مغادرة دوار. وهذه القاعدة تسهل على المركبات الدخول إلى الدوار. فالقيادة العامة بالسرعة التي تعادل سرعة المشي غير مطلوبة في الدوار."
+  },
+  {
+    "id": "1.4.41-143",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-143.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-143.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign mean?",
+    "options": [
+      "You must give way to vehicles in the roundabout",
+      "You must indicate when leaving the roundabout",
+      "You must indicate when entering the roundabout"
+    ],
+    "correctAnswers": [
+      "You must give way to vehicles in the roundabout",
+      "You must indicate when leaving the roundabout"
+    ],
+    "explanation": "The traffic signs indicate that the drivers in the roundabout have priority. They also show that you do not need to indicate when entering the roundabout, as motorists can only enter the circle to the right. As soon as you leave the roundabout, you will need to indicate that to make it easier for other road users to enter the roundabout.",
+    "text_de": "Was ist bei diesen Verkehrszeichen zu beachten?",
+    "options_de": [
+      "Dem Verkehr auf der Kreisfahrbahn ist Vorfahrt zu gewähren",
+      "Beim Verlassen der Kreisfahrbahn ist zu blinken",
+      "Beim Einfahren in den Kreisverkehr ist zu blinken"
+    ],
+    "correctAnswers_de": [
+      "Dem Verkehr auf der Kreisfahrbahn ist Vorfahrt zu gewähren",
+      "Beim Verlassen der Kreisfahrbahn ist zu blinken"
+    ],
+    "explanation_de": "Die Verkehrszeichen signalisieren Ihnen, dass die Fahrzeuge im Kreisverkehr Vorfahrt haben. Sie zeigen außerdem an, dass Sie bei der Einfahrt in den Kreisverkehr nicht blinken müssen, da Kfz-FahrerInnen immer nur rechtsherum in den Kreis einfahren können. Sobald Sie den Kreisverkehr verlassen, müssen Sie dies durch Blinken anzeigen, um anderen VerkehrsteilnehmerInnen die Einfahrt in den Kreisverkehr zu erleichtern.",
+    "text_ar": "ما الذي يجب الانتباه إليه عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "إعطاء الأسبقية في حركة السير داخل الدوار",
+      "يجب تشغيل الوامض الضوئي عند الخروج من الدوار",
+      "يجب تشغيل الوامض الضوئي عند الدخول في الدوار"
+    ],
+    "correctAnswers_ar": [
+      "إعطاء الأسبقية في حركة السير داخل الدوار",
+      "يجب تشغيل الوامض الضوئي عند الخروج من الدوار"
+    ],
+    "explanation_ar": "تشير إشارات المرور إلى أن المركبات لها الأولوية في الدوار. تشير أيضًا إلى أنك لا تحتاج إلى الوميض عند الدخول إلى الدوار ، لأنه يكون الدخول إلى الدوار من جانبه الأيمن. لكن بمجرد مغادرة الدوار ، يجب أن تصدر وميضا لتسهيل عملية الدخول إلى الدوار لمستخدمي الطريق الآخرين ."
+  },
+  {
+    "id": "1.4.41-144",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-144.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-144.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you do when you see this combination of traffic signs?",
+    "options": [
+      "You must indicate right to leave the roundabout",
+      "When entering the roundabout, you must give way",
+      "You must enter to the left"
+    ],
+    "correctAnswers": [
+      "You must indicate right to leave the roundabout",
+      "When entering the roundabout, you must give way"
+    ],
+    "explanation": "When driving in, you must give priority to the vehicles in that are already in the roundabout. The circle may only be entered through the right. You only indicate when leaving the roundabout. This regulation makes it easier for drivers to enter the roundabout. When recognizing the turn signal, they can decide whether they can already enter the circle with due regard for due diligence.",
+    "text_de": "Wie haben Sie sich bei dieser Verkehrszeichen-Kombination zu verhalten?",
+    "options_de": [
+      "Das Verlassen des Kreises muss durch Blinken nach rechts angezeigt werden",
+      "Beim Einfahren in den Kreisverkehr ist Vorfahrt zu gewähren",
+      "Das Einfahren nach links ist vorgeschrieben"
+    ],
+    "correctAnswers_de": [
+      "Das Verlassen des Kreises muss durch Blinken nach rechts angezeigt werden",
+      "Beim Einfahren in den Kreisverkehr ist Vorfahrt zu gewähren"
+    ],
+    "explanation_de": "Sie müssen beim Einfahren den im Kreis fahrenden Fahrzeugen Vorfahrt gewähren. In den Kreis darf immer nur nach rechts eingefahren werden. Geblinkt wird nur beim Verlassen des Kreisverkehrs. Diese Regelung erleichtert Kfz-FahrerInnen das Einfahren in den Kreisverkehr. Sie können beim Erkennen des Blinkers entscheiden, ob Sie unter Beachtung der Sorgfaltspflicht schon in den Kreis einfahren können.",
+    "text_ar": "كيف تتصرف عند هذه المجموعة من الإشارات المرورية؟",
+    "options_ar": [
+      "يجب تشغيل الوامض الضوئي الأيمن عند ترك الدوار",
+      "الدخول في الدوار يعتمد على أسبقية المرور",
+      "التوجه نحو اليسار أمر إجباري"
+    ],
+    "correctAnswers_ar": [
+      "يجب تشغيل الوامض الضوئي الأيمن عند ترك الدوار",
+      "الدخول في الدوار يعتمد على أسبقية المرور"
+    ],
+    "explanation_ar": "يجب إعطاء الأولوية للمركبات الموجودة داخل الدوار أثناء القيادة. فالدخول إلى الدورا يكون دائمًا من جهة إلى اليمين. ويكون الوميض فقط عند مغادرة الدوار. وهذه القاعدة تسهل على قائدي المركبات الدخول إلى الدوار. عند التعرف على إشارة الانعطاف ، يمكنك أن تقرر ما إذا كان بإمكانك بالفعل الدخول إلى الدوار أم لا مع مراعاة العناية اللازمة."
+  },
+  {
+    "id": "1.4.41-145",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-145.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-145.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "A mandatory cycle path",
+      "A \"cyclists prohibited\" zone",
+      "Cyclists crossing the carriageway"
+    ],
+    "correctAnswers": [
+      "A mandatory cycle path"
+    ],
+    "explanation": "This traffic sign identifies a cycle path that cyclists must use but is prohibited for other road users. Cyclists crossing the road have their own warning sign.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf einen benutzungspflichtigen Radweg",
+      "Auf ein Verbot für Radfahrer",
+      "Auf Radfahrer, die die Fahrbahn kreuzen"
+    ],
+    "correctAnswers_de": [
+      "Auf einen benutzungspflichtigen Radweg"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen kennzeichnet einen Radweg, den Radfahrer benutzen müssen, der für andere Verkehrsteilnehmer aber verboten ist. Für die Fahrbahn kreuzende Radfahrer gilt ein eigenes Gefahrenzeichen.",
+    "text_ar": "إلام تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "إلى طريق دراجات هوائية واجب الاستخدام",
+      "إلى حظر لراكبي الدراجات الهوائية",
+      "إلى راكبي دراجات هوائية يعبرون الطريق"
+    ],
+    "correctAnswers_ar": [
+      "إلى طريق دراجات هوائية واجب الاستخدام"
+    ],
+    "explanation_ar": "تحدد علامة المرور هذه مسار الدراجة التي يجب على قائدي الدراجات استخدامه والذي يحظرعلى مستخدمي الطريق الآخرين. ثمة إشارة خاصة تحذر من الخطر لقائدي الدراجات الذين يعبرون الطريق."
+  },
+  {
+    "id": "1.4.41-146",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-146.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-146.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "- \"Stop. Give way.\"",
+      "- \"Give way.\"",
+      "- \"Give way to oncoming traffic\""
+    ],
+    "correctAnswers": [
+      "- \"Stop. Give way.\""
+    ],
+    "explanation": "The traffic sign announces that after a hundred meters you will find a priority road where you will find the traffic sign \"Give way\". In any case, you must stop there at the stop line or line of sight.",
+    "text_de": "Was wird durch diese Verkehrszeichenkombination angekündigt?",
+    "options_de": [
+      "- „Halt. Vorfahrt gewähren.“",
+      "- „Vorfahrt gewähren.“",
+      "- „Vorrang des Gegenverkehrs“"
+    ],
+    "correctAnswers_de": [
+      "- „Halt. Vorfahrt gewähren.“"
+    ],
+    "explanation_de": "Das Verkehrszeichen kündigt an, dass Sie nach hundert Metern auf eine bevorrechtigte Straße treffen und dort das Verkehrszeichen „Halt Vorfahrt gewähren“ steht. Sie müssen dort in jedem Fall an der Haltlinie oder Sichtlinie anhalten.",
+    "text_ar": "ما الذي تعلن عنه مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "- \"توقف. أمنح أولوية المرور.\"",
+      "- \"أمنح أولوية المرور.\"",
+      "- \"أولوية حركة المرور المعاكسة.\""
+    ],
+    "correctAnswers_ar": [
+      "- \"توقف. أمنح أولوية المرور.\""
+    ],
+    "explanation_ar": "تشير علامة المرور أنه بعد مائة متر ستجد طريقًا متميزًا حيث ستجد إشارة المرور \"توقف طبقا لأولوية الطريق \". على أية حاليجب أن تتوقف عند خط التوقف أو خط الرؤية."
+  },
+  {
+    "id": "1.4.41-147",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-147.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-147.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "A footpath",
+      "A prohibition on cycles and mopeds",
+      "The start of a traffic-calming zone"
+    ],
+    "correctAnswers": [
+      "A footpath",
+      "A prohibition on cycles and mopeds"
+    ],
+    "explanation": "The traffic sign \"Footway\" marks paths which may be used exclusively by pedestrians and cyclists up to 10 years. Car drivers, cyclists and other road users may not be traveling on these routes. However, exceptions may be regulated by additional signs.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf einen Gehweg",
+      "Auf ein Verbot für Fahrrad- und Mofa-Verkehr",
+      "Auf den Beginn eines verkehrsberuhigten Bereichs"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Gehweg",
+      "Auf ein Verbot für Fahrrad- und Mofa-Verkehr"
+    ],
+    "explanation_de": "Mit dem Verkehrszeichen „Gehweg“ sind Wege gekennzeichnet, die ausschließlich Fußgänger und Radfahrer im Alter von bis zu 10 Jahren nutzen dürfen. Kfz-FahrerInnen, FahrradfahrerInnen und sonstige VerkehrsteilnehmerInnen dürfen auf diesen Wegen nicht unterwegs sein. Allerdings können durch Zusatzschilder Ausnahmen geregelt sein.",
+    "text_ar": "إلام تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "إلى طريق مشاة",
+      "إلى حظر حركة المرور بالنسبة للدراجات الهوائية والدراجات الصغيرة بمحرك",
+      "إلى ابتداء منطقة هادئة مرورياً"
+    ],
+    "correctAnswers_ar": [
+      "إلى طريق مشاة",
+      "إلى حظر حركة المرور بالنسبة للدراجات الهوائية والدراجات الصغيرة بمحرك"
+    ],
+    "explanation_ar": "مع وضع علامة المرور \"الممشى\"يتم تحديد بعض الطرق ، والتي يستخدمها فقط المشاة وقائدي الدراجات حتى سن10 سنوات. قد لا يسمحلقائدي السيارات ولقائدي الدراجات ولغيرهم من مستخدمي الطرق السفر على هذه الطرق. ومع ذلكيمكن وضع بعض الاستثناءات بعلامات إضافية."
+  },
+  {
+    "id": "1.4.41-148",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-148.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-148.png"
+    ],
+    "videoUrls": [],
+    "text": "What vehicles are permitted to use this road?",
+    "options": [
+      "Cycles and motorcycles that are pushed",
+      "Motor vehicles",
+      "Electric-powered vehicles"
+    ],
+    "correctAnswers": [
+      "Cycles and motorcycles that are pushed"
+    ],
+    "explanation": "The traffic sign \"No vehicles of any kind permitted\" includes all vehicles. Only motor bicycles such as motorcycles and scooters and bicycles may be pushed here.",
+    "text_de": "Welche Fahrzeuge dürfen diese Straße benutzen?",
+    "options_de": [
+      "Fahrräder und Krafträder, die geschoben werden",
+      "Kraftfahrzeuge",
+      "Elektrofahrzeuge"
+    ],
+    "correctAnswers_de": [
+      "Fahrräder und Krafträder, die geschoben werden"
+    ],
+    "explanation_de": "Das Verkehrszeichen \"Verbot für Fahrzeuge aller Art\" schließt alle Fahrzeuge mit ein. Lediglich Krafträder wie Motorräder und Roller sowie Fahrräder dürfen hier geschoben werden.",
+    "text_ar": "أي المركبات يسمح لها ياستخدام هذا الشارع؟",
+    "options_ar": [
+      "الدراجات الهوائية والدراجات النارية التي تُدفَع",
+      "المركبات ذات المحرك",
+      "السيارات الكهربائية"
+    ],
+    "correctAnswers_ar": [
+      "الدراجات الهوائية والدراجات النارية التي تُدفَع"
+    ],
+    "explanation_ar": "تشمل إشارة المرور \"ممنوع المركبات من جميع الأنواع\" جميع المركبات. يسمح هنا فقط للدراجات الاّلية مثل الدراجات النارية والدراجات البخارية أو الفسبا والدراجات الهوائية."
+  },
+  {
+    "id": "1.4.41-149",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-149.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-149.png"
+    ],
+    "videoUrls": [],
+    "text": "How must you act when driving a vehicle during permitted delivery times?",
+    "options": [
+      "I may only drive at walking speed",
+      "I must keep a close look out for pedestrians",
+      "If there are no pedestrians in my vicinity, I may drive faster than walking speed"
+    ],
+    "correctAnswers": [
+      "I may only drive at walking speed",
+      "I must keep a close look out for pedestrians"
+    ],
+    "explanation": "Since the traffic sign \"Footway\" is combined here with the additional sign \"Delivery vehicles only\", a distributor may drive on a road that is marked this way. You have to drive at walking speed, regardless of whether pedestrians are visible or not. Pedestrians have priority, you should be especially considerate of them.",
+    "text_de": "Wie müssen Sie sich in dieser Straße verhalten, wenn Sie ein Kraftfahrzeug im Lieferverkehr fahren?",
+    "options_de": [
+      "Ich darf nur mit Schrittgeschwindigkeit fahren",
+      "Ich muss auf Fußgänger besondere Rücksicht nehmen",
+      "Wenn keine Personen in der Nähe sind, darf ich schneller als Schrittgeschwindigkeit fahren"
+    ],
+    "correctAnswers_de": [
+      "Ich darf nur mit Schrittgeschwindigkeit fahren",
+      "Ich muss auf Fußgänger besondere Rücksicht nehmen"
+    ],
+    "explanation_de": "Da hier das Verkehrszeichen „Gehweg“ mit dem Zusatzschild „Lieferverkehr frei“ kombiniert ist, darf man als Lieferant den so gekennzeichneten Straßenteil befahren. Es ist mit Schrittgeschwindigkeit zu fahren, unabhängig davon, ob Fußgänger zu sehen sind oder nicht. Fußgänger haben Vorrang, auf sie ist besondere Rücksicht zu nehmen.",
+    "text_ar": "كيف يجب أن تتصرف في هذا الطريق عندما تقود سيارة ضمن حركة مرور التوريد؟",
+    "options_ar": [
+      "يسمح لي بالقيادة بسرعة المشي فقط",
+      "يجب مراعاة المشاة بشكل خاص",
+      "عندما لا يوجد أشخاص بالقرب مني فأنه يسمح لي بالقيادة بسرعة أكبر من سرعة المشي"
+    ],
+    "correctAnswers_ar": [
+      "يسمح لي بالقيادة بسرعة المشي فقط",
+      "يجب مراعاة المشاة بشكل خاص"
+    ],
+    "explanation_ar": "نظرًا لأن علامة المرور \"الرصيف\" يتم دمجها مع العلامة الإضافية \"حركة مرور التسليم مجاني\" ، يمكن للمورّد أن يقود سيارته على الجزء المخصص له من الطريق. كما يجب القيادة بالسرعة التي تعادل سرعة المشي ، بغض النظر عما إذا كانت هناك بعض المشاة أو لا،يجب أن يأخذوا بعين الاعتبار أن الأولوية للمشاة."
+  },
+  {
+    "id": "1.4.41-150",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-150.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-150.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you do upon seeing this traffic sign?",
+    "options": [
+      "I may not perform a U-turn here",
+      "I am in a cul-de-sac and have to turn around",
+      "I may not turn left here"
+    ],
+    "correctAnswers": [
+      "I may not perform a U-turn here"
+    ],
+    "explanation": "This traffic sign indicates the prohibition to turn in order to drive in the opposite direction. Turning left, however, is allowed. This traffic sign does not only apply to dead ends.",
+    "text_de": "Wie müssen Sie sich bei diesem Verkehrszeichen verhalten?",
+    "options_de": [
+      "Ich darf hier nicht wenden",
+      "Ich befinde mich in einer Sackgasse und muss umkehren",
+      "Ich darf hier nicht links abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Ich darf hier nicht wenden"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen weist auf das Verbot hin, zu wenden, um in die Gegenrichtung zu fahren. Links abbiegen ist aber erlaubt. Das Verkehrszeichen gilt nicht für Sackgassen.",
+    "text_ar": "كيف يجب أن تتصرف عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "لا يسمح لي بالاستدارة هنا",
+      "أتواجد في طريق مسدود و يجب علي الرجوع",
+      "لا يسمح لي هنا بالانعطاف يساراً"
+    ],
+    "correctAnswers_ar": [
+      "لا يسمح لي بالاستدارة هنا"
+    ],
+    "explanation_ar": "تشير إشارة المرور هذه إلى منع الدوران في الاتجاه المعاكس. لكن يسمح بالاتجاه يسارًا به. وهذالا ينطبق على الطرق المسدودة."
+  },
+  {
+    "id": "1.4.41-151",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-151.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-151.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "I may not drive faster than 60 km/h",
+      "There is absolutely no problem in driving at 60 km/h",
+      "The recommended minimum speed is 60 km/h"
+    ],
+    "correctAnswers": [
+      "I may not drive faster than 60 km/h"
+    ],
+    "explanation": "Starting from these traffic signs a maximum of 60 km/h may be driven, regardless of the weather conditions. In bad weather conditions, the speed must be reduced further. However, the traffic sign does not say that 60 km/h must always be driven in order to stay safe. There is no traffic sign for a recommended minimum speed.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Ich darf nicht schneller als 60 km/h fahren",
+      "Die Geschwindigkeit von 60 km/h ist in jedem Fall unbedenklich",
+      "Die empfohlene Mindestgeschwindigkeit beträgt 60 km/h"
+    ],
+    "correctAnswers_de": [
+      "Ich darf nicht schneller als 60 km/h fahren"
+    ],
+    "explanation_de": "Ab diesen Verkehrszeichen darf unabhängig von den Wetterbedingungen maximal 60 km/h gefahren werden. Bei schlechten Witterungsbedingungen ist die Geschwindigkeit weiter zu verringern. Allerdings besagt das Verkehrszeichen nicht, dass 60 km/h immer unbedenklich gefahren werden dürfen. Für eine empfohlene Mindestgeschwindigkeit gibt es kein Verkehrszeichen.",
+    "text_ar": "إلام تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "لا يسمح لي بالقيادة بأسرع من 60 كيلومتر/ساعة",
+      "لا بأس بسرعة 60 كيلومتر/ساعة في كل الأحوال",
+      "يوصى بسرعة 60 كيلومتر/ساعة كحد أدنى"
+    ],
+    "correctAnswers_ar": [
+      "لا يسمح لي بالقيادة بأسرع من 60 كيلومتر/ساعة"
+    ],
+    "explanation_ar": "إبتداءا من إشارات المرور هذه لا يجوز تجاوز السرعة 60 كم / ساعة كحد أقصى ، بغض النظر عن الظروف الجوية. لكن في الظروف الجوية السيئة يجب تقليل السرعة. ومع ذلكلا تشير علامة المرور إلى أنه يجب دائمًا القيادة بسرعة 60 كم / ساعة. فلا توجد علامة مرور لسرعة الحد الأدنى الموصي بها."
+  },
+  {
+    "id": "1.4.41-152",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-152.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-152.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "I may only drive straight ahead",
+      "I have priority over oncoming traffic",
+      "I am on a one-way road"
+    ],
+    "correctAnswers": [
+      "I may only drive straight ahead"
+    ],
+    "explanation": "This traffic sign means \"You must go straight ahead\". You can only drive straight ahead and are not allowed to turn. The one-way street sign has the same colors but is rectangular.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Ich darf nur geradeaus weiterfahren",
+      "Ich habe Vorrang vor dem Gegenverkehr",
+      "Ich befinde mich in einer Einbahnstraße"
+    ],
+    "correctAnswers_de": [
+      "Ich darf nur geradeaus weiterfahren"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen bedeutet „Vorgeschriebene Fahrtrichtung geradeaus“. Sie dürfen hier nur geradeaus fahren und nicht abbiegen. Das Zeichen für „Einbahnstraße“ hat dieselben Farben, ist aber rechteckig.",
+    "text_ar": "إلام تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "يسمح لي بمتابعة القيادة إلى الأمام فقط",
+      "لي حق الأولوية قبل حركة المرور المعاكسة",
+      "أنا متواجد في طريق أحادي الاتجاه"
+    ],
+    "correctAnswers_ar": [
+      "يسمح لي بمتابعة القيادة إلى الأمام فقط"
+    ],
+    "explanation_ar": "علامة المرور هذه تعني \"الاتجاه المحدد للأمام مباشرة\". حيث يمكنك فقط القيادة للأمام بشكل مستقيم وعدم الدوران. علامة \"الطريق أحادي الاتجاه \" لها نفس الألوان ولكنها متعامدة."
+  },
+  {
+    "id": "1.4.41-153",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-153.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-153.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do upon seeing this traffic sign?",
+    "options": [
+      "I approach at a moderate speed ready to brake",
+      "I allow the cross-wise moving traffic the right of way",
+      "If I am turning right, I am not obliged to wait"
+    ],
+    "correctAnswers": [
+      "I approach at a moderate speed ready to brake",
+      "I allow the cross-wise moving traffic the right of way"
+    ],
+    "explanation": "The traffic signal \"Give way\" signals that you are driving on a subordinate road and the cross traffic has priority. Drive slowly and stay ready to brake so that you do not miss a vehicle that is entitled to drive.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Ich fahre bremsbereit mit mäßiger Geschwindigkeit heran",
+      "Ich gewähre dem Querverkehr die Vorfahrt",
+      "Wenn ich rechts abbiege, bin ich nicht wartepflichtig"
+    ],
+    "correctAnswers_de": [
+      "Ich fahre bremsbereit mit mäßiger Geschwindigkeit heran",
+      "Ich gewähre dem Querverkehr die Vorfahrt"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Vorfahrt gewähren“ signalisiert, dass Sie auf einer untergeordneten Straße fahren und der Querverkehr Vorfahrt hat. Fahren Sie langsam heran und bleiben Sie bremsbereit, sodass Sie kein vorfahrtsberechtigtes Fahrzeug übersehen.",
+    "text_ar": "كيف تتصرف عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "أقترب بسرعة معتدلة مع الاستعداد للفرملة",
+      "أمنح حركة المرور المتقاطعة أولوية المرور",
+      "لست ملزما بالانتظار في حال أنعطفت يميناً"
+    ],
+    "correctAnswers_ar": [
+      "أقترب بسرعة معتدلة مع الاستعداد للفرملة",
+      "أمنح حركة المرور المتقاطعة أولوية المرور"
+    ],
+    "explanation_ar": "تشير إشارة المرور \"ضمان أولوية الطريق \" إلى أنك تقود على طريق فرعي وأن الأولوية لحركة المرور المتقاطع. لذا قم بالقيادة ببطء وكن مستعدًا لاستخدام الفرامل حتى لا تتجاوز أي مركبة يحق لها أولوية المرور."
+  },
+  {
+    "id": "1.4.41-154",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-154.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-154.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "A bridle-path, which riders are required to use",
+      "A bridle-path, which may not be used by other road users",
+      "A path, which may not be used by riders"
+    ],
+    "correctAnswers": [
+      "A bridle-path, which riders are required to use",
+      "A bridle-path, which may not be used by other road users"
+    ],
+    "explanation": "This traffic sign shows you a riding path. Here riders move with their horses. Other road users are not allowed to use this path.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf einen Reitweg, den Reiter benutzen müssen",
+      "Auf einen Reitweg, dessen Benutzung für andere Verkehrsteilnehmer verboten ist",
+      "Auf einen Weg, dessen Benutzung für Reiter verboten ist"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Reitweg, den Reiter benutzen müssen",
+      "Auf einen Reitweg, dessen Benutzung für andere Verkehrsteilnehmer verboten ist"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen zeigt Ihnen einen Reiterweg. Auf diesem müssen sich Reiter mit ihren Pferden bewegen. Andere Verkehrsteilnehmer dürfen diesen nicht nutzen.",
+    "text_ar": "إلام تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "إلى مسار لراكبي الخيول يتوجب عليهم استخدامه",
+      "إلى مسار لراكبي الخيول الذي يحظر استخدامه من قبل مستخدمي الطريق الآخرين",
+      "إلى مسار يحظر على راكبي الخيول استخدامه"
+    ],
+    "correctAnswers_ar": [
+      "إلى مسار لراكبي الخيول يتوجب عليهم استخدامه",
+      "إلى مسار لراكبي الخيول الذي يحظر استخدامه من قبل مستخدمي الطريق الآخرين"
+    ],
+    "explanation_ar": "علامة المرور هذه تظهر لك طريقًا لركوب الخيل والذي ينبغي على الفرسان أن يسيروا عليه بخيولهم. ولا يجوز لمستخدمي الطرق الآخرين استخدام هذا الطريق."
+  },
+  {
+    "id": "1.4.41-155",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-155.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-155.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you do upon seeing this traffic sign?",
+    "options": [
+      "- stop and give way",
+      "- stop only if there is a stop line",
+      "- stop only if there is cross-wise moving traffic"
+    ],
+    "correctAnswers": [
+      "- stop and give way"
+    ],
+    "explanation": "The sign \"Stop! Yield to cross traffic\" requires you to stop and thereby slow down the vehicle to a complete stop. It doesn't matter if there is a stop line or if cross traffic is coming.",
+    "text_de": "Wie müssen Sie sich bei diesem Verkehrszeichen verhalten?",
+    "options_de": [
+      "- anhalten und Vorfahrt gewähren",
+      "- nur anhalten, wenn eine Haltlinie vorhanden ist",
+      "- nur bei Querverkehr anhalten"
+    ],
+    "correctAnswers_de": [
+      "- anhalten und Vorfahrt gewähren"
+    ],
+    "explanation_de": "Das Zeichen „Halt! Vorfahrt gewähren!“ schreibt vor, dass Sie unbedingt anhalten und dabei das Fahrzeug bis zum vollständigen Stillstand abbremsen müssen. Es ist unerheblich, ob eine Haltelinie vorhanden ist oder ob gerade Querverkehr kommt.",
+    "text_ar": "كيف يجب أن تتصرف عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "- التوقف ومنح الأولوية المرورية",
+      "- التوقف فقط عند وجود خط توقف",
+      "- التوقف عند وجود حركة مرور متقاطعة فقط"
+    ],
+    "correctAnswers_ar": [
+      "- التوقف ومنح الأولوية المرورية"
+    ],
+    "explanation_ar": "ُملي علامة \"توقف! أعطِ أولوية المرور! \" عليك حتمية التوقف وبالتالي إبطاء السيارة حتى تتوقف تمامًا. لا يهم ما إذا كان هناك خط توقف أو إذا كانت هناك حركة المرور المتقاطع قادمة."
+  },
+  {
+    "id": "1.4.41-156",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-156.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-156.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to do in this traffic situation?",
+    "options": [
+      "- stop at the line of sight and give way",
+      "- not stop, because there is no stop line",
+      "- stop only if there is cross-wise moving traffic"
+    ],
+    "correctAnswers": [
+      "- stop at the line of sight and give way"
+    ],
+    "explanation": "At the traffic sign \"Stop! Yield to cross traffic\" you have to stop and give way. You always have to stop, even if there is no cross traffic. Since there is no stop line, stop at the line of sight. From the line of sight, you can see the street you want to enter.",
+    "text_de": "Wie müssen Sie sich in dieser Verkehrssituation verhalten?",
+    "options_de": [
+      "- an der Sichtlinie anhalten und Vorfahrt gewähren",
+      "- nicht anhalten, da keine Haltlinie vorhanden ist",
+      "- nur bei Querverkehr anhalten"
+    ],
+    "correctAnswers_de": [
+      "- an der Sichtlinie anhalten und Vorfahrt gewähren"
+    ],
+    "explanation_de": "Bei dem Verkehrszeichen „Halt! Vorfahrt gewähren” müssen Sie anhalten und Vorfahrt gewähren. Sie müssen immer anhalten, auch wenn kein Querverkehr kommt. Da keine Haltlinie vorhanden ist, halten Sie an der Sichtlinie. Von der Sichtlinie können Sie die Straße einsehen, in die Sie einfahren wollen.",
+    "text_ar": "كيف يجب أن تتصرف في هذه الحالة المرورية؟",
+    "options_ar": [
+      "- التوقف عند خط الرؤية ومنح الأولوية المرورية",
+      "- عدم التوقف لعدم وجود خط توقف",
+      "- التوقف فقط عند وجود حركة مرور متقاطعة"
+    ],
+    "correctAnswers_ar": [
+      "- التوقف عند خط الرؤية ومنح الأولوية المرورية"
+    ],
+    "explanation_ar": "في إشارة المرور \"توقف! أعطِ أولوية المرور! \"يجب أن تتوقف ومنح حق أولوية المرور. يجب عليك دائمًا التوقف حتى لو لم يكن هناك حركة المرور المتقاطع. ونظرًا لعدم وجود خط توقف ، توقف عند خط الرؤية فمنه يمكنك رؤية الشارع الذي تريد الدخول إليه."
+  },
+  {
+    "id": "1.4.41-157",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-157.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-157.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to do in this traffic situation?",
+    "options": [
+      "- stop at the stop line and give way",
+      "- stop only at the stop sign",
+      "- stop only if there is cross-wise moving traffic"
+    ],
+    "correctAnswers": [
+      "- stop at the stop line and give way"
+    ],
+    "explanation": "The traffic sign \"Stop! Yield to cross traffic!\" requires that you stop and give way. Since there is a stop line, you must stop at the stop line. If there is no stop line, you must stop at the line of sight and your wheels have to stop completely. You always have to stop, even if there is no cross traffic.",
+    "text_de": "Wie müssen Sie sich in dieser Verkehrssituation verhalten?",
+    "options_de": [
+      "- an der Haltlinie anhalten und Vorfahrt gewähren",
+      "- nur am Stoppschild anhalten",
+      "- nur bei Querverkehr anhalten"
+    ],
+    "correctAnswers_de": [
+      "- an der Haltlinie anhalten und Vorfahrt gewähren"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Halt! Vorfahrt gewähren”, Stoppschild, fordert, dass Sie anhalten und Vorfahrt gewähren müssen. Da eine Haltlinie vorhanden ist, müssen Sie an der Haltlinie anhalten. Ist keine Haltlinie vorhanden, müssen Sie an der Sichtlinie anhalten, d.h. Räder müssen zum Stehen kommen. Sie müssen immer anhalten, auch wenn kein Querverkehr kommt.",
+    "text_ar": "كيف يجب أن تتصرف في هذه الحالة المرورية؟",
+    "options_ar": [
+      "- التوقف عند خط التوقف ومنح الأولوية المرورية",
+      "- التوقف عند إشارة قف فقط",
+      "- التوقف فقط عند وجود حركة مرور متقاطعة"
+    ],
+    "correctAnswers_ar": [
+      "- التوقف عند خط التوقف ومنح الأولوية المرورية"
+    ],
+    "explanation_ar": "علامة المرور \"توقف! أعطِ أولوية المرور! \"، هي علامة التوقف ، التي تطلب منك التوقف وإعطاء أولوية الطريق. إذا ما كان هناك خط توقف ، يجب أن تتوقف عنده وإذا لم يكن هناك خط توقف ، يجب أن تتوقف عند خط الرؤية ، هذا يعني أيضا أن تتوقف الدراجات. فيجب عليك دائمًا التوقف حتى لو لم يكن هناك حركة المرور متقاطع."
+  },
+  {
+    "id": "1.4.41-158",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-158.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-158.png"
+    ],
+    "videoUrls": [],
+    "text": "You are driving along a priority road. Which traffic sign ends your right of way?",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "Example 1 means \"Yield\", you must give priority to other road users. Sign 2 grants you right of way at the next intersection. Sign 3 only warns of a danger zone.",
+    "text_de": "Sie befahren eine Vorfahrtstraße. Welches Verkehrszeichen beendet Ihre Vorfahrt?",
+    "options_de": [
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswers_de": [
+      "1"
+    ],
+    "explanation_de": "Beispiel 1 bedeutet \"Vorfahrt beachten\", Sie müssen anderen Verkehrsteilnehmern Vorfahrt gewähren. Zeichen 2 gewährt Ihnen Vorfahrt an der nächsten Kreuzung. Zeichen 3 warnt lediglich vor einer Gefahrenstelle.",
+    "text_ar": "أنت تقود في شارع أولوية المرور. ما هي العلامات المرورية التي تُنهي أولوية المرور لك؟",
+    "options_ar": [
+      "1",
+      "2",
+      "3"
+    ],
+    "correctAnswers_ar": [
+      "1"
+    ],
+    "explanation_ar": "مثال 1 يعني \"أنتبه لأولوية المرور\" ، يجب منح الأولوية لمستخدمي الطريق الآخرين. علامة 2 تمنحك أولوية المرور عند التقاطع التالي. علامة 3 يحذر فقط من منطقة خطر."
+  },
+  {
+    "id": "1.4.41-159",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-159.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-159.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to be aware of with this traffic sign?",
+    "options": [
+      "I have to signal a left-turn",
+      "I may only continue driving by taking a left turn",
+      "I may not signal"
+    ],
+    "correctAnswers": [
+      "I have to signal a left-turn",
+      "I may only continue driving by taking a left turn"
+    ],
+    "explanation": "This traffic sign regulates the direction of travel. You may only turn left here. The change of the direction of travel must be indicated.",
+    "text_de": "Was müssen Sie bei diesem Verkehrszeichen beachten?",
+    "options_de": [
+      "Ich muss links blinken",
+      "Ich darf nur nach links weiterfahren",
+      "Ich darf nicht blinken"
+    ],
+    "correctAnswers_de": [
+      "Ich muss links blinken",
+      "Ich darf nur nach links weiterfahren"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen schreibt die Fahrtrichtung vor. Sie dürfen hier ausschließlich nach links abbiegen. Die Änderung der Fahrtrichtung muss durch Blinken angezeigt werden.",
+    "text_ar": "على ماذا يجب الانتباه عند رؤيتكم لهذه الإشارة؟",
+    "options_ar": [
+      "يجب أن أُعطي إشارة لليسار",
+      "مسموح لي بالقيادة باتّجاه اليسار فقط",
+      "لا يُسمح لي بالتأشير"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أُعطي إشارة لليسار",
+      "مسموح لي بالقيادة باتّجاه اليسار فقط"
+    ],
+    "explanation_ar": "تحدد علامة المرور هذه اتجاه السفر. فيمكنك فقط الانعطاف إلى اليسار. ويجب الإشارة إلى تغيير اتجاه السفر بالوميض."
+  },
+  {
+    "id": "1.4.41-160",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-160.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-160.png"
+    ],
+    "videoUrls": [],
+    "text": "What applies with this traffic sign?",
+    "options": [
+      "I have to drive past obstructions on the left",
+      "I am obliged to turn left",
+      "I may not turn right before the sign"
+    ],
+    "correctAnswers": [
+      "I have to drive past obstructions on the left"
+    ],
+    "explanation": "This traffic sign prescribes from which side you have to circuit the obstacle. You can find the regulation sign at central, stop islands or construction sites. If you meet the sign at an intersection or T-junction, you may turn in the appropriate direction.",
+    "text_de": "Was gilt bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Ich muss an Hindernissen links vorbeifahren",
+      "Ich bin verpflichtet, nach links abzubiegen",
+      "Ich darf vor dem Zeichen nicht nach rechts abbiegen"
+    ],
+    "correctAnswers_de": [
+      "Ich muss an Hindernissen links vorbeifahren"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen schreibt vor, von welcher Seite Sie das Hindernis zu umfahren haben. Sie können das Vorschriftszeichen an Mittel-, Haltestelleninseln oder Baustellen antreffen. Wenn Sie dem Zeichen an einer Kreuzung oder Einmündung begegnen, dürfen Sie in entsprechender Richtung abbiegen.",
+    "text_ar": "ما هو المعمول به عند رؤيتكم لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "يجب أن أقود على الجانب الأيسر من المعوِّقات",
+      "أنا مُلزم أن أنعطف إلى اليسار",
+      "لا يُسمح لي بالانعطاف يميناً قبل الإشارة المرورية"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أقود على الجانب الأيسر من المعوِّقات"
+    ],
+    "explanation_ar": "تحدد إشارة المرور هذه الجانب الذي من خلاله يتعين عليك تجنب العائق. يمكنك العثور على علامة تنظيم المرور في المواقع المركزية أو محطات التوقف أو مواقع البناء. إذا واجهت الإشارة عند تقاطع أو مفترق طرق ، يسمح لك الانعطاف نحو الاتجاه المناسب."
+  },
+  {
+    "id": "1.4.41-161",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-161.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-161.png"
+    ],
+    "videoUrls": [],
+    "text": "What applies in the area 15 m in front of and behind this traffic sign?",
+    "options": [
+      "- stop",
+      "- not obstruct passengers boarding or alighting",
+      "- park"
+    ],
+    "correctAnswers": [
+      "- stop",
+      "- not obstruct passengers boarding or alighting"
+    ],
+    "explanation": "At the traffic sign you can see that there is a tram or bus stop here. 15 meters before and after the traffic sign, drivers are not allowed to park their vehicles. Unless public transport is impeded or passengers are endangered, waiting is allowed for up to three minutes.",
+    "text_de": "Was gilt in dem Bereich von 15 m vor und hinter diesem Verkehrszeichen?",
+    "options_de": [
+      "- halten",
+      "- ein- oder aussteigende Fahrgäste nicht behindern",
+      "- parken"
+    ],
+    "correctAnswers_de": [
+      "- halten",
+      "- ein- oder aussteigende Fahrgäste nicht behindern"
+    ],
+    "explanation_de": "An dem Verkehrszeichen erkennen Sie, dass sich hier eine Haltestelle für Straßenbahnen oder Linienbusse befindet. 15 Meter vor und nach dem Verkehrszeichen dürfen Kfz-FahrerInnen ihre Fahrzeuge nicht parken. Soweit keine öffentlichen Verkehrsmittel behindert oder Fahrgäste gefährdet werden, ist das Halten bis zu drei Minuten erlaubt.",
+    "text_ar": "ما هو الواجب فعله قبل وبعد هذه الإشارة المرورية بمقدار 15 متراً؟",
+    "options_ar": [
+      "- أن أتوقف",
+      "- عدم إعاقة الرّكاب التي تصعد أو تنزل",
+      "- أن أركن"
+    ],
+    "correctAnswers_ar": [
+      "- أن أتوقف",
+      "- عدم إعاقة الرّكاب التي تصعد أو تنزل"
+    ],
+    "explanation_ar": "يمكنك أن ترى أن هناك محطة توقف للترام أو للحافلات المجدولة هنا عند إشارة المرور.لا يُسمح لقائدي السيارات بإيقاف سياراتهم على مسافة 15 متراً قبل إشارة المرور وبعدها. ولكن يُسمح لك بالتوقف لمدة تصل إلى ثلاث دقائق ما لم يسبب ذلك إعاقة وسائل النقل العام أو تعرض الركاب للخطر."
+  },
+  {
+    "id": "1.4.41-162",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-162.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-162.png"
+    ],
+    "videoUrls": [],
+    "text": "What applies with this traffic sign?",
+    "options": [
+      "I have to signal a right-turn",
+      "I may only continue driving by taking a right turn",
+      "I may also continue driving by taking a left turn"
+    ],
+    "correctAnswers": [
+      "I have to signal a right-turn",
+      "I may only continue driving by taking a right turn"
+    ],
+    "explanation": "The given direction of travel is binding. The car driver must turn right before the traffic sign and indicate this process to other road users.",
+    "text_de": "Was gilt bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Ich muss rechts blinken",
+      "Ich darf nur nach rechts weiterfahren",
+      "Ich darf auch nach links weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Ich muss rechts blinken",
+      "Ich darf nur nach rechts weiterfahren"
+    ],
+    "explanation_de": "Die vorgegebene Fahrtrichtung ist bindend. Der/die Kfz-FahrerIn muss vor dem Verkehrszeichen rechts abbiegen und diesen Vorgang durch das Betätigen des Blinkers anderen Verkehrsteilnehmern signalisieren.",
+    "text_ar": "ما هو المعمول به عند رؤيتكم لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "يجب أن أُعطي إشارة لليمين",
+      "مسموح لي بالقيادة باتّجاه اليمين فقط",
+      "مسموح لي بالقيادة باتّجاه اليسار فقط"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أُعطي إشارة لليمين",
+      "مسموح لي بالقيادة باتّجاه اليمين فقط"
+    ],
+    "explanation_ar": "يعتبر اتجاه السفر المحدد سلفا ملزم. يجب أن ينعطف قائد السيارة إلى اليمين قبل إشارة المرور وأن يشير إلى هذه العملية عن طريق تشغيل إشارة الانعطاف لمستخدمي الطريق الآخرين."
+  },
+  {
+    "id": "1.4.41-163",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-163.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-163.png"
+    ],
+    "videoUrls": [],
+    "text": "What applies with this traffic sign?",
+    "options": [
+      "I have to anticipate taxi moving off and coming to a stop",
+      "I may stop",
+      "I may park"
+    ],
+    "correctAnswers": [
+      "I have to anticipate taxi moving off and coming to a stop"
+    ],
+    "explanation": "The traffic sign indicates a taxi stand. There is basically a stopping restriction for all other vehicles. The car driver must always expect departing and arriving taxis and passengers in this area.",
+    "text_de": "Was gilt bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Ich muss mit an- und abfahrenden Taxis rechnen",
+      "Ich darf halten",
+      "Ich darf parken"
+    ],
+    "correctAnswers_de": [
+      "Ich muss mit an- und abfahrenden Taxis rechnen"
+    ],
+    "explanation_de": "Das Verkehrszeichen zeigt einen Taxistand an. Es besteht grundsätzlich ein Halteverbot für sämtliche anderen Fahrzeuge. Der/die Kfz-FahrerIn muss in diesem Bereich stets mit abfahrenden und ankommenden Taxis sowie Fahrgästen rechnen.",
+    "text_ar": "ما هو المعمول به عند رؤيتكم لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "يجب أن آخذ سيارات الأجرة المنطلقة والعائدة بعين الاعتبار",
+      "مسموح لي بالتّوقف",
+      "مسموح لي بالرّكن"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن آخذ سيارات الأجرة المنطلقة والعائدة بعين الاعتبار"
+    ],
+    "explanation_ar": "إشارة المرور تشير إلى نوع سيارة أجرة. حيث يمنع وقوف جميع المركبات الأخرى. يجب أن يتوقع قائد السيارة دائمًا سيارات الأجرة والركاب المغادرة والقادمة في هذه المنطقة."
+  },
+  {
+    "id": "1.4.41-164",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-164.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-164.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "- may be used by winter sports enthusiasts",
+      "- may not be used by traffic in winter",
+      "- may only be used with snow chains"
+    ],
+    "correctAnswers": [
+      "- may be used by winter sports enthusiasts"
+    ],
+    "explanation": "This sign means \"Danger zone\" and the additional sign stands for \"Winter sports allowed\". The combination indicates that winter sportspersons may use the road and road users must pay particular attention to it.",
+    "text_de": "Worauf weist diese Verkehrszeichenkombination hin?",
+    "options_de": [
+      "- von Wintersportlern benutzt werden",
+      "- im Winter nicht befahren werden",
+      "- nur mit Schneeketten benutzt werden"
+    ],
+    "correctAnswers_de": [
+      "- von Wintersportlern benutzt werden"
+    ],
+    "explanation_de": "Es handelt sich hier um das Gefahrzeichen \"Gefahrstelle\" sowie um das Zusatzzeichen \"Wintersport erlaubt\". Die Kombination weist darauf hin, dass auch Wintersportler die Straße benutzen dürfen und Verkehrsteilnehmer darauf besonders achten müssen.",
+    "text_ar": "على ماذا تنص هذه الإشارة المرورية المُركبّة؟",
+    "options_ar": [
+      "- يتم استعماله من قِبل ممارسي الرياضة الشتوية",
+      "- لا يتم القيادة عليه في الشتاء",
+      "- يتم استعماله فقط بسلاسل الثلوج"
+    ],
+    "correctAnswers_ar": [
+      "- يتم استعماله من قِبل ممارسي الرياضة الشتوية"
+    ],
+    "explanation_ar": "يتعلق الأمر هنابعلامة الخطر \"منطقة خطر\" وبالعلامة الإضافية \"الرياضات الشتوية مسموح بها\". يشير هذا الربط بين العلامتين إلى أن عشاق الرياضات الشتوية يسمح لهم باستخدامالطريق فيجب على مستخدمي الطرق إيلاء اهتمام خاص لهم."
+  },
+  {
+    "id": "1.4.41-165",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-165.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-165.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to be aware of in this traffic situation?",
+    "options": [
+      "- not cross the lane marking",
+      "- cross the lane marking in order to overtake",
+      "- cross the lane marking if oncoming traffic permits this"
+    ],
+    "correctAnswers": [
+      "- not cross the lane marking"
+    ],
+    "explanation": "You must not drive over the lane boundary (solid line) to the left, which is located at the middle of the lane. Driving on it is also prohibited.",
+    "text_de": "Was müssen Sie in dieser Verkehrssituation beachten?",
+    "options_de": [
+      "- nicht überfahren",
+      "- zum Überholen überfahren",
+      "- überfahren, wenn es der Gegenverkehr zulässt"
+    ],
+    "correctAnswers_de": [
+      "- nicht überfahren"
+    ],
+    "explanation_de": "Sie dürfen die Fahrstreifenbegrenzung (durchgezogene Linie), die sich auf der Fahrbahnmitte befindet, nicht nach links überfahren. Das Fahren auf ihr ist ebenso nicht gestattet.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه في موقف السير هذا؟",
+    "options_ar": [
+      "- لا يُسمح لي بالتخطي",
+      "- التخطي من أجل التجاوز",
+      "- التخطي إذا سمح السير المقابل بهذا"
+    ],
+    "correctAnswers_ar": [
+      "- لا يُسمح لي بالتخطي"
+    ],
+    "explanation_ar": "يجب ألا تتجاوز خط المنتصف (الخط المتواصل) يسارا ، والذي يقع في منتصف الممر. كما يحظر القيادة عليه أيضًا."
+  },
+  {
+    "id": "1.4.41-166",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-166.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-166.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be aware of on this priority road?",
+    "options": [
+      "Parking is prohibited",
+      "You may not cross the lane marking",
+      "Parking is permitted if there is a clear space of at least 3 m between a parked car and the lane marking"
+    ],
+    "correctAnswers": [
+      "Parking is prohibited",
+      "You may not cross the lane marking"
+    ],
+    "explanation": "The solid line in the middle between the two lanes prohibits crossing or crossing this line. It also prohibits parking on priority roads outside of built-up areas.",
+    "text_de": "Was ist auf dieser Vorfahrtstraße zu beachten?",
+    "options_de": [
+      "Parken ist verboten",
+      "Die Fahrstreifenbegrenzung darf nicht überfahren werden",
+      "Parken ist erlaubt, wenn zwischen einem parkenden Fahrzeug und der Fahrstreifenbegrenzung ein Fahrstreifen von mindestens 3 m bleibt"
+    ],
+    "correctAnswers_de": [
+      "Parken ist verboten",
+      "Die Fahrstreifenbegrenzung darf nicht überfahren werden"
+    ],
+    "explanation_de": "Die durchgezogene Leitlinie in der Mitte zwischen beiden Fahrbahnen verbietet das Überqueren oder Überfahren dieser Linie. Zudem verbietet sie außerhalb von geschlossenen Ortschaften das Parken auf Vorfahrtsstraßen.",
+    "text_ar": "ما الذي يجب مراعاته في شارع أولوية المرور؟",
+    "options_ar": [
+      "ممنوع الركن",
+      "لا يُسمح بتجاوز خط المنتصف",
+      "مسموح بالركن إذا بقي بين السيارة المركونة وخط المنتصف حارة لا تقل عن 3 متر"
+    ],
+    "correctAnswers_ar": [
+      "ممنوع الركن",
+      "لا يُسمح بتجاوز خط المنتصف"
+    ],
+    "explanation_ar": "يحظر الخط التوجيهي المتواصل في المنتصف بين الممرين عبور هذا الخط أو تجاوزه. كما يحظر وقوف السيارات على الطرق الرئيسية خارج المناطق السكنية."
+  },
+  {
+    "id": "1.4.41-167",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-167.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-167.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to overtake. What is the right thing to do?",
+    "options": [
+      "- overtake",
+      "- not overtake",
+      "- only overtake, if I remain in the right-hand lane while doing so"
+    ],
+    "correctAnswers": [
+      "- overtake"
+    ],
+    "explanation": "You may overtake if other road users are not endangered. The one-sided lane boundary allows you to cross the two lines from the side where the broken line is located.",
+    "text_de": "Sie möchten überholen. Was ist richtig?",
+    "options_de": [
+      "- überholen",
+      "- nicht überholen",
+      "- nur überholen, wenn ich dabei im rechten Fahrstreifen bleibe"
+    ],
+    "correctAnswers_de": [
+      "- überholen"
+    ],
+    "explanation_de": "Sie dürfen überholen, sofern andere Verkehrsteilnehmer nicht gefährdet werden. Die einseitige Fahrbahnbegrenzung erlaubt Ihnen das Überqueren der beiden Linien von der Seite, auf der die unterbrochene Linie aufgemalt ist.",
+    "text_ar": "أنت ترغب في التجاوز. ما هو الصحيح؟",
+    "options_ar": [
+      "- بالتخطي",
+      "- عدم التجاوز",
+      "- التخطي فقط إذا ظللت في حارة السير اليمنى"
+    ],
+    "correctAnswers_ar": [
+      "- بالتخطي"
+    ],
+    "explanation_ar": "يمكنك التجاوز إذا لم يتعرض مستخدمو الطريق الآخرون للخطر. تسمح لك حدود الممر أحادي الإتجاه بعبور الخطين من الجانب الموجود به الخط المتقطع."
+  },
+  {
+    "id": "1.4.41-168",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-168.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-168.png"
+    ],
+    "videoUrls": [],
+    "text": "As a resident, you want to drive into a cycle highway that has this sign. What must you be aware of when doing so?",
+    "options": [
+      "Vehicles may not be driven faster than 30 km/h",
+      "Cycles may travel alongside one another",
+      "Cycle traffic may not be impeded"
+    ],
+    "correctAnswers": [
+      "Vehicles may not be driven faster than 30 km/h",
+      "Cycles may travel alongside one another",
+      "Cycle traffic may not be impeded"
+    ],
+    "explanation": "A maximum speed of 30 km/h applies to traffic. Cycling traffic must not be endangered or obstructed. If necessary, motor vehicle traffic must reduce speed further. Side-by-side cycling is permitted.",
+    "text_de": "Sie möchten als Anlieger in eine so gekennzeichnete Fahrradstraße einfahren. Was müssen Sie dabei beachten?",
+    "options_de": [
+      "Fahrzeuge dürfen nicht schneller als 30 km/h fahren",
+      "Fahrräder dürfen nebeneinander fahren",
+      "Radverkehr darf nicht behindert werden"
+    ],
+    "correctAnswers_de": [
+      "Fahrzeuge dürfen nicht schneller als 30 km/h fahren",
+      "Fahrräder dürfen nebeneinander fahren",
+      "Radverkehr darf nicht behindert werden"
+    ],
+    "explanation_de": "Für den Verkehr gilt eine Höchstgeschwindigkeit von 30 km/h. Der Radverkehr darf weder gefährdet noch behindert werden. Wenn nötig, muss der Kraftfahrzeugverkehr die Geschwindigkeit weiter verringern. Das Nebeneinanderfahren mit Fahrrädern ist erlaubt.",
+    "text_ar": "أنت ترغب كأحد سكان العقار بالدخول إلى طريق الدراجات الذي يحمل هذه العلامات؟ ما الذي يجب عليك الانتباه إليه حينها؟",
+    "options_ar": [
+      "لا يُسمح بزيادة سرعة المركبات عن 30 كم/س",
+      "يُسمح بأن تسير الدراجات بجانب بعضها البعض",
+      "لا يُسمح بإعاقة حركة سير الدراجات"
+    ],
+    "correctAnswers_ar": [
+      "لا يُسمح بزيادة سرعة المركبات عن 30 كم/س",
+      "يُسمح بأن تسير الدراجات بجانب بعضها البعض",
+      "لا يُسمح بإعاقة حركة سير الدراجات"
+    ],
+    "explanation_ar": "يتم تطبيق سرعة قصوى تبلغ 30 كم / ساعة على حركة المرور. يجب عدم تعريض سير الدراجات للخطر أو إعاقتها. إذا لزم الأمر ، يجب أن تقلل حركة مرور السيارات من السرعة بشكل أكبر. يُسمح بركوب الدراجات جنبًا إلى جنب."
+  },
+  {
+    "id": "1.4.41-169",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-169.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.41-169.png"
+    ],
+    "videoUrls": [],
+    "text": "Who may enter a street that has this sign?",
+    "options": [
+      "All cyclists",
+      "All persons visiting residents",
+      "All moped riders"
+    ],
+    "correctAnswers": [
+      "All cyclists",
+      "All persons visiting residents"
+    ],
+    "explanation": "Vehicular traffic other than cyclists may not use cycle lanes unless permitted by additional sign. The additional sign allows residents to enter the bicycle lane.",
+    "text_de": "Wer darf in eine so gekennzeichnete Straße einfahren?",
+    "options_de": [
+      "Alle Radfahrer",
+      "Alle Besucher von Anwohnern",
+      "Alle Mofafahrer"
+    ],
+    "correctAnswers_de": [
+      "Alle Radfahrer",
+      "Alle Besucher von Anwohnern"
+    ],
+    "explanation_de": "Anderer Fahrzeugverkehr als Radverkehr darf Fahrradstraßen nicht benutzen, es sei denn, dies ist durch Zusatzzeichen erlaubt. Das Zusatzzeichen erlaubt es Anliegern in die Fahrradstraße hineinzufahren.",
+    "text_ar": "من الذي يُسمح له بالدخول إلى شارع يحمل مثل هذه العلامات؟",
+    "options_ar": [
+      "جميع قائدي الدراجات",
+      "جميع زائري السكان",
+      "جميع الدراجات التي تعمل بمحرّك"
+    ],
+    "correctAnswers_ar": [
+      "جميع قائدي الدراجات",
+      "جميع زائري السكان"
+    ],
+    "explanation_ar": "حركة مرور المركبات الأخرى كما حركة مرور الدراجات قد لا تستخدم الطرق دراجة، ما لم يسمح به لاحقة. الأحرف إضافية تسمح المقيمين في دراجة الشارع في ذلك إلى أسفل.\n\nOther vehicular traffic as bicycle traffic may not use bicycle roads, unless permitted by the suffix. The additional characters allows residents in the street bike into it down.\n\nAnderer Fahrzeugverkehr als Radverkehr darf Fahrradstraßen nicht benutzen, es sei denn, dies ist durch Zusatzzeichen erlaubt. Das Zusatzzeichen erlaubt es Anliegern in die Fahrradstraße hineinzufahren."
+  },
+  {
+    "id": "1.4.41-170",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.4.41-170.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/1.4.41-170.png"
+    ],
+    "videoUrls": [],
+    "text": "This road traffic sign is displayed for your lane. What must you be aware of?",
+    "options": [
+      "I must drive at a minimum speed of 60 km/h, if permitted by the road and traffic conditions",
+      "I may only use this lane if my vehicle can and is allowed to drive at a speed of least 60 km/h",
+      "I may not drive faster than 60 km/h"
+    ],
+    "correctAnswers": [
+      "I must drive at a minimum speed of 60 km/h, if permitted by the road and traffic conditions",
+      "I may only use this lane if my vehicle can and is allowed to drive at a speed of least 60 km/h"
+    ],
+    "explanation": "This traffic sign indicates the prescribed minimum speed. You must therefore drive at least 60 km/h, provided that the road and traffic conditions allow it.",
+    "text_de": "Ihr Fahrstreifen ist mit diesem Verkehrszeichen gekennzeichnet. Was müssen Sie beachten?",
+    "options_de": [
+      "Ich muss mindestens 60 km/h fahren, wenn es die Straßen- und Verkehrsverhältnisse zulassen",
+      "Ich benutze diesen Fahrstreifen nur, wenn mein Fahrzeug mindestens 60 km/h fahren kann und dies auch darf",
+      "Ich darf nicht schneller als 60 km/h fahren"
+    ],
+    "correctAnswers_de": [
+      "Ich muss mindestens 60 km/h fahren, wenn es die Straßen- und Verkehrsverhältnisse zulassen",
+      "Ich benutze diesen Fahrstreifen nur, wenn mein Fahrzeug mindestens 60 km/h fahren kann und dies auch darf"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen gibt die vorgeschriebene Mindestgeschwindigkeit an. Du musst also mindestens 60 km/h fahren, sofern es die Straßen- und Verkehrsbedingungen zulassen.",
+    "text_ar": "يوجد بحارة سيرك علامة المرور هذه. ما الذي يجب عليك الانتباه إليه؟",
+    "options_ar": [
+      "يجب علي القيادة بسرعة 60 كم/س على الأقل إذا كانت ظروف الطريق وحركة المرور تسمح بهذا",
+      "لا أستخدم حارة السير هذه إلا إن كانت سيارتي قادرة على السير بسرعة 60 كم/س ومسموح لها بهذا أيضًا",
+      "لا يجوز لي القيادة بسرعة تزيد عن 60 كم/س"
+    ],
+    "correctAnswers_ar": [
+      "يجب علي القيادة بسرعة 60 كم/س على الأقل إذا كانت ظروف الطريق وحركة المرور تسمح بهذا",
+      "لا أستخدم حارة السير هذه إلا إن كانت سيارتي قادرة على السير بسرعة 60 كم/س ومسموح لها بهذا أيضًا"
+    ],
+    "explanation_ar": "تشير إشارة المرور هذه إلى السرعة الدنيا المحددة. لذلك يجب عليك القيادة بسرعة 60 كم / ساعة على الأقل ، بشرط أن تسمح ظروف الطريق وحركة المرور بذلك."
+  },
+  {
+    "id": "1.4.41-171",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-171.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/1.4.41-171.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the maximum speed a vehicle may drive in a zone with this sign?",
+    "options": [],
+    "correctAnswers": [
+      "30"
+    ],
+    "explanation": "Cyclists, light electric vehicles and other authorized vehicles may not drive more than 30 km/h in bicycle zones.",
+    "text_de": "Mit welcher Geschwindigkeit dürfen Fahrzeuge in einer so gekennzeichneten Zone höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "30"
+    ],
+    "explanation_de": "Radfahrer, Elektrokleinstfahrzeuge und andere zugelassene Fahrzeuge dürfen in Fahrradzonen höchstens 30 km/h fahren.",
+    "text_ar": "ما هو الحد الأقصى للسرعة التي يمكن للمركبات السير به في المنطقة التي تحمل مثل هذه العلامة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "30"
+    ],
+    "explanation_ar": "لا يجوز لراكبي الدراجات والمركبات الكهربائية الخفيفة وغيرها من المركبات المصرح لها القيادة أكثر من 30 كم / ساعة في مناطق الدراجات."
+  },
+  {
+    "id": "1.4.41-172",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.4.41-172.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.4.41-172.png"
+    ],
+    "videoUrls": [],
+    "text": "What situation applies according to this traffic sign?",
+    "options": [
+      "- applies between 10 pm and 6 am",
+      "- applies between 6 am and 10 pm",
+      "- does not apply to electric vehicles"
+    ],
+    "correctAnswers": [
+      "- applies between 10 pm and 6 am"
+    ],
+    "explanation": "The additional sign limits the speed limit between 10 pm and 6 am.",
+    "text_de": "Was gilt bei diesem Verkehrszeichen?",
+    "options_de": [
+      "- zwischen 22 und 6 Uhr gilt",
+      "- zwischen 6 und 22 Uhr gilt",
+      "- nicht für Elektrofahrzeuge gilt"
+    ],
+    "correctAnswers_de": [
+      "- zwischen 22 und 6 Uhr gilt"
+    ],
+    "explanation_de": "Das Zusatzschild begrenzt die zulässige Höchstgeschwindigkeit in dem Zeitraum von 22 und 6 Uhr.",
+    "text_ar": "ما الذي يسري مع هذه العلامة المرورية؟؟",
+    "options_ar": [
+      "- بين الساعة 22 مساء و 6 صباحًا",
+      "- بين الساعة 6 صباحًا و 22 مساء",
+      "- لا تسري على المركبات الكهربائية"
+    ],
+    "correctAnswers_ar": [
+      "- بين الساعة 22 مساء و 6 صباحًا"
+    ],
+    "explanation_ar": "تحد العلامة الإضافية من السرعة القصوى المسموح بها في الفترة من الساعة 10 مساءً و 6 صباحًا."
+  },
+  {
+    "id": "1.4.41-173",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-173.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-173.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you do when you see this road sign?",
+    "options": [
+      "- indicate left",
+      "- turn left before the traffic sign",
+      "- turn left behind the traffic sign"
+    ],
+    "correctAnswers": [
+      "- indicate left",
+      "- turn left before the traffic sign"
+    ],
+    "explanation": "The arrow on this traffic sign always shows the direction of travel. If it is a straight arrow, you have to turn in front of the sign. If it is a curved arrow, you must turn according to the sign. \nYou have to flash to indicate the change in driving direction.",
+    "text_de": "Wie müssen Sie sich bei diesem Verkehrszeichen verhalten?",
+    "options_de": [
+      "- links blinken",
+      "- vor dem Verkehrszeichen nach links abbiegen",
+      "- hinter dem Verkehrszeichen nach links abbiegen"
+    ],
+    "correctAnswers_de": [
+      "- links blinken",
+      "- vor dem Verkehrszeichen nach links abbiegen"
+    ],
+    "explanation_de": "Der Pfeil auf diesem Verkehrsschild zeigt immer die Fahrtrichtung an. Ist es ein gerader Pfeil, muss vor dem Schild abgebogen werden. Ist es ein gekrümmter Pfeil, muss nach dem Schild abgebogen werden. \nDen Wechsel der Fahrrichtung musst du dich blinken anzeigen.",
+    "text_ar": "كيف يجب أن تتصرف عند هذه العلامة المرورية؟",
+    "options_ar": [
+      "- أُعطي إشارة وميض جهة اليسار",
+      "- انعطف جهة اليسار قبل العلامة المرورية",
+      "- انعطف جهة اليسار بعد العلامة المرورية"
+    ],
+    "correctAnswers_ar": [
+      "- أُعطي إشارة وميض جهة اليسار",
+      "- انعطف جهة اليسار قبل العلامة المرورية"
+    ],
+    "explanation_ar": "يُظهر السهم الموجود على علامة المرور هذه دائمًا اتجاه السفر. إذا كان السهم مستقيماً، عليك أن تستدير أمام العلامة. إذا كان سهمًا منحنيًا، فيجب عليك الدوران وفقًا للإشارة. \nعليك أن تومض للإشارة إلى التغيير في اتجاه القيادة."
+  },
+  {
+    "id": "1.4.41-174",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-174_a1.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-174_a1.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-174_a2.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-174_a3.png"
+    ],
+    "videoUrls": [],
+    "text": "Which road sign indicates that turning around is not allowed?",
+    "options": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "explanation": "All traffic signs show you that turning is prohibited.\n\nThe traffic sign tells you that a tunnel begins here. Turning is strictly prohibited in the tunnel.\n\nThe traffic sign “Turning Prohibited” shows you that turning is prohibited here.\n\nThis traffic sign tells you that you are on a highway. U-turns are strictly prohibited on the highway.",
+    "text_de": "Bei welchem Verkehrszeichen ist das Wenden verboten?",
+    "options_de": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_de": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "explanation_de": "Alle Verkehrszeichen zeigen dir an, dass das Wenden verboten ist.\n\nDas Verkehrszeichen signalisiert dir, dass hier ein Tunnel beginnt. Im Tunnel ist das Wenden strengstens verboten.\n\nDas Verkehrszeichen „Wenden Verboten“ zeigt dir an, dass das Wenden hier verboten ist.\n\nDieses Verkehrsschild zeigt dir an, dass du dich auf einer Autobahn befindest. Auf der Autobahn ist das Wenden strengstens verboten.",
+    "text_ar": "أي علامة مرورية تمنع الدوران؟",
+    "options_ar": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_ar": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "explanation_ar": "جميع إشارات المرور تظهر لك أن الانعطاف محظور.\n\nتخبرك إشارة المرور أن النفق يبدأ من هنا. يمنع منعا باتا الدوران في النفق.\n\nتشير إشارة المرور \"ممنوع الانعطاف\" إلى أن الانعطاف محظور هنا.\n\nتخبرك هذه الإشارة المرورية أنك على طريق سريع. يُمنع منعا باتا الدوران على شكل حرف U على الطريق السريع."
+  },
+  {
+    "id": "1.4.41-175",
+    "categoryId": "1.4.41",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-175_a1.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-175_a1.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-175_a2.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.41-175_a3.png"
+    ],
+    "videoUrls": [],
+    "text": "From which road sign onwards may you not exceed a permissible maximum speed of 60 km/h?",
+    "options": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers": [
+      "A."
+    ],
+    "explanation": "Traffic signs with a red border generally indicate a ban.\nOn a road with such a traffic sign you are not allowed to exceed the maximum permitted speed of 60 km/h.",
+    "text_de": "Ab welchem Verkehrszeichen dürfen Sie eine zulässige Höchstgeschwindigkeit von 60 km/h nicht überschreiten?",
+    "options_de": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_de": [
+      "A."
+    ],
+    "explanation_de": "Verkehrsschilder mit einem roten Rand zeigen grundsätzlich ein Verbot an.\nAuf einer Straße mit einem solchen Verkehrszeichen darfst du die zulässige Höchstgeschwindigkeit von 60 km/h nicht überschreiten.",
+    "text_ar": "بدءًا من أي علامة مرورية لا يمكنني تجاوز السرعة القصوى المسموح بها والتي تبلغ 60 كم/س؟",
+    "options_ar": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_ar": [
+      "A."
+    ],
+    "explanation_ar": "تشير إشارات المرور ذات الحدود الحمراء بشكل عام إلى الحظر.\nعلى الطريق الذي توجد به هذه الإشارة المرورية، لا يُسمح لك بتجاوز السرعة القصوى المسموح بها وهي 60 كم/ساعة."
+  }
+]

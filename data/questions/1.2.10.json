@@ -1,0 +1,401 @@
+[
+  {
+    "id": "1.2.10-005",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to turn out of a road with a sunken kerbstone into another road. A car is coming from the left. What applies here?",
+    "options": [
+      "Whoever turns into a road over a sunken kerbstone must wait",
+      "The rule \"right before left\"",
+      "The sunken kerbstone is of no relevance for the obligation to wait"
+    ],
+    "correctAnswers": [
+      "Whoever turns into a road over a sunken kerbstone must wait"
+    ],
+    "explanation": "When there are drop kerbs (as it happens often in residential areas), the rule \"Left yields to right\" does not apply. Here you have to wait until you can drive onto the lane without endangering other road users. These have priority over you.",
+    "text_de": "Sie kommen aus einer Straße mit abgesenktem Bordstein und wollen in eine andere Straße einbiegen. Von links kommt ein Pkw. Was gilt hier?",
+    "options_de": [
+      "Wer über einen abgesenkten Bordstein in eine Straße einfährt, ist wartepflichtig",
+      "Die Regel „rechts vor links“",
+      "Der abgesenkte Bordstein ist für die Wartepflicht ohne Bedeutung"
+    ],
+    "correctAnswers_de": [
+      "Wer über einen abgesenkten Bordstein in eine Straße einfährt, ist wartepflichtig"
+    ],
+    "explanation_de": "Bei einem abgesenkten Bordstein (wie in Wohngebieten häufig) gilt die Regel „rechts vor links“ nicht. Hier müssen Sie so lange warten, bis Sie ohne Gefährdung anderer Verkehrsteilnehmer auf die Fahrbahn fahren können. Diese haben Ihnen gegenüber Vorfahrt.",
+    "text_ar": "أنت قادم من شارع ذو رصيف منخفض وتريد أن تنعطف إلى شارع آخر، وهناك سيارة قادمة من اليسار. ما هي القاعدة المطبقة في هذه الحالة؟",
+    "options_ar": [
+      "السيارة التي توجد على الرصيف المنخفض ملزمة بالانتظار قبل الانعطاف إلى الشارع",
+      "تطبيق قاعدة \"اليمين قبل اليسار\"",
+      "لا يلعب الرصيف المنخفض أي دور في ما يتعلق بواجب الانتظار"
+    ],
+    "correctAnswers_ar": [
+      "السيارة التي توجد على الرصيف المنخفض ملزمة بالانتظار قبل الانعطاف إلى الشارع"
+    ],
+    "explanation_ar": "في حالة وجود رصيف منخفض (في المناطق السكنية غالبا) لا تسري قاعدة \"أولوية مرور اليمين قبل اليسار\". هنا يجب عليك الانتظار طويلا حتى يمكنك السير في الحارة المرورية دون تعريض مستخدمي الطريق الآخرين للخطر. ويكون ذلك عند السير للأمام."
+  },
+  {
+    "id": "1.2.10-006-M",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.2.10-006-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.2.10-006-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.2.10-006-M.mp4"
+    ],
+    "text": "You want to leave the [petrol station]. What is correct?",
+    "options": [
+      "I have to give priority to pedestrians crossing the road",
+      "I can drive in both directions",
+      "I have right of way over vehicles coming from the left"
+    ],
+    "correctAnswers": [
+      "I have to give priority to pedestrians crossing the road"
+    ],
+    "explanation": "The blue traffic sign with the white arrow means “right direction of travel”. Here you can only turn right. Also make sure that if you want to turn onto a street from private property, you must give way to other road users such as pedestrians and vehicles.",
+    "text_de": "Sie möchten aus [der Tankstelle] ausfahren. Was ist richtig?",
+    "options_de": [
+      "Ich muss querenden Fußgängern Vorrang gewähren",
+      "Ich darf in beide Richtungen ausfahren",
+      "Ich habe Vorfahrt vor von links kommenden Fahrzeugen"
+    ],
+    "correctAnswers_de": [
+      "Ich muss querenden Fußgängern Vorrang gewähren"
+    ],
+    "explanation_de": "Das blaue Verkehrsschild mit dem weißen Pfeil bedeutet „vorgeschriebene Fahrtrichtung rechts“. Hier darfst du somit nur nach rechts abbiegen. Achte außerdem darauf das, wenn du von einem Privatgelände auf eine Straße einbiegen möchtest, du anderen Verkehrsteilnehmern wie Fußgängern und Fahrzeugen Vorfahrt gewähren musst.",
+    "text_ar": "أنت تريد مغادرة [محطة الوقود]. ما الصواب؟",
+    "options_ar": [
+      "يجب أن أعطي الأولوية لعبور المشاة",
+      "يمكنني المغادرة من الاتجاهين",
+      "لديّ أولوية المرور على السيارات القادمة من جهة اليسار"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أعطي الأولوية لعبور المشاة"
+    ],
+    "explanation_ar": "علامة المرور الزرقاء ذات السهم الأبيض تعني \"الاتجاه الصحيح للسفر\". هنا يمكنك الانعطاف لليمين فقط. تأكد أيضًا من أنه إذا كنت تريد الانعطاف إلى شارع من ملكية خاصة، فيجب عليك إفساح المجال لمستخدمي الطريق الآخرين مثل المشاة والمركبات."
+  },
+  {
+    "id": "1.2.10-101",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do when leaving the edge of the roadway?",
+    "options": [
+      "Check for traffic from behind",
+      "Switch on your direction indicator",
+      "A look into the rear-view mirror is sufficient"
+    ],
+    "correctAnswers": [
+      "Check for traffic from behind",
+      "Switch on your direction indicator"
+    ],
+    "explanation": "Anyone who wants to go from the edge of the lane into the moving traffic must make this clear by indicating. With one look in the rear-view mirror as well as over the shoulder one can merge into the lane - considering your lower priority to the moving traffic.",
+    "text_de": "Wie verhalten Sie sich beim Anfahren vom Fahrbahnrand?",
+    "options_de": [
+      "Rückwärtigen Verkehr beobachten",
+      "Blinken",
+      "Blick in den Rückspiegel genügt"
+    ],
+    "correctAnswers_de": [
+      "Rückwärtigen Verkehr beobachten",
+      "Blinken"
+    ],
+    "explanation_de": "Wer sich vom Fahrbahnrand in den Fließverkehr einreihen möchte, muss dies mit Setzen des Blinkers ersichtlich machen. Mit je einem Blick in den Rückspiegel sowie über die Schulter kann sich - unter Beachtung des Nachrangs gegenüber dem Fließverkehr - eingeordnet werden.",
+    "text_ar": "كيف تتصرف عند الانطلاق من حافة الطريق؟",
+    "options_ar": [
+      "مراقبة حركة المرور الخلفية",
+      "تشغيل الضوء الوامض",
+      "النظر في مرآة الرؤية الخلفية يكفي"
+    ],
+    "correctAnswers_ar": [
+      "مراقبة حركة المرور الخلفية",
+      "تشغيل الضوء الوامض"
+    ],
+    "explanation_ar": "في حالة الخروج من الاصطفاف جانب الطريق إلى نهر الطريق، يجب استخدام إشارات الوميض. ويمكن القيام بذلك بالنظر في المرآة الداخلية والنظر بمحاذاة الكتف- مع مراعاة حركة السير في نهر الطريق- ثم الاصطفاف."
+  },
+  {
+    "id": "1.2.10-104",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to leave a traffic-calming zone and begin driving along a road. What should you do?",
+    "options": [
+      "- allow pedestrians on the footpath to walk past",
+      "- indicate the direction of movement prior to taking the turn",
+      "- observe the \"right before left\" rule"
+    ],
+    "correctAnswers": [
+      "- allow pedestrians on the footpath to walk past",
+      "- indicate the direction of movement prior to taking the turn"
+    ],
+    "explanation": "If you enter another street from a traffic-calmed area, you will be required to way and have to give priority to other road users. The rule \"left yields to right\" does not apply here! Indicate before turning and pay particular attention to cyclists and pedestrians.",
+    "text_de": "Sie möchten aus einem verkehrsberuhigten Bereich in eine Straße einfahren. Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "- Fußgänger auf dem Gehweg vorbeigehen lassen",
+      "- vor dem Abbiegen die Fahrtrichtung anzeigen",
+      "- die Regel „rechts vor links“ beachten"
+    ],
+    "correctAnswers_de": [
+      "- Fußgänger auf dem Gehweg vorbeigehen lassen",
+      "- vor dem Abbiegen die Fahrtrichtung anzeigen"
+    ],
+    "explanation_de": "Wenn Sie aus einem verkehrsberuhigten Bereich in eine andere Straße einfahren, sind Sie wartepflichtig und müssen den anderen Verkehrsteilnehmern Vorrang gewähren. Die Regel „rechts vor links“ gilt hier nicht! Blinken Sie vor dem Abbiegen und achten Sie vor allem auch auf Radfahrer und Fußgänger.",
+    "text_ar": "تريد أن تغادر منطقة هادئة مرورياً و تدخل في شارع آخر. كيف يجب أن تتصرف؟",
+    "options_ar": [
+      "- السماح للمشاة بالمرور على ممر المشاة",
+      "- الإعلان عن اتجاه السير قبل الانعطاف",
+      "- مراعاة قاعدة \"اليمين قبل اليسار\""
+    ],
+    "correctAnswers_ar": [
+      "- السماح للمشاة بالمرور على ممر المشاة",
+      "- الإعلان عن اتجاه السير قبل الانعطاف"
+    ],
+    "explanation_ar": "عند الانتقال من نطاق حركة مرور هادئة إلى إلى شارع آخر، يجب عليك الانتظار ومنح الأولوية لمستخدي الطريق الآخرين. ولا تسري هنا قاعدة \"أولوية مرور اليمين قبل اليسار\"! استخدم الوميض قبل الانعطاف وقم بمراعاة الدراجات الهوائية والمارة المترجلين."
+  },
+  {
+    "id": "1.2.10-105",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to leave a traffic-calming zone and begin driving along a road. Cyclists are approaching from the left. Who is required to wait?",
+    "options": [
+      "I have to wait",
+      "The cyclists have to wait",
+      "Everyone is required to stop and then agree among one another who should proceed first"
+    ],
+    "correctAnswers": [
+      "I have to wait"
+    ],
+    "explanation": "When entering a street from a traffic-calmed area, the \"left yields to right\" rule is canceled. You have to wait for pedestrians, cyclists and participants of the moving traffic.",
+    "text_de": "Sie wollen aus einem verkehrsberuhigten Bereich in eine Straße einfahren. Von links kommen Radfahrer. Wer muss warten?",
+    "options_de": [
+      "Ich muss warten",
+      "Die Radfahrer müssen warten",
+      "Alle müssen anhalten und sich dann verständigen"
+    ],
+    "correctAnswers_de": [
+      "Ich muss warten"
+    ],
+    "explanation_de": "Wenn Sie aus einem verkehrsberuhigten Bereich in eine Straße einfahren, ist die Regel „rechts vor links“ aufgehoben. Sie haben Wartepflicht gegenüber Fußgängern, Radfahrern und Teilnehmern des Fließverkehrs.",
+    "text_ar": "تريد أن تغادر منطقة هادئة مرورياً لتدخل في شارع آخر. ويقترب من اليسار راكبو دراجات هوائية. من يجب عليه أن ينتظر؟",
+    "options_ar": [
+      "يجب علي ان أنتظر",
+      "يجب على راكبي الدراجات الهوائية أن ينتظروا",
+      "يجب على الجميع التوقف والتفاهم حول ذلك"
+    ],
+    "correctAnswers_ar": [
+      "يجب علي ان أنتظر"
+    ],
+    "explanation_ar": "عند الانتقال من نطاق حركة مرور هادئة إلى إلى شارع آخر، لا تسري قاعدة \"أولوية مرور اليمين قبل اليسار\". ويجب عليك الالتزام بأولوية مرور المارة المترجلين والدراجات ومستخدمي نهر الطريق."
+  },
+  {
+    "id": "1.2.10-106",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to leave a property lot and turn right into a road. Cyclists are approaching from the left. Who is required to wait?",
+    "options": [
+      "I have to wait",
+      "The cyclists have to wait",
+      "Everyone is required to stop and then agree among one another who should proceed first"
+    ],
+    "correctAnswers": [
+      "I have to wait"
+    ],
+    "explanation": "As a matter of principle, you have to wait at property exits and give priority to all other road users. This also applies to pedestrians on the sidewalk and cyclists. Be especially careful here.",
+    "text_de": "Sie wollen aus einem Grundstück nach rechts in eine Straße einbiegen. Von links kommen Radfahrer. Wer muss warten?",
+    "options_de": [
+      "Ich muss warten",
+      "Die Radfahrer müssen warten",
+      "Alle müssen anhalten und sich dann verständigen"
+    ],
+    "correctAnswers_de": [
+      "Ich muss warten"
+    ],
+    "explanation_de": "An Grundstücksausfahrten müssen Sie grundsätzlich warten und allen anderen Verkehrsteilnehmern Vorfahrt gewähren. Das gilt auch für Fußgänger auf dem Gehweg und Radfahrer. Seien Sie hier besonders achtsam.",
+    "text_ar": "تريد الخروج من عقار والانعطاف يمينا إلى الشارع. هناك دراجات هوائية قادمة من جهة اليسار. من الذي يجب عليه الانتظار؟",
+    "options_ar": [
+      "يجب أن أنتظر",
+      "يجب على سائقي الدراجات الهوائية الانتظار",
+      "يجب على الجميع التوقف ثم الوصول إلى اتفاق"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أنتظر"
+    ],
+    "explanation_ar": "عند الخروج من داخل أحد المباني يجب عليك الانتظار ومنح أولوية المرور لمستخدمي الطريق الآخرين. ويسري ذلك أيضا على المترجلين في ممشى الطريق والدراجات. احرص هنا على توخي الحذر."
+  },
+  {
+    "id": "1.2.10-107",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to leave a property lot and turn into a road while passing over a footpath. What must you look out for?",
+    "options": [
+      "Pedestrians on the footpath may not be endangered",
+      "You should be directed by another person if necessary",
+      "First take note of the flowing traffic on the road"
+    ],
+    "correctAnswers": [
+      "Pedestrians on the footpath may not be endangered",
+      "You should be directed by another person if necessary"
+    ],
+    "explanation": "To turn from a property over the sidewalk onto the road, you have to note: You have to wait for pedestrians on the sidewalk, cyclists on bike paths and participants in the moving traffic. You must not endanger other road users. In case of doubt, somebody must lead you into traffic.",
+    "text_de": "Sie wollen aus einem Grundstück über den Gehweg auf die Fahrbahn einbiegen. Worauf müssen Sie achten?",
+    "options_de": [
+      "Verkehrsteilnehmer auf dem Gehweg dürfen nicht gefährdet werden",
+      "Gegebenenfalls ist ein Einweisen erforderlich",
+      "Immer zuerst auf den fließenden Verkehr auf der Fahrbahn achten"
+    ],
+    "correctAnswers_de": [
+      "Verkehrsteilnehmer auf dem Gehweg dürfen nicht gefährdet werden",
+      "Gegebenenfalls ist ein Einweisen erforderlich"
+    ],
+    "explanation_de": "Um von einem Grundstück über den Gehweg auf die Fahrbahn einzubiegen, müssen Sie beachten: Sie haben gegenüber Fußgängern auf dem Gehweg, Radfahrern auf Radwegen und Teilnehmern im Fließverkehr Wartepflicht. Sie dürfen keine anderen Verkehrsteilnehmer gefährden. Im Zweifelsfall müssen Sie sich in den Verkehr einweisen lassen.",
+    "text_ar": "قادما من قطعة أرض تريد من فوق طريق المشاة الخروج إلى الطريق. ما الذي يجب الانتباه إليه؟",
+    "options_ar": [
+      "لا يسمح بتعريض مستخدمي طريق المشاة للخطر",
+      "قد يكون من الضروري الاستعانة بالإرشادات",
+      "دائماً يجب الانتباه أولاً إلى حركة المرور على الطريق"
+    ],
+    "correctAnswers_ar": [
+      "لا يسمح بتعريض مستخدمي طريق المشاة للخطر",
+      "قد يكون من الضروري الاستعانة بالإرشادات"
+    ],
+    "explanation_ar": "بهدف الخروج من أحد المباني والمرور بممشى الطريق والوصول إلى نهر الطريق، يجب عليك مراعاة التالي: يجب عليك انتظار المترجلين في ممشى الطريق والدراجات في مسلكها ومستخدمي نهر الطريق. ولا يُسمح لك بتعريض مستخدمي الطريق الآخرين للخطر. في حالة الشك يجب عليك الاستعلام عن حالة المرور."
+  },
+  {
+    "id": "1.2.10-108",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.10-108.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.10-108.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to exit the property lot. What is the right thing to do?",
+    "options": [
+      "I have to wait until the pedestrians have crossed over the exit",
+      "I may drive on if the pedestrians waive their right of way",
+      "I sound my horn briefly so that the pedestrians will allow me to exit"
+    ],
+    "correctAnswers": [
+      "I have to wait until the pedestrians have crossed over the exit",
+      "I may drive on if the pedestrians waive their right of way"
+    ],
+    "explanation": "If you would like to drive out of a property exit, you have to wait for all other road users. These include both pedestrians and cyclists. If a road user renounces his or her priority, you may drive - provided that you do not endanger anyone.",
+    "text_de": "Sie möchten aus dem Grundstück ausfahren. Was ist richtig?",
+    "options_de": [
+      "Ich muss warten, bis die Fußgänger die Ausfahrt überquert haben",
+      "Ich darf fahren, falls die Fußgänger auf ihren Vorrang verzichten",
+      "Ich hupe kurz, damit mich die Fußgänger ausfahren lassen"
+    ],
+    "correctAnswers_de": [
+      "Ich muss warten, bis die Fußgänger die Ausfahrt überquert haben",
+      "Ich darf fahren, falls die Fußgänger auf ihren Vorrang verzichten"
+    ],
+    "explanation_de": "Möchten Sie aus einer Grundstücksausfahrt herausfahren, haben Sie gegenüber allen Verkehrsteilnehmern Nachrang. Dazu zählen sowohl Fußgänger als auch Radfahrer. Sollte ein Verkehrsteilnehmer auf seinen Vorrang verzichten, dürfen Sie - sofern Sie niemanden gefährden - fahren.",
+    "text_ar": "ترغب بالخروج من قطعة أرض. ما هو الصحيح؟",
+    "options_ar": [
+      "يجب أن أنتظر ريثما يعبر المشاة المخرج",
+      "يسمح لي بالسير في حال تنازل المشاة عن أولويتهم",
+      "أزمر قليلاً لكي يسمح لي المشاة بالمرور من المخرج"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أنتظر ريثما يعبر المشاة المخرج",
+      "يسمح لي بالسير في حال تنازل المشاة عن أولويتهم"
+    ],
+    "explanation_ar": "في حالة رغبتك في الخروج من أحد المباني إلى نهر الطريق والتمكن من القيام بذلك، سواء أكنت مترجلا أو تقود دراجة، يجب قيام أحد مستخدمي الطريق بالاستغناء عن تمتعه بأولوية المرور. وقتها يمكنك المرور دون الإضرار بشخص آخر."
+  },
+  {
+    "id": "1.2.10-109",
+    "categoryId": "1.2.10",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to exit a parking space and move into the moving traffic. What should you do?",
+    "options": [
+      "I may not endanger the moving traffic",
+      "I have to indicate before moving off",
+      "I have to take note of the traffic behind me"
+    ],
+    "correctAnswers": [
+      "I may not endanger the moving traffic",
+      "I have to indicate before moving off",
+      "I have to take note of the traffic behind me"
+    ],
+    "explanation": "When you park out, you must not endanger other road users. Indicate that you want to drive onto the road. Look in the rear and side mirrors and make sure that no cyclist is in your blind spot by looking over your shoulder.",
+    "text_de": "Sie möchten mit Ihrem Fahrzeug aus einer Parklücke in den fließenden Verkehr einfahren. Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "Ich darf den fließenden Verkehr nicht gefährden",
+      "Ich muss vor dem Anfahren blinken",
+      "Ich muss den rückwärtigen Verkehr beobachten"
+    ],
+    "correctAnswers_de": [
+      "Ich darf den fließenden Verkehr nicht gefährden",
+      "Ich muss vor dem Anfahren blinken",
+      "Ich muss den rückwärtigen Verkehr beobachten"
+    ],
+    "explanation_de": "Beim Ausparken dürfen Sie andere Verkehrsteilnehmer keinesfalls gefährden. Setzen Sie den Blinker, um anzuzeigen, dass Sie auf die Fahrbahn scheren wollen. Schauen Sie in den Rück- und Seitenspiegel und vergewissern Sie sich per Schulterblick, dass sich kein Zweiradfahrer in Ihrem toten Winkel befindet.",
+    "text_ar": "ترغب في الانتقال بسيارتك من محل ركن إلى طريق السير العادي. كيف يجب أن تتصرف؟",
+    "options_ar": [
+      "لا يُسمح لي بتشكيل خطر على حركة المرور",
+      "يجب أن أومض قبل التحرك",
+      "يجب أن أراقب حركة المرور من خلفي"
+    ],
+    "correctAnswers_ar": [
+      "لا يُسمح لي بتشكيل خطر على حركة المرور",
+      "يجب أن أومض قبل التحرك",
+      "يجب أن أراقب حركة المرور من خلفي"
+    ],
+    "explanation_ar": "عند الخروج من صف السيارة يجب عليك الحرص على عدم الإضرار بمستخدمي الطريق الآخرين. استخدم الوميض لتوضيح رغبتك في الخروج من صف السيارة. وانظر في المرآة الداخلية والجانبية وتأكد عن طريق النظر بمحاذاة الكتف من عدم وجود دراجة هوائية في الزاوية العمياء."
+  }
+]

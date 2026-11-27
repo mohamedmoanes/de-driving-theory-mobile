@@ -1,0 +1,2908 @@
+[
+  {
+    "id": "2.6.02-002",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What alterations can result in the permit for use (Betriebserlaubnis) being cancelled?",
+    "options": [
+      "Fitting a sidecar",
+      "Fitting tyres of a different size",
+      "Fitting a rear fog lamp"
+    ],
+    "correctAnswers": [
+      "Fitting a sidecar",
+      "Fitting tyres of a different size"
+    ],
+    "explanation": "Adding a sidecar or fitting tires of a different size impact the way your vehicle behave and will thus lead the cancelation of your permit for use. Fitting a rear fog lamp does not change the way your vehicle behave and thus is permitted.",
+    "text_de": "Welche Veränderungen können zum Erlöschen der Betriebserlaubnis führen?",
+    "options_de": [
+      "Anbau eines Beiwagens",
+      "Verwendung von Reifen einer anderen Größe",
+      "Anbau einer Nebelschlussleuchte"
+    ],
+    "correctAnswers_de": [
+      "Anbau eines Beiwagens",
+      "Verwendung von Reifen einer anderen Größe"
+    ],
+    "explanation_de": "Das Hinzufügen eines Beiwagens oder das Aufziehen von Reifen anderer Größe wirkt sich auf das Verhalten Ihres Fahrzeugs aus und führt somit zum Entzug Ihrer Betriebserlaubnis. Das Anbringen einer Nebelschlussleuchte ändert nicht die Art und Weise, wie sich Ihr Fahrzeug verhält, und ist daher zulässig.",
+    "text_ar": "أي التغييرات قد تؤدي إلى إلغاء رخصة التشغيل؟",
+    "options_ar": [
+      "تركيب عربة جانبية",
+      "استخدام إطارات بحجم مختلف",
+      "تركيب ضوء ضباب خلفي"
+    ],
+    "correctAnswers_ar": [
+      "تركيب عربة جانبية",
+      "استخدام إطارات بحجم مختلف"
+    ],
+    "explanation_ar": "إضافة السيارة المسحوبة أو تركيب الإطارات من تأثير حجم مختلف الطريقة تتصرف سيارتك وبالتالي سيقود إلغاء رخصة للاستخدام. تركيب مصباح الضباب الخلفي لا تغيير الطريقة التي تتصرف سيارتك وبالتالي مسموح. - Adding a sidecar or fitting tires of a different size impact the way your vehicle behave and will thus lead the cancelation of your permit for use. Fitting a rear fog lamp does not change the way your vehicle behave and thus is permitted. - Das Hinzufügen eines Beiwagens oder das Aufziehen von Reifen anderer Größe wirkt sich auf das Verhalten Ihres Fahrzeugs aus und führt somit zum Entzug Ihrer Betriebserlaubnis. Das Anbringen einer Nebelschlussleuchte ändert nicht die Art und Weise, wie sich Ihr Fahrzeug verhält, und ist daher zulässig."
+  },
+  {
+    "id": "2.6.02-003",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What alterations can result in the permit for use (Betriebserlaubnis) being cancelled?",
+    "options": [
+      "Fitting an engine of different power",
+      "Fitting fairings",
+      "Fitting a radio"
+    ],
+    "correctAnswers": [
+      "Fitting an engine of different power",
+      "Fitting fairings"
+    ],
+    "explanation": "Your vehicule's next roadworthiness test can be seen either in the Part I of the registration certificate or on the inspection tag that is on your rear license plate",
+    "text_de": "Welche Veränderungen können zum Erlöschen der Betriebserlaubnis führen?",
+    "options_de": [
+      "Einbau eines Motors anderer Leistung",
+      "Anbau einer Verkleidung",
+      "Einbau eines Radios"
+    ],
+    "correctAnswers_de": [
+      "Einbau eines Motors anderer Leistung",
+      "Anbau einer Verkleidung"
+    ],
+    "explanation_de": "Durch den Einbau eines Motors mit anderer Leistung verliert die Betriebserlaubnis Ihre Gültigkeit. Gleiches gilt auch für den Anbau einer Verkleidung. Der Einbau eines Radio ist davon unabhängig.",
+    "text_ar": "أي التغييرات قد تؤدي إلى إلغاء رخصة التشغيل؟",
+    "options_ar": [
+      "تركيب محرك بكفاءة مختلفة",
+      "تركيب تلبيسة",
+      "تركيب مذياع"
+    ],
+    "correctAnswers_ar": [
+      "تركيب محرك بكفاءة مختلفة",
+      "تركيب تلبيسة"
+    ],
+    "explanation_ar": "اختبار صلاحيتها المقبل vehicule الخاص بك يمكن أن ينظر إما في الجزء الأول من شهادة التسجيل أو على بطاقة تفتيش موجود على لوحة السيارة الخلفية الخاصة بك - Your vehicule's next roadworthiness test can be seen either in the Part I of the registration certificate or on the inspection tag that is on your rear license plate - Die nächste technische Prüfung Ihres Fahrzeugs ist entweder in Teil I der Zulassungsbescheinigung oder auf der Prüfplakette auf Ihrem hinteren Nummernschild angegeben."
+  },
+  {
+    "id": "2.6.02-005",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What alterations can result in the permit for use (Betriebserlaubnis) being cancelled?",
+    "options": [
+      "Alterations to the gear ratio",
+      "Alterations to the engine to increase power",
+      "Fitting an electric starter"
+    ],
+    "correctAnswers": [
+      "Alterations to the gear ratio",
+      "Alterations to the engine to increase power"
+    ],
+    "explanation": "Changing the gear ratio or the engine power impact the way your vehicle behave and will thus lead the cancelation of your permit for use",
+    "text_de": "Welche Veränderungen können zum Erlöschen der Betriebserlaubnis führen?",
+    "options_de": [
+      "Änderungen des Übersetzungsverhältnisses",
+      "Änderungen am Motor zur Leistungssteigerung",
+      "Einbau eines elektrischen Anlassers"
+    ],
+    "correctAnswers_de": [
+      "Änderungen des Übersetzungsverhältnisses",
+      "Änderungen am Motor zur Leistungssteigerung"
+    ],
+    "explanation_de": "Eine Änderung des Übersetzungsverhältnisses oder der Motorleistung wirkt sich auf das Verhalten Ihres Fahrzeugs aus und führt somit zum Entzug Ihrer Betriebserlaubnis.",
+    "text_ar": "أي التغييرات قد تؤدي إلى إلغاء رخصة التشغيل؟",
+    "options_ar": [
+      "تغيير نسبة نقل الحركة",
+      "تغييرات في المحرك لزيادة الاستطاعة",
+      "تركيب مشّغل إلكتروني"
+    ],
+    "correctAnswers_ar": [
+      "تغيير نسبة نقل الحركة",
+      "تغييرات في المحرك لزيادة الاستطاعة"
+    ],
+    "explanation_ar": "تغيير نسبة التروس أو تأثير قوة المحرك الطريق سيارتك تتصرف وبالتالي سيقود إلغاء رخصة للاستخدام - Changing the gear ratio or the engine power impact the way your vehicle behave and will thus lead the cancelation of your permit for use - Eine Änderung des Übersetzungsverhältnisses oder der Motorleistung wirkt sich auf das Verhalten Ihres Fahrzeugs aus und führt somit zum Entzug Ihrer Betriebserlaubnis."
+  },
+  {
+    "id": "2.6.02-007",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are holding a driving permit class A1. Which of the vehicles described are you allowed to drive?",
+    "options": [
+      "Capacity: 120 cm³; power: 11 kW; maximum speed due to construction: 80 km/h",
+      "Capacity: 100 cm³; power: 12 kW; maximum speed due to construction: 90 km/h",
+      "Capacity: 150 cm³; power: 10 kW; maximum speed due to construction: 80 km/h"
+    ],
+    "correctAnswers": [
+      "Capacity: 120 cm³; power: 11 kW; maximum speed due to construction: 80 km/h"
+    ],
+    "explanation": "With a A1 driving permit you can ride a vehicle that has a 80km/h maximum speed, 120cm3 capacity and 11kW power",
+    "text_de": "Sie besitzen die Fahrerlaubnis der Klasse A1. Welches der beschriebenen Krafträder dürfen Sie fahren?",
+    "options_de": [
+      "Hubraum: 120 cm³; Leistung: 11 kW; bauartbedingte Höchstgeschwindigkeit: 80 km/h",
+      "Hubraum: 100 cm³; Leistung: 12 kW; bauartbedingte Höchstgeschwindigkeit: 90 km/h",
+      "Hubraum: 150 cm³; Leistung: 10 kW; bauartbedingte Höchstgeschwindigkeit: 80 km/h"
+    ],
+    "correctAnswers_de": [
+      "Hubraum: 120 cm³; Leistung: 11 kW; bauartbedingte Höchstgeschwindigkeit: 80 km/h"
+    ],
+    "explanation_de": "Mit einem A1-Führerschein können Sie ein Fahrzeug mit einer Höchstgeschwindigkeit von 80 km/h, 120cm3 Kapazität und 11kW Leistung fahren.",
+    "text_ar": "لديك رخصة قيادة من الفئة A1. أي الدراجات الموصوفة هنا يمكنك قيادتها؟",
+    "options_ar": [
+      "السعة الحجمية: 120 سم مكعب، الاستطاعة: 11 كيلو واط، السرعة القصوى المتعلقة بنوع المركبة: 80 كيلومتر/ساعة",
+      "السعة الحجمية: 100 سم مكعب، الاستطاعة: 12 كيلو واط، السرعة القصوى المتعلقة بنوع المركبة: 90 كيلومتر/ساعة",
+      "السعة الحجمية: 150 سم مكعب، الاستطاعة: 10 كيلو واط، السرعة القصوى المتعلقة بنوع المركبة: 80 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "السعة الحجمية: 120 سم مكعب، الاستطاعة: 11 كيلو واط، السرعة القصوى المتعلقة بنوع المركبة: 80 كيلومتر/ساعة"
+    ],
+    "explanation_ar": "مع تصريح القيادة A1 يمكنك ركوب السيارة التي لديها أقصى سرعة 80KM / ساعة، 120cm3 القدرة والقوة 11KW - With a A1 driving permit you can ride a vehicle that has a 80km/h maximum speed, 120cm3 capacity and 11kW power - Mit einem A1-Führerschein können Sie ein Fahrzeug mit einer Höchstgeschwindigkeit von 80 km/h, 120cm3 Kapazität und 11kW Leistung fahren."
+  },
+  {
+    "id": "2.6.02-010",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the requirements when the motor liability insurance of your vehicle has expired?",
+    "options": [
+      "- may no longer be used in road traffic",
+      "- must be cancelled at the registration centre",
+      "- must be presented for inspection at the technical test centre"
+    ],
+    "correctAnswers": [
+      "- may no longer be used in road traffic"
+    ],
+    "explanation": "It is required to have an insurance for your vehicle, without one you are not allowed to drive it",
+    "text_de": "Was ist vorgeschrieben, wenn die Haftpflichtversicherung Ihres Fahrzeugs erloschen ist?",
+    "options_de": [
+      "- darf im Straßenverkehr nicht mehr benutzt werden",
+      "- muss bei der Zulassungsstelle abgemeldet werden",
+      "- muss bei der Technischen Prüfstelle vorgeführt werden"
+    ],
+    "correctAnswers_de": [
+      "- darf im Straßenverkehr nicht mehr benutzt werden"
+    ],
+    "explanation_de": "Es ist erforderlich, eine Versicherung für Ihr Fahrzeug zu haben, ohne die Sie es nicht fahren dürfen.",
+    "text_ar": "ما الذي يراه القانون عندما ينتهي مفعول تأمين المسؤولية لمركبتك؟",
+    "options_ar": [
+      "- يجب ألا تستخدم في الحركة المرورية",
+      "- يجب إلغاء تسجيلها لدى مكتب الترخيص",
+      "- يجب عرضها على مكتب الفحص التقني"
+    ],
+    "correctAnswers_ar": [
+      "- يجب ألا تستخدم في الحركة المرورية"
+    ],
+    "explanation_ar": "كان المطلوب أن يكون هناك تأمين لسيارتك، دون واحد لا يسمح لك لقيادتها - It is required to have an insurance for your vehicle, without one you are not allowed to drive it - Es ist erforderlich, eine Versicherung für Ihr Fahrzeug zu haben, ohne die Sie es nicht fahren dürfen."
+  },
+  {
+    "id": "2.6.02-011",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When are you not allowed to drive a motorized bicycle on public roads?",
+    "options": [
+      "When you have no motor vehicle liability insurance",
+      "When the motorized bicycle is not roadworthy",
+      "When no motor vehicle tax has been paid"
+    ],
+    "correctAnswers": [
+      "When you have no motor vehicle liability insurance",
+      "When the motorized bicycle is not roadworthy"
+    ],
+    "explanation": "A motorized bicycle has to be insured to cover for third party damages in case of accidents and the vehicle needs to be roadworthy",
+    "text_de": "Wann dürfen Sie mit einem Mofa auf öffentlichen Straßen nicht fahren?",
+    "options_de": [
+      "Wenn keine Haftpflichtversicherung besteht",
+      "Wenn das Mofa nicht verkehrssicher ist",
+      "Wenn keine Kraftfahrzeugsteuer bezahlt wurde"
+    ],
+    "correctAnswers_de": [
+      "Wenn keine Haftpflichtversicherung besteht",
+      "Wenn das Mofa nicht verkehrssicher ist"
+    ],
+    "explanation_de": "Ein motorisiertes Fahrrad muss gegen Schäden Dritter bei Unfällen versichert sein und das Fahrzeug muss verkehrssicher sein.",
+    "text_ar": "متي يجب ألا تقود دراجة صغيرة بمحرك على الشوارع العامة؟",
+    "options_ar": [
+      "عندما لا يتوفر تأمين مسؤولية",
+      "عندما لا تلبي الدراجة حاجات السلامة المرورية",
+      "عندما لم تدفع ضريبة المركبة"
+    ],
+    "correctAnswers_ar": [
+      "عندما لا يتوفر تأمين مسؤولية",
+      "عندما لا تلبي الدراجة حاجات السلامة المرورية"
+    ],
+    "explanation_ar": "A دراجة بمحرك يجب أن يكون المؤمن عليه لتغطية عن الأضرار طرف ثالث في حالة وقوع حوادث واحتياجات السيارة لتكون الحالة العامة للسيارة - A motorized bicycle has to be insured to cover for third party damages in case of accidents and the vehicle needs to be roadworthy - Ein motorisiertes Fahrrad muss gegen Schäden Dritter bei Unfällen versichert sein und das Fahrzeug muss verkehrssicher sein."
+  },
+  {
+    "id": "2.6.02-012",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the minimum age for driving a motorized bicycle?",
+    "options": [],
+    "correctAnswers": [
+      "15"
+    ],
+    "explanation": "You must be at least 15 years old to drive a motorized bicycle",
+    "text_de": "Wie alt müssen Sie mindestens sein, um ein Mofa fahren zu dürfen?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "15"
+    ],
+    "explanation_de": "Sie müssen mindestens 15 Jahre alt sein, um ein motorisiertes Fahrrad zu fahren.",
+    "text_ar": "كم يجب أن يكون عمرك على الأقل حتى يُسمح لك بقيادة دراجة صغيرة بمحرك؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "15"
+    ],
+    "explanation_ar": "يجب أن تكون على الأقل 15 سنة لقيادة الدراجات الآلية - You must be at least 15 years old to drive a motorized bicycle - Sie müssen mindestens 15 Jahre alt sein, um ein motorisiertes Fahrrad zu fahren."
+  },
+  {
+    "id": "2.6.02-013",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the consequences when driving a motorized bicycle which can run faster than 25 km/h because it has been tuned?",
+    "options": [
+      "Punishment for driving without a driving permit",
+      "Fine and punishment because permit for use and insurance cover have lapsed",
+      "There are no negative consequences as long as you do not drive faster than 25 km/h on this motorized bicycle"
+    ],
+    "correctAnswers": [
+      "Punishment for driving without a driving permit",
+      "Fine and punishment because permit for use and insurance cover have lapsed"
+    ],
+    "explanation": "Tuning your motorized bicycle to go faster than 25km/h void your permit for use, insurance and you can be fined for driving without the right permit.",
+    "text_de": "Welche Folgen hat es, wenn Sie mit einem Mofa fahren, das durch \"Frisieren\" schneller als 25 km/h läuft?",
+    "options_de": [
+      "Bestrafung wegen Fahrens ohne Fahrerlaubnis",
+      "Bußgeld und Bestrafung, weil Betriebserlaubnis und Versicherungsschutz erloschen sind",
+      "Es hat keine nachteiligen Folgen, solange man mit diesem Mofa nicht schneller als 25 km/h fährt"
+    ],
+    "correctAnswers_de": [
+      "Bestrafung wegen Fahrens ohne Fahrerlaubnis",
+      "Bußgeld und Bestrafung, weil Betriebserlaubnis und Versicherungsschutz erloschen sind"
+    ],
+    "explanation_de": "Wenn Sie Ihr motorisiertes Fahrrad so einstellen, dass es schneller als 25 km/h fährt, erlischt Ihre Benutzungserlaubnis, Ihre Versicherung und Sie können mit einer Geldstrafe belegt werden, wenn Sie ohne die richtige Erlaubnis fahren.",
+    "text_ar": "ما هي نتائج قيادة دراجة صغيرة بمحرك بعد \"تعديلها\" لتسير بسرعة أكبر من 25 كيلومتر/ساعة؟",
+    "options_ar": [
+      "عقوبة القيادة دون رخصة قيادة",
+      "غرامة وعقوبة لأن رخصة التشغيل وتأمين المسؤولية ملغيان",
+      "لا نتائج سلبية طالما أن المرء لا يقود هذه الدراجة بسرعات تتجاوز 25 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "عقوبة القيادة دون رخصة قيادة",
+      "غرامة وعقوبة لأن رخصة التشغيل وتأمين المسؤولية ملغيان"
+    ],
+    "explanation_ar": "ضبط الدراجة الآلية بشكل أسرع من 25KM / ح باطل تصريح للاستخدام، والتأمين، ويمكنك أن يتم تغريم للقيادة دون رخصة الصحيح. - Tuning your motorized bicycle to go faster than 25km/h void your permit for use, insurance and you can be fined for driving without the right permit. - Wenn Sie Ihr motorisiertes Fahrrad so einstellen, dass es schneller als 25 km/h fährt, erlischt Ihre Benutzungserlaubnis, Ihre Versicherung und Sie können mit einer Geldstrafe belegt werden, wenn Sie ohne die richtige Erlaubnis fahren."
+  },
+  {
+    "id": "2.6.02-014",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What cancels the permit for use of a motorized bicycle?",
+    "options": [
+      "\"Clearing out\" the silencer",
+      "Modifying the gear ratio",
+      "Fitting a second rear-view mirror"
+    ],
+    "correctAnswers": [
+      "\"Clearing out\" the silencer",
+      "Modifying the gear ratio"
+    ],
+    "explanation": "Modifications that impact the behaviour of your motorcycle such as gear ratio, silencer, can result in the permit of use being canceled",
+    "text_de": "Wodurch erlischt die Betriebserlaubnis eines Mofas?",
+    "options_de": [
+      "Durch „Ausräumen“ des Schalldämpfers",
+      "Durch Änderung des Übersetzungsverhältnisses",
+      "Durch Anbringung eines zweiten Rückspiegels"
+    ],
+    "correctAnswers_de": [
+      "Durch „Ausräumen“ des Schalldämpfers",
+      "Durch Änderung des Übersetzungsverhältnisses"
+    ],
+    "explanation_de": "Änderungen, die sich auf das Verhalten Ihres Motorrads auswirken, wie z. B. Getriebeübersetzung, Schalldämpfer, können zum Erlöschen der Betriebserlaubnis führen.",
+    "text_ar": "كيف تلغى رخصة التشغيل للدراجة الصغيرة ذات المحرك؟",
+    "options_ar": [
+      "من خلال \"إزالة\" كاتم الصوت",
+      "من خلال تغيير نسبة نقل الحركة",
+      "من خلال تركيب مرآة خلفية ثانية"
+    ],
+    "correctAnswers_ar": [
+      "من خلال \"إزالة\" كاتم الصوت",
+      "من خلال تغيير نسبة نقل الحركة"
+    ],
+    "explanation_ar": "التعديلات التي تؤثر على سلوك دراجة نارية، مثل نسبة والعتاد، وكاتم للصوت، يمكن أن يؤدي في تصريح الاستخدام يتم إلغاء - Modifications that impact the behaviour of your motorcycle such as gear ratio, silencer, can result in the permit of use being canceled - Änderungen, die sich auf das Verhalten Ihres Motorrads auswirken, wie z. B. Getriebeübersetzung, Schalldämpfer, können zum Erlöschen der Betriebserlaubnis führen."
+  },
+  {
+    "id": "2.6.02-015",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which documents must you carry?",
+    "options": [
+      "Permit for use (Betriebserlaubnis)",
+      "Test certificate",
+      "Evidence of insurance"
+    ],
+    "correctAnswers": [
+      "Permit for use (Betriebserlaubnis)",
+      "Test certificate",
+      "Evidence of insurance"
+    ],
+    "explanation": "When driving you must always carry proof of insurance, permit for use, test certificate in case it is controlled by the police",
+    "text_de": "Welche Papiere müssen Sie mitführen?",
+    "options_de": [
+      "Betriebserlaubnis",
+      "Prüfbescheinigung",
+      "Versicherungsnachweis"
+    ],
+    "correctAnswers_de": [
+      "Betriebserlaubnis",
+      "Prüfbescheinigung",
+      "Versicherungsnachweis"
+    ],
+    "explanation_de": "Beim Fahren müssen Sie immer einen Versicherungsnachweis, eine Benutzungserlaubnis und eine Prüfbescheinigung mit sich führen, falls es von der Polizei kontrolliert wird.",
+    "text_ar": "أي الأوراق عليك اصطحابها؟",
+    "options_ar": [
+      "رخصة التشغيل",
+      "شهادة الفحص",
+      "إثبات التأمين"
+    ],
+    "correctAnswers_ar": [
+      "رخصة التشغيل",
+      "شهادة الفحص",
+      "إثبات التأمين"
+    ],
+    "explanation_ar": "عند القيادة يجب أن تحمل دائما دليلا على التأمين، تصريح للاستخدام، وشهادة اختبار في حال السيطرة عليه من قبل الشرطة - When driving you must always carry proof of insurance, permit for use, test certificate in case it is controlled by the police - Beim Fahren müssen Sie immer einen Versicherungsnachweis, eine Benutzungserlaubnis und eine Prüfbescheinigung mit sich führen, falls es von der Polizei kontrolliert wird."
+  },
+  {
+    "id": "2.6.02-016",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to drive on public roads. Which insurance must you take out for your vehicle?",
+    "options": [
+      "Motor vehicle liability insurance",
+      "Complete vehicle insurance",
+      "Legal expenses insurance"
+    ],
+    "correctAnswers": [
+      "Motor vehicle liability insurance"
+    ],
+    "explanation": "You are required by law to have a motor vehicle liability insurance to drive your vehicle which covers damanges done to third parties in case of accidents",
+    "text_de": "Sie wollen auf öffentlichen Straßen fahren. Welche Versicherung muss für Ihr Fahrzeug abgeschlossen werden?",
+    "options_de": [
+      "Kraftfahrzeug-Haftpflichtversicherung",
+      "Vollkaskoversicherung",
+      "Rechtsschutzversicherung"
+    ],
+    "correctAnswers_de": [
+      "Kraftfahrzeug-Haftpflichtversicherung"
+    ],
+    "explanation_de": "Sie sind gesetzlich verpflichtet, eine Kfz-Haftpflichtversicherung für das Führen Ihres Fahrzeugs abzuschließen, die Schäden an Dritten bei Unfällen abdeckt.",
+    "text_ar": "تريد القيادة على الشوارع العامة. أي تأمين يجب أن يكون مبرماً لمركبتك؟",
+    "options_ar": [
+      "تأمين المسؤولية للمركبات",
+      "تأمين شامل",
+      "تأمين الحماية القانونية"
+    ],
+    "correctAnswers_ar": [
+      "تأمين المسؤولية للمركبات"
+    ],
+    "explanation_ar": "هل هناك حاجة للقانون أن يكون التأمين على السيارات السيارة المسؤولية لقيادة السيارة الخاصة بك والتي يغطي damanges عمله لأطراف ثالثة في حالة وقوع حوادث - You are required by law to have a motor vehicle liability insurance to drive your vehicle which covers damanges done to third parties in case of accidents - Sie sind gesetzlich verpflichtet, eine Kfz-Haftpflichtversicherung für das Führen Ihres Fahrzeugs abzuschließen, die Schäden an Dritten bei Unfällen abdeckt."
+  },
+  {
+    "id": "2.6.02-017",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What proves that you have taken out a motor liability insurance for your vehicle?",
+    "options": [
+      "Valid insurance number plate",
+      "Evidence of insurance",
+      "Permit for use (Betriebserlaubnis)"
+    ],
+    "correctAnswers": [
+      "Valid insurance number plate",
+      "Evidence of insurance"
+    ],
+    "explanation": "You can provide an insurance certificate or have a valid insurance number plate",
+    "text_de": "Wodurch weisen Sie nach, dass Sie eine Haftpflichtversicherung für Ihr Fahrzeug abgeschlossen haben?",
+    "options_de": [
+      "Durch ein gültiges Versicherungskennzeichen",
+      "Durch die Versicherungsbescheinigung",
+      "Durch die Betriebserlaubnis"
+    ],
+    "correctAnswers_de": [
+      "Durch ein gültiges Versicherungskennzeichen",
+      "Durch die Versicherungsbescheinigung"
+    ],
+    "explanation_de": "Sie können eine Versicherungsbescheinigung vorlegen oder ein gültiges Versicherungskennzeichen haben.",
+    "text_ar": "كيف تثبت أنك قد أبرمت عقد تأمين مسؤولية لمركبتك؟",
+    "options_ar": [
+      "من خلال علامة تأمين سارية",
+      "من خلال شهادة التأمين",
+      "من خلال رخصة التشغيل"
+    ],
+    "correctAnswers_ar": [
+      "من خلال علامة تأمين سارية",
+      "من خلال شهادة التأمين"
+    ],
+    "explanation_ar": "يمكنك تقديم شهادة تأمين أو لديك عدد التأمين لوحة صالحة - You can provide an insurance certificate or have a valid insurance number plate - Sie können eine Versicherungsbescheinigung vorlegen oder ein gültiges Versicherungskennzeichen haben."
+  },
+  {
+    "id": "2.6.02-018",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum validity of the insurance number plate?",
+    "options": [
+      "1 year",
+      "2 years",
+      "The entire vehicle life"
+    ],
+    "correctAnswers": [
+      "1 year"
+    ],
+    "explanation": "The insurance number plate is valid for a maximum of 1 year",
+    "text_de": "Wie lange ist das Versicherungskennzeichen höchstens gültig?",
+    "options_de": [
+      "1 Jahr",
+      "2 Jahre",
+      "Für die gesamte Lebensdauer des Fahrzeugs"
+    ],
+    "correctAnswers_de": [
+      "1 Jahr"
+    ],
+    "explanation_de": "Das Versicherungsnummernschild ist maximal 1 Jahr gültig.",
+    "text_ar": "ما هي المدة القصوى التي تسري خلالها علامة التأمين؟",
+    "options_ar": [
+      "1 سنة",
+      "2 سنة",
+      "خلال العمر الافتراضي للسيارة بأكلمه"
+    ],
+    "correctAnswers_ar": [
+      "1 سنة"
+    ],
+    "explanation_ar": "لوحة رقم التأمين سارية المفعول لمدة أقصاها 1 سنة - The insurance number plate is valid for a maximum of 1 year - Das Versicherungsnummernschild ist maximal 1 Jahr gültig."
+  },
+  {
+    "id": "2.6.02-023",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The insurance indicator on your two-wheeler is no longer valid. What are the consequences if you continue to drive it so?",
+    "options": [
+      "I must reckon with a fine or imprisonment",
+      "I will personally have to bear the costs of any accidental damage that occurs",
+      "I may only drive at walking speed"
+    ],
+    "correctAnswers": [
+      "I must reckon with a fine or imprisonment",
+      "I will personally have to bear the costs of any accidental damage that occurs"
+    ],
+    "explanation": "It is legally required to have an insurance to drive. Without one you are at risk of a fine or imprisonment. If you have an accident without an insurance, you will have to pay for any third party damage yourself",
+    "text_de": "Das Versicherungskennzeichen Ihres Zweirades ist nicht mehr gültig. Welche Folgen hat es, wenn Sie damit weiterhin fahren?",
+    "options_de": [
+      "Ich muss mit einer Geldstrafe oder Freiheitsstrafe rechnen",
+      "Ich muss ggf. für entstehende Unfallschäden selbst aufkommen",
+      "Ich darf nur noch Schrittgeschwindigkeit fahren"
+    ],
+    "correctAnswers_de": [
+      "Ich muss mit einer Geldstrafe oder Freiheitsstrafe rechnen",
+      "Ich muss ggf. für entstehende Unfallschäden selbst aufkommen"
+    ],
+    "explanation_de": "Es ist gesetzlich vorgeschrieben, eine Versicherung für das Fahren zu haben. Ohne eine solche Versicherung riskieren Sie eine Geldstrafe oder eine Gefängnisstrafe. Wenn Sie ohne Versicherung einen Unfall haben, müssen Sie für eventuelle Schäden Dritter selbst aufkommen.",
+    "text_ar": "لم تعد علامة تأمين دراجتك ساريةً. ما هي نتائج استمرارك بقيادتها رغم ذلك؟",
+    "options_ar": [
+      "يجب أن أتوقع غرامة مالية أو عقوبة حبس",
+      "يتوجب عليّ تحمّل تكاليف حوادث السير الناتجة إذا دعت الحال لذلك",
+      "عليّ أن أقود بسرعة المشي فحسب"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن أتوقع غرامة مالية أو عقوبة حبس",
+      "يتوجب عليّ تحمّل تكاليف حوادث السير الناتجة إذا دعت الحال لذلك"
+    ],
+    "explanation_ar": "مطلوب قانونا أن يكون لها التأمين لدفع. دون واحد كنت في خطر من غرامة أو السجن. إذا كان لديك وقوع حادث من دون تأمين، سيكون لديك لدفع أي ضرر نفسك طرف ثالث - It is legally required to have an insurance to drive. Without one you are at risk of a fine or imprisonment. If you have an accident without an insurance, you will have to pay for any third party damage yourself - Es ist gesetzlich vorgeschrieben, eine Versicherung für das Fahren zu haben. Ohne eine solche Versicherung riskieren Sie eine Geldstrafe oder eine Gefängnisstrafe. Wenn Sie ohne Versicherung einen Unfall haben, müssen Sie für eventuelle Schäden Dritter selbst aufkommen."
+  },
+  {
+    "id": "2.6.02-024",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What documents must you carry with you, if you want to drive a motorbike with an engine size larger than 200 cm³?",
+    "options": [
+      "My driving licence",
+      "The registration certificate Part I (Motor Vehicle Registration)",
+      "The registration certificate Part II (Motor Vehicle Title)"
+    ],
+    "correctAnswers": [
+      "My driving licence",
+      "The registration certificate Part I (Motor Vehicle Registration)"
+    ],
+    "explanation": "To drive you need to have your driver's license and the part I of your registration certificate to prove that both you and the motorcycle are authorised to drive",
+    "text_de": "Welche Dokumente müssen Sie mitführen, wenn Sie ein Motorrad mit einem Hubraum von 200 cm³ fahren möchten?",
+    "options_de": [
+      "Den Führerschein",
+      "Die Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+      "Die Zulassungsbescheinigung Teil II (Fahrzeugbrief)"
+    ],
+    "correctAnswers_de": [
+      "Den Führerschein",
+      "Die Zulassungsbescheinigung Teil I (Fahrzeugschein)"
+    ],
+    "explanation_de": "Um fahren zu können, benötigen Sie Ihren Führerschein und den Teil 1 Ihrer Zulassungsbescheinigung, um nachzuweisen, dass Sie und das Motorrad zum Fahren berechtigt sind.",
+    "text_ar": "ما هي المستندات التي يجب عليك اصطحابها عندما تريد قيادة دراجة نارية ذات سعة حجمية مقدارها 200 سم مكعب؟",
+    "options_ar": [
+      "رخصة القيادة",
+      "القسم الأول من إثبات الترخيص (شهادة تسجيل المركبة)",
+      "القسم الثاني من إثبات الترخيص (وثيقة ملكية المركبة)"
+    ],
+    "correctAnswers_ar": [
+      "رخصة القيادة",
+      "القسم الأول من إثبات الترخيص (شهادة تسجيل المركبة)"
+    ],
+    "explanation_ar": "لدفع لك عليك الحصول على رخصة القيادة الخاصة بك والجزء الأول من شهادة التسجيل الخاصة بك لإثبات أن لك وللدراجة نارية يؤذن على القرص - To drive you need to have your driver's license and the part I of your registration certificate to prove that both you and the motorcycle are authorised to drive - Um fahren zu können, benötigen Sie Ihren Führerschein und den Teil 1 Ihrer Zulassungsbescheinigung, um nachzuweisen, dass Sie und das Motorrad zum Fahren berechtigt sind."
+  },
+  {
+    "id": "2.6.02-025",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What documents do you have to carry with you, if you want to drive a light motorcycle?",
+    "options": [
+      "My driving licence",
+      "The operating licence or the registration certificate Part I (Motor Vehicle Registration)",
+      "The registration certificate Part II (Motor Vehicle Title)"
+    ],
+    "correctAnswers": [
+      "My driving licence",
+      "The operating licence or the registration certificate Part I (Motor Vehicle Registration)"
+    ],
+    "explanation": "To drive you need to have your driver's license and the part I of your registration certificate to prove that both you and the motorcycle are authorised to drive",
+    "text_de": "Welche Dokumente müssen Sie mitführen, wenn Sie ein Leichtkraftrad fahren?",
+    "options_de": [
+      "Den Führerschein",
+      "Die Betriebserlaubnis oder die Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+      "Die Zulassungsbescheinigung Teil II (Fahrzeugbrief)"
+    ],
+    "correctAnswers_de": [
+      "Den Führerschein",
+      "Die Betriebserlaubnis oder die Zulassungsbescheinigung Teil I (Fahrzeugschein)"
+    ],
+    "explanation_de": "Um fahren zu können, benötigen Sie Ihren Führerschein und den Teil 1 Ihrer Zulassungsbescheinigung, um nachzuweisen, dass Sie und das Motorrad zum Fahren berechtigt sind.",
+    "text_ar": "ما هي المستندات التي يجب عليك اصطحابها عندما تريد قيادة دراجة نارية خفيفة (سعتها الحجمية تتراوح بين 50 و125 سم مكعب)؟",
+    "options_ar": [
+      "رخصة القيادة",
+      "رخصة التشغيل أو القسم الأول من إثبات الترخيص (شهادة المركبة)",
+      "القسم الثاني من إثبات الترخيص (وثيقة ملكية المركبة)"
+    ],
+    "correctAnswers_ar": [
+      "رخصة القيادة",
+      "رخصة التشغيل أو القسم الأول من إثبات الترخيص (شهادة المركبة)"
+    ],
+    "explanation_ar": "لدفع لك عليك الحصول على رخصة القيادة الخاصة بك والجزء الأول من شهادة التسجيل الخاصة بك لإثبات أن لك وللدراجة نارية يؤذن على القرص - To drive you need to have your driver's license and the part I of your registration certificate to prove that both you and the motorcycle are authorised to drive - Um fahren zu können, benötigen Sie Ihren Führerschein und den Teil 1 Ihrer Zulassungsbescheinigung, um nachzuweisen, dass Sie und das Motorrad zum Fahren berechtigt sind."
+  },
+  {
+    "id": "2.6.02-026",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What documents do you have to carry with you, if you want to drive a small-engined motorcycle?",
+    "options": [
+      "My driving licence",
+      "The operating licence or the Certificate of Conformity (COC document)",
+      "The insurance certificate"
+    ],
+    "correctAnswers": [
+      "My driving licence",
+      "The operating licence or the Certificate of Conformity (COC document)",
+      "The insurance certificate"
+    ],
+    "explanation": "You are required to have all three documents, your driver's license, an insurance certificate and an operating license or certificate of conformity",
+    "text_de": "Welche Dokumente müssen Sie mitführen, wenn Sie ein Kleinkraftrad fahren?",
+    "options_de": [
+      "Den Führerschein",
+      "Die Betriebserlaubnis oder die Übereinstimmungserklärung (COC-Papier)",
+      "Die Versicherungsbescheinigung"
+    ],
+    "correctAnswers_de": [
+      "Den Führerschein",
+      "Die Betriebserlaubnis oder die Übereinstimmungserklärung (COC-Papier)",
+      "Die Versicherungsbescheinigung"
+    ],
+    "explanation_de": "Sie benötigen alle drei Dokumente, Ihren Führerschein, eine Versicherungsbescheinigung und eine Betriebserlaubnis oder Übereinstimmungsbescheinigung.",
+    "text_ar": "ما هي المستندات التي يجب عليك اصطحابها عندما تريد قيادة دراجة نارية صغيرة (سعتها الحجمية لا تتجاوز 50 سم مكعب)؟",
+    "options_ar": [
+      "رخصة القيادة",
+      "رخصة التشغيل أو شهادة المطابقة (أوراق COC)",
+      "شهادة التأمين"
+    ],
+    "correctAnswers_ar": [
+      "رخصة القيادة",
+      "رخصة التشغيل أو شهادة المطابقة (أوراق COC)",
+      "شهادة التأمين"
+    ],
+    "explanation_ar": "هل هناك حاجة لديك كل الوثائق الثلاث، رخصة القيادة الخاصة بك، شهادة التأمين ورخصة التشغيل أو شهادة المطابقة - You are required to have all three documents, your driver's license, an insurance certificate and an operating license or certificate of conformity - Sie benötigen alle drei Dokumente, Ihren Führerschein, eine Versicherungsbescheinigung und eine Betriebserlaubnis oder Übereinstimmungsbescheinigung."
+  },
+  {
+    "id": "2.6.02-027",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What documents do you have to carry with you, if you want to drive a compulsory registrable vehicle?",
+    "options": [
+      "My driving licence",
+      "The registration certificate Part I (Motor Vehicle Registration)",
+      "The registration certificate Part II (Motor Vehicle Title)"
+    ],
+    "correctAnswers": [
+      "My driving licence",
+      "The registration certificate Part I (Motor Vehicle Registration)"
+    ],
+    "explanation": "As a car driver, you must always have your driver's license and vehicle registration certificate (certificate of registration part 1) with you. The vehicle title (registration certificate part 2) should be kept safely at home. It serves as proof of ownership and is not needed while driving.",
+    "text_de": "Welche Dokumente müssen Sie mitführen, wenn Sie ein zulassungspflichtiges Kraftfahrzeug führen möchten?",
+    "options_de": [
+      "Den Führerschein",
+      "Die Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+      "Die Zulassungsbescheinigung Teil II (Fahrzeugbrief)"
+    ],
+    "correctAnswers_de": [
+      "Den Führerschein",
+      "Die Zulassungsbescheinigung Teil I (Fahrzeugschein)"
+    ],
+    "explanation_de": "Als Kfz-FahrerIn müssen Sie immer Ihren Führerschein und Ihren Fahrzeugschein (Zulassungsbescheinigung Teil 1) bei sich haben. Den Fahrzeugbrief (Zulassungsbescheinigung Teil 2) sollten Sie sicher zu Hause aufbewahren. Er dient als Eigentumsnachweis und wird unterwegs nicht benötigt.",
+    "text_ar": "ما هي المستندات التي يجب اصطحابها عندما تريد قيادة مركبة ملزمة الترخيص؟",
+    "options_ar": [
+      "رخصة القيادة",
+      "القسم الأول من إثبات الترخيص (شهادة المركبة)",
+      "القسم الثاني من إثبات الترخيص (وثيقة ملكية المركبة)"
+    ],
+    "correctAnswers_ar": [
+      "رخصة القيادة",
+      "القسم الأول من إثبات الترخيص (شهادة المركبة)"
+    ],
+    "explanation_ar": "يجب عليك كقائد مركبة الحرص على وجود رخصة القيادة ورخصة تسيير المركبة (رخصة المركبة الجزء 1) دائما معك. ويجب الحفاظ على وثيقة ملكية السيارة (رخصة التسيير 2) في البيت. فهي تعتبر إثبات ملكية ليس من الضروري اصطحابه في الطريق."
+  },
+  {
+    "id": "2.6.02-028",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which of the following listed documents must you have with you, if you want to drive a passenger bus in occasional service within national boundaries?",
+    "options": [
+      "The instrument of approval",
+      "My driving licence",
+      "The insurance certificate"
+    ],
+    "correctAnswers": [
+      "The instrument of approval",
+      "My driving licence"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche der aufgeführten Dokumente müssen Sie mitführen, wenn Sie einen Bus im Gelegenheitsverkehr im Inland führen?",
+    "options_de": [
+      "Die Genehmigungsurkunde",
+      "Den Führerschein",
+      "Die Versicherungsbescheinigung"
+    ],
+    "correctAnswers_de": [
+      "Die Genehmigungsurkunde",
+      "Den Führerschein"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ماهي المستندات التي يجب اصطحابها عندما تريد قيادة حافلة ضمن حركة مرور غير مدرجة (أي حافلات الأجرة وسيارات الأجرة وحافلات النزهات) داخل البلاد؟",
+    "options_ar": [
+      "شهادة التصريح",
+      "رخصة القيادة",
+      "شهادة التأمين"
+    ],
+    "correctAnswers_ar": [
+      "شهادة التصريح",
+      "رخصة القيادة"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-030",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A technical modification to your vehicle means that the operating licence is extinguished. What consequences should you anticipate if you nevertheless use the vehicle on public roads?",
+    "options": [
+      "A public authority fine",
+      "An entry into the Central Register of Road Traffic Offenders",
+      "The loss of my insurance cover"
+    ],
+    "correctAnswers": [
+      "A public authority fine",
+      "An entry into the Central Register of Road Traffic Offenders",
+      "The loss of my insurance cover"
+    ],
+    "explanation": "If you use your vehicle on public roads despite the expired operating license, you will lose your insurance cover because the vehicle is no longer the one that was originally insured. Since there is an obligation to have insurance in Germany, driving without insurance is a misdemeanor. In the event of a police check, a fine will be imposed and you must expect an entry in the register of fitness to drive.",
+    "text_de": "Durch eine technische Änderung an Ihrem Fahrzeug ist die Betriebserlaubnis erloschen. Mit welchen Folgen müssen Sie rechnen, wenn Sie das Fahrzeug dennoch auf öffentlichen Straßen benutzen?",
+    "options_de": [
+      "Mit einem Bußgeld",
+      "Mit einem Eintrag im Fahreignungsregister",
+      "Mit dem Verlust meines Versicherungsschutzes"
+    ],
+    "correctAnswers_de": [
+      "Mit einem Bußgeld",
+      "Mit einem Eintrag im Fahreignungsregister",
+      "Mit dem Verlust meines Versicherungsschutzes"
+    ],
+    "explanation_de": "Wenn Sie Ihr Fahrzeug trotz erloschener Betriebserlaubnis auf öffentlichen Straßen nutzen, verlieren Sie Ihren Versicherungsschutz, da das Fahrzeug nicht mehr das ist welches ursprünglich versichert wurde. Da in Deutschland Versicherungspflicht besteht resultiert daraus eine Ordnungswidrigkeit durch das fahren ohne Versicherungsschutz. Bei einer Kontrolle durch die Polizei wird ein Bußgeld verhängt und Sie müssen mit einem Eintrag ins Fahreignungsregister rechnen.",
+    "text_ar": "ألغيت رخصة التشغيل لسيارتك نتيجة لتغييرات تقنية فيها. ما هي النتائج التي يجب أن تتوقعها إن قدت رغم ذلك السيارة على الشوارع العامة؟",
+    "options_ar": [
+      "فرض غرامة مالية",
+      "إدراج في سجل أهلية القيادة",
+      "فقدان حماية التأمين"
+    ],
+    "correctAnswers_ar": [
+      "فرض غرامة مالية",
+      "إدراج في سجل أهلية القيادة",
+      "فقدان حماية التأمين"
+    ],
+    "explanation_ar": "في حالة استخدامك للسيارة على الرغم من إلغاء السماح بتسييرها على الطرق العامة، فإنك بذلك تفقد الأمان وترتكب مخالفة مرورية. وفي حالة مرورك بنقطة مرورية يتم دفع غرامة ويتم تسجيلها في سجل المخالفات المرورية."
+  },
+  {
+    "id": "2.6.02-031",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What type of trailers used in agriculture and forestry do not have to have their own registration number?",
+    "options": [
+      "- with a \"25\" speed limit sign attached to the rear",
+      "- used to transport agricultural goods",
+      "- that may travel in excess of 25 km/h"
+    ],
+    "correctAnswers": [
+      "- with a \"25\" speed limit sign attached to the rear"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche land- oder forstwirtschaftlich genutzten Anhänger müssen kein eigenes Kennzeichen führen?",
+    "options_de": [
+      "- die hinten ein Geschwindigkeitsschild „25“ führen",
+      "- mit denen landwirtschaftliche Güter befördert werden",
+      "- die schneller als 25 km/h fahren dürfen"
+    ],
+    "correctAnswers_de": [
+      "- die hinten ein Geschwindigkeitsschild „25“ führen"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "أي من المقطورات المستخدمة للأغراض الزراعية أو الحراجية لا تحتاج للوحة أرقام رسمية خاصة بها؟",
+    "options_ar": [
+      "- التي تحمل في الخلف لوح سرعة \"25\"",
+      "- التي يتم نقل بضائع زراعية بها",
+      "- المسموح لها بالسير بسرعة تتجاوز 25 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "- التي تحمل في الخلف لوح سرعة \"25\""
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-032",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "CE",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to transport hazardous goods, but have more than the permissible exempted allowance. What conditions must you fulfil in order to transport the goods?",
+    "options": [
+      "- hold a driving licence for the relevant driving licence class",
+      "- carry an ADR Certificate with me",
+      "- be at least 25-years old"
+    ],
+    "correctAnswers": [
+      "- hold a driving licence for the relevant driving licence class",
+      "- carry an ADR Certificate with me"
+    ],
+    "explanation": "Because you have exceeded the quantitative restrictions, you need to for your license, the required class possess and carry an ADR certificate (hazardous).",
+    "text_de": "Sie wollen Gefahrgut transportieren und überschreiten dabei die zulässige Freimenge. Welche Voraussetzungen müssen Sie für den Transport erfüllen?",
+    "options_de": [
+      "- eine Fahrerlaubnis für die entsprechende Fahrzeugklasse besitzen",
+      "- eine ADR-Bescheinigung mitführen",
+      "- mindestens 25 Jahre alt sein"
+    ],
+    "correctAnswers_de": [
+      "- eine Fahrerlaubnis für die entsprechende Fahrzeugklasse besitzen",
+      "- eine ADR-Bescheinigung mitführen"
+    ],
+    "explanation_de": "Weil du die Freimenge überschritten hast, musst du für deine Fahrerlaubnis die erforderliche Klasse besitzen und eine ADR-Bescheinigung (Gefahrgut) mitführen.",
+    "text_ar": "تريد نقل مواد خطرة وتجاوزت الكمية المسموح نقلها بلا ترخيص. ما هي المتطلبات التي يجب عليك تحقيقها لإجراء النقل؟",
+    "options_ar": [
+      "- أن أمتلك رخصة قيادة لفئة المركبة المناسبة",
+      "- أن أصطحب شهادة ADR (الاتفاقية الأوروبية بشأن نقل السلع الخطرة) لنقل البضائع الخطرة",
+      "- أن أبلغ سن الخامسة والعشرين عاما على الأقل"
+    ],
+    "correctAnswers_ar": [
+      "- أن أمتلك رخصة قيادة لفئة المركبة المناسبة",
+      "- أن أصطحب شهادة ADR (الاتفاقية الأوروبية بشأن نقل السلع الخطرة) لنقل البضائع الخطرة"
+    ],
+    "explanation_ar": "لأنك قد تجاوزت القيود الكمية، تحتاج إلى للحصول على الرخصة، الطبقة المطلوبة تمتلك وتحمل شهادة ADR (الخطرة). - Because you have exceeded the quantitative restrictions, you need to for your license, the required class possess and carry an ADR certificate (hazardous). - Weil du die Freimenge überschritten hast, musst du für deine Fahrerlaubnis die erforderliche Klasse besitzen und eine ADR-Bescheinigung (Gefahrgut) mitführen."
+  },
+  {
+    "id": "2.6.02-034",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.02-034.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.02-034.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the meaning of the numbers on a sign of this kind?",
+    "options": [
+      "- provide information about the transported hazardous goods",
+      "- are specifications issued by the vehicle manufacturer",
+      "- represent the maximum load capacity"
+    ],
+    "correctAnswers": [
+      "- provide information about the transported hazardous goods"
+    ],
+    "explanation": "These figures provide information about the transported hazardous goods. 33 is our 1203, the UN number is a risk number (highly flammable liquid) (flash point below 23 ° C) (also called material number) (gasoline or petrol)",
+    "text_de": "Was bedeuten die Zahlen auf einer solchen Tafel?",
+    "options_de": [
+      "- geben Auskunft über das transportierte Gefahrgut",
+      "- sind Angaben des Fahrzeugherstellers",
+      "- stehen für die maximale Zuladung"
+    ],
+    "correctAnswers_de": [
+      "- geben Auskunft über das transportierte Gefahrgut"
+    ],
+    "explanation_de": "Diese Zahlen geben Auskunft über das transportierte Gefahrgut. 33 ist die Gefahrennummer (leicht entzündbarer flüssiger Stoff) (Flammpunkt unter 23 °C) uns 1203 die UN-Nummer (auch Stoffnummer genannt) (Benzin oder Ottokraftstoff)",
+    "text_ar": "ما المقصود بالأرقام على لوح كهذا؟",
+    "options_ar": [
+      "- تبيّن ماهية المواد الخطرة المنقولة",
+      "- تبيّن بيانات صانع السيارة",
+      "- تبيّن الحمولة القصوى"
+    ],
+    "correctAnswers_ar": [
+      "- تبيّن ماهية المواد الخطرة المنقولة"
+    ],
+    "explanation_ar": "توفر هذه الأرقام المعلومات عن البضائع الخطرة المنقولة. 33 هو لدينا 1203، رقم الأمم المتحدة هو عدد خطر (سائل سريع الاشتعال) (نقطة وميض أقل من 23 ° C) (وتسمى أيضا عدد المادي) (البنزين أو بنزين) - These figures provide information about the transported hazardous goods. 33 is our 1203, the UN number is a risk number (highly flammable liquid) (flash point below 23 ° C) (also called material number) (gasoline or petrol) - Diese Zahlen geben Auskunft über das transportierte Gefahrgut. 33 ist die Gefahrennummer (leicht entzündbarer flüssiger Stoff) (Flammpunkt unter 23 °C) uns 1203 die UN-Nummer (auch Stoffnummer genannt) (Benzin oder Ottokraftstoff)"
+  },
+  {
+    "id": "2.6.02-035",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You would like to drive a truck with a gross vehicle weight rating of 8.0 t, which is carrying orange warning plates. Which of the following conditions do you have to fulfil?",
+    "options": [
+      "- carry an ADR certificate with me",
+      "- hold a Class C driving licence",
+      "- have driven accident-free for at least 3 years"
+    ],
+    "correctAnswers": [
+      "- carry an ADR certificate with me",
+      "- hold a Class C driving licence"
+    ],
+    "explanation": "With your truck with 8.0 t permissible gross weight, you must meet the following conditions: You have (hazardous materials certification) carry and possess a driving license class C an ADR certificate. Accident freedom has nothing to do.",
+    "text_de": "Sie möchten einen Lkw mit 8,0 t zulässiger Gesamtmasse führen, der mit orangefarbenen Warntafeln gekennzeichnet ist. Welche der folgenden Bedingungen müssen Sie erfüllen?",
+    "options_de": [
+      "- eine ADR-Bescheinigung mitführen",
+      "- eine Fahrerlaubnis der Klasse C besitzen",
+      "- mindestens 3 Jahre unfallfrei gefahren sein"
+    ],
+    "correctAnswers_de": [
+      "- eine ADR-Bescheinigung mitführen",
+      "- eine Fahrerlaubnis der Klasse C besitzen"
+    ],
+    "explanation_de": "Mit deinem Lkw mit 8,0 t zulässiger Gesamtmasse, musst du folgende Bedingungen erfüllen: Du musst eine ADR-Bescheinigung (Gefahrengut-Bescheinigung) mitführen und eine Fahrerlaubnis der Klasse C besitzen. Unfallfreiheit hat damit nichts zu tun.",
+    "text_ar": "ترغب في قيادة شاحنة بكتلة إجمالية مصرح بها قدرها 8,0 طن ومُعلمة بعلامة تحذير برتقالية اللون. أي الشروط التالية يجب عليك الوفاء بها؟",
+    "options_ar": [
+      "- يكون معي رخصة البضائع الخطرة (ADR)",
+      "- أمتلك رخصة قيادة من الفئة C'",
+      "- أكون قد قدت لمدة 3 سنوات بدون حوداث"
+    ],
+    "correctAnswers_ar": [
+      "- يكون معي رخصة البضائع الخطرة (ADR)",
+      "- أمتلك رخصة قيادة من الفئة C'"
+    ],
+    "explanation_ar": "مع شاحنة الخاص بك مع 8،0 طن الوزن الإجمالي المسموح به، يجب أن تستوفي الشروط التالية: لديك (شهادة المواد الخطرة) حمل وامتلاك قيادة الطبقة رخصة C شهادة ADR. حرية حادث لا علاقة له. - With your truck with 8.0 t permissible gross weight, you must meet the following conditions: You have (hazardous materials certification) carry and possess a driving license class C an ADR certificate. Accident freedom has nothing to do. - Mit deinem Lkw mit 8,0 t zulässiger Gesamtmasse, musst du folgende Bedingungen erfüllen: Du musst eine ADR-Bescheinigung (Gefahrengut-Bescheinigung) mitführen und eine Fahrerlaubnis der Klasse C besitzen. Unfallfreiheit hat damit nichts zu tun."
+  },
+  {
+    "id": "2.6.02-036",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "An inspection has been performed because of a technical modification made to your vehicle. What are you obliged to do?",
+    "options": [
+      "- carry the inspection report or confirmation in my vehicle, and have the registration in certificate Part I corrected if necessary",
+      "- forward the inspection report or confirmation to the vehicle manufacturer",
+      "- stick the inspection report or confirmation into the designated place in the registration certificate Part II"
+    ],
+    "correctAnswers": [
+      "- carry the inspection report or confirmation in my vehicle, and have the registration in certificate Part I corrected if necessary"
+    ],
+    "explanation": "After the technical modification of a vehicle, an acceptance report is usually created during the assessment. However, an entry may also be made in part 1 of the certificate of registration. The protocol must be carried by the vehicle driver during each journey. On request, the protocol must be presented, for example, during a stop-and-search operation.",
+    "text_de": "Wegen einer technischen Änderung an Ihrem Fahrzeug ist eine Begutachtung erfolgt. Wozu sind Sie verpflichtet?",
+    "options_de": [
+      "- mitführen und gegebenenfalls die Zulassungsbescheinigung Teil I berichtigen lassen",
+      "- dem Fahrzeughersteller übersenden",
+      "- an der dafür vorgesehenen Stelle in der Zulassungsbescheinigung Teil II einkleben"
+    ],
+    "correctAnswers_de": [
+      "- mitführen und gegebenenfalls die Zulassungsbescheinigung Teil I berichtigen lassen"
+    ],
+    "explanation_de": "Nach der technischen Veränderung eines Fahrzeugs wird bei der Begutachtung in der Regel ein Abnahmeprotokoll erstellt. Es kann jedoch auch eine Eintragung im Teil 1 der Zulassungsbescheinigung erfolgen. Das Protokoll ist durch den/die Kfz-FahrerIn während jeder Fahrt mitzuführen. Auf Verlangen muss das Protokoll beispielsweise bei einer Polizeikontrolle vorgezeigt werden.",
+    "text_ar": "حدث تقييم فني بسبب إجراء تغيير تقني في المركبة الخاصة بك. ما الذي تلتزم به؟",
+    "options_ar": [
+      "- أحمله معي وأقوم عند الضرورة بطلب تصويب رخصة السير الجزء I",
+      "- أرسله إلى الجهة المنتجة للمركبة",
+      "- ألصقه في الموضع المخصص لهذا المنصوص عليه في رخصة السير الجزء II"
+    ],
+    "correctAnswers_ar": [
+      "- أحمله معي وأقوم عند الضرورة بطلب تصويب رخصة السير الجزء I"
+    ],
+    "explanation_ar": "بعد حدوث تغيير تقني في المركبة يتم استصدار شهادة توثيق من جهة الاعتماد. وقد يتم تسجيل ذلك في الجزء 1 من رخصة التسيير. ويجب على قائد المركبة اصطحاب هذه الشهادة في كافة الرحلات. وفي حالة الطلب يتم إظهار هذه الشهادة لأية نقطة مرورية."
+  },
+  {
+    "id": "2.6.02-037",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The maximum design speed of a moped exceeds 25 km/h due to a prohibited technical modification. What are the consequences for me if I ride such a moped on public roads?",
+    "options": [
+      "I am committing a criminal offence for driving without a licence",
+      "I am committing an administrative offence because I have no authorisation to operate the moped",
+      "None, provided I do not drive any faster than 25 km/h"
+    ],
+    "correctAnswers": [
+      "I am committing a criminal offence for driving without a licence",
+      "I am committing an administrative offence because I have no authorisation to operate the moped"
+    ],
+    "explanation": "As soon as you change anything on your vehicle without a general operating permit or approval, the operating permit expires. Since riding a moped over 25 km/h is already class AM or higher, you are riding without a valid driving licence.",
+    "text_de": "Die bauartbedingte Höchstgeschwindigkeit eines Mofas beträgt durch eine unzulässige technische Änderung mehr als 25 km/h. Welche Folge hat die Nutzung eines solchen Mofas im öffentlichen Straßenverkehr für Sie?",
+    "options_de": [
+      "Ich begehe eine Straftat wegen Fahrens ohne Fahrerlaubnis",
+      "Ich begehe eine Ordnungswidrigkeit wegen Erlöschens der Betriebserlaubnis",
+      "Keine, solange ich mit diesem Mofa nicht schneller als 25 km/h fahre"
+    ],
+    "correctAnswers_de": [
+      "Ich begehe eine Straftat wegen Fahrens ohne Fahrerlaubnis",
+      "Ich begehe eine Ordnungswidrigkeit wegen Erlöschens der Betriebserlaubnis"
+    ],
+    "explanation_de": "Sobald Sie etwas ohne allgemeine Betriebserlaubnis oder Abnahme an Ihrem Fahrzeug verändern erlischt die Betriebserlaubnis. Da das Fahren mit einem Mofa über 25 km/h schon der Klasse AM oder höher angehört fahren Sie ohne gültiger Fahrerlaubnis.",
+    "text_ar": "تبلغ السرعة القصوى لدرّاجة بمُحرِّك حسب تصميم بنائها أكثر من 25 كلم/س بسبب إجراء تعديل هندسي غير شرعي عليها. ما هي نتيجة استخدامك مثل هذه الدراجة بمحرك في الطريق العام؟",
+    "options_ar": [
+      "أرتكب فعلاً جنائيًا بسبب القيادة بدون رخصة قيادة",
+      "أرتكب مخالفة نظامية بسبب انتهاء رخصة التشغيل",
+      "لا توجد مخالفة، طالما أني أقود هذه الدراجة بسرعة لا تزيد عن 25 كلم/س"
+    ],
+    "correctAnswers_ar": [
+      "أرتكب فعلاً جنائيًا بسبب القيادة بدون رخصة قيادة",
+      "أرتكب مخالفة نظامية بسبب انتهاء رخصة التشغيل"
+    ],
+    "explanation_ar": "بمجرد تغيير شيء دون موافقة عامة أو قبول لعملية توقف سيارتك. منذ القيادة مع الدراجة أكثر من 25 كم / ساعة بالفعل الطبقة AM أو استمعوا أعلى القيادة من دون رخصة قيادة سارية المفعول.\n\nOnce you change something without general approval or acceptance to your vehicle stop operation. Since driving with a moped over 25 km / h already the class AM or listened higher driving without a valid driver's license.\n\nSobald Sie etwas ohne allgemeine Betriebserlaubnis oder Abnahme an Ihrem Fahrzeug verändern erlischt die Betriebserlaubnis. Da das Fahren mit einem Mofa über 25 km/h schon der Klasse AM oder höher angehört fahren Sie ohne gültiger Fahrerlaubnis."
+  },
+  {
+    "id": "2.6.02-038",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "An assessment is required following modifications to your vehicle. When must this be performed?",
+    "options": [
+      "Promptly following the modification",
+      "At the time of the next inspection",
+      "When demanded by the registration authority"
+    ],
+    "correctAnswers": [
+      "Promptly following the modification"
+    ],
+    "explanation": "The assessment must be carried out immediately after the conversion.",
+    "text_de": "Nach Umbauten an Ihrem Fahrzeug ist eine Begutachtung erforderlich. Wann muss diese erfolgen?",
+    "options_de": [
+      "Unverzüglich nach dem Umbau",
+      "Bei der nächsten Inspektion",
+      "Nach Aufforderung durch die Zulassungsstelle"
+    ],
+    "correctAnswers_de": [
+      "Unverzüglich nach dem Umbau"
+    ],
+    "explanation_de": "Die Begutachtung muss umgehend nach dem Umbau erfolgen.",
+    "text_ar": "يلزم إجراء معاينة فنية بعد إجراء تعديلات في مركبتك. متي يجب إجرائها؟",
+    "options_ar": [
+      "بعد التعديل مباشرة",
+      "عند أقرب عملية فحص",
+      "بعد مطالبة مصلحة ترخيص المركبات بهذا"
+    ],
+    "correctAnswers_ar": [
+      "بعد التعديل مباشرة"
+    ],
+    "explanation_ar": "يجب إجراء التقييم فورًا بعد التحويل."
+  },
+  {
+    "id": "2.6.02-039",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What technical modification to a motorbike will generally void the issued operating licence?",
+    "options": [
+      "Any change to the gear ratio of the pinion and chain wheel",
+      "Any change to the engine power",
+      "Installing a tankbag"
+    ],
+    "correctAnswers": [
+      "Any change to the gear ratio of the pinion and chain wheel",
+      "Any change to the engine power"
+    ],
+    "explanation": "The original gear ratio of the pinion and sprocket is part of the operating license granted. All changes that affect the drive of your vehicle must be registered. This means that the operating permit expires if you change the transmission ratio.",
+    "text_de": "Welche technische Änderung führt bei einem Zweirad im Regelfall zum Erlöschen einer erteilten Betriebserlaubnis?",
+    "options_de": [
+      "Eine Änderung des Übersetzungsverhältnisses von Ritzel und Kettenrad",
+      "Eine Änderung der Motorleistung",
+      "Ein Anbau eines Tankrucksacks"
+    ],
+    "correctAnswers_de": [
+      "Eine Änderung des Übersetzungsverhältnisses von Ritzel und Kettenrad",
+      "Eine Änderung der Motorleistung"
+    ],
+    "explanation_de": "Das ursprüngliche Übersetzungsverhältnis von Ritzel und Kettenrad ist Bestandteil der erteilten Betriebserlaubnis. Alle Änderungen, die den Antrieb deines Fahrzeuges betreffen, sind eintragungspflichtig. Somit erlischt die Betriebserlaubnis, wenn du das Übersetzungsverhältnis änderst.",
+    "text_ar": "ما هو التغيير التقني الذي يؤدي عادة في الدراجة ذات العجلتين إلى إلغاء رخصة التشغيل الممنوحة؟",
+    "options_ar": [
+      "تغيير نسبة تعشيق تروس السُّرْعَة للترس والعجلة المسننة",
+      "تغيير قوة المحرك",
+      "تركيب حقيبة فوق خزان الوقود"
+    ],
+    "correctAnswers_ar": [
+      "تغيير نسبة تعشيق تروس السُّرْعَة للترس والعجلة المسننة",
+      "تغيير قوة المحرك"
+    ],
+    "explanation_ar": "تعتبر نسبة التروس الأصلية للترس الصغير والعجلة المسننة جزءًا من ترخيص التشغيل الممنوح. يجب تسجيل جميع التغييرات التي تؤثر على قيادة سيارتك. هذا يعني أن تصريح التشغيل ينتهي إذا قمت بتغيير نسبة الإرسال."
+  },
+  {
+    "id": "2.6.02-040",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What technical modifications to a two-wheeler could result in the withdrawal of the vehicle’s type approval?",
+    "options": [
+      "Fitting customised handlebars",
+      "Changing the wheel/tyre combination",
+      "Installing an identical engine"
+    ],
+    "correctAnswers": [
+      "Fitting customised handlebars",
+      "Changing the wheel/tyre combination"
+    ],
+    "explanation": "The operating licence expires if modifications are made to the vehicle that change the vehicle type, could cause a hazard or worsen the exhaust or noise values.\nThe operating licence of your two-wheeler may lose its validity if, for example, you install special handlebars or use a wheel/tyre combination that is not explicitly approved for your two-wheeler. Two-wheeler is approved.",
+    "text_de": "Welche technische Änderung am Zweirad kann zum Erlöschen der Betriebserlaubnis führen?",
+    "options_de": [
+      "Der Anbau eines Sonderlenkers",
+      "Die Änderung der Rad-Reifen-Kombination",
+      "Der Einbau eines baugleichen Motors"
+    ],
+    "correctAnswers_de": [
+      "Der Anbau eines Sonderlenkers",
+      "Die Änderung der Rad-Reifen-Kombination"
+    ],
+    "explanation_de": "Die Betriebserlaubnis erlischt, wenn Änderungen am Fahrzeug vorgenommen wurden, durch welche sich die Fahrzeugart ändert, die eine Gefährdung hervorrufen könnten oder durch die sich die Abgas- oder Geräuschwerte verschlechtern.\nDie Betriebserlaubnis deines Zweirads kann ihre Gültigkeit verlieren, wenn du zb einen Sonderlenker anbaust oder du eine Rad-Reifen-Kombination verwendest, die nicht expliziert für dein. Zweirad genehmigt ist.",
+    "text_ar": "ما هو التغيير التقني بالدراجة ذات العجلتين الذي يمكن أن يؤدي إلى إلغاء رخصة التشغيل؟",
+    "options_ar": [
+      "تركيب مقود خاص",
+      "تغيير مجموعة العجلات والإطارات",
+      "تركيب محرك من نفس النوع"
+    ],
+    "correctAnswers_ar": [
+      "تركيب مقود خاص",
+      "تغيير مجموعة العجلات والإطارات"
+    ],
+    "explanation_ar": "ينتهي رخصة التشغيل عند إجراء تغييرات على السيارة التي يتغير من خلالها نوع التغييرات التي قد تسبب خطرًا أو من خلالها غاز العادم أو الضوضاء أو الضوضاء.\nيمكن أن يفقد رخصة تشغيل عجلاتك صلاحيتك إذا قمت بإضافة برنامج تشغيل خاص أو كنت تستخدم مجموعة إطارات الدراجة التي لم تنفجر بالنسبة لك. تمت الموافقة على دراجة."
+  },
+  {
+    "id": "2.6.02-041",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the latest date on which you must display the new proof of insurance on your two-wheeler in order to continue driving without any gap in your cover?",
+    "options": [
+      "- 1st March",
+      "- 1st January",
+      "- 1st June"
+    ],
+    "correctAnswers": [
+      "- 1st March"
+    ],
+    "explanation": "From 1 March 2023, the new insurance licence plates will become invalid. In order to be allowed to continue riding without transition, take care of a new licence plate in good time.",
+    "text_de": "Wann müssen Sie spätestens ein neues Versicherungskennzeichen an Ihrem Zweirad anbringen, um übergangslos weiterfahren zu dürfen?",
+    "options_de": [
+      "- 1. März",
+      "- 1. Januar",
+      "- 1. Juni"
+    ],
+    "correctAnswers_de": [
+      "- 1. März"
+    ],
+    "explanation_de": "Ab dem 1. März 2023 werden die neuen Versicherungskennzeichen ungültig. Um übergangslos weiterfahren zu dürfen, kümmere dich rechtzeitig um ein neues Kennzeichen.",
+    "text_ar": "متى يجب عليك إرفاق لوحة ترحيص تأمينية جديدة لدراجتك ذات العجلتين على أبعد تقدير حتى تتمكن من مواصلة القيادة بسلاسة؟",
+    "options_ar": [
+      "- يوم 1 مارس",
+      "- يوم 1 يناير",
+      "- يوم 1 يونيو"
+    ],
+    "correctAnswers_ar": [
+      "- يوم 1 مارس"
+    ],
+    "explanation_ar": "من 1 مارس 2023 ، ستكون مؤشرات التأمين الجديدة غير صالحة. من أجل الاستمرار في الاستمرار ، رعاية لوحة ترخيص جديدة في الوقت المناسب."
+  },
+  {
+    "id": "2.6.02-042",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The validity of the insurance plate on your bike has expired. What are the consequences for its use on public roads?",
+    "options": [
+      "- no longer ride the bike",
+      "- push the bike on a pavement",
+      "- park the bike in a car park"
+    ],
+    "correctAnswers": [
+      "- no longer ride the bike",
+      "- push the bike on a pavement"
+    ],
+    "explanation": "It is forbidden to use a two-wheeler on public roads without a valid insurance license plate. The law requires compulsory insurance so that possible accident costs are covered. \nYou are allowed to push your two-wheeler on a sidewalk without a valid insurance license plate, as this does not count as “driving”.",
+    "text_de": "Die Gültigkeit des Versicherungskennzeichens Ihres Zweirads ist abgelaufen. Welche Folge hat dies für dessen Benutzung im öffentlichen Straßenverkehr?",
+    "options_de": [
+      "- nicht mehr fahren",
+      "- auf einem Gehweg schieben",
+      "- auf einem Parkplatz parken"
+    ],
+    "correctAnswers_de": [
+      "- nicht mehr fahren",
+      "- auf einem Gehweg schieben"
+    ],
+    "explanation_de": "Es ist verboten, ein Zweirad ohne gültiges Versicherungskennzeichen im öffentlichen Straßenverkehr zu nutzen. Der Gesetzgeber setzt eine Pflichtversicherung voraus, damit mögliche Unfallkosten gedeckt sind. \nDu darfst dein Zweirad ohne gültiges Versicherungskennzeichen auf einem Gehweg schieben, da dies nicht als „fahren“ zählt.",
+    "text_ar": "انتهت صلاحية لوحة الترخيص التأمينية لمركبتك ذات العجلتين. ما هي عواقب استخدام المركبة على الطرق العامة؟",
+    "options_ar": [
+      "- أتوقف عن قيادة المركبة",
+      "- أحرك المركبة إلى رصيف المشاة",
+      "- أركن المركبة في موقف سيارات"
+    ],
+    "correctAnswers_ar": [
+      "- أتوقف عن قيادة المركبة",
+      "- أحرك المركبة إلى رصيف المشاة"
+    ],
+    "explanation_ar": "يمنع استخدام مركبة ذات عجلتين على الطرق العامة بدون لوحة تأمين سارية المفعول. يشترط القانون التأمين الإلزامي لتغطية تكاليف الحوادث المحتملة. \nيُسمح لك بدفع دراجتك ذات العجلتين على الرصيف بدون لوحة ترخيص تأمين صالحة، لأن هذا لا يعتبر \"قيادة\"."
+  },
+  {
+    "id": "2.6.02-101",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The suspension of your motor vehicle has been lowered and an expert opinion must be obtained. When is this required?",
+    "options": [
+      "Immediately after the alteration",
+      "Together with the next official inspection (Hauptuntersuchung), at least 1 year after the alteration",
+      "When requested by the vehicle licensing authority"
+    ],
+    "correctAnswers": [
+      "Immediately after the alteration"
+    ],
+    "explanation": "If you lower a car you need this change on the chassis to be officially accepted. Therefore, the assessment must be done immediately. You must always carry the report or confirmation with you and, if necessary, have this technical change registered in the certificate of registration part 1, the registration certificate.",
+    "text_de": "Wegen \"Tieferlegung\" Ihres Pkw ist eine Begutachtung erforderlich. Wann muss diese erfolgen?",
+    "options_de": [
+      "Unverzüglich nach dem Umbau",
+      "Zusammen mit der nächsten Hauptuntersuchung, spätestens 1 Jahr nach Umbau",
+      "Nach Aufforderung durch die Zulassungsstelle"
+    ],
+    "correctAnswers_de": [
+      "Unverzüglich nach dem Umbau"
+    ],
+    "explanation_de": "Das Tieferlegen eines Pkws ist eine abnahmepflichtige Änderung, weil Veränderungen am Fahrwerk vorgenommen wurden. Daher muss die Begutachtung unverzüglich erfolgen. Sie müssen das Gutachten oder die Bestätigung immer mitführen und gegebenenfalls diese technische Änderung in die Zulassungsbescheinigung Teil I, den Fahrzeugschein, eintragen lassen.",
+    "text_ar": "يجب إجراء تقييم لسيارتك الشخصية نتيجة \"خفض هيكلها\". متى يجب إجراء ذلك؟",
+    "options_ar": [
+      "بعد التغيير مباشرةً",
+      "بنفس الوقت مع الفحص الرئيسي العام لكن بعد سنة واحدة كحد أقصى",
+      "بعد طلب مكتب الترخيص"
+    ],
+    "correctAnswers_ar": [
+      "بعد التغيير مباشرةً"
+    ],
+    "explanation_ar": "يعد خفض السيارة تغييرا يستحق التصريح به، بسبب إجراء تغيير بمجموعة المحمل السفلي. ولذلك يجب استخراج تصريح فوري. يجب عليك اصطحاب الشهادة أو التصريح وإذا لزم الأمر يتم تسجيل هذا التغيير في رخصة التسيير الجزء الأول 1، رخصة السيارة."
+  },
+  {
+    "id": "2.6.02-104",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are holding a driving permit class B. Your car has the following specifications: - empty mass 1900 kg - permissible total mass 2400 kg - permissible towed load 1500 kg Which trailer are you allowed to tow?",
+    "options": [
+      "1000 kg",
+      "1200 kg",
+      "1500 kg"
+    ],
+    "correctAnswers": [
+      "1000 kg"
+    ],
+    "explanation": "Regardless of the information, a vehicle plus a trailer may only have a restricted total weight of 3,500 kg for a Class B driving license. When the car is fully loaded, the loaded trailer must not weigh more than 1,100 kg. Exception: The car has a maximum permissible mass of 3,500 kg and the trailer weighs less than 750 kg.",
+    "text_de": "Sie besitzen die Fahrerlaubnis der Klasse B. Ihr Pkw hat folgende Daten: - Leermasse 1.900 kg - zulässige Gesamtmasse 2.400 kg - zulässige Anhängelast 1.500 kg Welchen Anhänger dürfen Sie mitführen?",
+    "options_de": [
+      "1.000 kg",
+      "1.200 kg",
+      "1.500 kg"
+    ],
+    "correctAnswers_de": [
+      "1.000 kg"
+    ],
+    "explanation_de": "Unabhängig von den Angaben darf ein Fahrzeug plus Anhänger bei Fahrerlaubnis Klasse B nur ein beschränktes Gesamtgewicht von 3.500 kg aufweisen. Bei voller Beladung des Pkws darf der beladene Anhänger also nicht mehr als 1.100 kg wiegen. Ausnahme: Der Pkw hat eine zulässige Gesamtmasse von 3.500 kg und der Anhänger wiegt unter 750 kg.",
+    "text_ar": "لديك رخصة قيادة من الفئة B. خصائص سيارتك الشخصية كما يلي: - الوزن الفارغ 1900 كيلوغرام - الوزن الكلي المرخّص 2400 كيلوغرام - حِمل المقطورة المسموح 1500 كيلوغرام . ما هي المقطورة التي يمكنك أن تسحبها؟",
+    "options_ar": [
+      "1000 كيلوغرام",
+      "1200 كيلوغرام",
+      "1500 كيلوغرام"
+    ],
+    "correctAnswers_ar": [
+      "1000 كيلوغرام"
+    ],
+    "explanation_ar": "بغض النظر عن البيانات يُسمح بأن يكون وزن المركبة مجتمعة مع المقطورة فئة B فقط بوزن إجمالي 3500 كجم. وفي حالة الحمولة الكاملة للمركبة يجب ألا يزيد وزن المقطورة عن 1100 كجم. يستثنى من ذلك: يكون وزن السيارة المسموح به 3500 كجم والمقطورة وزنها أقل من 750 كجم."
+  },
+  {
+    "id": "2.6.02-201",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are holding a driving permit class C. Your truck has the following specifications: - empty mass 9000 kg - permissible total mass 18000 kg - permissible towed load 22000 kg Which trailer are you allowed to tow?",
+    "options": [
+      "750 kg",
+      "18000 kg",
+      "22000 kg"
+    ],
+    "correctAnswers": [
+      "750 kg"
+    ],
+    "explanation": "The trailer has a maximum authorized mass of 750 kg must not be exceeded for Class C.",
+    "text_de": "Sie besitzen die Fahrerlaubnis der Klasse C. Ihr Lkw hat folgende Daten: - Leermasse 9.000 kg - zulässige Gesamtmasse 18.000 kg - zulässige Anhängelast 22.000 kg Welchen Anhänger dürfen Sie mitführen?",
+    "options_de": [
+      "750 kg",
+      "18.000 kg",
+      "22.000 kg"
+    ],
+    "correctAnswers_de": [
+      "750 kg"
+    ],
+    "explanation_de": "Der Anhänger mit einer zulässigen Gesamtmasse von 750 kg darf bei Klasse C nicht überschritten werden.",
+    "text_ar": "لديك رخصة قيادة من الفئة C. خصائص شاحنتك كما يلي: الوزن الفارغ 9000 كيلوغرام - الوزن الكلي المرخّص 18000 كيلوغرام - حِمل المقطورة المسموح 22000 كيلوغرام. ما هي المقطورة التي يمكن أن تسحبها؟",
+    "options_ar": [
+      "750 كيلوغرام",
+      "18000 كيلوغرام",
+      "22000 كيلوغرام"
+    ],
+    "correctAnswers_ar": [
+      "750 كيلوغرام"
+    ],
+    "explanation_ar": "وأقصى كتلة المصرح به 750 كجم يجب عدم تجاوز مقطورة لفئة C. - The trailer has a maximum authorized mass of 750 kg must not be exceeded for Class C. - Der Anhänger mit einer zulässigen Gesamtmasse von 750 kg darf bei Klasse C nicht überschritten werden."
+  },
+  {
+    "id": "2.6.02-202",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are holding a driving permit class C1. Your truck has the following specifications: - empty mass 3500 kg - permissible total mass 6200 kg - permissible towed load 9300 kg Which trailer are you allowed to tow?",
+    "options": [
+      "750 kg",
+      "3500 kg",
+      "6200 kg"
+    ],
+    "correctAnswers": [
+      "750 kg"
+    ],
+    "explanation": "With these data your followers must not weigh over 750 kg more.",
+    "text_de": "Sie besitzen die Fahrerlaubnis der Klasse C1. Ihr Lkw hat folgende Daten: - Leermasse 3.500 kg - zulässige Gesamtmasse 6.200 kg - zulässige Anhängelast 9.300 kg Welchen Anhänger dürfen Sie mitführen?",
+    "options_de": [
+      "750 kg",
+      "3.500 kg",
+      "6.200 kg"
+    ],
+    "correctAnswers_de": [
+      "750 kg"
+    ],
+    "explanation_de": "Mit den genannten Daten darf dein Anhänger nicht mehr als 750 kg wiegen.",
+    "text_ar": "لديك رخصة قيادة من الفئة C1. خصائص شاحنتك كما يلي: الوزن الفارغ 3500 كيلوغرام - الوزن الكلي المرخّص 6200 كيلوغرام - حِمل المقطورة المسموح 9300 كيلوغرام. ما هي المقطورة التي يمكن أن تسحبها؟",
+    "options_ar": [
+      "750 كيلوغرام",
+      "3500 كيلوغرام",
+      "6200 كيلوغرام"
+    ],
+    "correctAnswers_ar": [
+      "750 كيلوغرام"
+    ],
+    "explanation_ar": "مع هذه البيانات يجب أتباعك لا تزن أكثر من 750 كغ أكثر. - With these data your followers must not weigh over 750 kg more. - Mit den genannten Daten darf dein Anhänger nicht mehr als 750 kg wiegen."
+  },
+  {
+    "id": "2.6.02-203",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are holding a driving permit class D. Your bus has the following specifications: - empty mass 13000 kg - permissible total mass 18000 kg - permissible towed load 2000 kg Which trailer are you allowed to tow?",
+    "options": [
+      "750 kg",
+      "1000 kg",
+      "2000 kg"
+    ],
+    "correctAnswers": [
+      "750 kg"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie besitzen die Fahrerlaubnis der Klasse D. Ihr Bus hat folgende Daten: - Leermasse 13.000 kg - zulässige Gesamtmasse 18.000 kg - zulässige Anhängelast 2.000 kg Welchen Anhänger dürfen Sie mitführen?",
+    "options_de": [
+      "750 kg",
+      "1.000 kg",
+      "2.000 kg"
+    ],
+    "correctAnswers_de": [
+      "750 kg"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "لديك رخصة قيادة من الفئة D. خصائص سيارتك كما يلي:الوزن الفارغ 13000 كيلوغرام - الوزن الكلي المرخّص 18000 كيلوغرام. حِمل المقطورة المسموح 2000 كيلوغرام. ما هي المقطورة التي يمكن أن تسحبها؟",
+    "options_ar": [
+      "750 كيلوغرام",
+      "1000 كيلوغرام",
+      "2000 كيلوغرام"
+    ],
+    "correctAnswers_ar": [
+      "750 كيلوغرام"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-204",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum period for which a driving licence class D or D1 is issued?",
+    "options": [],
+    "correctAnswers": [
+      "5"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Für welche Dauer wird eine Fahrerlaubnis der Klasse D oder D1 höchstens erteilt?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "5"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي المدة القصوى لصلاحية رخصة القيادة من الفئة D وD1؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "5"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-206",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can result in your qualification as a bus driver having to be reviewed?",
+    "options": [
+      "- your knowledge and ability as a bus driver",
+      "- your physical or mental qualification",
+      "- your employer's reliability"
+    ],
+    "correctAnswers": [
+      "- your knowledge and ability as a bus driver",
+      "- your physical or mental qualification"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Was kann dazu führen, dass Ihre Eignung als Busfahrer überprüft werden muss?",
+    "options_de": [
+      "- Ihren Kenntnissen und Fähigkeiten als Busfahrer",
+      "- Ihrer körperlichen oder geistigen Eignung",
+      "- der Zuverlässigkeit Ihres Arbeitgebers"
+    ],
+    "correctAnswers_de": [
+      "- Ihren Kenntnissen und Fähigkeiten als Busfahrer",
+      "- Ihrer körperlichen oder geistigen Eignung"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما الذي قد يؤدي إلى وجوب التحقق من أهليتك كسائق حافلة؟",
+    "options_ar": [
+      "- في معلوماتك ومهاراتك كسائق حافلة",
+      "- في أهليتك الجسدية والنفسية",
+      "- في موثوقية رب عملك"
+    ],
+    "correctAnswers_ar": [
+      "- في معلوماتك ومهاراتك كسائق حافلة",
+      "- في أهليتك الجسدية والنفسية"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-207",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When does a driving permit class D or D1 lapse?",
+    "options": [
+      "When validity has not been renewed in time",
+      "When you have not driven a bus for more than 1 year",
+      "When your employment as bus driver ends"
+    ],
+    "correctAnswers": [
+      "When validity has not been renewed in time"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wann erlischt eine Fahrerlaubnis der Klasse D oder D1?",
+    "options_de": [
+      "Wenn die Geltungsdauer nicht rechtzeitig verlängert wurde",
+      "Wenn man länger als 1 Jahr keinen Bus gefahren hat",
+      "Wenn das Beschäftigungsverhältnis als Busfahrer endet"
+    ],
+    "correctAnswers_de": [
+      "Wenn die Geltungsdauer nicht rechtzeitig verlängert wurde"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "متى تلغى أو تنتهي رخصة القيادة من الفئة D و D1؟",
+    "options_ar": [
+      "إن لم يتم تمديد الصلاحية في الوقت المناسب",
+      "عند عدم قيادة حافلة لمدة تزيد عن سنة واحدة",
+      "عندما تنتهي علاقة العمل كسائق حافلة"
+    ],
+    "correctAnswers_ar": [
+      "إن لم يتم تمديد الصلاحية في الوقت المناسب"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-209",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When is a bus driver not allowed to drive?",
+    "options": [
+      "When he is suffering from a notifiable contagious disease",
+      "When a member of his household is suffering from a notifiable contagious disease",
+      "When he is seriously indisposed"
+    ],
+    "correctAnswers": [
+      "When he is suffering from a notifiable contagious disease",
+      "When a member of his household is suffering from a notifiable contagious disease",
+      "When he is seriously indisposed"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wann darf ein Busfahrer den Fahrdienst nicht ausüben?",
+    "options_de": [
+      "Wenn er an einer meldepflichtigen, übertragbaren Krankheit leidet",
+      "Wenn ein Mitglied seiner häuslichen Gemeinschaft an einer meldepflichtigen, übertragbaren Krankheit leidet",
+      "Wenn er unter starkem Unwohlsein leidet"
+    ],
+    "correctAnswers_de": [
+      "Wenn er an einer meldepflichtigen, übertragbaren Krankheit leidet",
+      "Wenn ein Mitglied seiner häuslichen Gemeinschaft an einer meldepflichtigen, übertragbaren Krankheit leidet",
+      "Wenn er unter starkem Unwohlsein leidet"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "في أي الحالات يجب ألا يمارس سائق الحافلة مهنته؟",
+    "options_ar": [
+      "عندما يعاني من مرض معدٍ يجب الإعلام عنه",
+      "عندما يعاني أحد القاطنين معه من مرضٍ معدٍ يجب الإعلام عنه",
+      "عندما لا يشعر بصحة جيدة على الإطلاق"
+    ],
+    "correctAnswers_ar": [
+      "عندما يعاني من مرض معدٍ يجب الإعلام عنه",
+      "عندما يعاني أحد القاطنين معه من مرضٍ معدٍ يجب الإعلام عنه",
+      "عندما لا يشعر بصحة جيدة على الإطلاق"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-210",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "All the seats on your bus are equipped with the prescribed safety belts. You are driving in non-regular traffic. What is correct?",
+    "options": [
+      "You must wear your safety belt",
+      "You must inform passengers that they have to wear safety belts",
+      "Safety belts do not have to be worn inside built-up areas"
+    ],
+    "correctAnswers": [
+      "You must wear your safety belt",
+      "You must inform passengers that they have to wear safety belts"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Ihr Bus ist an allen Sitzplätzen mit vorgeschriebenen Sicherheitsgurten ausgerüstet. Sie fahren im Gelegenheitsverkehr. Was ist richtig?",
+    "options_de": [
+      "Sie sind verpflichtet, Ihren Sicherheitsgurt anzulegen",
+      "Die Fahrgäste müssen auf die Anlegepflicht hingewiesen werden",
+      "Sicherheitsgurte brauchen innerorts nicht angelegt zu werden"
+    ],
+    "correctAnswers_de": [
+      "Sie sind verpflichtet, Ihren Sicherheitsgurt anzulegen",
+      "Die Fahrgäste müssen auf die Anlegepflicht hingewiesen werden"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "جميع مقاعد حافلتك مجهّزة بأحزمة أمان بما يراعي القانون. ما المهم عند القيادة ضمن حركة مرور غير مدرجة (أي حافلات الأجرة وسيارات الأجرة وحافلات النزهات)؟",
+    "options_ar": [
+      "أنت ملزم بشد حزام الأمان",
+      "يجب لفت انتباه الركاب إلى الالتزام بشد حزام الأمان",
+      "لا حاجة لشد حزام الأمان داخل المجال الحضري"
+    ],
+    "correctAnswers_ar": [
+      "أنت ملزم بشد حزام الأمان",
+      "يجب لفت انتباه الركاب إلى الالتزام بشد حزام الأمان"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-215",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which document do you have to carry with you for a bus in cross-border traffic within the EU states?",
+    "options": [
+      "A certified copy of the valid licence for commercial cross-border passenger traffic with coaches and buses",
+      "An approved timetable",
+      "A valid description of the location"
+    ],
+    "correctAnswers": [
+      "A certified copy of the valid licence for commercial cross-border passenger traffic with coaches and buses"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welches Dokument ist im grenzüberschreitenden Verkehr mit einem Bus innerhalb der EU-Staaten mitzuführen?",
+    "options_de": [
+      "Eine beglaubigte Kopie der gültigen Lizenz für den gewerblichen grenzüberschreitenden Personenverkehr mit Kraftomnibussen",
+      "Ein genehmigter Fahrplan",
+      "Eine gültige Standortbescheinigung"
+    ],
+    "correctAnswers_de": [
+      "Eine beglaubigte Kopie der gültigen Lizenz für den gewerblichen grenzüberschreitenden Personenverkehr mit Kraftomnibussen"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو المستند الذي يجب اصطحابه خلال السفر بالحافلة عبر الحدود داخل الاتحاد الأوربي؟",
+    "options_ar": [
+      "نسخة مصدقة لرخصة سارية المفعول للنقل المهني للأشخاص بالحافلات عبر الحدود",
+      "مخطط سفر مرخّص",
+      "شهادة موقع مرخّصة"
+    ],
+    "correctAnswers_ar": [
+      "نسخة مصدقة لرخصة سارية المفعول للنقل المهني للأشخاص بالحافلات عبر الحدود"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-225",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is regulated by the road haulage act?",
+    "options": [
+      "Commercial goods transport",
+      "Goods transport against payment",
+      "Private goods transport"
+    ],
+    "correctAnswers": [
+      "Commercial goods transport",
+      "Goods transport against payment"
+    ],
+    "explanation": "The road transport law regulates the paid transport of goods and the businesslike goods. Private freight transport is not included.",
+    "text_de": "Was regelt das Güterkraftverkehrsgesetz?",
+    "options_de": [
+      "Die geschäftsmäßige Güterbeförderung",
+      "Die entgeltliche Güterbeförderung",
+      "Die private Güterbeförderung"
+    ],
+    "correctAnswers_de": [
+      "Die geschäftsmäßige Güterbeförderung",
+      "Die entgeltliche Güterbeförderung"
+    ],
+    "explanation_de": "Das Güterkraftverkehrsgesetz regelt die entgeltliche Güterbeförderung & die geschäftsmäßige Güterbeförderung. Private Güterbeförderung gehört nicht dazu.",
+    "text_ar": "ما الذي ينظمه قانون نقل البضائع؟",
+    "options_ar": [
+      "النقل التجاري للبضائع",
+      "نقل البضائع مقابل أجر",
+      "النقل الخاص للبضائع"
+    ],
+    "correctAnswers_ar": [
+      "النقل التجاري للبضائع",
+      "نقل البضائع مقابل أجر"
+    ],
+    "explanation_ar": "وينظم القانون وسائل النقل على الطرق والنقل المدفوعة من السلع والبضائع عملي. لم يتم تضمين نقل البضائع من القطاع الخاص. - The road transport law regulates the paid transport of goods and the businesslike goods. Private freight transport is not included. - Das Güterkraftverkehrsgesetz regelt die entgeltliche Güterbeförderung & die geschäftsmäßige Güterbeförderung. Private Güterbeförderung gehört nicht dazu."
+  },
+  {
+    "id": "2.6.02-227",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are performing a cross-border furniture removal operation. What transport document do you have to carry with you?",
+    "options": [
+      "The CMR way bill",
+      "The registration certificate Part II",
+      "Proof of insurance"
+    ],
+    "correctAnswers": [
+      "The CMR way bill"
+    ],
+    "explanation": "You have to carry the CMR at an international furniture transport. CRM is a CMR Convention.",
+    "text_de": "Sie führen einen internationalen Möbeltransport durch. Welches Beförderungsdokument müssen Sie mitführen?",
+    "options_de": [
+      "Den CMR-Frachtbrief",
+      "Die Zulassungsbescheinigung Teil II",
+      "Den Versicherungsnachweis"
+    ],
+    "correctAnswers_de": [
+      "Den CMR-Frachtbrief"
+    ],
+    "explanation_de": "Du musst bei einem internationalen Möbeltransport den CMR-Frachtbrief mitführen. CRM ist eine internationale Vereinbarung über Beförderungsverträge auf Straßen.",
+    "text_ar": "تقوم بنقل أثاث دولي. ما هي وثيقة النقل التي يجب أن تكون معك؟",
+    "options_ar": [
+      "شهادة الشحن CMR",
+      "رخصة السير الجزء II",
+      "شهادة التأمين"
+    ],
+    "correctAnswers_ar": [
+      "شهادة الشحن CMR"
+    ],
+    "explanation_ar": "لديك لتحمل CMR في وسائل النقل الدولي للأثاث. CRM هو اتفاقية CMR. - You have to carry the CMR at an international furniture transport. CRM is a CMR Convention. - Du musst bei einem internationalen Möbeltransport den CMR-Frachtbrief mitführen. CRM ist eine internationale Vereinbarung über Beförderungsverträge auf Straßen."
+  },
+  {
+    "id": "2.6.02-228",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You hold a certificate of approval in accordance with the passenger transportation law. When must this be carried during the occasional carriage of passengers?",
+    "options": [
+      "- within Germany",
+      "- outside of Germany within the EU",
+      "- outside of the EU"
+    ],
+    "correctAnswers": [
+      "- within Germany",
+      "- outside of Germany within the EU"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie besitzen eine Genehmigungsurkunde gemäß Personenbeförderungsgesetz. Wann ist diese im Gelegenheitsverkehr mitzuführen?",
+    "options_de": [
+      "- innerhalb Deutschlands",
+      "- außerhalb Deutschlands in der EU",
+      "- außerhalb der EU"
+    ],
+    "correctAnswers_de": [
+      "- innerhalb Deutschlands",
+      "- außerhalb Deutschlands in der EU"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "تمتلك وثيقة سماح طبقاً لقانون نقل الركاب. متى يجب عليك أن تحملها معك أثناء عرض خدمة نقل الرّكاب؟",
+    "options_ar": [
+      "- داخل ألمانيا",
+      "- خارج ألمانيا في الاتحاد الأوروبي",
+      "- خارج الاتحاد الأوروبي"
+    ],
+    "correctAnswers_ar": [
+      "- داخل ألمانيا",
+      "- خارج ألمانيا في الاتحاد الأوروبي"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-229",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You carry out a household dissolution in return for payment. For moving the furniture you use a motor vehicle with a gross vehicle weight rating of 4.5 t. Do you need a permit under the Road Haulage Act in order to transport the load?",
+    "options": [
+      "Yes, because the motor vehicle has a gross vehicle weight rating in excess of 3.5 t",
+      "No, because the actual purpose of the job is the household dissolution",
+      "No, because small firms do not need a permit"
+    ],
+    "correctAnswers": [
+      "Yes, because the motor vehicle has a gross vehicle weight rating in excess of 3.5 t"
+    ],
+    "explanation": "Since your truck has a maximum authorized mass of 3.5 t, you need at a furniture transport with a total weight of 4.5 tons a permit for the road transport law.",
+    "text_de": "Sie nehmen gegen Entgelt eine Wohnungsauflösung vor. Für den Möbeltransport nutzen Sie ein Kraftfahrzeug mit einer zulässigen Gesamtmasse von 4,5 t. Benötigen Sie für den Transport eine Erlaubnis nach dem Güterkraftverkehrsgesetz?",
+    "options_de": [
+      "Ja, weil das Kraftfahrzeug eine zulässige Gesamtmasse von mehr als 3,5 t hat",
+      "Nein, weil der eigentliche Zweck der Arbeit die Wohnungsauflösung ist",
+      "Nein, weil Kleinunternehmer keine Erlaubnis benötigen"
+    ],
+    "correctAnswers_de": [
+      "Ja, weil das Kraftfahrzeug eine zulässige Gesamtmasse von mehr als 3,5 t hat"
+    ],
+    "explanation_de": "Da dein Lkw eine zulässige Gesamtmasse von 3,5 t hat, benötigst du bei einem Möbeltransport mit einer Gesamtmasse von 4,5 t eine Erlaubnis nach dem Güterkraftverkehrsgesetz.",
+    "text_ar": "تقوم بتفكيك أثاث شقة سكنية بمقابل مالي. وتستخدم لنقل الأثاث مركبة بكتلة إجمالية مُرخصة قدرها 4,5 طن. هل تحتاج لإتمام النقل تصريحاً وفق قانون نقل البضائع؟",
+    "options_ar": [
+      "نعم، لأن الكتلة الإجمالية المصرح بها للمركبة تزيد عن 3,5 طن",
+      "لا، لأن الغرض الأصلي للعمل هو تفكيك أثاث شقة سكنية",
+      "لا، لأن أصحاب الأعمال الصغيرة لا يحتاجون إلى تصريح"
+    ],
+    "correctAnswers_ar": [
+      "نعم، لأن الكتلة الإجمالية المصرح بها للمركبة تزيد عن 3,5 طن"
+    ],
+    "explanation_ar": "منذ شاحنة لديه الحد الأقصى كتلة المصرح به 3.5 طن، تحتاج في نقل الأثاث مع الوزن الكلي 4.5 طن على تصريح لقانون النقل البري. - Since your truck has a maximum authorized mass of 3.5 t, you need at a furniture transport with a total weight of 4.5 tons a permit for the road transport law. - Da dein Lkw eine zulässige Gesamtmasse von 3,5 t hat, benötigst du bei einem Möbeltransport mit einer Gesamtmasse von 4,5 t eine Erlaubnis nach dem Güterkraftverkehrsgesetz."
+  },
+  {
+    "id": "2.6.02-230",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you note about the classes C, C1, D and D1 driving licence?",
+    "options": [
+      "The driving licence is issued for a maximum limited period of 5 years",
+      "The earliest that an application can be made to renew the driving licence is 6 months prior to expiry",
+      "The end of the driving licence's validity period is indicated on the driving licence document"
+    ],
+    "correctAnswers": [
+      "The driving licence is issued for a maximum limited period of 5 years",
+      "The earliest that an application can be made to renew the driving licence is 6 months prior to expiry",
+      "The end of the driving licence's validity period is indicated on the driving licence document"
+    ],
+    "explanation": "All three answers are correct. The classes mentioned are all limited to a maximum of 5 years. The extension of the driving license can be applied for at the earliest 6 months before the expiry of the validity period (5 years) and the end of the validity period is noted on the driving license.",
+    "text_de": "Was müssen Sie bezüglich der Fahrerlaubnis der Klassen C, C1, D und D1 beachten?",
+    "options_de": [
+      "Die Fahrerlaubnis wird längstens für 5 Jahre befristet erteilt",
+      "Die Verlängerung der Fahrerlaubnis kann frühestens 6 Monate vor Ablauf der Geltungsdauer beantragt werden",
+      "Das Ende der Geltungsdauer der Fahrerlaubnis ist auf dem Führerschein vermerkt"
+    ],
+    "correctAnswers_de": [
+      "Die Fahrerlaubnis wird längstens für 5 Jahre befristet erteilt",
+      "Die Verlängerung der Fahrerlaubnis kann frühestens 6 Monate vor Ablauf der Geltungsdauer beantragt werden",
+      "Das Ende der Geltungsdauer der Fahrerlaubnis ist auf dem Führerschein vermerkt"
+    ],
+    "explanation_de": "Alle 3 Antworten sind richtig. Die genannten Klassen sind alle auf 5 Jahre längstens befristet. Die Verlängerung der Fahrerlaubnis kann frühstens 6 Monate vor Ablauf der Geltungsdauer (5 Jahre) beantragt werden und das Ende der Geltungsdauer ist auf dem Führerschein vermerkt.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه بخصوص رخصة القيادة من الفئات C و C1 و D و D1؟",
+    "options_ar": [
+      "تُمنح رخصة القيادة لمدة 5 سنوات بحد أقصى",
+      "يمكن التقدم بطلب لتجديد رخصة القيادة قبل 6 شهور على أقرب تقدير قبل انتهاء مدة سريانها",
+      "نهاية سريان رخصة القيادة مُدونة على الرخصة"
+    ],
+    "correctAnswers_ar": [
+      "تُمنح رخصة القيادة لمدة 5 سنوات بحد أقصى",
+      "يمكن التقدم بطلب لتجديد رخصة القيادة قبل 6 شهور على أقرب تقدير قبل انتهاء مدة سريانها",
+      "نهاية سريان رخصة القيادة مُدونة على الرخصة"
+    ],
+    "explanation_ar": "جميع الأجوبة الثلاثة هي الصحيحة. الفئات المذكورة كلها تقتصر على 5 سنوات على أبعد تقدير. تمديد الترخيص قد يكون تطبيقها في أقرب وقت قبل ستة أشهر من تاريخ انتهاء (5 سنوات) لوسجلت تاريخ انتهاء الصلاحية على الترخيص."
+  },
+  {
+    "id": "2.6.02-231",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are to transport hazardous goods, but have more than the permissible exempted allowance. What proof must you carry with you to perform the transport?",
+    "options": [
+      "A valid ADR training certificate",
+      "A valid driving licence for the relevant vehicle class",
+      "A valid record for the last hazardous goods transport"
+    ],
+    "correctAnswers": [
+      "A valid ADR training certificate",
+      "A valid driving licence for the relevant vehicle class"
+    ],
+    "explanation": "",
+    "text_de": "Sie sollen Gefahrgut transportieren und überschreiten dabei die freigestellte Menge. Welchen Nachweis müssen Sie für den Transport mitführen?",
+    "options_de": [
+      "Eine gültige ADR-Schulungsbescheinigung",
+      "Eine gültige Fahrerlaubnis für die Fahrzeugklasse",
+      "Einen gültigen Nachweis über den letzten Gefahrguttransport"
+    ],
+    "correctAnswers_de": [
+      "Eine gültige ADR-Schulungsbescheinigung",
+      "Eine gültige Fahrerlaubnis für die Fahrzeugklasse"
+    ],
+    "explanation_de": "",
+    "text_ar": "ينبغي عليك نقل مواد خطرة وتتجاوز بهذا الكمية المُستثناة المسموح بها. ما هي الشهادة التي يجب عليك أن تحملها معك في عملية النقل؟",
+    "options_ar": [
+      "شهادة تدريب سارية لقيادة البضائع الخطرة (ADR)",
+      "رخصة قيادة سارية لفئة السيارة",
+      "إفادة سارية بآخر عملية نقل للبضائع الخطرة"
+    ],
+    "correctAnswers_ar": [
+      "شهادة تدريب سارية لقيادة البضائع الخطرة (ADR)",
+      "رخصة قيادة سارية لفئة السيارة"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.6.02-232",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where will you find information on the validity period of your licence to drive?",
+    "options": [
+      "On your driving licence",
+      "On your driver card",
+      "On your driver qualification card"
+    ],
+    "correctAnswers": [
+      "On your driving licence"
+    ],
+    "explanation": "",
+    "text_de": "Wo finden Sie die Angaben zur Geltungsdauer Ihrer Fahrerlaubnis?",
+    "options_de": [
+      "Auf dem Führerschein",
+      "Auf der Fahrerkarte",
+      "Auf dem Fahrerqualifizierungsnachweis"
+    ],
+    "correctAnswers_de": [
+      "Auf dem Führerschein"
+    ],
+    "explanation_de": "",
+    "text_ar": "أين تجد بيانات مدة صلاحية رخصة قيادتك؟",
+    "options_ar": [
+      "في رخصة القيادة",
+      "في بطاقة السائق",
+      "في شهادة تأهيل السائق"
+    ],
+    "correctAnswers_ar": [
+      "في رخصة القيادة"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.6.02-233",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What proof do you need to extend the period of validity of your driving licence?",
+    "options": [
+      "- my aptitude",
+      "- my vision",
+      "- my first aid training"
+    ],
+    "correctAnswers": [
+      "- my aptitude",
+      "- my vision"
+    ],
+    "explanation": "To extend the validity of your driving license, you will need a renewed proof of suitability and eyesight. First aid training does not have to be repeated.",
+    "text_de": "Welchen Nachweis benötigen Sie zur Verlängerung der Geltungsdauer Ihrer Fahrerlaubnis?",
+    "options_de": [
+      "- meine Eignung",
+      "- mein Sehvermögen",
+      "- meine Schulung in Erster Hilfe"
+    ],
+    "correctAnswers_de": [
+      "- meine Eignung",
+      "- mein Sehvermögen"
+    ],
+    "explanation_de": "Zur Verlängerung der Geltungsdauer deiner Fahrerlaubnis benötigst du einen erneuten Nachweis über die Eignung und das Sehvermögen. Eine Schulung in Erster Hilfe muss nicht wiederholt werden.",
+    "text_ar": "ما هو الإثبات (الشهادة) الذي تحتاجه لتمديد مدة صلاحية رخصة القيادة لديك؟",
+    "options_ar": [
+      "- ملائمتي للقيادة",
+      "- سلامتي البصرية",
+      "- تلقي التدريب في الإسعافات الأولية"
+    ],
+    "correctAnswers_ar": [
+      "- ملائمتي للقيادة",
+      "- سلامتي البصرية"
+    ],
+    "explanation_ar": "لتمديد صلاحية رخصة القيادة الخاصة بك ، سوف تحتاج إلى إثبات مجدد للملاءمة والبصر. التدريب على الإسعافات الأولية لا يجب أن يتكرر."
+  },
+  {
+    "id": "2.6.02-234",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a lorry in commercial freight transport. What do you have to be able to prove on request?",
+    "options": [
+      "The documentation for transport",
+      "A valid professional driver qualification",
+      "A valid cargo liability insurance policy"
+    ],
+    "correctAnswers": [
+      "The documentation for transport",
+      "A valid professional driver qualification",
+      "A valid cargo liability insurance policy"
+    ],
+    "explanation": "As a truck driver in commercial freight transport, you must have the following documents with you:\n        1. Documentation for transport: According to Section 7 Paragraph 1 No. 3 of the Road Haulage Act (GüKG), a transport document must be carried that contains information about the goods being transported, the sender and the recipient.\n        2. Valid professional driver qualification: According to the Professional Driver Qualification Act (BKrFQG), you must provide evidence of appropriate qualifications, for example by entering the key number “95” on your driving license.\n        3. Valid liability insurance for damage to goods: According to Section 7a GüKG, proof of liability insurance for damage to goods is required to cover liability for transported goods.\n\nCarrying these documents is required by law and serves to ensure orderly and safe road transport.",
+    "text_de": "Sie führen einen Lkw im gewerblichen Güterkraftverkehr. Was müssen Sie auf Verlangen nachweisen können?",
+    "options_de": [
+      "Die Dokumentation zur Beförderung",
+      "Eine gültige Berufskraftfahrerqualifikation",
+      "Eine gültige Güterschaden-Haftpflichtversicherung"
+    ],
+    "correctAnswers_de": [
+      "Die Dokumentation zur Beförderung",
+      "Eine gültige Berufskraftfahrerqualifikation",
+      "Eine gültige Güterschaden-Haftpflichtversicherung"
+    ],
+    "explanation_de": "Als Fahrer eines Lkw im gewerblichen Güterverkehr müssen Sie folgende Dokumente mitführen:\n        1.        Dokumentation zur Beförderung: Nach § 7 Abs. 1 Nr. 3 des Güterkraftverkehrsgesetzes (GüKG) ist ein Beförderungspapier mitzuführen, das Angaben über das beförderte Gut, den Absender und den Empfänger enthält.\n        2.        Gültige Berufskraftfahrerqualifikation: Gemäß Berufskraftfahrer-Qualifikations-Gesetz (BKrFQG) müssen Sie eine entsprechende Qualifikation nachweisen, etwa durch den Eintrag der Schlüsselzahl “95” im Führerschein.\n        3.        Gültige Güterschaden-Haftpflichtversicherung: Nach § 7a GüKG ist der Nachweis einer Güterschaden-Haftpflichtversicherung erforderlich, um die Haftung für transportierte Güter abzudecken.\n\nDas Mitführen dieser Dokumente ist gesetzlich vorgeschrieben und dient der Sicherstellung eines ordnungsgemäßen und sicheren Güterkraftverkehrs.",
+    "text_ar": "أنت تقود شاحنة بغرض النقل البري التجاري. ما الذي يجب عليك إثباته عند الطلب؟",
+    "options_ar": [
+      "وثائق النقل",
+      "مؤهل السائق المحترف الساري",
+      "التأمين الساري ضد المسؤولية عن تلف البضائع"
+    ],
+    "correctAnswers_ar": [
+      "وثائق النقل",
+      "مؤهل السائق المحترف الساري",
+      "التأمين الساري ضد المسؤولية عن تلف البضائع"
+    ],
+    "explanation_ar": "باعتبارك سائق شاحنة في نقل البضائع التجارية، يجب أن تكون معك المستندات التالية:\n        1. وثائق النقل: وفقًا للمادة 7 الفقرة 1 رقم 3 من قانون النقل البري (GüKG)، يجب حمل مستند نقل يحتوي على معلومات حول البضائع المنقولة والمرسل والمستلم.\n        2. مؤهل السائق المهني الصالح: وفقًا لقانون مؤهل السائق المحترف (BKrFQG)، يجب عليك تقديم دليل على المؤهلات المناسبة، على سبيل المثال عن طريق إدخال الرقم الرئيسي \"95\" في رخصة القيادة الخاصة بك.\n        3. تأمين المسؤولية الساري عن الأضرار التي تلحق بالبضائع: وفقًا للمادة 7أ من GüKG، يلزم إثبات تأمين المسؤولية عن الأضرار التي تلحق بالبضائع لتغطية المسؤولية عن البضائع المنقولة.\n\nإن حمل هذه المستندات مطلوب بموجب القانون ويعمل على ضمان النقل البري المنظم والآمن."
+  },
+  {
+    "id": "2.6.02-235",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When do you need an authorisation to transport goods in accordance with the Road Haulage Act?",
+    "options": [
+      "- transport is carried out on a commercial basis",
+      "- the transport distance is more than 100 km",
+      "- a vehicle combination is used for transport"
+    ],
+    "correctAnswers": [
+      "- transport is carried out on a commercial basis"
+    ],
+    "explanation": "You only need this authorization for the transport of goods in commercial freight transport.",
+    "text_de": "Wann benötigen Sie für die Beförderung von Gütern eine Berechtigung nach dem Güterkraftverkehrsgesetz?",
+    "options_de": [
+      "- die Beförderung geschäftsmäßig durchgeführt wird",
+      "- die Beförderungsstrecke mehr als 100 km beträgt",
+      "- für die Beförderung eine Fahrzeugkombination benutzt wird"
+    ],
+    "correctAnswers_de": [
+      "- die Beförderung geschäftsmäßig durchgeführt wird"
+    ],
+    "explanation_de": "Du benötigst diese Berechtigung ausschließlich für die Beförderung von Gütern im gewerblichen Güterverkehr.",
+    "text_ar": "متى تحتاج إلى الحصول على تصريح لنقل البضائع وفقًا لقانون النقل البري للبضائع؟",
+    "options_ar": [
+      "- يتم النقل لأغراض تجارية",
+      "- يبلغ مسار النقل أكثر من 100 كم",
+      "- أستخدم مركبة ذات مقطورة للنقل"
+    ],
+    "correctAnswers_ar": [
+      "- يتم النقل لأغراض تجارية"
+    ],
+    "explanation_ar": "ما عليك سوى هذا التفويض لنقل البضائع في نقل البضائع التجارية."
+  },
+  {
+    "id": "2.6.02-301",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When performing the occasional carriage of passengers, what document must you present for inspection by the competent persons upon demand?",
+    "options": [
+      "The registration certificate Part I",
+      "The approval for the occasional carriage of passengers",
+      "The passenger accident insurance certificate"
+    ],
+    "correctAnswers": [
+      "The registration certificate Part I",
+      "The approval for the occasional carriage of passengers"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welches Dokument müssen Sie im Gelegenheitsverkehr auf Verlangen zuständigen Personen zur Prüfung aushändigen?",
+    "options_de": [
+      "Die Zulassungsbescheinigung Teil I",
+      "Die Genehmigung für den Gelegenheitsverkehr",
+      "Den Versicherungsschein der Insassen-Unfallversicherung"
+    ],
+    "correctAnswers_de": [
+      "Die Zulassungsbescheinigung Teil I",
+      "Die Genehmigung für den Gelegenheitsverkehr"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هز المستند الذي يجب عليك تسليمه باليد للمختصين بناء على طلبهم خلال نقل الركاب؟",
+    "options_ar": [
+      "رخصة السير الجزء I",
+      "تصريح الموافقة على نقل الركاب",
+      "شهادة التأمين على الركاب وفق التأمين من الحوادث"
+    ],
+    "correctAnswers_ar": [
+      "رخصة السير الجزء I",
+      "تصريح الموافقة على نقل الركاب"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-302",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "As a bus driver, you carry passengers by means of a regular international services operation. What documents do you have to carry with you?",
+    "options": [
+      "The registration certificate Part I",
+      "The permits needed for the country of destination",
+      "The registration certificate Part II"
+    ],
+    "correctAnswers": [
+      "The registration certificate Part I",
+      "The permits needed for the country of destination"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Als Busfahrer befördern Sie Fahrgäste im grenzüberschreitenden Linienverkehr. Welche Dokumente müssen Sie mitführen?",
+    "options_de": [
+      "Die Zulassungsbescheinigung Teil I",
+      "Die für das Einreiseland erforderlichen Genehmigungen",
+      "Die Zulassungsbescheinigung Teil II"
+    ],
+    "correctAnswers_de": [
+      "Die Zulassungsbescheinigung Teil I",
+      "Die für das Einreiseland erforderlichen Genehmigungen"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "تقوم كسائق لحافلة بنقل ركاب في خط سير عابر للحدود. ما هي المستندات التي يجب أن تكون معك؟",
+    "options_ar": [
+      "رخصة السير الجزء I",
+      "الموافقات اللازمة للدخول إلى البلد المقصود",
+      "رخصة السير الجزء II"
+    ],
+    "correctAnswers_ar": [
+      "رخصة السير الجزء I",
+      "الموافقات اللازمة للدخول إلى البلد المقصود"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-403",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which requirements must be met so that a farm trailer is exempt from registration?",
+    "options": [
+      "The trailer may only be towed by truck tractors or self-propelled working machines when not driving faster than 25 km/h",
+      "The trailer may only be used for agriculture or forestry purposes",
+      "The trailer must be submitted for an official test (Hauptuntersuchung) every 12 months"
+    ],
+    "correctAnswers": [
+      "The trailer may only be towed by truck tractors or self-propelled working machines when not driving faster than 25 km/h",
+      "The trailer may only be used for agriculture or forestry purposes"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche Bedingungen müssen erfüllt sein, damit ein landwirtschaftlicher Anhänger zulassungsfrei bleibt?",
+    "options_de": [
+      "Der Anhänger darf nur hinter Zugmaschinen oder selbstfahrenden Arbeitsmaschinen mitgeführt und nicht schneller als 25 km/h gefahren werden",
+      "Der Anhänger darf nur für land- oder forstwirtschaftliche Zwecke verwendet werden",
+      "Der Anhänger muss im Abstand von 12 Monaten zur Hauptuntersuchung"
+    ],
+    "correctAnswers_de": [
+      "Der Anhänger darf nur hinter Zugmaschinen oder selbstfahrenden Arbeitsmaschinen mitgeführt und nicht schneller als 25 km/h gefahren werden",
+      "Der Anhänger darf nur für land- oder forstwirtschaftliche Zwecke verwendet werden"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي الشروط التي يجب تحقيقها حتى لا تحتاج المقطورة الزراعية لترخيص؟",
+    "options_ar": [
+      "يُسمح للمقطورة أن تسير فقط خلف قاطرة أو آلية زراعية ذاتية القيادة وألا تتم القيادة بسرعة تتجاوز 25 كيلومتر/ساعة",
+      "يُسمح للمقطورة أن تستخدم للأغراض الزراعية والحراجية فقط",
+      "يجب أخذ المقطورة إلى الفحص الرئيسي العام كل 12 شهراً"
+    ],
+    "correctAnswers_ar": [
+      "يُسمح للمقطورة أن تسير فقط خلف قاطرة أو آلية زراعية ذاتية القيادة وألا تتم القيادة بسرعة تتجاوز 25 كيلومتر/ساعة",
+      "يُسمح للمقطورة أن تستخدم للأغراض الزراعية والحراجية فقط"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-406",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the consequences of an invalid insurance indicator on using a vehicle on public roads?",
+    "options": [
+      "- no longer be used",
+      "- continue to be used, if the driver is prepared to personally pay for damage caused",
+      "- continue to be used, if you do not drive faster than a cyclist"
+    ],
+    "correctAnswers": [
+      "- no longer be used"
+    ],
+    "explanation": "It is legally required to have an insurance to drive. Without one you are not allowed to drive and are at risk of a fine or imprisonment. If you have an accident without an insurance, you will have to pay for any third party damage yourself",
+    "text_de": "Welche Folgen hat ein ungültiges Versicherungskennzeichen für die Benutzung eines Fahrzeugs auf öffentlichen Straßen?",
+    "options_de": [
+      "- nicht mehr benutzt werden",
+      "- weiter benutzt werden, wenn man bereit ist, Schäden selbst zu zahlen",
+      "- weiter benutzt werden, wenn man nicht schneller als Radfahrer fährt"
+    ],
+    "correctAnswers_de": [
+      "- nicht mehr benutzt werden"
+    ],
+    "explanation_de": "Es ist gesetzlich vorgeschrieben, eine Versicherung für das Fahren zu haben. Ohne eine solche Versicherung darf man nicht fahren und riskiert eine Geldstrafe oder eine Gefängnisstrafe. Wenn Sie ohne Versicherung einen Unfall haben, müssen Sie für eventuelle Schäden Dritter selbst aufkommen.",
+    "text_ar": "ما هي نتائج قيادة مركبة على الشوارع العامة دون علامة تأمين صالحة؟",
+    "options_ar": [
+      "- لا يسمح استخدامها من الآن فصاعدا",
+      "- يسمح بمتابعة استخدامها عندما يكون المرء مستعداً لتسديد الأضرار بنفسه",
+      "- يسمح بمتابعة استخدامها عندما لا يقود المرء بسرعة أسرع من الدراجات الهوائية"
+    ],
+    "correctAnswers_ar": [
+      "- لا يسمح استخدامها من الآن فصاعدا"
+    ],
+    "explanation_ar": "مطلوب قانونا أن يكون لها التأمين لدفع. دون واحد لا يسمح لك محرك الأقراص ومعرضون لخطر دفع غرامة أو السجن. إذا كان لديك وقوع حادث من دون تأمين، سيكون لديك لدفع أي ضرر نفسك طرف ثالث - It is legally required to have an insurance to drive. Without one you are not allowed to drive and are at risk of a fine or imprisonment. If you have an accident without an insurance, you will have to pay for any third party damage yourself - Es ist gesetzlich vorgeschrieben, eine Versicherung für das Fahren zu haben. Ohne eine solche Versicherung darf man nicht fahren und riskiert eine Geldstrafe oder eine Gefängnisstrafe. Wenn Sie ohne Versicherung einen Unfall haben, müssen Sie für eventuelle Schäden Dritter selbst aufkommen."
+  },
+  {
+    "id": "2.6.02-407",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which of the following listed documents must you have with you, if you want to drive a cross-border passenger bus within the EU?",
+    "options": [
+      "The EU passenger waybill",
+      "The personal log-book",
+      "No particular documents"
+    ],
+    "correctAnswers": [
+      "The EU passenger waybill"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche der aufgeführten Dokumente müssen Sie mitführen, wenn Sie einen Bus im grenzüberschreitenden Gelegenheitsverkehr innerhalb der EU-Staaten fahren möchten?",
+    "options_de": [
+      "Das EU-Fahrtenblatt",
+      "Das persönliche Kontrollbuch",
+      "Keine besonderen Dokumente"
+    ],
+    "correctAnswers_de": [
+      "Das EU-Fahrtenblatt"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي المستندات التي يجب اصطحابها عندما تريد قيادة حافلة ضمن حركة مرور غير مدرجة (أي حافلات الأجرة وسيارات الأجرة وحافلات النزهات) وعابرة للحدود ضمن دول الاتحاد الأوربي؟",
+    "options_ar": [
+      "سجل الرحلات الخاص بالاتحاد الأوربي",
+      "دفتر الرقابة (دفتر الدوام) الخاص بك",
+      "ليس هناك مستندات معينة"
+    ],
+    "correctAnswers_ar": [
+      "سجل الرحلات الخاص بالاتحاد الأوربي"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-408",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How long is the validity period of an ADR Certificate detailing a driver's training for transporting hazardous goods?",
+    "options": [
+      "5 years",
+      "3 years",
+      "Unlimited"
+    ],
+    "correctAnswers": [
+      "5 years"
+    ],
+    "explanation": "The ADR certificate (the driver training for hazardous cargo) is valid for 5 years and must then be renewed.",
+    "text_de": "Wie lange ist eine ADR-Bescheinigung über die Schulung der Fahrzeugführer zur Beförderung gefährlicher Güter gültig?",
+    "options_de": [
+      "5 Jahre",
+      "3 Jahre",
+      "Unbegrenzt"
+    ],
+    "correctAnswers_de": [
+      "5 Jahre"
+    ],
+    "explanation_de": "Die ADR-Bescheinigung (Schulung der Fahrzeugführer zur Beförderung gefährlicher Güter) ist 5 Jahre gültig und muss dann erneuert werden.",
+    "text_ar": "ما هي مدة صلاحية شهادة نقل المواد الخطيرة ADR المتعلقة بتدريب السائقين على نقل البضائع الخطرة؟",
+    "options_ar": [
+      "5 سنوات",
+      "3 سنوات",
+      "غير محدودة"
+    ],
+    "correctAnswers_ar": [
+      "5 سنوات"
+    ],
+    "explanation_ar": "شهادة ADR (التدريب سائق لنقل البضائع الخطرة) صالحة لمدة 5 سنوات، وبعد ذلك يجب تجديد. - The ADR certificate (the driver training for hazardous cargo) is valid for 5 years and must then be renewed. - Die ADR-Bescheinigung (Schulung der Fahrzeugführer zur Beförderung gefährlicher Güter) ist 5 Jahre gültig und muss dann erneuert werden."
+  },
+  {
+    "id": "2.6.02-409",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What duties do you have when driving a commercial freight transport vehicle?",
+    "options": [
+      "- implement all the measures necessary to secure the load",
+      "- carry with me an accompanying document detailing the transported cargo, the place of loading and unloading and the instructing party",
+      "- create an accompanying document for the load"
+    ],
+    "correctAnswers": [
+      "- implement all the measures necessary to secure the load",
+      "- carry with me an accompanying document detailing the transported cargo, the place of loading and unloading and the instructing party"
+    ],
+    "explanation": "Your duties in a commercial freight are to take all necessary measures for securing the load and carry an accompanying document in which the transported goods, loading and unloading and the client are given.",
+    "text_de": "Welche Pflichten haben Sie, wenn Sie ein Kraftfahrzeug im gewerblichen Güterverkehr führen möchten?",
+    "options_de": [
+      "- alle für die Sicherung der Ladung notwendigen Maßnahmen treffen",
+      "- ein Begleitpapier mitführen, in dem das beförderte Gut, der Be- und Entladeort und der Auftraggeber angegeben sind",
+      "- ein Begleitpapier für die Ladung erstellen"
+    ],
+    "correctAnswers_de": [
+      "- alle für die Sicherung der Ladung notwendigen Maßnahmen treffen",
+      "- ein Begleitpapier mitführen, in dem das beförderte Gut, der Be- und Entladeort und der Auftraggeber angegeben sind"
+    ],
+    "explanation_de": "Deine Pflichten bei einem gewerblichen Güterverkehr sind alle für die Sicherung der Ladung notwendigen Maßnahmen zu treffen und ein Begleitpapier mitführen, in dem das beförderte Gut, der Be- und Entladeort und der Auftraggeber angegeben sind.",
+    "text_ar": "ما هي واجباتك عندما تريد قيادة مركبة للنقل التجاري للبضائع؟",
+    "options_ar": [
+      "- اتخاذ جميع الإجراءات اللازمة لتأمين الحمولة وتثبيتها",
+      "- اصطحاب الوثائق المرفقة التي تحتوي على بيانات البضاعة المحمّلة ومكان تحميلها وتفريغها وبيانات الموكِل",
+      "- إعداد الوثائق المرفقة بالحمولة"
+    ],
+    "correctAnswers_ar": [
+      "- اتخاذ جميع الإجراءات اللازمة لتأمين الحمولة وتثبيتها",
+      "- اصطحاب الوثائق المرفقة التي تحتوي على بيانات البضاعة المحمّلة ومكان تحميلها وتفريغها وبيانات الموكِل"
+    ],
+    "explanation_ar": "واجباتكم في الشحن التجاري واتخاذ جميع التدابير اللازمة لتأمين حمولة وتحمل وثيقة المرافق التي يتم فيها نظرا لنقل البضائع والشحن والتفريغ والعميل. - Your duties in a commercial freight are to take all necessary measures for securing the load and carry an accompanying document in which the transported goods, loading and unloading and the client are given. - Deine Pflichten bei einem gewerblichen Güterverkehr sind alle für die Sicherung der Ladung notwendigen Maßnahmen zu treffen und ein Begleitpapier mitführen, in dem das beförderte Gut, der Be- und Entladeort und der Auftraggeber angegeben sind."
+  },
+  {
+    "id": "2.6.02-410",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What vehicles - including with trailer - may be driven by someone even before their 18th birthday if they hold a Class T driving licence?",
+    "options": [
+      "40 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "correctAnswers": [
+      "40 km/h"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche Kraftfahrzeuge - auch mit Anhänger - dürfen mit einer Fahrerlaubnis der Klasse T bereits vor Vollendung des 18. Lebensjahres gefahren werden?",
+    "options_de": [
+      "40 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "correctAnswers_de": [
+      "40 km/h"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي المركبات التي يُسمح بقيادتها - حتى مع مقطورتها - قبل إنهاء السنة 18 من العمر عند حيازة رخصة قيادة من الفئة T؟",
+    "options_ar": [
+      "40 كيلومتر/ساعة",
+      "50 كيلومتر/ساعة",
+      "60 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "40 كيلومتر/ساعة"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-411",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What vehicles - including with trailer - may be driven by someone after their 18th birthday if they hold a Class T driving licence?",
+    "options": [
+      "60 km/h",
+      "70 km/h",
+      "80 km/h"
+    ],
+    "correctAnswers": [
+      "60 km/h"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche Kraftfahrzeuge - auch mit Anhänger - dürfen mit einer Fahrerlaubnis der Klasse T nach Vollendung des 18. Lebensjahres gefahren werden?",
+    "options_de": [
+      "60 km/h",
+      "70 km/h",
+      "80 km/h"
+    ],
+    "correctAnswers_de": [
+      "60 km/h"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي المركبات التي يُسمح بقيادتها - حتى مع مقطورتها - بعد انهاء السنة 18 من العمر عند حيازة رخصة قيادة من الفئة T؟",
+    "options_ar": [
+      "60 كيلومتر/ساعة",
+      "70 كيلومتر/ساعة",
+      "80 كيلومتر/ساعة"
+    ],
+    "correctAnswers_ar": [
+      "60 كيلومتر/ساعة"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-412",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What modifications to the vehicle could result in the license to drive it being cancelled?",
+    "options": [
+      "Installing a different type steering wheel",
+      "Modifying the exhaust system",
+      "Installing a replacement engine"
+    ],
+    "correctAnswers": [
+      "Installing a different type steering wheel",
+      "Modifying the exhaust system"
+    ],
+    "explanation": "Changing the type of steering wheel or modifying the exhaust system impact the way your vehicle behave and will thus lead the cancelation of your permit for use. Replacing an engine by a similar one does not change the way your vehicle behave and thus is permitted.",
+    "text_de": "Welche Veränderungen am Fahrzeug können zum Erlöschen der Betriebserlaubnis führen?",
+    "options_de": [
+      "Anbau eines Lenkers anderer Bauart",
+      "Veränderung der Auspuffanlage",
+      "Einbau eines Austauschmotors"
+    ],
+    "correctAnswers_de": [
+      "Anbau eines Lenkers anderer Bauart",
+      "Veränderung der Auspuffanlage"
+    ],
+    "explanation_de": "Eine Änderung des Lenkradtyps oder der Auspuffanlage wirkt sich auf das Verhalten Ihres Fahrzeugs aus und führt somit zum Entzug Ihrer Betriebserlaubnis. Das Ersetzen eines Motors durch einen ähnlichen ändert nicht die Art und Weise, wie sich Ihr Fahrzeug verhält, und ist daher erlaubt.",
+    "text_ar": "أي التغييرات في المركبة قد تؤدي إلى إلغاء رخصة التشغيل؟",
+    "options_ar": [
+      "تركيب مقود من طراز آخر",
+      "تغيير نظام العادم",
+      "تركيب محرك بديل"
+    ],
+    "correctAnswers_ar": [
+      "تركيب مقود من طراز آخر",
+      "تغيير نظام العادم"
+    ],
+    "explanation_ar": "تغيير نوع عجلة القيادة أو تعديل الأثر نظام العادم الطريقة تتصرف سيارتك وبالتالي سيقود إلغاء رخصة للاستخدام. استبدال محرك كتبها مماثل واحدة لا تغيير الطريقة التي تتصرف سيارتك وبالتالي مسموح. - Changing the type of steering wheel or modifying the exhaust system impact the way your vehicle behave and will thus lead the cancelation of your permit for use. Replacing an engine by a similar one does not change the way your vehicle behave and thus is permitted. - Eine Änderung des Lenkradtyps oder der Auspuffanlage wirkt sich auf das Verhalten Ihres Fahrzeugs aus und führt somit zum Entzug Ihrer Betriebserlaubnis. Das Ersetzen eines Motors durch einen ähnlichen ändert nicht die Art und Weise, wie sich Ihr Fahrzeug verhält, und ist daher erlaubt."
+  },
+  {
+    "id": "2.6.02-413",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which of the following regulations govern the road transport of hazardous goods?",
+    "options": [
+      "German Regulations on the Transport of Dangerous Goods by Road, Rail and Inland Waterways (\"GGVSEB\")",
+      "ADR",
+      "German Civil Code (\"BGB\")"
+    ],
+    "correctAnswers": [
+      "German Regulations on the Transport of Dangerous Goods by Road, Rail and Inland Waterways (\"GGVSEB\")",
+      "ADR"
+    ],
+    "explanation": "These regulations govern the transport and are included in the Dangerous Goods Ordinance (GGVSEB) and ADR (European Agreement concerning the International Carriage of Dangerous Goods by Road)",
+    "text_de": "Welche der genannten Vorschriften regeln die Beförderung gefährlicher Güter auf der Straße?",
+    "options_de": [
+      "GGVSEB",
+      "ADR",
+      "BGB"
+    ],
+    "correctAnswers_de": [
+      "GGVSEB",
+      "ADR"
+    ],
+    "explanation_de": "Diese Vorschriften regeln  die Beförderung und sind enthalten in der  Gefahrgutverordnung (GGVSEB) und ADR (Europäisches Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße)",
+    "text_ar": "ما هي القوانين التي تنظّم نقل المواد الخطرة على الطرق؟",
+    "options_ar": [
+      "GGVSEB",
+      "ADR",
+      "BGB"
+    ],
+    "correctAnswers_ar": [
+      "GGVSEB",
+      "ADR"
+    ],
+    "explanation_ar": "هذه الأنظمة التي تحكم النقل وتدرج في البضائع الخطرة قانون (GGVSEB) وADR (الاتفاق الأوروبي المتعلق بالنقل الدولي للبضائع الخطرة على الطرق) - These regulations govern the transport and are included in the Dangerous Goods Ordinance (GGVSEB) and ADR (European Agreement concerning the International Carriage of Dangerous Goods by Road) - Diese Vorschriften regeln  die Beförderung und sind enthalten in der  Gefahrgutverordnung (GGVSEB) und ADR (Europäisches Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße)"
+  },
+  {
+    "id": "2.6.02-414",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the period of validity of the authorisation for occasional passenger services (national) with coaches or buses?",
+    "options": [
+      "Maximum 10 years",
+      "Maximum 5 years",
+      "Maximum 2 years"
+    ],
+    "correctAnswers": [
+      "Maximum 10 years"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche Gültigkeitsdauer besitzt die Genehmigung für Gelegenheitsverkehr (national) mit Kraftomnibussen?",
+    "options_de": [
+      "Höchstens 10 Jahre",
+      "Höchstens 5 Jahre",
+      "Höchstens 2 Jahre"
+    ],
+    "correctAnswers_de": [
+      "Höchstens 10 Jahre"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي مدة صلاحية تصريح القيادة في حركة المرور غير المدرجة (ضمن البلد) بالنسبة للحافلات؟",
+    "options_ar": [
+      "10 سنوات كحد أقصى",
+      "5 سنوات كحد أقصى",
+      "سنتان كحد أقصى"
+    ],
+    "correctAnswers_ar": [
+      "10 سنوات كحد أقصى"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.02-416",
+    "categoryId": "2.6.02",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What proofs may be necessary for cross-border road haulage services?",
+    "options": [
+      "- ECMT permit",
+      "- bilateral authorisation",
+      "- Community licence"
+    ],
+    "correctAnswers": [
+      "- ECMT permit",
+      "- bilateral authorisation",
+      "- Community licence"
+    ],
+    "explanation": "3 answers are correct. As evidence for cross-border freight ECMT license, the bilateral authorization and the Community license shall apply.",
+    "text_de": "Welche Nachweise können für den grenzüberschreitenden Güterverkehr erforderlich sein?",
+    "options_de": [
+      "- CEMT-Genehmigung",
+      "- bilaterale Genehmigung",
+      "- Gemeinschaftslizenz"
+    ],
+    "correctAnswers_de": [
+      "- CEMT-Genehmigung",
+      "- bilaterale Genehmigung",
+      "- Gemeinschaftslizenz"
+    ],
+    "explanation_de": "3 Antworten sind richtig. Als Nachweise für den grenzüberschreitenden Güterverkehr gelten CEMT-Genehmigung, die bilaterale Genehmigung und die Gemeinschaftslizenz.",
+    "text_ar": "ما هي الإثباتات التي قد تكون ضرورية لنقل البضائع عبر الحدود؟",
+    "options_ar": [
+      "- رخصة CEMT (مؤتمر وزراء النقل الأوربيين)",
+      "- رخصة ثنائية الجانب",
+      "- رخصة الإتحاد الأوروبي"
+    ],
+    "correctAnswers_ar": [
+      "- رخصة CEMT (مؤتمر وزراء النقل الأوربيين)",
+      "- رخصة ثنائية الجانب",
+      "- رخصة الإتحاد الأوروبي"
+    ],
+    "explanation_ar": "3 إجابات صحيحة. كدليل على عبر الحدود رخصة ECMT الشحن، يجب إذن الثنائي والترخيص مجتمع يطبق. - 3 answers are correct. As evidence for cross-border freight ECMT license, the bilateral authorization and the Community license shall apply. - 3 Antworten sind richtig. Als Nachweise für den grenzüberschreitenden Güterverkehr gelten CEMT-Genehmigung, die bilaterale Genehmigung und die Gemeinschaftslizenz."
+  }
+]

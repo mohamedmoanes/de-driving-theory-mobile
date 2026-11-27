@@ -1,0 +1,1403 @@
+[
+  {
+    "id": "2.2.03-001",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A large pool of water has formed on the roadway. What do you do?",
+    "options": [
+      "Drive slowly, keeping your feet on the footrests",
+      "Do not brake, drive through the pool with your legs raised",
+      "Drive along the pavement"
+    ],
+    "correctAnswers": [
+      "Drive slowly, keeping your feet on the footrests"
+    ],
+    "explanation": "You should drive slowly on large pools of water as there is a risk of aquaplaning.",
+    "text_de": "Auf der Fahrbahn hat sich eine breite Wasserlache gebildet. Wie verhalten Sie sich?",
+    "options_de": [
+      "Langsam fahren, Füße auf den Fußrasten lassen",
+      "Vorher nicht bremsen, Beine hochnehmen und durchfahren",
+      "Auf den Gehweg ausweichen"
+    ],
+    "correctAnswers_de": [
+      "Langsam fahren, Füße auf den Fußrasten lassen"
+    ],
+    "explanation_de": "Auf großen Wasserflächen sollten Sie langsam fahren, da die Gefahr von Aquaplaning besteht.",
+    "text_ar": "تكونت بركة مائية كبيرة على الطريق. كيف تتصرف في هذه الحالة؟",
+    "options_ar": [
+      "السير ببطئ، ترك القدمين على سناد القدمين",
+      "عدم الفرملة بشكل مسبق ورفع الساقين ثم متابعة السير",
+      "السير على رصيف المشاة لتجنب البركة"
+    ],
+    "correctAnswers_ar": [
+      "السير ببطئ، ترك القدمين على سناد القدمين"
+    ],
+    "explanation_ar": "يجب عليك أن تقود ببطء في برك كبيرة من المياه كما أن هناك خطر aquaplaning. - You should drive slowly on large pools of water as there is a risk of aquaplaning. - Auf großen Wasserflächen sollten Sie langsam fahren, da die Gefahr von Aquaplaning besteht."
+  },
+  {
+    "id": "2.2.03-002",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed a motorized bicycle (not a light motorized bicycle) may travel?",
+    "options": [],
+    "correctAnswers": [
+      "25"
+    ],
+    "explanation": "The maximum speed of a motorized bicycle is 25km/h and 20km/h for a light motorized bicycle",
+    "text_de": "Wie schnell darf ein Mofa (kein Leichtmofa) höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "25"
+    ],
+    "explanation_de": "Die Höchstgeschwindigkeit eines motorisierten Fahrrads beträgt 25 km/h und 20 km/h für ein leichtes motorisiertes Fahrrad",
+    "text_ar": "ما هي السرعة القصوى التي يسمح لدراجة بمحرك أن تسير بها (ليس المقصود هنا الدراجة الخفيفة بمحرك)؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "25"
+    ],
+    "explanation_ar": "السرعة القصوى للدراجة الآلية هي 25KM / ساعة و20KM / ساعة للدراجة الآلية الخفيفة - The maximum speed of a motorized bicycle is 25km/h and 20km/h for a light motorized bicycle - Die Höchstgeschwindigkeit eines motorisierten Fahrrads beträgt 25 km/h und 20 km/h für ein leichtes motorisiertes Fahrrad"
+  },
+  {
+    "id": "2.2.03-005",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving in fog on the autobahn and have 50 m visibility. What is the maximum speed you may drive?",
+    "options": [
+      "50 km/h",
+      "70 km/h",
+      "90 km/h"
+    ],
+    "correctAnswers": [
+      "50 km/h"
+    ],
+    "explanation": "If the visibility in fog is less than 50 meters, the driver must not drive faster than 50 km/h. This also applies when there's snowfall or heavy rain.",
+    "text_de": "Sie fahren bei Nebel auf der Autobahn und haben 50 m Sicht. Wie schnell dürfen Sie höchstens fahren?",
+    "options_de": [
+      "50 km/h",
+      "70 km/h",
+      "90 km/h"
+    ],
+    "correctAnswers_de": [
+      "50 km/h"
+    ],
+    "explanation_de": "Beträgt die Sichtweite bei Nebel weniger als 50 Meter, darf der/die Kfz-FahrerIn nicht schneller als 50 km/h fahren. Dies gilt auch bei Schneefall oder starkem Regen.",
+    "text_ar": "تقود سيارتك في الضباب على الطريق السريع والرؤية محدودة في 50 متر. ما هي السرعة القصوى المسموح بها في هذه الحالة؟",
+    "options_ar": [
+      "50 كلم/س",
+      "70 كلم/س",
+      "90 كلم/س"
+    ],
+    "correctAnswers_ar": [
+      "50 كلم/س"
+    ],
+    "explanation_ar": "إذا كانت الرؤية في الضباب أقل من 50 متر، يجب على قائد المركبة عدم السير بسرعة أكبر من 50 كم/س. ويسري ذلك أيضا عند تساقط الجليد أو المطر."
+  },
+  {
+    "id": "2.2.03-006",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are travelling at 100 km/h, have a reaction time of 1 second, and brake normally. What is the stopping distance according to the rule of thumb?",
+    "options": [],
+    "correctAnswers": [
+      "130"
+    ],
+    "explanation": "The stopping distance during normal braking consists of the addition of reaction distance ((speed: 10) x 3) and braking distance (speed: 10) x (speed: 10). Stopping distance = reaction path + braking distance. At a speed of 100 km/h, the stopping distance is 130 meters. \"",
+    "text_de": "Sie fahren 100 km/h, haben 1 Sekunde Reaktionszeit und führen eine normale Bremsung durch. Wie lang ist der Anhalteweg nach der Faustformel?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "130"
+    ],
+    "explanation_de": "Der Anhalteweg bei normaler Bremsung setzt sich zusammen aus der Addition von Reaktionsweg ((Geschwindigkeit : 10) x 3) und Bremsweg (Geschwindigkeit : 10) x (Geschwindigkeit : 10).\nAnhalteweg = Reaktionsweg + Bremsweg.\nDas heißt bei einer Geschwindigkeit von 100 km/h beträgt der Anhalteweg 130 Meter.",
+    "text_ar": "إنك تسير بسرعة 100 كلم في الساعة وزمن ردة فعلك يساوي ثانية واحدة، وتقوم بعملية فرملة عادية. كم تبلغ المسافة اللازمة للتوقف حسب القاعدة العامة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "130"
+    ],
+    "explanation_ar": "تتكون مسافة التوقف أثناء الفرملة العادية من إضافة مسار ردة الفعل ((السرعة: 10) × 3) ومسافة الكبح (السرعة: 10) × (السرعة: 10). مسافة التوقف = مسار ردة الفعل + مسافة الكبح. وهذا يعني أنه عند سرعة 100 كم / ساعة تبلغ مسافة التوقف 130 متر."
+  },
+  {
+    "id": "2.2.03-007",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are travelling at 100 km/h and brake normally. What is the braking distance according to the rule of thumb?",
+    "options": [],
+    "correctAnswers": [
+      "100"
+    ],
+    "explanation": "Braking distance = (speed/10) x (speed/10)\nThat means at a speed of 100 km/h, the braking distance is 100 meters.",
+    "text_de": "Sie fahren 100 km/h und führen eine normale Bremsung durch. Wie lang ist der Bremsweg nach der Faustformel?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "100"
+    ],
+    "explanation_de": "Bremsweg = (Geschwindigkeit : 10) x (Geschwindigkeit : 10)\nDas heißt bei einer Geschwindigkeit von 100 km/h beträgt der Bremsweg 100 Meter.",
+    "text_ar": "تسير بسرعة 100 كلم في الساعة وتقوم بعملية فرملة عادية. كم تبلغ مسافة الفرملة حسب القاعدة العامة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "100"
+    ],
+    "explanation_ar": "مسافة الكبح = (السرعة: 10) × (السرعة: 10) وهذا يعني أنه عند سرعة 100 كم / ساعة تبلغ مسافة الكبح 100 متر."
+  },
+  {
+    "id": "2.2.03-008",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are travelling at 100 km/h and have a reaction time of 1 second. What is the reaction distance according to the rule of thumb?",
+    "options": [],
+    "correctAnswers": [
+      "30"
+    ],
+    "explanation": "Reaction path = (speed/10) x 3\nThat means at a speed of 100 km/h, the braking distance is 30 meters.",
+    "text_de": "Sie fahren 100 km/h und haben 1 Sekunde Reaktionszeit. Wie lang ist der Reaktionsweg nach der Faustformel?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "30"
+    ],
+    "explanation_de": "Reaktionsweg = (Geschwindigkeit : 10) x 3\nDas heißt bei einer Geschwindigkeit von 100 km/h beträgt der Reaktionsweg 30 Meter.",
+    "text_ar": "تسير بسرعة 100 كلم في الساعة وزمن ردة فعلك يساوي ثانية واحدة. كم تبلغ المسافة اللازمة للقيام برد فعل حسب القاعدة العامة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "30"
+    ],
+    "explanation_ar": "مسار ردة الفعل = (السرعة: 10) × 3, وهذا يعني أنه عند سرعة 100 كم / ساعة ، تبلغ مسافة الكبح 30 متر."
+  },
+  {
+    "id": "2.2.03-009",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are travelling at 50 km/h, have a reaction time of 1 second, and brake normally. What is the stopping distance according to the rule of thumb?",
+    "options": [],
+    "correctAnswers": [
+      "40"
+    ],
+    "explanation": "The stopping distance during normal braking consists of the addition of reaction distance ((speed/10) x 3) and braking distance (speed/10) x (speed/10).\nStopping distance = reaction distance + braking distance.\nThat means at a speed of 50 km/h, the stopping distance is 40 meters.",
+    "text_de": "Sie fahren 50 km/h, haben 1 Sekunde Reaktionszeit und führen eine normale Bremsung durch. Wie lang ist der Anhalteweg nach der Faustformel?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "40"
+    ],
+    "explanation_de": "Der Anhalteweg bei normaler Bremsung setzt sich zusammen aus der Addition von Reaktionsweg ((Geschwindigkeit : 10) x 3) und Bremsweg (Geschwindigkeit : 10) x (Geschwindigkeit : 10).\nAnhalteweg = Reaktionsweg + Bremsweg.\nDas heißt bei einer Geschwindigkeit von 50 km/h beträgt der Anhalteweg 40 Meter.",
+    "text_ar": "تسير بسرعة 50 كلم في الساعة ولديك ثانية واحدة للقيام برد فعل وتقوم بعملية فرملة عادية. كم تبلغ المسافة اللازمة للتوقف حسب القاعدة العامة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "40"
+    ],
+    "explanation_ar": "تتكون مسافة التوقف أثناء الفرملة العادية من إضافة مسار ردة الفعل ((السرعة: 10) × 3) ومسافة الكبح (السرعة: 10) × (السرعة: 10). مسافة التوقف = مسار ردة الفعل + مسافة الكبح. وهذا يعني أنه عند سرعة 50 كم / ساعة ، تبلغ مسافة التوقف 40 متر."
+  },
+  {
+    "id": "2.2.03-010",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are travelling at 50 km/h and brake normally. What is the braking distance according to the rule of thumb?",
+    "options": [],
+    "correctAnswers": [
+      "25"
+    ],
+    "explanation": "Braking distance = (speed/10) x (speed/10)\nThat means that at a speed of 50 km/h, the braking distance is 25 meters.",
+    "text_de": "Sie fahren 50 km/h und führen eine normale Bremsung durch. Wie lang ist der Bremsweg nach der Faustformel?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "25"
+    ],
+    "explanation_de": "Bremsweg = (Geschwindigkeit : 10) x (Geschwindigkeit : 10)\nDas heißt bei einer Geschwindigkeit von 50 km/h beträgt der Bremsweg 25 Meter.",
+    "text_ar": "تسير بسرعة 50 كلم في الساعة وتقوم بعملية فرملة عادية. كم تبلغ مسافة الفرملة حسب القاعدة العامة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "25"
+    ],
+    "explanation_ar": "مسافة الكبح = (السرعة: 10) × (السرعة: 10), وهذا يعني أنه عند سرعة 50 كم / ساعة ، تبلغ مسافة الكبح 25 متر."
+  },
+  {
+    "id": "2.2.03-011",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are travelling at 50 km/h and have a reaction time of 1 second. What is the reaction distance according to the rule of thumb?",
+    "options": [],
+    "correctAnswers": [
+      "15"
+    ],
+    "explanation": "Reaction distance = (speed/10) x 3\nThat means at a speed of 50 km/h, the braking distance is 15 meters.",
+    "text_de": "Sie fahren 50 km/h und haben 1 Sekunde Reaktionszeit. Wie lang ist der Reaktionsweg nach der Faustformel?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "15"
+    ],
+    "explanation_de": "Reaktionsweg = (Geschwindigkeit : 10) x 3\nDas heißt bei einer Geschwindigkeit von 50 km/h beträgt der Bremsweg 15 Meter.",
+    "text_ar": "تسير بسرعة 50 كلم في الساعة وزمن ردة فعلك تساوي ثانية واحدة. كم تبلغ المسافة اللازمة للقيام برد فعل حسب القاعدة العامة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "15"
+    ],
+    "explanation_ar": "مسار ردة الفعل = (السرعة: 10) × 3, وهذا يعني بسرعة 50 كم / ساعة ، مسافة الكبح 15 متر."
+  },
+  {
+    "id": "2.2.03-012",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving on a very narrow road and can see 50 m ahead. What must be your maximum stopping distance?",
+    "options": [],
+    "correctAnswers": [
+      "25"
+    ],
+    "explanation": "On a narrow street you have to stop within half the visibility, in this case 25m.",
+    "text_de": "Sie fahren auf einer sehr schmalen Straße und haben 50 m Sichtweite. Wie lang darf Ihr Anhalteweg höchstens sein?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "25"
+    ],
+    "explanation_de": "Bei einer schmalen Straßenführung muss man innerhalb der halben Sichtweite anhalten, da auch der Gegenverkehr rechtzeitig anhalten muss.",
+    "text_ar": "تسير على طريق ضيق جدا ولديك مجال رؤية محدود يساوي 50 مترا. كم يجب أن يبلغ الحد الأقصى لمسافة التوقف الخاصة بك؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "25"
+    ],
+    "explanation_ar": "في حالة القيادة في شارع ضيق ، يجب أن تتوقف عند إنخفاض مجال الرؤية ، وكذلك يجب أن تتوقف حركة المرور القادمة أيضا في الوقت المناسب."
+  },
+  {
+    "id": "2.2.03-015",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the rule of thumb when calculating the braking distance for evasive braking on a dry, even and asphalted roadway?",
+    "options": [
+      "({Speed in km/h}/{10} x {Speed in km/h}/{10}) : 2",
+      "({Speed in km/h}/{10} x 5) : 2",
+      "({Speed in km/h}/{10} x 3) : 2"
+    ],
+    "correctAnswers": [
+      "({Speed in km/h}/{10} x {Speed in km/h}/{10}) : 2"
+    ],
+    "explanation": "The rule of thumb for determining the stopping distance is: thinking distance (speed divided by 10 times 3) plus braking distance (speed divided by 10 times speed divided by 10). At 50 km/h, this is 50 divided by 10 times 3 equals 15 m thinking distance plus 50 divided by 10 times 50 divided by 10 equals 25 m braking distance. The stopping distance is 40 m. In case of emergency braking, this value is halved. That would be 20 m in this example.",
+    "text_de": "Wie lautet die Faustformel, um den Bremsweg einer Gefahrbremsung auf ebener, trockener und asphaltierter Fahrbahn auszurechnen?",
+    "options_de": [
+      "({Geschwindigkeit in km/h}/{10} x {Geschwindigkeit in km/h}/{10}) : 2",
+      "({Geschwindigkeit in km/h}/{10} x 5) : 2",
+      "({Geschwindigkeit in km/h}/{10} x 3) : 2"
+    ],
+    "correctAnswers_de": [
+      "({Geschwindigkeit in km/h}/{10} x {Geschwindigkeit in km/h}/{10}) : 2"
+    ],
+    "explanation_de": "({Geschwindigkeit in km/h}/{10} x {Geschwindigkeit in km/h}/{10}) : 2\n\nDas ist die korrekte Formel für die Berechnung des Bremswegs bei Gefahrenbremsung. Hierfür wird die Formel zur Berechnung des Bremswegs verwendet, nur das bei der Berechnung bei Gefahrenbremsung das Ergebnis durch 2 geteilt wird.",
+    "text_ar": "ماذا تقول القاعدة العامة لحساب مسافة الفرملة عند الفرملة في حالة الخطر في طريق مستو وجاف ومُعبّد؟",
+    "options_ar": [
+      "2 : ({10}/{السرعة بالكيلومتر/ساعة} x {10}/{السرعة بالكيلومتر/ساعة})",
+      "2 : (5 x {10}/{السرعة بالكيلومتر/ساعة})",
+      "2 : (3 x {10}/{السرعة بالكيلومتر/ساعة})"
+    ],
+    "correctAnswers_ar": [
+      "2 : ({10}/{السرعة بالكيلومتر/ساعة} x {10}/{السرعة بالكيلومتر/ساعة})"
+    ],
+    "explanation_ar": "وطبقا للقاعدة العامة لمسافة التوقف: مسافة رد الفعل (السرعة مقسومة على 10 ومضروبة في 3) بالإضافة إلى مسافة الكبح (السرعة مقسومة على 10 ومضروبة في السرعة مقسومة على 10). فعند السير على سرعة 50 كم/س تكون 50 مقسومة على 10 في 3 تساوي 15 متر كمسافة رد فعل بالإضافة إلى 50 مقسومة على 10 في 50 مقسومة على 10 تساوي 15 متر كمسافة كبح. ومسافة التوقف تساوي 40 متر. عند الكبح لوجود خطر تكون تلك القيمة منصفة. أي تساوي 20 متر."
+  },
+  {
+    "id": "2.2.03-016",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are travelling at 40 km/h. The braking distance for evasive braking is approximately 8 metres. How long is the braking distance at 50 km/h given otherwise the same conditions?",
+    "options": [
+      "12.5 m",
+      "11.0 m",
+      "9.5 m"
+    ],
+    "correctAnswers": [
+      "12.5 m"
+    ],
+    "explanation": "The normal braking distance of your car is determined by this rule of thumb: Speed ​​divided by 10 times speed divided by 10. To calculate the braking distance during emergency braking, the determined value is halved again (divided by 2). Here there means: 50/10 * 50/10 = 25, divided by 2 = 12.5 meters.",
+    "text_de": "Sie fahren 40 km/h. Bei einer Gefahrbremsung beträgt der Bremsweg ca. 8 Meter. Wie lang ist der Bremsweg unter sonst gleichen Bedingungen bei 50 km/h?",
+    "options_de": [
+      "12,5 m",
+      "11,0 m",
+      "9,5 m"
+    ],
+    "correctAnswers_de": [
+      "12,5 m"
+    ],
+    "explanation_de": "Den normalen Bremsweg Ihres Kfz ermitteln Sie mit dieser Faustformel: Geschwindigkeit geteilt durch 10 mal Geschwindigkeit geteilt durch 10. Zur Berechnung des Bremswegs bei einer Gefahrenbremsung wird der so ermittelte Wert nochmals halbiert (durch 2 geteilt). Hier bedeutet dies: 50 / 10 * 50 / 10 = 25, geteilt durch 2 = 12,5 Meter.",
+    "text_ar": "تسير بسرعة 40 كلم في الساعة. عند الفرملة في حالة الخطر تبلغ مسافة الفرملة حوالي 8 أمتار. كم تبلغ مسافة التوقف في نفس الظروف بالنسبة لسرعة 50 كلم في الساعة؟",
+    "options_ar": [
+      "12,5 متر",
+      "11,0 متر",
+      "9,5 متر"
+    ],
+    "correctAnswers_ar": [
+      "12,5 متر"
+    ],
+    "explanation_ar": "يمكنك معرفة مسافة الكبح الطبيعية لمركبتك عن طريق القاعدة العامة التالية: السرعة مقسومة على 10 ومضروبة في سرعة مقسومة على 10. ولحساب قيمة مسافة الكبح في حالة الخطر يتم تنصيف تلك القيمة (تقسم على 2). ويعني ذلك: 50/10*50/10=25، مقسومة على 2= 12,5 متر."
+  },
+  {
+    "id": "2.2.03-017",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a truck with a 4.0 t gross vehicle weight rating on roads outside of settlements?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "When your truck of 4.0 t street legal. Total mass on roads outside built-up areas are for you 80 km / h right.",
+    "text_de": "Wie schnell dürfen Sie mit einem Lkw von 4,0 t zulässiger Gesamtmasse auf Straßen außerhalb geschlossener Ortschaften höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Bei deinem Lkw von 4,0 t zuläss. Gesamtmasse auf Straßen außerhalb geschlossener Ortschaften sind für dich 80 km/h richtig.",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة شاحنة وزنها الإجمالي المسموح به 4,0 أطنان على طريق خارج المناطق الحضرية؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "عندما شاحنة الخاص بك من الشارع 4.0 طن القانونية. مجموع كتلة على الطرق خارج المناطق المبنية هي بالنسبة لك 80 كم / ساعة الحق. - When your truck of 4.0 t street legal. Total mass on roads outside built-up areas are for you 80 km / h right. - Bei deinem Lkw von 4,0 t zuläss. Gesamtmasse auf Straßen außerhalb geschlossener Ortschaften sind für dich 80 km/h richtig."
+  },
+  {
+    "id": "2.2.03-018",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a car with trailer on roads outside of built-up areas?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "If a trailer is carried along with a passenger car, it may be driven outside of built-up areas at a maximum speed of 80 km/h.",
+    "text_de": "Wie schnell dürfen Sie mit einem Pkw und einem Anhänger außerhalb geschlossener Ortschaften höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Wird mit einem Pkw ein Anhänger mitgezogen, so darf außerhalb geschlossener Ortschaften mit höchstens 80 km/h gefahren werden.",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة سيارة مع مقطورة على طريق خارج المناطق الحضرية؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "في حالة نقل مقطورة جنبًا إلى جنب مع سيارة ركاب ، فقد يتم قيادتها خارج المناطق المبنية بسرعة قصوى تبلغ 80 كم / ساعة."
+  },
+  {
+    "id": "2.2.03-019",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a truck with a 3.0 t gross vehicle weight rating with trailer on roads outside of settlements?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "If a lorry with a maximum mass of 3.0 tonnes is driven by a trailer, it may be driven outside of built-up areas at a maximum speed of 80 km/h.",
+    "text_de": "Wie schnell dürfen Sie mit einem Lkw mit einer zulässigen Gesamtmasse von 3,0 t mit Anhänger auf Straßen außerhalb geschlossener Ortschaften höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Wird mit einem Lkw mit einer zulässigen Gesamtmasse von 3,0t mit einem Anhänger gefahren, so darf außerhalb geschlossener Ortschaften mit maximal 80 km/h gefahren werden.",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة شاحنة وزنها الإجمالي المسموح به 3,0 أطنان مع مقطورة على طريق خارج المناطق الحضرية؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "إذا كانت الشاحنة التي يبلغ وزنها الأقصى المسموح به 3.0 أطنان مدفوعة بمقطورة ، فقد يتم نقلها خارج المناطق المبنية بسرعة قصوى تبلغ 80 كم / ساعة."
+  },
+  {
+    "id": "2.2.03-020",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "D",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a bus with luggage trailer on main roads?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie schnell dürfen Sie mit einem Bus mit Gepäckanhänger auf Landstraßen höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة حافلة مع مقطورة أمتعة على طريق زراعي؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.03-021",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a bus limited to 100 km/h on main roads?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie schnell dürfen Sie mit einem \"Tempo-100-Bus\" auf einer Landstraße höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة \"حافلة - سرعة - 100\" على طريق زراعي؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.03-022",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a truck with a 7.5 t gross vehicle weight rating on main roads?",
+    "options": [],
+    "correctAnswers": [
+      "60"
+    ],
+    "explanation": "Your truck, which over 7.5 t gross. Total mass on a country road en route shall be a maximum of 60 km / h is allowed to drive.",
+    "text_de": "Wie schnell dürfen Sie mit einem Lkw über 7,5 t zulässiger Gesamtmasse auf einer Landstraße höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "60"
+    ],
+    "explanation_de": "Dein Lkw, welcher über 7,5 t zuläss. Gesamtmasse auf einer Landstraße unterwegs ist, darf maximal 60 km/h fahren.",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة شاحنة وزنها الإجمالي المسموح به 7,5 أطنان على طريق زراعي؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "60"
+    ],
+    "explanation_ar": "شاحنة الخاص بك، والتي أكثر من 7.5 طن الإجمالي. يجب مجموع كتلة على طريق البلاد في طريقها يكون يسمح بحد أقصى 60 كم / ساعة على القرص. - Your truck, which over 7.5 t gross. Total mass on a country road en route shall be a maximum of 60 km / h is allowed to drive. - Dein Lkw, welcher über 7,5 t zuläss. Gesamtmasse auf einer Landstraße unterwegs ist, darf maximal 60 km/h fahren."
+  },
+  {
+    "id": "2.2.03-023",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving on a good quality road in good visibility conditions. Within what distance must you be able to stop?",
+    "options": [
+      "- the stretch of road visible to me",
+      "- half of the stretch of road visible to me",
+      "- twice the stretch of road visible to me"
+    ],
+    "correctAnswers": [
+      "- the stretch of road visible to me"
+    ],
+    "explanation": "With good visibility on a developed road, you must be able to stop within the assessable distance. At night, the range of the low beam is considered assessable.",
+    "text_de": "Sie fahren bei guter Sicht auf einer gut ausgebauten Straße. Innerhalb welcher Strecke müssen Sie anhalten können?",
+    "options_de": [
+      "- von mir übersehbaren Strecke",
+      "- halben von mir übersehbaren Strecke",
+      "- doppelten von mir übersehbaren Strecke"
+    ],
+    "correctAnswers_de": [
+      "- von mir übersehbaren Strecke"
+    ],
+    "explanation_de": "Bei guter Sicht auf einer ausgebauten Straße müssen Sie innerhalb der für Sie überschaubaren Strecke anhalten können. Nachts gilt die Reichweite des Abblendlichts als überschaubar.",
+    "text_ar": "تسير برؤية جيدة في شارع ممهد جيداً. داخل أي مسافة يجب عليّ أن أكون قادراً على التوقف؟",
+    "options_ar": [
+      "- المسافة غير الواضحة لي",
+      "- نصف المسافة غير الواضحة لي",
+      "- ضعف المسافة غير الواضحة لي"
+    ],
+    "correctAnswers_ar": [
+      "- المسافة غير الواضحة لي"
+    ],
+    "explanation_ar": "عندما تكون الرؤية جيدة في طريق ممهد يجب عليك التوقف في مجال رؤيتك. كما أن الإضاءة المنخفضة تسهل الرؤية ليلا."
+  },
+  {
+    "id": "2.2.03-024",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving in darkness on a well-constructed main road, using your dipped headlights. Within what distance must you be able to stop?",
+    "options": [
+      "- dipped headlights",
+      "- main beam lights",
+      "- side lights"
+    ],
+    "correctAnswers": [
+      "- dipped headlights"
+    ],
+    "explanation": "You must be able to stop within the range of the low beam, as the parking light is so weak that it has no illumination visible to you. If you need the range of the high beam to stop, you risk a collision.",
+    "text_de": "Sie fahren bei Dunkelheit auf einer gut ausgebauten Landstraße und nutzen das Abblendlicht. Innerhalb welcher Strecke müssen Sie anhalten können?",
+    "options_de": [
+      "- Abblendlichts",
+      "- Fernlichts",
+      "- Standlichts"
+    ],
+    "correctAnswers_de": [
+      "- Abblendlichts"
+    ],
+    "explanation_de": "Du musst innerhalb der Reichweite des Abblendlichts anhalten können, da das Standlicht so schwach ist, dass es keine für dich sichtbare Ausleuchtung hat.\nFalls du die Reichweite des Fernlichts zum Anhalten brauchst, riskierst du einen Zusammenstoß.",
+    "text_ar": "تقود في الظلام في طريق زراعي تمت توسعته بشكل جيد وتستخدم ضوء السيارة الأمامي المنخفض. داخل أي مسافة يجب عليّ أن أكون قادراً على التوقف؟",
+    "options_ar": [
+      "- ضوء السيارة الأمامي المنخفض",
+      "- المصابيح الأمامية العالية",
+      "- ضَوء الوُقوف"
+    ],
+    "correctAnswers_ar": [
+      "- ضوء السيارة الأمامي المنخفض"
+    ],
+    "explanation_ar": "يجب أن تكون قادرًا على التوقف في نطاق الضوء المنخفض ، حيث أن ضوء الوقوف ضعيف جدًا بحيث لا توجد إضاءة مرئية لك.\nإذا كنت بحاجة إلى توقف نطاق الضوء العالي ، فإنك تخاطر بحدوث تصادم ."
+  },
+  {
+    "id": "2.2.03-025",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving in foggy conditions on the motorway. Your visibility range is less than 50 m. How fast are you allowed to drive?",
+    "options": [],
+    "correctAnswers": [
+      "50"
+    ],
+    "explanation": "You are only allowed to drive so fast that you can come to a stop within your field of vision. In a normal braking action at a speed of 50 km/h, the stopping distance is 40 meters. Therefore, you must not drive faster than 50 km/h here. \n\nStopping distance = reaction distance + braking distance \n[(Speed in km/h : 10) x 3] + [(Speed in km/h : 10) x (Speed in km/h : 10)]",
+    "text_de": "Sie fahren bei Nebel auf der Autobahn. Ihre Sichtweite beträgt weniger als 50 m. Wie schnell dürfen Sie höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "50"
+    ],
+    "explanation_de": "Du darfst nur so schnell Fahren, dass du innerhalb deiner Sichtweite zum Stehen kommen kannst. Bei einer normalen Bremsung mit einer Geschwindigkeit von 50 km/h beträgt der Anhalteweg 40 m. Daher darfst du hier nicht schneller als 50 km/h fahren. \n\nAnhalteweg = Reaktionsweg + Bremsweg \n[(Geschwindigkeit in km/h : 10) x 3] + [(Geschwindigkeit in km/h : 10) x (Geschwindigkeit in km/h : 10)]",
+    "text_ar": "تقود في الطريق السريع أثناء الضباب. وتقل مسافة رؤيتك عن 50 متر. ما هو الحد الأقصى الذي يُمكنك القيادة به؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "50"
+    ],
+    "explanation_ar": "يُسمح لك فقط بالقيادة بسرعة كبيرة بحيث يمكنك التوقف على مرأى منكم. مع الفرملة العادية بسرعة 50 كم / ساعة ، تكون مسافة التوقف 40 مترًا. لذلك لا يُسمح لك بالقيادة أسرع من 50 كم / ساعة هنا .\n\nمسافة التوقف = مسافة رد الفعل + مسافة الكبح\n[(السرعة بالكيلو متر في الساعة: 10) × 3] + [(السرعة بالكيلو متر في الساعة: 10) × (السرعة بالكيلو متر في الساعة: 10)]"
+  },
+  {
+    "id": "2.2.03-026-M",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/2.2.03-026-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/2.2.03-026-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/2.2.03-026-M.mp4"
+    ],
+    "text": "What is the maximum speed you are allowed to drive after turning?",
+    "options": [],
+    "correctAnswers": [
+      "50"
+    ],
+    "explanation": "Unless otherwise indicated, the maximum speed in urban areas is 50 km/h. The 30 km/h of the previous priority road no longer applies here.",
+    "text_de": "Wie schnell dürfen Sie nach dem Abbiegen höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "50"
+    ],
+    "explanation_de": "Falls nicht anders angezeigt, gilt innerorts die maximale Höchstgeschwindigkeit von 50 km/h. Die 30 km/h der vorherigen Vorfahrtsstraße gelten hier nicht mehr.",
+    "text_ar": "ما هي أقصى سرعة يمكنك القيادة بها بعد الانعطاف؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "50"
+    ],
+    "explanation_ar": "ما لم تتم الإشارة إلى خلاف ذلك، فإن السرعة القصوى في المناطق الحضرية هي 50 كم/ساعة. لم تعد سرعة 30 كم/ساعة للطريق الرئيسي السابق تنطبق هنا."
+  },
+  {
+    "id": "2.2.03-101",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed a motor vehicle fitted with snow chains is allowed to travel?",
+    "options": [],
+    "correctAnswers": [
+      "50"
+    ],
+    "explanation": "With snow chains, the maximum speed is 50 km/h. If that speed is exceeded, the driving stability is impaired and the road gets damaged.",
+    "text_de": "Wie schnell darf ein Kraftfahrzeug mit Schneeketten höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "50"
+    ],
+    "explanation_de": "Mit Schneeketten liegt die höchstzulässige Geschwindigkeit bei 50 km/h. Da sonst bei überschreitung der Geschwindigkeit die Fahrstabilität beeinträchtigt wird und die Fahrbahn beschädigt wird.",
+    "text_ar": "كم تبلغ السرعة القصوى المسموح بها للسيارة عندما تركب سلاسل الثلج؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "50"
+    ],
+    "explanation_ar": "تبلغ السرعة القصوى المسموح بها مع استخدام سلاسل الثلج 50 كم / ساعة. أما في حالة تجاوز السرعة ، يختل توازن القيادة ويتضرر الطريق."
+  },
+  {
+    "id": "2.2.03-104",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a car on roads with one marked lane for each direction outside built-up areas?",
+    "options": [],
+    "correctAnswers": [
+      "100"
+    ],
+    "explanation": "For vehicles up to 3.5 tonnes of gross vehicle weight and without trailer, the maximum speed limit is 100 km/h.",
+    "text_de": "Wie schnell dürfen Sie mit einem Pkw außerhalb geschlossener Ortschaften auf Straßen mit einem Fahrstreifen für jede Richtung höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "100"
+    ],
+    "explanation_de": "Für Fahrzeuge bis 3,5 Tonnen zul. Gesamtmasse und ohne Anhänger beträgt die maximale Höchstgeschwindigkeit 100 km/h.",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة سيارة شخصية خارج المناطق الحضرية على طريق مكون من مسار واحد في كل اتجاه؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "100"
+    ],
+    "explanation_ar": "في حالة المركبات التي يصل وزنها الإجمالي إلى 3.5 طن وبدون مقطورةيبلغ الحد الأقصى للسرعة 100 كم / ساعة."
+  },
+  {
+    "id": "2.2.03-105",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a truck with a permissible total mass of 3.0 t on roads with one marked lane for each direction outside built-up areas?",
+    "options": [],
+    "correctAnswers": [
+      "100"
+    ],
+    "explanation": "For vehicles up to 3.5 tonnes of gross vehicle weight and without trailer, the maximum speed limit is 100 km/h.",
+    "text_de": "Wie schnell dürfen Sie mit einem Lkw mit einer zulässigen Gesamtmasse von 3,0 t außerhalb geschlossener Ortschaften auf Straßen mit einem Fahrstreifen für jede Richtung höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "100"
+    ],
+    "explanation_de": "Für Fahrzeuge bis 3,5 Tonnen zul. Gesamtmasse und ohne Anhänger beträgt die maximale Höchstgeschwindigkeit 100 km/h.",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة شاحنة وزنها الإجمالي المسموح به 3,0 أطنان خارج المناطق الحضرية على طريق مكون من مسار واحد في كل اتجاه؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "100"
+    ],
+    "explanation_ar": "في حالة المركبات التي يصل وزنها الإجمالي إلى 3.5 طن وبدون مقطورةيبلغ الحد الأقصى للسرعة 100 كم / ساعة."
+  },
+  {
+    "id": "2.2.03-106",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed a truck with a permissible total mass of 3.0 t and trailer may be driven on autobahns?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "For vehicles up to 3.5 tonnes of gross vehicle weight and without trailer, the maximum speed limit is 80 km/h.",
+    "text_de": "Wie schnell darf ein Lkw mit einer zulässigen Gesamtmasse von 3,0 t und einem Anhänger auf Autobahnen höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Für Fahrzeuge bis 3,5 Tonnen zul. Gesamtmasse mit Anhänger beträgt die maximale Höchstgeschwindigkeit 80 km/h.",
+    "text_ar": "كم هي السرعة القصوى المسموح لك بها عند قيادة شاحنة وزنها الإجمالي المسموح به 3.0 أطنان تجر مقطورة على الطريق السريع؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "في حالة المركبات التي يصل وزنها الإجمالي إلى 3.5 طن مع المقطورةيبلغ الحد الأقصى للسرعة القصوى 80 كم / ساعة."
+  },
+  {
+    "id": "2.2.03-107",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you remember particularly when driving with winter tyres (M + S)?",
+    "options": [
+      "The maximum permissible speed for these tyres may not be exceeded",
+      "You may not drive faster than 80 km/h",
+      "The maximum permissible speed for cars fitted with snow chains applies"
+    ],
+    "correctAnswers": [
+      "The maximum permissible speed for these tyres may not be exceeded"
+    ],
+    "explanation": "The car driver must comply with the maximum speed limit when driving with winter tires. The speed depends on the type of winter tires and may exceed 80 km/h.",
+    "text_de": "Was muss man beim Fahren mit Winterreifen (M+S) besonders beachten?",
+    "options_de": [
+      "Die für diese Reifen zulässige Höchstgeschwindigkeit darf nicht überschritten werden",
+      "Man darf höchstens 80 km/h fahren",
+      "Es gilt die für Pkw mit Schneeketten zulässige Höchstgeschwindigkeit"
+    ],
+    "correctAnswers_de": [
+      "Die für diese Reifen zulässige Höchstgeschwindigkeit darf nicht überschritten werden"
+    ],
+    "explanation_de": "Der/die Kfz-FahrerIn muss beim Fahren mit Winterreifen die zulässige Höchstgeschwindigkeit einhalten. Die Geschwindigkeit richtet sich nach der Art der Winterreifen und kann unter Umständen 80 km/h überschreiten.",
+    "text_ar": "ما الذي يجب الانتباه إليه على الأخص عند القيادة باستعمال إطارات شتوية (إشارة M+S)؟",
+    "options_ar": [
+      "لا يجب تجاوز السرعة المسموح بها لهذا الصنف من الإطارات",
+      "يجب عدم تجاوز سرعة 80 كلم في الساعة",
+      "تسري علىها أيضا قانون السرعة القصوى المسموح بها للسيارات المزودة بسلاسل الثلج"
+    ],
+    "correctAnswers_ar": [
+      "لا يجب تجاوز السرعة المسموح بها لهذا الصنف من الإطارات"
+    ],
+    "explanation_ar": "يجب على قائد المركبة الالتزام بحدود السرعة المقررة عند التجهيز بالإطارات الشتوية. تتحدد السرعة طبقا لنوع الإطارات الشتوية وقد تتجاوز في حدود معينة 80 كم/س."
+  },
+  {
+    "id": "2.2.03-108",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you may drive on a main road in a truck with a gross vehicle weight rating of 5.5 t and a trail with a gross vehicle weight rating of 2 t?",
+    "options": [],
+    "correctAnswers": [
+      "60"
+    ],
+    "explanation": "With your truck of 5.5 t permissible gross weight and a trailer 2 t you must on a highway highest 60 km / h drive.",
+    "text_de": "Wie schnell dürfen Sie mit einem Lkw von 5,5 t zulässiger Gesamtmasse und einem Anhänger von 2 t zulässiger Gesamtmasse auf Landstraßen höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "60"
+    ],
+    "explanation_de": "Mit deinem Lkw von 5,5 t zulässiger Gesamtmasse und einem Anhänger von 2 t darfst du auf einer Landstraße höchsten 60 km/h fahren.",
+    "text_ar": "ما هو الحد الأقصى للسرعة المسموح لك بها في الطرق الزراعية (السريعة) عند قيادة شاحنة بوزن إجمالي قدره 5,5 طن ومقطورة بوزن إجمالي قدره 2 طن؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "60"
+    ],
+    "explanation_ar": "مع شاحنة الخاص بك من 5.5 طن الوزن الإجمالي المسموح به ور مقطورة 2 يجب عليك على طريق سريع أعلى 60 كم / ساعة بالسيارة. - With your truck of 5.5 t permissible gross weight and a trailer 2 t you must on a highway highest 60 km / h drive. - Mit deinem Lkw von 5,5 t zulässiger Gesamtmasse und einem Anhänger von 2 t darfst du auf einer Landstraße höchsten 60 km/h fahren."
+  },
+  {
+    "id": "2.2.03-109",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a combination vehicle. This consists of a motor vehicle with up to 3.5 t maximum authorised mass and a trailer without a 100 km/h approval. What is the maximum speed you can travel on the motorway?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "The maximum speed for vehicle combinations up to 3.5 tonnes gross vehicle weight rating with trailer is 80 km/h outside built-up areas.",
+    "text_de": "Sie fahren eine Fahrzeugkombination. Diese besteht aus einem Kraftfahrzeug bis 3,5 t zulässiger Gesamtmasse und einem Anhänger ohne 100-km/h-Zulassung. Wie schnell dürfen Sie auf Autobahnen höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Die Höchstgeschwindigkeit für Fahrzeugkombinationen bis 3,5 t zulässiger Gesamtmasse mit Anhänger beträgt außerhalb geschlossener Ortschaften 80 km/h.",
+    "text_ar": "أقود مركبة بمقطورة. وهي مكونة من مركبة بكتلة إجمالية قدرها 3,5 طن ومقطورة ليست حاصلة على ترخيص 100 كلم/س. ما هو الحد الأقصى من السرعة التي يحق لك القيادة بها في الطريق السريع؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "تبلغ السرعة القصوى لمجموعات المركبات ما يصل إلى 3.5 طن من الكتلة الكلية المسموح بها مع المقطورات 80 كم/ساعة خارج المدن المغلقة."
+  },
+  {
+    "id": "2.2.03-110",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a vehicle combination. It consists of a motor vehicle with a permissible maximum mass of up to 3.5 tonnes and a trailer that is authorised for speeds of up to 100 km/h. What is the maximum speed limit on a federal highway (not an expressway)?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "The maximum permissible speed on federal roads is 80 km/h. You are only allowed to drive 100 km/h on motorways and designated motorways if your trailer has the necessary approval.",
+    "text_de": "Sie fahren eine Fahrzeugkombination. Diese besteht aus einem Kraftfahrzeug mit einer zulässigen Gesamtmasse bis 3,5 t und einem Anhänger mit einer 100-km/h-Zulassung. Wie schnell dürfen Sie auf einer Bundesstraße (keine Kraftfahrstraße) höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Auf Bundesstraßen gilt die zulässige Höchstgeschwindigkeit von 80 km/h. Nur auf Autobahnen und ausgewiesenen Kraftfahrstraßen darfst du, wenn dein Anhänger die notwendige Zulassung hat, 100 km/h fahren.",
+    "text_ar": "أنت تقود مركبة ذات مقطورة. تتكون من سيارة ذات كتلة إجمالية مسموح بها تصل إلى 3.5 طن، ومقطورة ذات تصريح 100 كم/س. ما هي أقصى سرعة مسموح لك بالقيادة بها على أحد الطرق الرئيسية الاتحادية (وليس طريق سريع)؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "السرعة القصوى المسموح بها على الطرق الفيدرالية هي 80 كم/ساعة. يُسمح لك بالقيادة بسرعة 100 كم/ساعة على الطرق السريعة والطرق السريعة المخصصة فقط إذا حصلت مقطورتك على الموافقة اللازمة."
+  },
+  {
+    "id": "2.2.03-202",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a truck with a permissible total mass of 4.0 t on autobahns?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "With your truck of 4.0 t permissible gross weight allowed to you on the highway more than 80 km / h drive.",
+    "text_de": "Wie schnell dürfen Sie mit einem Lkw von 4,0 t zulässiger Gesamtmasse auf Autobahnen höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Mit deinem Lkw von 4,0 t zulässiger Gesamtmasse darfst du auf der Autobahn höchstens 80 km/h fahren.",
+    "text_ar": "كم تبلغ السرعة القصوى المسموح بها للشاحنات التي لا يفوق مجموع وزنها مع حمولتها 4 طن على السبر فوق الطريق السريع؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "مع شاحنة الخاص بك من 4،0 طن الوزن الإجمالي المسموح به يسمح لك على الطريق السريع أكثر من 80 كم بالسيارة / ساعة. - With your truck of 4.0 t permissible gross weight allowed to you on the highway more than 80 km / h drive. - Mit deinem Lkw von 4,0 t zulässiger Gesamtmasse darfst du auf der Autobahn höchstens 80 km/h fahren."
+  },
+  {
+    "id": "2.2.03-205",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a bus in non-regular traffic outside built-up areas (not an autobahn or clearway for motor vehicles only)?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie schnell dürfen Sie mit Ihrem Bus im Gelegenheitsverkehr außerhalb geschlossener Ortschaften (keine Autobahn oder Kraftfahrstraße) höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي السرعة القصوى التي يسمح لك السير بها كسائق حافلة خارج المجال الحضري وضمن حركة مرور غير دائمة (ليس على الطريق السريع أو على طريق السيارات المزدوجة)؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.03-206",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a \"Tempo-100-Bus\" with luggage trailer on autobahns?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie schnell dürfen Sie mit einem \"Tempo-100-Bus\" mit Gepäckanhänger auf der Autobahn höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي السرعة المسموح لك بها في السير على الطريق السريع كسائق حافلة ركاب من صنف \"سرعة 100 كلم/ساعة\" تجر ورائها مقطورة أمتعة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.03-208",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a \"Tempo-100-Bus\" on autobahns?",
+    "options": [],
+    "correctAnswers": [
+      "100"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie schnell dürfen Sie mit einem \"Tempo-100-Bus\" auf der Autobahn höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "100"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي السرعة المسموح لك بها في السير على الطريق السريع كسائق حافلة ركاب من \"صنف سرعة 100 كلم/ساعة\"؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "100"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.03-209",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a \"Tempo-100-Bus\" on clearways for motor vehicles only without marked lanes?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie schnell dürfen Sie mit einem \"Tempo-100-Bus\" auf einer Kraftfahrstraße ohne getrennte Fahrbahnen höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي السرعة المسموح لك بها في السير على طريق سيارات دون مسارات منفصلة كسائق لحافلة من \"صنف 100 كلم/ساعة\"؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.03-210",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a bus outside built-up areas when there are not enough seats for all passengers?",
+    "options": [],
+    "correctAnswers": [
+      "60"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie schnell dürfen Sie mit einem Bus außerhalb geschlossener Ortschaften fahren, wenn nicht für alle Fahrgäste Sitzplätze zur Verfügung stehen?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "60"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي السرعة المسموح لك بها في السير خارج المناطق السكنية كسائق لحافلة إذا لم يكن جميع الركاب يتوفرون على أماكن جلوس؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "60"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.03-301",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum speed you are allowed to drive a truck with a permissible total mass of 40 t on autobahns?",
+    "options": [],
+    "correctAnswers": [
+      "80"
+    ],
+    "explanation": "With your truck of 40 t you must go h on the highway 80 km /.",
+    "text_de": "Wie schnell dürfen Sie mit einem Lastzug von 40 t zulässiger Gesamtmasse auf der Autobahn höchstens fahren?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "80"
+    ],
+    "explanation_de": "Mit deinem Lastzug von 40 t darfst du auf der Autobahn 80 km/h fahren.",
+    "text_ar": "ما هي السرعة القصوى المسموح بها للسير على على الطريق السريع بالنسبة لشاحنة لا يفوق مجموع وزنها مع حمولتها 40 طن؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "80"
+    ],
+    "explanation_ar": "مع شاحنة الخاص بك 40 ر يجب أن تذهب ساعة على كم / الطريق السريع 80. - With your truck of 40 t you must go h on the highway 80 km /. - Mit deinem Lastzug von 40 t darfst du auf der Autobahn 80 km/h fahren."
+  },
+  {
+    "id": "2.2.03-303",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving with dipped headlights on a main road. Within what distance must you be able to stop?",
+    "options": [
+      "- dipped headlights",
+      "- main beam lights",
+      "- side lights"
+    ],
+    "correctAnswers": [
+      "- dipped headlights"
+    ],
+    "explanation": "You are only allowed to drive so fast that you can stop within the assessable track. In this situation, this corresponds to the range of your low beam.",
+    "text_de": "Sie haben auf einer Landstraße abgeblendet. Innerhalb welcher Strecke müssen Sie anhalten können?",
+    "options_de": [
+      "- Abblendlichts",
+      "- Fernlichts",
+      "- Standlichts"
+    ],
+    "correctAnswers_de": [
+      "- Abblendlichts"
+    ],
+    "explanation_de": "Sie dürfen nur so schnell fahren, dass Sie auch innerhalb der übersehbaren Strecke halten können. In dieser Situation entspricht das der Reichweite Ihres Abblendlichtes.",
+    "text_ar": "لقد شغلت الضوء الخافت على طريق زراعي. ضمن أي مسافة يجب عليك القدرة على التوقف؟",
+    "options_ar": [
+      "- الضوء الخافت",
+      "- الضوء العالي بعيد المدى",
+      "- ضوء الوقوف"
+    ],
+    "correctAnswers_ar": [
+      "- الضوء الخافت"
+    ],
+    "explanation_ar": "يُسمح لك بالسير في حدود السرعة التي يمكنك خلالها التوقف داخل حدود رؤيتك. وفي هذا الموقف تلتزم بحدود قدرة الإضاءة المنخفضة."
+  },
+  {
+    "id": "2.2.03-304",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What vehicles are subject to the recommended speed on motorways?",
+    "options": [
+      "- cars",
+      "- motorbikes",
+      "- Trucks with a gross vehicle weight rating in excess of 3.5 t"
+    ],
+    "correctAnswers": [
+      "- cars",
+      "- motorbikes"
+    ],
+    "explanation": "On motorways, all cars and vehicles up to a maximum gross vehicle weight of 3.5 t have to observe the freeway speed limit. Exceeding this speed limit is not recommended even in favorable traffic conditions.",
+    "text_de": "Für welche Kraftfahrzeuge gilt auf Autobahnen die Richtgeschwindigkeit?",
+    "options_de": [
+      "- Pkws",
+      "- Motorräder",
+      "- Lkws mit einer zulässigen Gesamtmasse über 3,5 t"
+    ],
+    "correctAnswers_de": [
+      "- Pkws",
+      "- Motorräder"
+    ],
+    "explanation_de": "Auf Autobahnen müssen alle Pkw und Fahrzeuge bis 3,5 t zulässige Gesamtmasse die Autobahn-Richtgeschwindigkeit beachten. Ein Überschreiten wird auch bei günstigen Verkehrsverhältnissen nicht empfohlen.",
+    "text_ar": "ماهي المركبات التي تنطبق عليها السرعة الموصى بها على الطريق السريع؟",
+    "options_ar": [
+      "- السيارات الشخصية",
+      "- الدراجات النارية",
+      "- الشاحنات التي يزيد وزنها الكلي المرخص عن 3,5 طن"
+    ],
+    "correctAnswers_ar": [
+      "- السيارات الشخصية",
+      "- الدراجات النارية"
+    ],
+    "explanation_ar": "يجب على كافة السيارات والمركبات التي تسير على الطرق السريعة أن تلتزم بحمولة 3,5 طن. ولا يُنصح بالتخطي في ظروف الحالة المرورية الطبيعية."
+  },
+  {
+    "id": "2.2.03-305",
+    "categoryId": "2.2.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "On what roads does the recommended speed of 130 km/h apply?",
+    "options": [
+      "Motorways",
+      "On vehicle roadways not inside a built-up area, with separate carriageways for each direction",
+      "On vehicle roadways not inside a built-up area, with at least two marked lanes for each direction"
+    ],
+    "correctAnswers": [
+      "Motorways",
+      "On vehicle roadways not inside a built-up area, with separate carriageways for each direction",
+      "On vehicle roadways not inside a built-up area, with at least two marked lanes for each direction"
+    ],
+    "explanation": "On freeway and roads outside the city, whose lanes are structurally separated, an advisory speed limit of 130 km/h applies. However, you must keep enough distance to be able to stop any time.",
+    "text_de": "Auf welchen Straßen gilt die Richtgeschwindigkeit von 130 km/h?",
+    "options_de": [
+      "Auf Autobahnen",
+      "Auf Kraftfahrstraßen außerhalb geschlossener Ortschaften mit baulich getrennten Fahrbahnen für jede Richtung",
+      "Auf Kraftfahrstraßen außerhalb geschlossener Ortschaften mit mindestens zwei markierten Fahrstreifen für jede Richtung"
+    ],
+    "correctAnswers_de": [
+      "Auf Autobahnen",
+      "Auf Kraftfahrstraßen außerhalb geschlossener Ortschaften mit baulich getrennten Fahrbahnen für jede Richtung",
+      "Auf Kraftfahrstraßen außerhalb geschlossener Ortschaften mit mindestens zwei markierten Fahrstreifen für jede Richtung"
+    ],
+    "explanation_de": "Auf Autobahnen und Straßen außerorts, deren Fahrbahnen baulich getrennt sind, gilt eine Richtgeschwindigkeit von 130 kmh. Sie müssen jedoch genug Abstand halten, um jederzeit rechtzeitig anhalten zu können.",
+    "text_ar": "ما هي الطرق التي تطبق فيها سرعة 130 كم/ساعة الموصى بها؟",
+    "options_ar": [
+      "الطرق السريعة",
+      "الطرق المزدوجة (طرق السيارات) خارج المناطق الحضرية والتي يتميز بناؤها بطريقين منفصلين في كل اتجاه",
+      "الطرق المزدوجة (طرق السيارات) خارج المناطق الحضرية ذات مسارين معلَّمين للسير في كل اتجاه على الأقل"
+    ],
+    "correctAnswers_ar": [
+      "الطرق السريعة",
+      "الطرق المزدوجة (طرق السيارات) خارج المناطق الحضرية والتي يتميز بناؤها بطريقين منفصلين في كل اتجاه",
+      "الطرق المزدوجة (طرق السيارات) خارج المناطق الحضرية ذات مسارين معلَّمين للسير في كل اتجاه على الأقل"
+    ],
+    "explanation_ar": "في الطرق السريعة والشوارع خارج الكتل السكنية التي تكون الحارات المرورية بها منفصلة تكون سرعة السير 130 كم/س. يجب عليك الالتزام بمسافة الأمان حتى تتمكن من التوقف متى تطلب الأمر."
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "2.2.32-101",
+    "categoryId": "2.2.32",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are entering a public road e.g. from a field or building site and considerably soil the road. Who is responsible for eliminating this traffic obstruction?",
+    "options": [
+      "You, as you have caused it",
+      "The competent road-building authority",
+      "The persons living along this section of the road"
+    ],
+    "correctAnswers": [
+      "You, as you have caused it"
+    ],
+    "explanation": "If you significantly pollute a road due to leaving an unpaved area, then you, the polluter, must clean it.",
+    "text_de": "Sie fahren aus unbefestigtem Gelände (z. B. Acker, Baustelle) auf eine öffentliche Straße und verschmutzen diese erheblich. Wer ist für die Beseitigung dieses Verkehrshindernisses verantwortlich?",
+    "options_de": [
+      "Sie als Verursacher",
+      "Das zuständige Straßenbauamt",
+      "Die Anlieger dieses Straßenabschnitts"
+    ],
+    "correctAnswers_de": [
+      "Sie als Verursacher"
+    ],
+    "explanation_de": "Wenn Sie eine Straße aufgrund der Ausfahrt aus einem unbefestigten Gelände erheblich verschmutzen, dann müssen Sie als VerursacherIn diese säubern.",
+    "text_ar": "تنطلق بعربتك من أرض غير مستقرة (أرض زراعية، موقع بناء) إلى شارع عمومي وتخلف تلوثا كبيرا. من المسؤول عن إزالة هذه الأشياء التي تعيق حركة المرور؟",
+    "options_ar": [
+      "أنت باعتبارك من تسبب بها",
+      "مصلحة بناء الطرق المختصة",
+      "سكان هذا الجزء من الشارع"
+    ],
+    "correctAnswers_ar": [
+      "أنت باعتبارك من تسبب بها"
+    ],
+    "explanation_ar": "إذا قمت بتلويث طريق بشكل كبير بسبب مغادرة منطقة ترابية، فيجب عليك تنظيفه."
+  },
+  {
+    "id": "2.2.32-102",
+    "categoryId": "2.2.32",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do to avoid endangering others by equipment or load which has fallen off your vehicle?",
+    "options": [
+      "- remove the parts yourself",
+      "- secure the danger spot and immediately inform the road service or police",
+      "- proceed and inform the nearest municipal office"
+    ],
+    "correctAnswers": [
+      "- remove the parts yourself",
+      "- secure the danger spot and immediately inform the road service or police"
+    ],
+    "explanation": "You must immediately remove any objects from the roadway that have fallen down and endanger other road users. Secure the danger zone. If necessary, contact the police or road services.",
+    "text_de": "Was müssen Sie tun, um eine Gefährdung anderer durch von Ihrem Fahrzeug gefallene Ausrüstungs- oder Ladungsteile zu verhindern?",
+    "options_de": [
+      "- die Teile selbst beseitigen",
+      "- die Gefahrstelle absichern und umgehend Straßendienst oder Polizei verständigen",
+      "- weiterfahren und das nächste Ordnungsamt informieren"
+    ],
+    "correctAnswers_de": [
+      "- die Teile selbst beseitigen",
+      "- die Gefahrstelle absichern und umgehend Straßendienst oder Polizei verständigen"
+    ],
+    "explanation_de": "Sie müssen alle Gegenstände unverzüglich von der Fahrbahn entfernen, die heruntergefallen sind und nun andere Verkehrsteilnehmer gefährden. Sichern Sie die Gefahrenstelle ab. Verständigen Sie – soweit erforderlich – die Polizei oder den Straßendienst.",
+    "text_ar": "ما الذي يجب عليك فعله لتجنب تهديد سلامة الآخرين بسبب تساقط أو تطاير معدات أو أجزاء حمولة من سيارتك؟",
+    "options_ar": [
+      "- إزالة الأجزاء بنفسي",
+      "- تأمين مكان الخطر والاتصال فورا بخدمة المرور أو بالشرطة",
+      "- الاستمرار في السياقة وإخبار أقرب مصلحة للنظام العام"
+    ],
+    "correctAnswers_ar": [
+      "- إزالة الأجزاء بنفسي",
+      "- تأمين مكان الخطر والاتصال فورا بخدمة المرور أو بالشرطة"
+    ],
+    "explanation_ar": "على الفور يجب عليك إبعاد جميع الأجسام التي سقطت عن الطريق والتي تعرض مستخدمي الطريق الاخرين للخطر. كما يجب عليك تأمين مكان الخطر، وإذا لزم الأمر اتصل بالشرطة أو خدمة دعم الطرق."
+  },
+  {
+    "id": "2.2.32-203",
+    "categoryId": "2.2.32",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your vehicle has left a considerable amount of dirt on the carriageway, causing a risk to road traffic. What do you have to do?",
+    "options": [
+      "- clean up the dirt without delay",
+      "- properly indicate the point of danger until the cleaning has taken place",
+      "- do nothing if the point of danger is easily recognisable"
+    ],
+    "correctAnswers": [
+      "- clean up the dirt without delay",
+      "- properly indicate the point of danger until the cleaning has taken place"
+    ],
+    "explanation": "The following road users will thank you if you eliminate immediately the pollution and the danger point to the elimination doing sufficiently marked. In an easy recognition of the danger spot doing nothing is wrong.",
+    "text_de": "Sie haben mit Ihrem Fahrzeug die Fahrbahn erheblich verschmutzt, sodass der Verkehr gefährdet ist. Was müssen Sie tun?",
+    "options_de": [
+      "- die Verschmutzung unverzüglich beseitigen",
+      "- die Gefahrstelle bis zur Beseitigung ausreichend kenntlich machen",
+      "- bei leichter Erkennbarkeit der Gefahrstelle nichts tun"
+    ],
+    "correctAnswers_de": [
+      "- die Verschmutzung unverzüglich beseitigen",
+      "- die Gefahrstelle bis zur Beseitigung ausreichend kenntlich machen"
+    ],
+    "explanation_de": "Die nachfolgenden Verkehrsteilnehmer werden es dir danken, wenn du unverzüglich die Verschmutzung beseitigst und die Gefahrenstelle bis zur Beseitigung ausreichend kenntlich machst. Bei einer leichten Erkennbarkeit der Gefahrenstelle nichts zu tun ist falsch.",
+    "text_ar": "لقد تسببت من خلال مركبتك في اتساخ الطريق بقوة مما يعرض حركة السير للخطر. ما الذي يجب عليك فعله؟",
+    "options_ar": [
+      "- إزالة الاتساخات دون تأخير",
+      "- توضيح منطقة الاتساخات بشكل كافٍ حتى إزالتها",
+      "- عدم فعل أي شيء في حال إمكانية التعرف بسهولة على منطقة الخطر"
+    ],
+    "correctAnswers_ar": [
+      "- إزالة الاتساخات دون تأخير",
+      "- توضيح منطقة الاتساخات بشكل كافٍ حتى إزالتها"
+    ],
+    "explanation_ar": "ومستخدمي الطرق التالية شكرا لك إذا كنت قضاء فورا على التلوث ونقطة خطرا على القضاء القيام تميز بما فيه الكفاية. في سهولة التعرف على الخطر بقعة لا تفعل شيئا غير صحيح. - The following road users will thank you if you eliminate immediately the pollution and the danger point to the elimination doing sufficiently marked. In an easy recognition of the danger spot doing nothing is wrong. - Die nachfolgenden Verkehrsteilnehmer werden es dir danken, wenn du unverzüglich die Verschmutzung beseitigst und die Gefahrenstelle bis zur Beseitigung ausreichend kenntlich machst. Bei einer leichten Erkennbarkeit der Gefahrenstelle nichts zu tun ist falsch."
+  },
+  {
+    "id": "2.2.32-204",
+    "categoryId": "2.2.32",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "CE",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What do you have to do when exiting a construction site in your vehicle?",
+    "options": [
+      "- clean the tyres and the lighting systems",
+      "- remove any stones jammed into between twin tyres",
+      "- ensure that none of the load can fall off"
+    ],
+    "correctAnswers": [
+      "- clean the tyres and the lighting systems",
+      "- remove any stones jammed into between twin tyres",
+      "- ensure that none of the load can fall off"
+    ],
+    "explanation": "When leaving a construction site you should ensure that no charge can fall down and clean the tires and lighting equipment. Also remove jammed stones between the dual tires. All three answers are correct.",
+    "text_de": "Was müssen Sie tun, wenn Sie mit Ihrem Fahrzeug eine Baustelle verlassen?",
+    "options_de": [
+      "- die Reifen und Beleuchtungseinrichtungen säubern",
+      "- eingeklemmte Steine zwischen den Zwillingsreifen entfernen",
+      "- sicherstellen, dass keine Ladung herunterfallen kann"
+    ],
+    "correctAnswers_de": [
+      "- die Reifen und Beleuchtungseinrichtungen säubern",
+      "- eingeklemmte Steine zwischen den Zwillingsreifen entfernen",
+      "- sicherstellen, dass keine Ladung herunterfallen kann"
+    ],
+    "explanation_de": "Beim Verlassen einer Baustelle solltest du sicherstellen, dass keine Ladung herunterfallen kann und die Reifen und Beleuchtungseinrichtungen säubern. Außerdem eingeklemmte Steine zwischen den Zwillingsreifen entfernen. Alle 3 Antworten sind richtig.",
+    "text_ar": "ما الذي يجب عليك فعله عند مغادرة منطقة بناء بمركبتك؟",
+    "options_ar": [
+      "- أنظف الإطارات ووحدات الإضاءة",
+      "- أقوم بإبعاد الحجارة الملتصقة بين الإطارات الثنائيّة",
+      "- أتأكد من عدم احتماليّة سقوط حمولة"
+    ],
+    "correctAnswers_ar": [
+      "- أنظف الإطارات ووحدات الإضاءة",
+      "- أقوم بإبعاد الحجارة الملتصقة بين الإطارات الثنائيّة",
+      "- أتأكد من عدم احتماليّة سقوط حمولة"
+    ],
+    "explanation_ar": "عندما ترك موقع البناء يجب عليك التأكد من أن أي تهمة يمكن أن تسقط وتنظيف إطارات السيارات ومعدات الإضاءة. أيضا إزالة الحجارة المحشور بين الإطارات المزدوجة. جميع الأجوبة الثلاثة هي الصحيحة. - When leaving a construction site you should ensure that no charge can fall down and clean the tires and lighting equipment. Also remove jammed stones between the dual tires. All three answers are correct. - Beim Verlassen einer Baustelle solltest du sicherstellen, dass keine Ladung herunterfallen kann und die Reifen und Beleuchtungseinrichtungen säubern. Außerdem eingeklemmte Steine zwischen den Zwillingsreifen entfernen. Alle 3 Antworten sind richtig."
+  },
+  {
+    "id": "2.2.32-205",
+    "categoryId": "2.2.32",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "CE",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How should you behave when you leave a construction site with your vehicle?",
+    "options": [
+      "- clean the lighting equipment",
+      "- remove stones stuck between the twin tyres",
+      "- ensure that loaded bulk material is adequately covered"
+    ],
+    "correctAnswers": [
+      "- clean the lighting equipment",
+      "- remove stones stuck between the twin tyres",
+      "- ensure that loaded bulk material is adequately covered"
+    ],
+    "explanation": "When leaving a construction site, it is important to clean the lighting equipment to ensure that you are clearly visible to other road users and that road safety is not compromised. Removing stones trapped between the twin tires prevents them from being thrown out while driving, causing damage to other vehicles or causing accidents. In addition, loaded bulk material must be adequately covered to prevent material from falling onto the road while driving and thus posing a danger to following traffic. These measures serve to protect all road users and help prevent pollution and hazards in road traffic.",
+    "text_de": "Wie müssen Sie sich verhalten, wenn Sie mit Ihrem Fahrzeug eine Baustelle verlassen?",
+    "options_de": [
+      "- die Beleuchtungseinrichtungen säubern",
+      "- eingeklemmte Steine zwischen den Zwillingsreifen entfernen",
+      "- sicherstellen, dass geladenes Schüttgut ausreichend abgedeckt ist"
+    ],
+    "correctAnswers_de": [
+      "- die Beleuchtungseinrichtungen säubern",
+      "- eingeklemmte Steine zwischen den Zwillingsreifen entfernen",
+      "- sicherstellen, dass geladenes Schüttgut ausreichend abgedeckt ist"
+    ],
+    "explanation_de": "Beim Verlassen einer Baustelle ist es wichtig, die Beleuchtungseinrichtungen zu säubern, um sicherzustellen, dass du für andere Verkehrsteilnehmer gut sichtbar bist und die Verkehrssicherheit nicht beeinträchtigt wird. Das Entfernen von eingeklemmten Steinen zwischen den Zwillingsreifen verhindert, dass diese während der Fahrt herausgeschleudert werden und dadurch andere Fahrzeuge beschädigen oder Unfälle verursachen. Zudem muss geladenes Schüttgut ausreichend abgedeckt sein, um zu verhindern, dass während der Fahrt Material auf die Straße fällt und somit eine Gefahr für den nachfolgenden Verkehr darstellt. Diese Maßnahmen dienen dem Schutz aller Verkehrsteilnehmer und tragen dazu bei, Verschmutzungen und Gefährdungen im Straßenverkehr zu vermeiden.",
+    "text_ar": "كيف يجب عليك التصرف عند مغادرة موقع البناء بسيارتك؟",
+    "options_ar": [
+      "- أنظف وحدات الإضاءة",
+      "- أزيل الأحجار العالقة بين الإطارات المزدوجة",
+      "- أتأكد من التغطية الكافية للبضاعة السائبة المحملة"
+    ],
+    "correctAnswers_ar": [
+      "- أنظف وحدات الإضاءة",
+      "- أزيل الأحجار العالقة بين الإطارات المزدوجة",
+      "- أتأكد من التغطية الكافية للبضاعة السائبة المحملة"
+    ],
+    "explanation_ar": "عند مغادرة موقع البناء، من المهم تنظيف معدات الإضاءة للتأكد من أنك مرئي بوضوح لمستخدمي الطريق الآخرين وعدم المساس بالسلامة على الطريق. إن إزالة الحجارة العالقة بين الإطارين يمنع تناثرها أثناء القيادة مما يؤدي إلى تلف المركبات الأخرى أو التسبب في وقوع حوادث. بالإضافة إلى ذلك، يجب تغطية المواد السائبة المحملة بشكل مناسب لمنع سقوطها على الطريق أثناء القيادة وبالتالي تشكيل خطر على حركة المرور. تعمل هذه التدابير على حماية جميع مستخدمي الطريق وتساعد على منع التلوث والمخاطر في حركة المرور على الطرق."
+  },
+  {
+    "id": "2.2.32-401",
+    "categoryId": "2.2.32",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do to avoid soiling the roadway?",
+    "options": [
+      "Remove loose earth from the tyres before leaving the field",
+      "Clean working equipment before leaving the field",
+      "When it rains, only use truck tractors with twin tyres"
+    ],
+    "correctAnswers": [
+      "Remove loose earth from the tyres before leaving the field",
+      "Clean working equipment before leaving the field"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Was müssen Sie tun, um Fahrbahnverschmutzungen zu vermeiden?",
+    "options_de": [
+      "Vor dem Verlassen des Ackers lose Erde von den Reifen entfernen",
+      "Vor dem Verlassen des Feldes Arbeitsgeräte säubern",
+      "Bei Regen nur Zugmaschinen mit Zwillingsreifen benutzen"
+    ],
+    "correctAnswers_de": [
+      "Vor dem Verlassen des Ackers lose Erde von den Reifen entfernen",
+      "Vor dem Verlassen des Feldes Arbeitsgeräte säubern"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما الذي يجب فعله لتجنب إحداث تلوث على الطريق؟",
+    "options_ar": [
+      "قبل مغادرة الأرض الزراعية يجب إزالة الوحل من الإطارات",
+      "تنظيف أجهزة العمل قبل مغادرة الحقل",
+      "في حالة تساقط الأمطار يجب استعمال إطارات مزدوجة فقط للجرار"
+    ],
+    "correctAnswers_ar": [
+      "قبل مغادرة الأرض الزراعية يجب إزالة الوحل من الإطارات",
+      "تنظيف أجهزة العمل قبل مغادرة الحقل"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.32-402",
+    "categoryId": "2.2.32",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When driving your agricultural vehicle, you could not avoid soiling the roadway. What must you do?",
+    "options": [
+      "Take immediate measures to clean up the soiled area",
+      "Adequately mark the dangerous spot until the soilage is removed",
+      "Secure the dangerous spot by a warning triangle until the rain has washed the dirt away"
+    ],
+    "correctAnswers": [
+      "Take immediate measures to clean up the soiled area",
+      "Adequately mark the dangerous spot until the soilage is removed"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Bei Fahrten mit Ihrem landwirtschaftlichen Fahrzeug war eine Verschmutzung der Fahrbahn nicht zu vermeiden. Was müssen Sie tun?",
+    "options_de": [
+      "Unverzüglich für die Beseitigung der Verschmutzung sorgen",
+      "Die Gefahrstelle ausreichend kenntlich machen, bis die Verschmutzung beseitigt ist",
+      "Die Gefahrstelle durch Warndreieck absichern, bis Regen den Schmutz weggespült hat"
+    ],
+    "correctAnswers_de": [
+      "Unverzüglich für die Beseitigung der Verschmutzung sorgen",
+      "Die Gefahrstelle ausreichend kenntlich machen, bis die Verschmutzung beseitigt ist"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "لَمْ يكن من الممكن تجنب توسيخ الطريق أثناء قيادة آليتك الزراعية. ماذا يجب عليك أن تفعل؟",
+    "options_ar": [
+      "اتخاذ ما يلزم على الفور لإزالة الأوساخ عن الطريق",
+      "الإشارة إلى منطقة الخطر بوضوح كاف ريثما تتم إزالة الأوساخ",
+      "تأمين منطقة الخطر من خلال مثلث تحذير إلى أن تجرف الأمطار الأوساخ"
+    ],
+    "correctAnswers_ar": [
+      "اتخاذ ما يلزم على الفور لإزالة الأوساخ عن الطريق",
+      "الإشارة إلى منطقة الخطر بوضوح كاف ريثما تتم إزالة الأوساخ"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.32-403",
+    "categoryId": "2.2.32",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You have dirtied the public highway with your agricultural vehicle. This is endangering or impeding traffic. What do you have to do?",
+    "options": [
+      "- remove such dirt without delay",
+      "- adequately indicate the dirty area until the dirt can be removed",
+      "- always notifiy the office of public order of such soiling"
+    ],
+    "correctAnswers": [
+      "- remove such dirt without delay",
+      "- adequately indicate the dirty area until the dirt can be removed"
+    ],
+    "explanation": "Clean up the area and mark it visibly to eliminate a hazard.",
+    "text_de": "Sie haben mit Ihrem landwirtschaftlichen Fahrzeug öffentlichen Verkehrsraum verschmutzt. Der Verkehr wird dadurch gefährdet oder erschwert. Was müssen Sie tun?",
+    "options_de": [
+      "- eine solche Verschmutzung unverzüglich beseitigen",
+      "- den Bereich einer solchen Verschmutzung bis zur Beseitigung ausreichend kenntlich machen",
+      "- eine solche Verschmutzung immer dem Ordnungsamt melden"
+    ],
+    "correctAnswers_de": [
+      "- eine solche Verschmutzung unverzüglich beseitigen",
+      "- den Bereich einer solchen Verschmutzung bis zur Beseitigung ausreichend kenntlich machen"
+    ],
+    "explanation_de": "Bereinigen Sie den Bereich und markieren Sie ihn sichtbar um eine Gefährdung auszuschließen.",
+    "text_ar": "لوثت بجرارك الزراعي منطقة المرور العامة. ويسبب هذا خطرًا أو صعوبة في حركة المرور. ما الذي يجب عليك فعله؟",
+    "options_ar": [
+      "- أزيل هذا الاتساخ دون تأخير",
+      "- أوضح مكان الاتساخ بشكل كاف حتى التخلص منه",
+      "- أبلغ مصلحة النظام العام دائمًا بهذا الاتساخ"
+    ],
+    "correctAnswers_ar": [
+      "- أزيل هذا الاتساخ دون تأخير",
+      "- أوضح مكان الاتساخ بشكل كاف حتى التخلص منه"
+    ],
+    "explanation_ar": "تنظيف المنطقة ووضع علامة مرئية استبعاده تهديدا.\n\nClean up the area and mark visible exclude him a threat.\n\nBereinigen Sie den Bereich und markieren Sie ihn sichtbar um eine Gefährdung auszuschließen."
+  }
+]

@@ -1,0 +1,1099 @@
+[
+  {
+    "id": "2.4.41-001",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-001.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-001.png"
+    ],
+    "videoUrls": [],
+    "text": "What is correct from this traffic sign onwards?",
+    "options": [
+      "You may push your motorized bicycle",
+      "You may drive on slowly with your motorized bicycle",
+      "You may proceed with your motorized bicycle when the engine is switched off"
+    ],
+    "correctAnswers": [
+      "You may push your motorized bicycle"
+    ],
+    "explanation": "This sign indicates that no vehicles can proceed, you therefore cannot ride your motorized bicycle but can still push it",
+    "text_de": "Was ist ab diesem Verkehrszeichen richtig?",
+    "options_de": [
+      "Ich darf mein Mofa schieben",
+      "Ich darf mit dem Mofa langsam weiterfahren",
+      "Ich darf mit dem Mofa bei abgestelltem Motor weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Ich darf mein Mofa schieben"
+    ],
+    "explanation_de": "Dieses Zeichen zeigt an, dass keine Fahrzeuge fahren können, Sie können also nicht mit Ihrem motorisierten Fahrrad fahren, können es aber trotzdem schieben.",
+    "text_ar": "ما الذي ينبغي فعله عند مشاهدة هذه الإشارة؟",
+    "options_ar": [
+      "يمكنني دفع الدراجة بمحرك",
+      "أستطيع مواصلة السير بالدراجة بمحرك بسرعة منخفضة",
+      "أواصل السير بالدراجة بمحرك مع إيقاف تشغيل المحرك"
+    ],
+    "correctAnswers_ar": [
+      "يمكنني دفع الدراجة بمحرك"
+    ],
+    "explanation_ar": "يشير هذا علامة على أن أي مركبات يمكن المضي قدما، لذلك لا يمكن أن تركب دراجتك بمحركات ولكن لا يزال ادفعه - This sign indicates that no vehicles can proceed, you therefore cannot ride your motorized bicycle but can still push it - Dieses Zeichen zeigt an, dass keine Fahrzeuge fahren können, Sie können also nicht mit Ihrem motorisierten Fahrrad fahren, können es aber trotzdem schieben."
+  },
+  {
+    "id": "2.4.41-002",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1E"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-002.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-002.png"
+    ],
+    "videoUrls": [],
+    "text": "To what does the \"12 t\" refer on this traffic sign?",
+    "options": [
+      "- of the vehicle including load",
+      "- of the vehicle excluding load",
+      "- of the load excluding the vehicle"
+    ],
+    "correctAnswers": [
+      "- of the vehicle including load"
+    ],
+    "explanation": "The total mass (12 t) refers to the vehicle including charge.",
+    "text_de": "Worauf bezieht sich bei diesem Verkehrszeichen die Angabe „12 t“?",
+    "options_de": [
+      "- des Fahrzeugs mit Ladung",
+      "- des Fahrzeugs ohne Ladung",
+      "- der Ladung ohne das Fahrzeug"
+    ],
+    "correctAnswers_de": [
+      "- des Fahrzeugs mit Ladung"
+    ],
+    "explanation_de": "Die Gesamtmasse (12 t) bezieht sich auf das Fahrzeug inklusiv Ladung.",
+    "text_ar": "علام يعود بيان \"12 طن\" في هذه الإشارة المرورية؟",
+    "options_ar": [
+      "- المركبة مع حمولتها",
+      "- المركبة بدون حمولتها",
+      "- الحمولة دون المركبة"
+    ],
+    "correctAnswers_ar": [
+      "- المركبة مع حمولتها"
+    ],
+    "explanation_ar": "تشير الكتلة الإجمالية (12 ر) للمركبة بما في ذلك رسوم. - The total mass (12 t) refers to the vehicle including charge. - Die Gesamtmasse (12 t) bezieht sich auf das Fahrzeug inklusiv Ladung."
+  },
+  {
+    "id": "2.4.41-003",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "C1E",
+      "DE"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-003.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-003.png"
+    ],
+    "videoUrls": [],
+    "text": "On your 10 m-long vehicle, the load is projecting 60 cm over the vehicle’s rear edge. What applies to you when this traffic sign is displayed?",
+    "options": [
+      "- not drive into a street displaying this sign, because, taken together, the vehicle and load are longer than 10 m",
+      "- drive into a street displaying this sign, if the load is specially marked",
+      "- drive into a street displaying this sign, because the load does not have to be taken into consideration"
+    ],
+    "correctAnswers": [
+      "- not drive into a street displaying this sign, because, taken together, the vehicle and load are longer than 10 m"
+    ],
+    "explanation": "The length of your truck is described as 10.6 m. (10 m + 60 cm truck of the load) which dominates. That's why you must not enter this road as a whole, the length of your truck 10.6 m.",
+    "text_de": "Bei Ihrem Kraftfahrzeug von 10 m Länge ragt die Ladung 60 cm über die hintere Fahrzeugbegrenzung hinaus. Was gilt für Sie bei diesem Verkehrszeichen?",
+    "options_de": [
+      "- nicht einfahren, weil Kraftfahrzeug und Ladung länger als 10 m sind",
+      "- einfahren, wenn die Ladung besonders gekennzeichnet ist",
+      "- einfahren, weil die Ladung nicht berücksichtigt werden muss"
+    ],
+    "correctAnswers_de": [
+      "- nicht einfahren, weil Kraftfahrzeug und Ladung länger als 10 m sind"
+    ],
+    "explanation_de": "Die Länge deines Lkw beträgt wie beschrieben 10,6 m. (10 m Lkw + 60 cm der Ladung) die überragt. Deswegen darfst du in diese Straße nicht einfahren denn insgesamt beträgt die Länge deines Lkw 10,6 m.",
+    "text_ar": "في مركبتك البالغ طولها 10 متر تتجاوز الحمولة الحدود الخلفية للمركبة بمقدار 60 سنتيمتر. ما الذي يسري بالنسبة لك مع هذه العلامة المرورية؟",
+    "options_ar": [
+      "- لا يجوز لي الدخول لأن طول المركبة والشارع أكبر من 10 متر",
+      "- يجوز لي الدخول إذا كانت الحمولة تحمل علامة خاصة",
+      "- يجوز لي الدخول لأنه لا يجب أخذ الحمولة بعين الاعتبار"
+    ],
+    "correctAnswers_ar": [
+      "- لا يجوز لي الدخول لأن طول المركبة والشارع أكبر من 10 متر"
+    ],
+    "explanation_ar": "يوصف طول شاحنة الخاص بك كما 10.6 متر. (10 م الشاحنة + 60 سم من الحمل) الذي يهيمن. لهذا السبب يجب أن لا يدخل هذا الطريق ككل، وطول الخاص بك شاحنة 10.6 متر. - The length of your truck is described as 10.6 m. (10 m + 60 cm truck of the load) which dominates. That's why you must not enter this road as a whole, the length of your truck 10.6 m. - Die Länge deines Lkw beträgt wie beschrieben 10,6 m. (10 m Lkw + 60 cm der Ladung) die überragt. Deswegen darfst du in diese Straße nicht einfahren denn insgesamt beträgt die Länge deines Lkw 10,6 m."
+  },
+  {
+    "id": "2.4.41-004-M",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.4.41-004-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.4.41-004-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You are driving on this motorway. What is the right course of action?",
+    "options": [
+      "I move into the right-hand lane",
+      "I only use the left-hand lane if there is a breakdown",
+      "I remain in my current lane"
+    ],
+    "correctAnswers": [
+      "I move into the right-hand lane"
+    ],
+    "explanation": "In principle, the right-hand driving rule applies on motorways. You are therefore obliged to drive in the right-hand lane unless you want to overtake. There is no one in front of you to overtake.\nThe left lane is closed. You may not use it under any circumstances. Not even if you have a breakdown.",
+    "text_de": "Sie fahren auf dieser Autobahn. Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich wechsle auf den rechten Fahrstreifen",
+      "Ich befahre den linken Fahrstreifen nur im Falle einer Panne",
+      "Ich bleibe auf meinem jetzigen Fahrstreifen"
+    ],
+    "correctAnswers_de": [
+      "Ich wechsle auf den rechten Fahrstreifen"
+    ],
+    "explanation_de": "Grundsätzlich gilt auf Autobahnen das Rechtsfahrgebot. Du bist also dazu verpflichtet auf dem rechten Fahrstreifen zu fahren, sofern du nicht überholen möchtest. Vor dir ist niemand zum Überholen.\nDer linke Fahrstreifen ist gesperrt. Ihn darfst du in keinem Fall befahren. Auch nicht wenn du eine Panne hast.",
+    "text_ar": "تقود في هذا الطريق السريع. كيف تتصرف بالشكل الصحيح؟",
+    "options_ar": [
+      "أنتقل إلى حارة السير اليمنى",
+      "أقود في حارة السير اليسرى فقط في حالة وجود عطل",
+      "أظل في حارة السير الحالية لي"
+    ],
+    "correctAnswers_ar": [
+      "أنتقل إلى حارة السير اليمنى"
+    ],
+    "explanation_ar": "من حيث المبدأ ، تنطبق قاعدة القيادة اليمنى على الطرق السريعة. لذلك فأنت ملزم بالقيادة في المسلك الأيمن ما لم ترغب في التجاوز. لا يوجد أحد أمامك للتجاوز.\nالحارة اليسرى مغلقة. لا يجوز لك استخدامه تحت أي ظرف من الظروف. ولا حتى لو كان لديك عطل ."
+  },
+  {
+    "id": "2.4.41-005-M",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/2.4.41-005-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/2.4.41-005-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/2.4.41-005-M.mp4"
+    ],
+    "text": "What is the right behaviour now?",
+    "options": [
+      "I accelerate",
+      "I maintain my speed",
+      "I only accelerate when the speed limit is removed by a road sign"
+    ],
+    "correctAnswers": [
+      "I accelerate"
+    ],
+    "explanation": "You are allowed to accelerate because you have passed the construction site with the speed limit, moved back into the correct lane and the road in front of you is clear.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich beschleunige",
+      "Ich behalte meine Geschwindigkeit bei",
+      "Ich beschleunige erst, wenn die Geschwindigkeitsbegrenzung durch ein Verkehrszeichen aufgehoben wird"
+    ],
+    "correctAnswers_de": [
+      "Ich beschleunige"
+    ],
+    "explanation_de": "Du darfst beschleunigen, da du die Baustelle mit der Geschwindigkeitsbeschränkung passiert hast, zurück auf die richtige Fahrspur gewechselt bist und die Straße vor dir frei ist.",
+    "text_ar": "كيف تتصرّف بشكل صحيح الآن؟",
+    "options_ar": [
+      "أزيد السرعة",
+      "أحافظ على سرعتي",
+      "لا أزيد السرعة إلا في حالة زيادة حد السرعة المسموح به عن طريق علامة مرورية"
+    ],
+    "correctAnswers_ar": [
+      "أزيد السرعة"
+    ],
+    "explanation_ar": "يُسمح لك بزيادة السرعة لأنك تجاوزت موقع البناء بالحد الأقصى للسرعة، ورجعت إلى المسار الصحيح وأصبح الطريق أمامك خاليًا."
+  },
+  {
+    "id": "2.4.41-101",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-101.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-101.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you remember when you see this traffic sign?",
+    "options": [
+      "Use snow-chains",
+      "Maximum permissible speed 50 km/h",
+      "Track-vehicles have priority"
+    ],
+    "correctAnswers": [
+      "Use snow-chains",
+      "Maximum permissible speed 50 km/h"
+    ],
+    "explanation": "This traffic sign indicates that the following route can only be used with snow chains. Driving without snow chains is prohibited. The maximum speed with snow chains is 50 km/h. Pay attention to noises. If you hear something or if your car is twitchy you should stop and check the chains. This sign has nothing to do with track vehicles.",
+    "text_de": "Was müssen Sie bei diesem Verkehrszeichen beachten?",
+    "options_de": [
+      "Schneeketten benutzen",
+      "Zulässige Höchstgeschwindigkeit 50 km/h",
+      "Kettenfahrzeuge haben Vorfahrt"
+    ],
+    "correctAnswers_de": [
+      "Schneeketten benutzen",
+      "Zulässige Höchstgeschwindigkeit 50 km/h"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen weist darauf hin, dass die nachfolgende Strecke nur mit Schneeketten befahrbar ist. Das Einfahren ohne Schneeketten ist verboten. Die zulässige Höchstgeschwindigkeit mit Schneeketten beträgt 50 km/h. Achten Sie auf Geräusche. Bei Geräuschentwicklung oder unruhigem Lauf sollten Sie anhalten und die Ketten überprüfen. Mit Kettenfahrzeugen hat dieses Zeichen nicht zu tun.",
+    "text_ar": "ما الذي ينبغي مراعاته عند رؤية هذه الإشارة؟",
+    "options_ar": [
+      "استخدام سلاسل الثلج",
+      "السرعة القصوى المسموح بها هي 50 كلم في الساعة",
+      "تعطى الأسبقية للعربات المجنزرة"
+    ],
+    "correctAnswers_ar": [
+      "استخدام سلاسل الثلج",
+      "السرعة القصوى المسموح بها هي 50 كلم في الساعة"
+    ],
+    "explanation_ar": "تشير تلك اللوحة الإرشادية إلى أن الطريق اللاحق مغطى بالجليد. وهنا لا يُسمح بمواصلة السير في وجود قطع الجليد. وتكون السرعة المقررة عند وجود جليد تساوي 50 كم/س. انتبه لوجود صوت، فعند وجود صوت أو دوران غير هادئ يجب عليك التوقف وفحص الجنزير. ولا علاقة بين تلك الهلامة والمركبات المجنزرة."
+  },
+  {
+    "id": "2.4.41-102",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-102.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-102.png"
+    ],
+    "videoUrls": [],
+    "text": "Which traffic sign refers to the permissible total mass?",
+    "options": [],
+    "correctAnswers": [
+      "2"
+    ],
+    "explanation": "As a car driver you should note that this traffic sign can be read in two ways. On the one hand, t 'stands for tons and thus refers to the actual weight. However, the traffic sign may also refer to the permissible total weight if the 't' is additionally marked by a white symbol.",
+    "text_de": "Welches Verkehrszeichen bezieht sich auf die zulässige Gesamtmasse?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "2"
+    ],
+    "explanation_de": "Handelt es sich um das Gewicht in Tonnen \"t\" im Hauptschild, so ist die tatsächliche Masse des Fahrzeugs gemeint. Handelt es sich jedoch um eine Abbildung von einem Fahrzeug ggf. mit einem Zusatzschild handelt es sich um das zulässige Gesamtgewicht, einschließlich Anhänger und Zugmaschinen.",
+    "text_ar": "ما هي الإشارة المرورية التي تشيرإلى الوزن الكلي المرخّص؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "2"
+    ],
+    "explanation_ar": "يجب عليك كقائد سيارة ملاحظة أنه يمكن قراءة علامة المرور هذه بطريقتين. من ناحية يرمز حرف t إلى عدد الأطنان ، وبالتالي يشير إلى الوزن الفعلي. غير أنه عند إضافة علامة بيضاء إلى حرف \"t\" فإنه يشير بذلك إلى الوزن الكلي المسموح به."
+  },
+  {
+    "id": "2.4.41-103",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-103.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-103.png"
+    ],
+    "videoUrls": [],
+    "text": "Which traffic sign refers to the actual mass?",
+    "options": [],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "If the symbol 't' for tons is in the traffic sign, it refers to the actual weight. The actual weight is calculated from the empty weight of the vehicle plus the current load. The empty weight of the vehicle is noted in the vehicle documents. As a car driver, you are required to know the weight of your vehicle.",
+    "text_de": "Welches Verkehrszeichen bezieht sich auf die tatsächliche Masse?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "1"
+    ],
+    "explanation_de": "Handelt es sich um das Gewicht in Tonnen \"t\" im Hauptschild, so ist die tatsächliche Masse des Fahrzeugs gemeint. Handelt es sich jedoch um eine Abbildung von einem Fahrzeug ggf. mit einem Zusatzschild handelt es sich um das zulässige Gesamtgewicht, einschließlich Anhänger und Zugmaschinen.",
+    "text_ar": "ما هي الإشارة المرورية التي تشير إلى الوزن الفعلي؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "1"
+    ],
+    "explanation_ar": "عندما يوجد حرف 't' الذي يشير إلى الطن في إشارة المرور، فإن الأمر يتعلق بالوزن الفعلي. يتم حساب الوزن الفعلي من خلال الوزن الفارغ للسيارة بالإضافة إلى الحمولة الحالية. كما يوجد الوزن الفارغ للسيارة مدونا في مستندات المركبة. ويجب عليك كقائد سيارة معرفة وزن سيارتك."
+  },
+  {
+    "id": "2.4.41-104",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-104.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-104.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are prohibited from using a road sign-posted like this?",
+    "options": [
+      "- with an actual axle weight exceeding 2 t",
+      "- with a permissible axle weight exceeding 2 t",
+      "- with a permissible total weight not exceeding 2 t"
+    ],
+    "correctAnswers": [
+      "- with an actual axle weight exceeding 2 t"
+    ],
+    "explanation": "The traffic sign prohibits vehicles from traveling on the route that exceed the weight indicated on the traffic sign. The weight specification refers to the actual axle load. It must not be exceeded. The red round circle in the traffic sign always indicates a ban.",
+    "text_de": "Für welche Fahrzeuge ist das Befahren einer so beschilderten Straße verboten?",
+    "options_de": [
+      "- tatsächliche Achslast 2 t überschreitet",
+      "- zulässige Achslast 2 t überschreitet",
+      "- zulässige Gesamtmasse 2 t nicht überschreitet"
+    ],
+    "correctAnswers_de": [
+      "- tatsächliche Achslast 2 t überschreitet"
+    ],
+    "explanation_de": "Das Verkehrszeichen verbietet das Befahren der Strecke für Fahrzeuge, die das im Verkehrsschild angegebene Gewicht überschreiten. Die Gewichtsangabe bezieht sich dabei auf die tatsächliche Achslast. Sie darf nicht überschritten werden. Der rote runde Kreis im Verkehrszeichen weist immer auf ein Verbot hin.",
+    "text_ar": "ما هي العربات التي لا يسمح لها باجتياز الشوارع والطرق التي تحمل هذه الإشارات المرورية؟",
+    "options_ar": [
+      "- تتجاوز حمولة محورها الفعلي 2 طن",
+      "- يتجاوز وزن حمولة المحور المسموح به 2 طن",
+      "- لا يتجاوز الوزن الكلي المسموح به لها 2 طن"
+    ],
+    "correctAnswers_ar": [
+      "- تتجاوز حمولة محورها الفعلي 2 طن"
+    ],
+    "explanation_ar": "تمنع الإشارة مرور المركبات على طريق يزيد وزنها عن الوزن المبين في الإشارة. تشير مواصفات الوزن إلى حمل المحور الفعلي. يجب ألا يتم تجاوزه. تشير الدائرة الحمراء المستديرة في إشارة المرور دائمًا إلى الحظر."
+  },
+  {
+    "id": "2.4.41-105",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-105.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-105.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "A prohibition for vehicles more than 2 m wide including load",
+      "A roadway 2 m wide",
+      "You must keep a lateral distance of at least 2 m from other vehicles"
+    ],
+    "correctAnswers": [
+      "A prohibition for vehicles more than 2 m wide including load"
+    ],
+    "explanation": "The traffic sign \"Width Limit including load\" indicates road constrictions and bottlenecks on the subsequent section of the road. The track is not passable for vehicles that are wider than indicated on the sign including their cargo. In this case, the permissible width is 2 m.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf ein Verbot für Fahrzeuge, deren Breite einschließlich Ladung 2 m überschreitet",
+      "Auf eine Fahrbahn von 2 m Breite",
+      "Auf einen vorgeschriebenen Seitenabstand von mindestens 2 m zu anderen Fahrzeugen"
+    ],
+    "correctAnswers_de": [
+      "Auf ein Verbot für Fahrzeuge, deren Breite einschließlich Ladung 2 m überschreitet"
+    ],
+    "explanation_de": "Das Verkehrszeichen „Verbot für Fahrzeuge über die angegebene Breite einschließlich Ladung“ weist auf Fahrbahnverengungen und Engpässe auf dem nachfolgenden Abschnitt der Straße hin. Die Strecke ist nicht passierbar für Fahrzeuge, die inklusive Ladung breiter sind als auf dem Schild angegeben. In diesem Fall beträgt die zulässige Breite 2 m.",
+    "text_ar": "إلام تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "إلى حظر مرور المركبات التي يتجاوز عرضها مع حمولتها مترين",
+      "إلى طريق بعرض مترين",
+      "إلى وجوب الحفاظ على بعد جانبي عن مركبات الأخرى لا يقل عن مترين"
+    ],
+    "correctAnswers_ar": [
+      "إلى حظر مرور المركبات التي يتجاوز عرضها مع حمولتها مترين"
+    ],
+    "explanation_ar": "تشير اللوحة الإرشادية \"منع سير المركبات ذات العرض الواسع أو الحمولة الزائدة\" إلى ضيق الحارة المرورية ووجود ممر ضيق في الجزء التالي من الطريق. الطريق غير ممهد لسير المركبات التي يكون عرض حمولتها زائدا عن المقرر. في هذه الحالة يكون العرض المسموح به 2 متر."
+  },
+  {
+    "id": "2.4.41-106",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-106.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-106.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles can cause serious accidents when this traffic sign is ignored?",
+    "options": [
+      "Length 8 m, width 2.5 m, height 4 m",
+      "Length 10 m, width 3.9 m, height 3 m",
+      "Length 4 m, width 2.5 m, height 2.5 m"
+    ],
+    "correctAnswers": [
+      "Length 8 m, width 2.5 m, height 4 m"
+    ],
+    "explanation": "This traffic sign is aimed at trucks and warns of height-limited passages - in front of tunnels, bridge constructions or heavy current overhead wires of trams. The height limit is indicated by the black triangles, here it is 3.8 m. If a vehicle higher than 3.8 m ignores this sign, serious accidents may occur. The truck may get caught or stuck in the overhead wires or the underpass. Length and width are not relevant.",
+    "text_de": "Durch welche Fahrzeuge können bei Missachtung dieses Verkehrszeichens schwere Unfälle entstehen?",
+    "options_de": [
+      "Länge 8 m, Breite 2,5 m, Höhe 4 m",
+      "Länge 10 m, Breite 3,9 m, Höhe 3 m",
+      "Länge 4 m, Breite 2,5 m, Höhe 2,5 m"
+    ],
+    "correctAnswers_de": [
+      "Länge 8 m, Breite 2,5 m, Höhe 4 m"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen richtet sich an Lkws und warnt vor höhenbegrenzten Durchfahrten – vor Tunneln, Brückenkonstruktionen oder Starkstrom-Oberleitungen von Straßenbahnen. Die Höhenbegrenzung wird durch die schwarzen Dreiecke angezeigt, sie beträgt hier 3,8 m. Ignoriert ein Fahrzeug mit einer Höhe über 3,8 m dieses Schild, kann es zu schweren Unfällen kommen. Der Lkw kann in den Oberleitungen oder der Unterführung hängen oder stecken bleiben. Länge und Breite sind nicht relevant.",
+    "text_ar": "ما هي العربات التي يمكن أن تتسبب في حوادث خطيرة عند عدم احترام هذه العلامة المرورية؟",
+    "options_ar": [
+      "الطول 8 أمتار، العرض مترين ونصف، العلو 4 أمتار",
+      "الطول 10 أمتار، العرض 3,9 أمتار، العلو 3 أمتار",
+      "الطول 4 أمتار، العرض مترين ونصف، العلو مترين ونصف"
+    ],
+    "correctAnswers_ar": [
+      "الطول 8 أمتار، العرض مترين ونصف، العلو 4 أمتار"
+    ],
+    "explanation_ar": "هذه اللوحة الإرشادية تخص الشاحنات وتحذر من السماح بارتفاع محدود للمركبات- قبل الأنفاق، أبنية الجسور، أو كهرباء الجهد العالي- وكهرباء الضغط العالي الخاصة بالترام. يتم الإشارة إلى الارتفاع المحدود عن طريق المثلث الأسود، وهو يبلغ هنا 3,8 متر. وإذا تجاهلت مركبة يتخطى ارتفاعها 3,8 هذه اللوحة، قد يصل الأمر إلى حادث مروع. قد تنحشر الشاحنة في الجهد العالي أو المسار السفلي. لأن الطول والعرض غير مناسبين."
+  },
+  {
+    "id": "2.4.41-107",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-107.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-107.png"
+    ],
+    "videoUrls": [],
+    "text": "With which vehicles are you not allowed to drive on a road sign-posted like this?",
+    "options": [
+      "Car with caravan trailer, total length of the combination 11 m",
+      "Tractor with trailer, total length of the combination 12 m",
+      "Truck with a length of 9 m including load"
+    ],
+    "correctAnswers": [
+      "Car with caravan trailer, total length of the combination 11 m",
+      "Tractor with trailer, total length of the combination 12 m"
+    ],
+    "explanation": "The red round circle in the traffic sign always indicates a ban. Vehicles whose actual length exceeds 10 m may not drive on this road. Even vehicles with trailers whose total length exceeds 10 m may not continue on this road. This indicates road conditions that are not passable with longer vehicles.",
+    "text_de": "Mit welchen Fahrzeugen dürfen Sie eine so gekennzeichnete Straße nicht befahren?",
+    "options_de": [
+      "Pkw mit Wohnanhänger, Gesamtlänge des Zuges 11 m",
+      "Traktor mit Anhänger, Gesamtlänge des Zuges 12 m",
+      "Lkw mit einer Länge von 9 m einschließlich Ladung"
+    ],
+    "correctAnswers_de": [
+      "Pkw mit Wohnanhänger, Gesamtlänge des Zuges 11 m",
+      "Traktor mit Anhänger, Gesamtlänge des Zuges 12 m"
+    ],
+    "explanation_de": "Der rote runde Kreis im Verkehrszeichen deutet immer auf ein Verbot hin. Fahrzeuge, deren tatsächliche Länge 10 m übersteigt, dürfen diese Straße nicht befahren. Auch Fahrzeuge mit Anhänger, deren Gesamtlänge 10 m überschreitet, dürfen auf dieser Straße nicht weiterfahren. Dies deutet auf Straßenverhältnisse hin, die mit längeren Fahrzeugen nicht befahrbar sind.",
+    "text_ar": "ما هي المركبات التي لا يسمح لها بالسير على الطرق التي تحمل هذه العلامة؟",
+    "options_ar": [
+      "السيارات التي تقطر مقطورة منزل متنقل بحيث يبلغ طولها الكلي 11 مترا",
+      "جرار بمقطورة، يبلغ الطول الإجمالي للكل 12 مترا",
+      "الشاحنات بطول 9 أمتار بما في ذلك الحمولة"
+    ],
+    "correctAnswers_ar": [
+      "السيارات التي تقطر مقطورة منزل متنقل بحيث يبلغ طولها الكلي 11 مترا",
+      "جرار بمقطورة، يبلغ الطول الإجمالي للكل 12 مترا"
+    ],
+    "explanation_ar": "تشير الدائرة الحمراء في اللافتات الإرشادية دائما إلى المنع. فالمركبات التي يزيد طولها عن 10 أمتار لا يُسمح لها بالمرور في هذا الشارع. وكذلك المركبات المزودة بقاطرة يتخطى طولها 10 متر غير مسموح لها بالمرور في هذا الشارع. ويسري ذلك على الشوارع غير المجهزة لسير المركبات الطويلة."
+  },
+  {
+    "id": "2.4.41-108",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.4.41-108.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.4.41-108.png"
+    ],
+    "videoUrls": [],
+    "text": "What vehicles may you overtake when this traffic sign is displayed?",
+    "options": [
+      "No vehicles",
+      "Single-track vehicles",
+      "Multi-track vehicles"
+    ],
+    "correctAnswers": [
+      "No vehicles"
+    ],
+    "explanation": "You are not allowed to overtake, neither single nor multi-lane vehicles.",
+    "text_de": "Welche Fahrzeuge dürfen Sie bei diesem Verkehrszeichen überholen?",
+    "options_de": [
+      "Keine Fahrzeuge",
+      "Einspurige Fahrzeuge",
+      "Mehrspurige Fahrzeuge"
+    ],
+    "correctAnswers_de": [
+      "Keine Fahrzeuge"
+    ],
+    "explanation_de": "Du darfst nicht überholen, weder ein- noch mehrspurige Fahrzeuge.",
+    "text_ar": "ما هي المركبات التي يجوز لك تجاوزها عند وجود هذه العلامة المرورية؟",
+    "options_ar": [
+      "عدم تجاوز أي مركبات",
+      "المركبات أحادية حارة السير",
+      "المركبات متعددة حارة السير"
+    ],
+    "correctAnswers_ar": [
+      "عدم تجاوز أي مركبات"
+    ],
+    "explanation_ar": "لا يُسمح لك بالتجاوز ، لا المركبات الفردية ولا متعددة المسارات."
+  },
+  {
+    "id": "2.4.41-109",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.4.41-109.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.4.41-109.png"
+    ],
+    "videoUrls": [],
+    "text": "What motor vehicles are subject to the no-overtaking rule indicated by this sign?",
+    "options": [
+      "Coaches or buses",
+      "Single-track motor vehicles",
+      "Cars without trailers"
+    ],
+    "correctAnswers": [
+      "Coaches or buses"
+    ],
+    "explanation": "This traffic sign prescribes a ban on overtaking for motor vehicles with a permissible total weight of more than 3.5 t. The additional sign also prescribes overtaking for buses and cars WITH trailers.",
+    "text_de": "Für welche Kraftfahrzeuge gilt das so gekennzeichnete Überholverbot?",
+    "options_de": [
+      "Für Kraftomnibusse",
+      "Für einspurige Kraftfahrzeuge",
+      "Für Pkws ohne Anhänger"
+    ],
+    "correctAnswers_de": [
+      "Für Kraftomnibusse"
+    ],
+    "explanation_de": "Dieses Verkehrsschild schreibt ein Überholverbot für Kraftfahrzeuge mit einem zulässigen Gesamtgewicht von über 3,5 t vor. Das Zusatzzeichen schreibt auch Omnibussen und Pkws MIT Anhängern das Überholen vor.",
+    "text_ar": "ما هي السيارات التي يُطبق عليها حظر التجاوز المحدد بهذه العلامة المرورية؟",
+    "options_ar": [
+      "الحافلات",
+      "السيارات أحادية حارة السير",
+      "سيارات الركوب بلا مقطورة"
+    ],
+    "correctAnswers_ar": [
+      "الحافلات"
+    ],
+    "explanation_ar": "تنص هذه الإشارة على حظر التجاوز للسيارات التي يزيد وزنها الإجمالي المسموح به عن 3.5 طن. تشير اللافتة الإضافية أيضًا إلى التجاوز للحافلات والسيارات مع المقطورات."
+  },
+  {
+    "id": "2.4.41-201",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-201.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-201.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are prohibited from using a road sign-posted like this?",
+    "options": [
+      "Trucks with a permissible total mass exceeding 3.5 t",
+      "Truck tractors",
+      "Cars with trailers"
+    ],
+    "correctAnswers": [
+      "Trucks with a permissible total mass exceeding 3.5 t",
+      "Truck tractors"
+    ],
+    "explanation": "The road marked on the sign you darst not drive when you are driving tractors or trucks t with a maximum mass of more than 3.5. Cars with trailers are allowed to drive here.",
+    "text_de": "Welche Fahrzeuge dürfen eine so gekennzeichnete Straße nicht befahren?",
+    "options_de": [
+      "Lkws mit einer zulässigen Gesamtmasse über 3,5 t",
+      "Zugmaschinen",
+      "Pkws mit Anhänger"
+    ],
+    "correctAnswers_de": [
+      "Lkws mit einer zulässigen Gesamtmasse über 3,5 t",
+      "Zugmaschinen"
+    ],
+    "explanation_de": "Die auf dem Schild gekennzeichnete Straße darst du nicht befahren, wenn du Zugmaschinen oder Lkws mit einer zulässigen Gesamtmasse von über 3,5 t fährst. Pkw mit Anhänger dürfen hier fahren.",
+    "text_ar": "أي المركبات لا يُسمح لها بالسير على الشوارع المشار إليها كما هو موضّح هنا؟",
+    "options_ar": [
+      "الشاحنات التي يزيد وزنها الكلي المرخّص عن 3,5 طن",
+      "القاطرات",
+      "السيارات الشخصية التي تجر مقطورات وراءها"
+    ],
+    "correctAnswers_ar": [
+      "الشاحنات التي يزيد وزنها الكلي المرخّص عن 3,5 طن",
+      "القاطرات"
+    ],
+    "explanation_ar": "الطريق وضع علامة على التوقيع لك darst لا تدفع عندما كنت تقود السيارة جرارات أو شاحنات ر مع كتلة أقصى أكثر من 3.5. ويسمح للسيارات مع مقطورة لدفع هنا. - The road marked on the sign you darst not drive when you are driving tractors or trucks t with a maximum mass of more than 3.5. Cars with trailers are allowed to drive here. - Die auf dem Schild gekennzeichnete Straße darst du nicht befahren, wenn du Zugmaschinen oder Lkws mit einer zulässigen Gesamtmasse von über 3,5 t fährst. Pkw mit Anhänger dürfen hier fahren."
+  },
+  {
+    "id": "2.4.41-202",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-202.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-202.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles must keep the minimum distance of 70 m here?",
+    "options": [
+      "Trucks with a permissible total mass exceeding 3.5 t",
+      "Truck tractors",
+      "Cars"
+    ],
+    "correctAnswers": [
+      "Trucks with a permissible total mass exceeding 3.5 t",
+      "Truck tractors"
+    ],
+    "explanation": "Both tractors and trucks t with a maximum mass of more than 3.5. Map for these special rules. Cars are not included.",
+    "text_de": "Welche Fahrzeuge müssen hier den Mindestabstand von 70 m einhalten?",
+    "options_de": [
+      "Lkws mit einer zulässigen Gesamtmasse über 3,5 t",
+      "Zugmaschinen",
+      "Pkws"
+    ],
+    "correctAnswers_de": [
+      "Lkws mit einer zulässigen Gesamtmasse über 3,5 t",
+      "Zugmaschinen"
+    ],
+    "explanation_de": "Sowohl Zugmaschinen als auch Lkw mit einer zulässigen Gesamtmasse von über 3,5 t. Den für diese gelten besondere Regelungen. Pkw gehören nicht dazu.",
+    "text_ar": "ما هي المركبات التي يجب عليها هنا الاحتفاظ بمسافة 70 مترا على الأقل؟",
+    "options_ar": [
+      "الشاحنات التي يتجاوز وزنها الكلي المسموح به 3,5 طنا",
+      "الجرارات",
+      "السيارات الخاصة"
+    ],
+    "correctAnswers_ar": [
+      "الشاحنات التي يتجاوز وزنها الكلي المسموح به 3,5 طنا",
+      "الجرارات"
+    ],
+    "explanation_ar": "كل من الجرارات والشاحنات ر مع كتلة أقصى أكثر من 3.5. خريطة لهذه القواعد الخاصة. ليست مدرجة السيارات. - Both tractors and trucks t with a maximum mass of more than 3.5. Map for these special rules. Cars are not included. - Sowohl Zugmaschinen als auch Lkw mit einer zulässigen Gesamtmasse von über 3,5 t. Den für diese gelten besondere Regelungen. Pkw gehören nicht dazu."
+  },
+  {
+    "id": "2.4.41-203",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-203.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-203.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are not allowed to overtake here?",
+    "options": [
+      "Trucks and trucks with trailers with a permissible total mass exceeding 3.5 t",
+      "Truck tractors",
+      "Cars"
+    ],
+    "correctAnswers": [
+      "Trucks and trucks with trailers with a permissible total mass exceeding 3.5 t",
+      "Truck tractors"
+    ],
+    "explanation": "Trucks and trucks with a gross vehicle mass exceeding 3.5 tonnes and tractors may not overtake at the sign.",
+    "text_de": "Welche Fahrzeuge dürfen hier nicht überholen?",
+    "options_de": [
+      "Lkws und Lastzüge mit einer zulässigen Gesamtmasse über 3,5 t",
+      "Zugmaschinen",
+      "Pkws"
+    ],
+    "correctAnswers_de": [
+      "Lkws und Lastzüge mit einer zulässigen Gesamtmasse über 3,5 t",
+      "Zugmaschinen"
+    ],
+    "explanation_de": "Lkw und Lastzüge mit einer zulässigen Gesamtmasse über 3,5 t und Zugmaschinen dürfen bei diesem Schild nicht überholen.",
+    "text_ar": "ما هي المركبات التي لا يسمح لها هنا بالقيام بعملية التجاوز؟",
+    "options_ar": [
+      "الشاحنات والشاحنات بمقطورة التي يتجاوز وزنها الكي المسموح به 3,5 طنا",
+      "الجرارات",
+      "السيارات الخاصة"
+    ],
+    "correctAnswers_ar": [
+      "الشاحنات والشاحنات بمقطورة التي يتجاوز وزنها الكي المسموح به 3,5 طنا",
+      "الجرارات"
+    ],
+    "explanation_ar": "الشاحنات والشاحنات مع كتلة السيارة الإجمالية تزيد عن 3،5 طن والجرارات قد لا يتفوق على علامة. - Trucks and trucks with a gross vehicle mass exceeding 3.5 tonnes and tractors may not overtake at the sign. - Lkw und Lastzüge mit einer zulässigen Gesamtmasse über 3,5 t und Zugmaschinen dürfen bei diesem Schild nicht überholen."
+  },
+  {
+    "id": "2.4.41-204",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "T",
+      "C1E"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-204.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-204.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "Motor vehicles with mandatory markings carrying dangerous goods are prohibited",
+      "Vehicles with an actual axle weight exceeding 3.5 t are prohibited",
+      "Trucks and combinations of vehicles are prohibited"
+    ],
+    "correctAnswers": [
+      "Motor vehicles with mandatory markings carrying dangerous goods are prohibited"
+    ],
+    "explanation": "This traffic sign indicates a ban on labeling requirements vehicles carrying dangerous goods. All other permitted in this zone.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Verbot für kennzeichnungspflichtige Kraftfahrzeuge mit gefährlichen Gütern",
+      "Verbot für Fahrzeuge, deren tatsächliche Achslast 3,5 t überschreitet",
+      "Verbot für alle Lkws und Züge"
+    ],
+    "correctAnswers_de": [
+      "Verbot für kennzeichnungspflichtige Kraftfahrzeuge mit gefährlichen Gütern"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen weist auf ein Verbot für kennzeichnungspflichtige Kraftfahrzeuge mit gefährlichen Gütern hin. Alle anderen dürfen hier fahren.",
+    "text_ar": "إلى ماذا تشير إليه هذه العلامة المرورية؟",
+    "options_ar": [
+      "حظر على مركبات تنقل بضائع خطيرة وملزمة بوضع علامات مناسبة",
+      "منع يخص جميع السيارات التي تتجاوز حمولة محورها 3,5 طن",
+      "منع يشمل جميع الشاحنات والجرارات"
+    ],
+    "correctAnswers_ar": [
+      "حظر على مركبات تنقل بضائع خطيرة وملزمة بوضع علامات مناسبة"
+    ],
+    "explanation_ar": "يشير هذا إشارة المرور حظرا على وصفها متطلبات المركبات التي تحمل بضائع خطرة. يسمح فقط عن الآخر في هذه المنطقة. - This traffic sign indicates a ban on labeling requirements vehicles carrying dangerous goods. All other permitted in this zone. - Dieses Verkehrszeichen weist auf ein Verbot für kennzeichnungspflichtige Kraftfahrzeuge mit gefährlichen Gütern hin. Alle anderen dürfen hier fahren."
+  },
+  {
+    "id": "2.4.41-205",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1E",
+      "D"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-205.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.4.41-205.png"
+    ],
+    "videoUrls": [],
+    "text": "You want to enter a road displaying this road sign. To what does the information \"12 t\" refer?",
+    "options": [
+      "- actual weight of the vehicle",
+      "- gross vehicle weight rating of the vehicle",
+      "- unladen weight of the vehicle"
+    ],
+    "correctAnswers": [
+      "- actual weight of the vehicle"
+    ],
+    "explanation": "This sign refers to the actual mass of the vehicle, including cargo. Please mind that.",
+    "text_de": "Sie möchten in die so beschilderte Straße einfahren. Worauf bezieht sich die Angabe „12 t“?",
+    "options_de": [
+      "- tatsächliche Masse des Fahrzeugs",
+      "- zulässige Gesamtmasse des Fahrzeugs",
+      "- Leermasse des Fahrzeugs"
+    ],
+    "correctAnswers_de": [
+      "- tatsächliche Masse des Fahrzeugs"
+    ],
+    "explanation_de": "Dieses Schild bezieht sich auf die tatsächliche Masse des Fahrzeugs inklusive Ladung. Bitte achte darauf.",
+    "text_ar": "تريد الدخول إلى شارع له هذه الإشارة المرورية. علام يعود بيان \"12 طن\"؟",
+    "options_ar": [
+      "- الوزن الفعلي للمركبة",
+      "- الوزن الكلي المرخص للمركبة",
+      "- الوزن الخالي للمركبة"
+    ],
+    "correctAnswers_ar": [
+      "- الوزن الفعلي للمركبة"
+    ],
+    "explanation_ar": "يشير هذا إشارة إلى الكتلة الفعلية للسيارة، بما في ذلك الشحن. تجدر الإشارة إلى أنه. - This sign refers to the actual mass of the vehicle, including cargo. Please mind that. - Dieses Schild bezieht sich auf die tatsächliche Masse des Fahrzeugs inklusive Ladung. Bitte achte darauf."
+  },
+  {
+    "id": "2.4.41-206",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.4.41-206.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.4.41-206.png"
+    ],
+    "videoUrls": [],
+    "text": "On this road traffic sign, to what does the information “12 t” refer?",
+    "options": [
+      "- actual mass of the vehicle",
+      "- maximum authorised mass of the vehicle",
+      "- actual mass of the load"
+    ],
+    "correctAnswers": [
+      "- actual mass of the vehicle"
+    ],
+    "explanation": "",
+    "text_de": "Worauf bezieht sich die Angabe „12 t“ bei diesem Verkehrszeichen?",
+    "options_de": [
+      "- tatsächliche Masse des Fahrzeugs",
+      "- zulässige Gesamtmasse des Fahrzeugs",
+      "- tatsächliche Masse der Beladung"
+    ],
+    "correctAnswers_de": [
+      "- tatsächliche Masse des Fahrzeugs"
+    ],
+    "explanation_de": "",
+    "text_ar": "ما الذي تشير إليه علامة \"12 ط\" („12 t“) في علامة المرور هذه؟",
+    "options_ar": [
+      "- الكتلة الفعلية للمركبة",
+      "- الكتلة الإجمالية المسموح بها للمركبة",
+      "- الكتلة الفعلية للحمولة"
+    ],
+    "correctAnswers_ar": [
+      "- الكتلة الفعلية للمركبة"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.4.41-207",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "CE"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.4.41-207.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.4.41-207.png"
+    ],
+    "videoUrls": [],
+    "text": "You are driving a road haulage combination vehicle with a maximum authorised mass of 30 t. When may you continue driving after seeing this road traffic sign?",
+    "options": [
+      "- have to deliver the consignment to a local resident",
+      "- am driving on a designated diversionary route",
+      "- am able to comply with the driving and rest periods by doing so"
+    ],
+    "correctAnswers": [
+      "- have to deliver the consignment to a local resident",
+      "- am driving on a designated diversionary route"
+    ],
+    "explanation": "You may only drive on this road if you have to deliver a load to a resident or if this is a designated diversion route.",
+    "text_de": "Sie fahren eine Fahrzeugkombination mit einer zulässigen Gesamtmasse von 30 t im Güterkraftverkehr. Unter welcher Voraussetzung dürfen Sie bei diesem Verkehrszeichen weiterfahren?",
+    "options_de": [
+      "- die Ladung einem Anlieger zustellen muss",
+      "- auf einer ausgewiesenen Umleitungsstrecke fahre",
+      "- dadurch die Lenk- und Ruhezeiten einhalten kann"
+    ],
+    "correctAnswers_de": [
+      "- die Ladung einem Anlieger zustellen muss",
+      "- auf einer ausgewiesenen Umleitungsstrecke fahre"
+    ],
+    "explanation_de": "Du darfst diese Straße nur befahren, wenn du eine Ladung an einen Anlieger (Bewohner) zustellen musst oder wenn dies eine ausgewiesene Umleitungsstrecke ist.",
+    "text_ar": "تقود مركبة بمقطورة بوزن إجمالي مسموح به قدره 30 طن تعمل في حركة نقل البضائع. بأي شرط يجوز لك مواصلة القيادة عند وجود هذه العلامة المرورية؟",
+    "options_ar": [
+      "- يجب علي تسليم الحمولة لأحد سكان العقار",
+      "- أقود بالطريق البديل المحدد",
+      "- أتمكن من الالتزام بفترات القيادة والراحة"
+    ],
+    "correctAnswers_ar": [
+      "- يجب علي تسليم الحمولة لأحد سكان العقار",
+      "- أقود بالطريق البديل المحدد"
+    ],
+    "explanation_ar": "لا يجوز لك استخدام هذا الطريق إلا إذا كنت بحاجة إلى توصيل حمولة إلى ساكن (مقيم) أو إذا كان هذا طريقًا التفافيًا محددًا."
+  },
+  {
+    "id": "2.4.41-208",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C1",
+      "CE",
+      "D",
+      "D1"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/2.4.41-208.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/2.4.41-208.png"
+    ],
+    "videoUrls": [],
+    "text": "You are driving a vehicle combination comprising a motor vehicle and trailer, and you want to enter a road that has this signpost. What does the reference to “5.5 t” mean?",
+    "options": [
+      "- actual mass of each individual vehicle in the vehicle combination",
+      "- actual total mass of the vehicle combination",
+      "- maximum authorised mass of the towing vehicle"
+    ],
+    "correctAnswers": [
+      "- actual mass of each individual vehicle in the vehicle combination"
+    ],
+    "explanation": "The traffic sign refers to the actual mass of each individual vehicle, the vehicle combination, including charge.",
+    "text_de": "Sie fahren eine Fahrzeugkombination bestehend aus Kraftfahrzeug und Anhänger und möchten in die so beschilderte Straße einfahren. Worauf bezieht sich die Angabe „5,5 t“?",
+    "options_de": [
+      "- tatsächliche Masse jedes einzelnen Fahrzeugs der Fahrzeugkombination",
+      "- tatsächliche Gesamtmasse der Fahrzeugkombination",
+      "- zulässige Gesamtmasse des Zugfahrzeugs"
+    ],
+    "correctAnswers_de": [
+      "- tatsächliche Masse jedes einzelnen Fahrzeugs der Fahrzeugkombination"
+    ],
+    "explanation_de": "Das Verkehrszeichen bezieht sich auf die tatsächliche Masse jedes einzelnen Fahrzeugs, der Fahrzeugkombination, einschließlich Ladung.",
+    "text_ar": "تقود مركبة مكونة من سيارة ومقطورة وترغب في الدخول إلى طريق يحتوي على مثل هذه اللافتة. ما الذي تعنيه علامة \"5,5 t\"؟",
+    "options_ar": [
+      "- الكتلة الفعلية لكل مركبة على حدة من كل من المركبة والمقطورة",
+      "- الكتلة الإجمالية الفعلية من كل من المركبة والمقطورة",
+      "- الكتلة الإجمالية المسموح بها للمركبة القاطرة"
+    ],
+    "correctAnswers_ar": [
+      "- الكتلة الفعلية لكل مركبة على حدة من كل من المركبة والمقطورة"
+    ],
+    "explanation_ar": "تشير علامة المرور إلى الكتلة الفعلية لكل مركبة فردية ، مزيج المركبات ، بما في ذلك الشحن."
+  },
+  {
+    "id": "2.4.41-209",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/2.4.41-209.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/2.4.41-209.png"
+    ],
+    "videoUrls": [],
+    "text": "When you see this road sign, what is the situation in which you must keep a minimum distance of 70 metres from the vehicle in front?",
+    "options": [
+      "- am driving a lorry with a permissible total weight of over 3.5 t behind another lorry with a permissible total weight of over 3.5 t",
+      "- am driving a tractor unit behind a lorry with a permissible total weight of over 3.5 t",
+      "- am driving a lorry with a permissible total weight of over 3.5 t behind a car with a trailer"
+    ],
+    "correctAnswers": [
+      "- am driving a lorry with a permissible total weight of over 3.5 t behind another lorry with a permissible total weight of over 3.5 t",
+      "- am driving a tractor unit behind a lorry with a permissible total weight of over 3.5 t"
+    ],
+    "explanation": "As a driver of a truck with a maximum permissible mass of over 3.5 tonnes or as a driver of a tractor, I must keep a distance of at least 70 meters if there is a truck in front of me with a permissible maximum mass of over 3.5 tonnes.",
+    "text_de": "In welcher Situation müssen Sie bei diesem Verkehrszeichen einen Mindestabstand von 70 m zum Vorausfahrenden einhalten?",
+    "options_de": [
+      "- einem Lkw über 3,5 t zulässiger Gesamtmasse hinter einem Lkw über 3,5 t zulässiger Gesamtmasse fahre",
+      "- einer Zugmaschine hinter einem Lkw über 3,5 t zulässiger Gesamtmasse fahre",
+      "- einem Lkw über 3,5 t zulässiger Gesamtmasse hinter einem Pkw mit Anhänger fahre"
+    ],
+    "correctAnswers_de": [
+      "- einem Lkw über 3,5 t zulässiger Gesamtmasse hinter einem Lkw über 3,5 t zulässiger Gesamtmasse fahre",
+      "- einer Zugmaschine hinter einem Lkw über 3,5 t zulässiger Gesamtmasse fahre"
+    ],
+    "explanation_de": "Als Fahrer eines Lkw mit einer zulässigen Gesamtmasse über 3,5 Tonnen oder als Fahrer einer Zugmaschine, muss ich mindestens 70 Metern Abstand halten, wenn vor mir ein Lkw mit einer zulässigen Gesamtmasse über 3,5 Tonnen fährt.",
+    "text_ar": "عند وجود هذه العلامة المرورية، في أي موقف يجب عليك الالتزام بحد أدنى للمسافة يبلغ 70 م بينك وبين السيارة الموجودة أمامك؟",
+    "options_ar": [
+      "- أقود شاحنة ذات كتلة إجمالية مسموح بها تزيد عن 3.5 طن خلف شاحنة ذات كتلة إجمالية مسموح بها تزيد عن 3.5 طن",
+      "- أقود جرارًا خلف شاحنة ذات كتلة إجمالية مسموح بها تزيد عن 3.5 طن",
+      "- أقود شاحنة ذات كتلة إجمالية مسموح بها تزيد عن 3.5 طن خلف سيارة بمقطورة"
+    ],
+    "correctAnswers_ar": [
+      "- أقود شاحنة ذات كتلة إجمالية مسموح بها تزيد عن 3.5 طن خلف شاحنة ذات كتلة إجمالية مسموح بها تزيد عن 3.5 طن",
+      "- أقود جرارًا خلف شاحنة ذات كتلة إجمالية مسموح بها تزيد عن 3.5 طن"
+    ],
+    "explanation_ar": "باعتباري سائق شاحنة يبلغ الحد الأقصى المسموح به للكتلة أكثر من 3.5 طن أو كسائق جرار، يجب أن أحافظ على مسافة لا تقل عن 70 مترًا إذا كانت هناك شاحنة أمامي مع الحد الأقصى المسموح به للكتلة أكثر من 3.5 طن."
+  },
+  {
+    "id": "2.4.41-401",
+    "categoryId": "2.4.41",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.4.41-401.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.4.41-401.png"
+    ],
+    "videoUrls": [],
+    "text": "What motor vehicles are prohibited from driving on a road where this sign is displayed?",
+    "options": [
+      "Tractors with a type-specific maximum speed of 25 km/h",
+      "Motor vehicles with trailers with a maximum permissible speed of 25 km/h",
+      "Tractors with a type-specific maximum speed in excess of 40 km/h"
+    ],
+    "correctAnswers": [
+      "Tractors with a type-specific maximum speed of 25 km/h",
+      "Motor vehicles with trailers with a maximum permissible speed of 25 km/h"
+    ],
+    "explanation": "This road sign describes a driving ban for tractors with a design-related maximum speed up to 25 km / h, as well as for motor vehicles with a trailer with a permissible maximum speed up to 25 km / h. \nThis does not apply to tractors with a maximum design speed of more than 40 km/h.",
+    "text_de": "Für welche Kraftfahrzeuge ist das Befahren einer so gekennzeichneten Straße verboten?",
+    "options_de": [
+      "Für Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis 25 km/h",
+      "Für Kraftfahrzeuge mit Anhänger mit einer zulässigen Höchstgeschwindigkeit bis 25 km/h",
+      "Für Traktoren mit einer bauartbedingten Höchstgeschwindigkeit von mehr als 40 km/h"
+    ],
+    "correctAnswers_de": [
+      "Für Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis 25 km/h",
+      "Für Kraftfahrzeuge mit Anhänger mit einer zulässigen Höchstgeschwindigkeit bis 25 km/h"
+    ],
+    "explanation_de": "Dieses Verkehrsschild beschreibt ein Fahrverbot für Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis 25 km/h, sowie für Kraftfahrzeuge mit Anhänger mit einer zulässigen Höchstgeschwindigkeit bis 25 km/h. \nDies gilt nicht für Traktoren mit einer bauartbedingten Höchstgeschwindigkeit von mehr als 40 km/h.",
+    "text_ar": "ما هي المركبات التي يُحظر عليها السير في طريق محدد بهذه العلامة المرورية؟",
+    "options_ar": [
+      "الجرارات التي صُممت بسرعة قصوى تصل إلى 25 كلم/س",
+      "السيارات ذات المقطورة التي يُسمح لها بسرعة قصوى تصل إلى 25 كلم/س",
+      "الجرارات التي صُممت بسرعة قصوى تزيد عن 40 كلم/س"
+    ],
+    "correctAnswers_ar": [
+      "الجرارات التي صُممت بسرعة قصوى تصل إلى 25 كلم/س",
+      "السيارات ذات المقطورة التي يُسمح لها بسرعة قصوى تصل إلى 25 كلم/س"
+    ],
+    "explanation_ar": "تصف لافتة الطريق هذه حظر القيادة للجرارات ذات السرعة القصوى المرتبطة بالتصميم والتي تصل إلى 25 كم / ساعة ، وكذلك للمركبات ذات المحركات ذات المقطورة ذات السرعة القصوى المسموح بها التي تصل إلى 25 كم / ساعة.\nلا ينطبق هذا على الجرارات التي تزيد سرعتها التصميمية عن 40 كم / ساعة ."
+  }
+]

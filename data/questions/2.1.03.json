@@ -1,0 +1,3108 @@
+[
+  {
+    "id": "2.1.03-001",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you reckon with when you are driving in the left-hand lane of an autobahn at high speed?",
+    "options": [
+      "Motorists in front of you may suddenly pull out to overtake",
+      "Even a slight, unexpected side wind can effect road stability",
+      "If you have full beam switched on, vehicles travelling in front of you will not pull out to overtake"
+    ],
+    "correctAnswers": [
+      "Motorists in front of you may suddenly pull out to overtake",
+      "Even a slight, unexpected side wind can effect road stability"
+    ],
+    "explanation": "At high speed, motorcycles are very sensitive to wind from the side. Small fast motorcycles are hard to see, other vehicles might therefore not see you.",
+    "text_de": "Womit müssen Sie rechnen, wenn Sie mit hoher Geschwindigkeit auf dem linken Fahrstreifen einer Autobahn fahren?",
+    "options_de": [
+      "Vor Ihnen Fahrende können plötzlich zum Überholen ausscheren",
+      "Schon unerwartet auftretender leichter Seitenwind kann die Fahrstabilität beeinträchtigen",
+      "Vor Ihnen Fahrende werden nicht zum Überholen ausscheren, wenn Sie mit Fernlicht fahren"
+    ],
+    "correctAnswers_de": [
+      "Vor Ihnen Fahrende können plötzlich zum Überholen ausscheren",
+      "Schon unerwartet auftretender leichter Seitenwind kann die Fahrstabilität beeinträchtigen"
+    ],
+    "explanation_de": "Bei hoher Geschwindigkeit sind Motorräder sehr empfindlich gegen Seitenwind. Kleine, schnelle Motorräder sind schwer zu sehen, andere Fahrzeuge können Sie daher möglicherweise nicht sehen.",
+    "text_ar": "ما الذي يجب أن تضع في حسبانك عندما تقود سيارتك في المسار الأيسر على الطريق السريع؟",
+    "options_ar": [
+      "احتمال انعطاف السائقين الذين يسبقونك من أجل التجاوز",
+      "يمكن للرياح الجانبية الخفيفة المفاجئة أن تأثر سلبا على اتزان القيادة",
+      "لا يمكن للسائقين من قبلك أن ينحرفوا للتجاوز إذا كنت مشغلا أضواء السيارة الأمامية العليا"
+    ],
+    "correctAnswers_ar": [
+      "احتمال انعطاف السائقين الذين يسبقونك من أجل التجاوز",
+      "يمكن للرياح الجانبية الخفيفة المفاجئة أن تأثر سلبا على اتزان القيادة"
+    ],
+    "explanation_ar": "بسرعة عالية، والدراجات النارية هي حساسة جدا لالرياح من الجانب. الدراجات النارية السريعة الصغيرة من الصعب أن نرى، وغيرها من المركبات قد بالتالي لا أراك. - At high speed, motorcycles are very sensitive to wind from the side. Small fast motorcycles are hard to see, other vehicles might therefore not see you. - Bei hoher Geschwindigkeit sind Motorräder sehr empfindlich gegen Seitenwind. Kleine, schnelle Motorräder sind schwer zu sehen, andere Fahrzeuge können Sie daher möglicherweise nicht sehen."
+  },
+  {
+    "id": "2.1.03-002",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When is there a danger of a motorcycle veering sideways at high speed?",
+    "options": [
+      "When you overtake a truck",
+      "When driving under a bridge at high speed in a strong side wind",
+      "When the braking effect is different on both sides of the front disc brake"
+    ],
+    "correctAnswers": [
+      "When you overtake a truck",
+      "When driving under a bridge at high speed in a strong side wind"
+    ],
+    "explanation": "Sudden side wind increases the risk of a motorcycle to veer sideways. Sudden side wind can occur when exiting under a bridge, out of a tunnel, or when overtaking a truck.",
+    "text_de": "Wann besteht die Gefahr, dass ein Motorrad bei hoher Geschwindigkeit seitlich versetzt wird?",
+    "options_de": [
+      "Wenn Sie einen Lastzug überholen",
+      "Wenn Sie bei starkem Seitenwind unter einer Brücke durchfahren",
+      "Wenn die Bremswirkung an den beiden Scheiben der Vorderradbremse unterschiedlich ist"
+    ],
+    "correctAnswers_de": [
+      "Wenn Sie einen Lastzug überholen",
+      "Wenn Sie bei starkem Seitenwind unter einer Brücke durchfahren"
+    ],
+    "explanation_de": "Plötzlicher Seitenwind erhöht das Risiko, dass ein Motorrad seitwärts fährt. Plötzlicher Seitenwind kann auftreten, wenn Sie unter einer Brücke aus einem Tunnel rausfahren oder einen LKW überholen.",
+    "text_ar": "متى يكون خطيرا انتقال دراجة نارية تسير بسرعة كبيرة إلى أحد الجانبين؟",
+    "options_ar": [
+      "عند تجاوز شاحنة",
+      "عند عبور جسر ما في حالة تكون فيها الرياح الجانبية قوية",
+      "عندما يكون تأثير الفرملة على العجلات الأمامية مختلفا"
+    ],
+    "correctAnswers_ar": [
+      "عند تجاوز شاحنة",
+      "عند عبور جسر ما في حالة تكون فيها الرياح الجانبية قوية"
+    ],
+    "explanation_ar": "المفاجئ الرياح الجانب يزيد من خطر الإصابة دراجة نارية إلى جانبي فير. يمكن أن يحدث المفاجئ رياح جانبية عند الخروج من تحت الجسر، للخروج من النفق، أو عند التجاوز شاحنة. - Sudden side wind increases the risk of a motorcycle to veer sideways. Sudden side wind can occur when exiting under a bridge, out of a tunnel, or when overtaking a truck. - Plötzlicher Seitenwind erhöht das Risiko, dass ein Motorrad seitwärts fährt. Plötzlicher Seitenwind kann auftreten, wenn Sie unter einer Brücke aus einem Tunnel rausfahren oder einen LKW überholen."
+  },
+  {
+    "id": "2.1.03-003",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you reckon with when it starts raining after a longer period of dry weather?",
+    "options": [
+      "A dangerous greasy film on the surface of the road",
+      "Bad visibility through helmet visor or goggles",
+      "Shorter braking distance"
+    ],
+    "correctAnswers": [
+      "A dangerous greasy film on the surface of the road",
+      "Bad visibility through helmet visor or goggles"
+    ],
+    "explanation": "Rain clean up part of the dirt on the road. If the weather was dry for a long period of time, the road will accumulate a lot of dirt. With the addition of water, it will create a film on the road that will make the surface more slippery and increase the braking distance. You can also expect poor visibility on your helmet or goggles.",
+    "text_de": "Worauf müssen Sie sich einstellen, wenn es nach längerer Trockenheit anfängt zu regnen?",
+    "options_de": [
+      "Auf eine gefährliche Schmierschicht auf der Fahrbahn",
+      "Auf schlechte Sicht durch Helmvisier oder Schutzbrille",
+      "Auf einen kürzeren Bremsweg"
+    ],
+    "correctAnswers_de": [
+      "Auf eine gefährliche Schmierschicht auf der Fahrbahn",
+      "Auf schlechte Sicht durch Helmvisier oder Schutzbrille"
+    ],
+    "explanation_de": "Der Regen reinigt einen Teil des Schmutzes auf der Straße. Wenn das Wetter über einen längeren Zeitraum trocken war, sammelt sich auf der Straße viel Schmutz an. Durch die Zugabe von Wasser wird ein Film auf der Straße erzeugt, der die Oberfläche rutschiger macht und die Bremswege verlängert. Sie können auch mit schlechter Sicht auf Ihrem Helm oder Ihrer Schutzbrille rechnen.",
+    "text_ar": "ما الذي يجب أن تستعد له عندما يبدأ المطر بالتساقط بعد فترة جفاف طويلة؟",
+    "options_ar": [
+      "طبقة خطيرة من الزيت تتشكل على الطريق",
+      "رؤية سيئة من خلال مقدمة الخوذة أو النظارة الواقية",
+      "المسافة اللازمة للفرملة تصبح أقصر"
+    ],
+    "correctAnswers_ar": [
+      "طبقة خطيرة من الزيت تتشكل على الطريق",
+      "رؤية سيئة من خلال مقدمة الخوذة أو النظارة الواقية"
+    ],
+    "explanation_ar": "المطر عن جزء نظيف من التراب على الطريق. إذا كان الطقس الجاف لفترة طويلة من الزمن، فإن الطريق تتراكم الكثير من الأوساخ. مع إضافة الماء، فإنه سيخلق فيلم على الطريق من شأنها أن تجعل سطح زلق أكثر وزيادة المسافة الكبح. هل يمكن أن نتوقع أيضا ضعف الرؤية على الخوذة الخاصة بك أو نظارات. - Rain clean up part of the dirt on the road. If the weather was dry for a long period of time, the road will accumulate a lot of dirt. With the addition of water, it will create a film on the road that will make the surface more slippery and increase the braking distance. You can also expect poor visibility on your helmet or goggles. - Der Regen reinigt einen Teil des Schmutzes auf der Straße. Wenn das Wetter über einen längeren Zeitraum trocken war, sammelt sich auf der Straße viel Schmutz an. Durch die Zugabe von Wasser wird ein Film auf der Straße erzeugt, der die Oberfläche rutschiger macht und die Bremswege verlängert. Sie können auch mit schlechter Sicht auf Ihrem Helm oder Ihrer Schutzbrille rechnen."
+  },
+  {
+    "id": "2.1.03-004",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You come unexpectedly upon a stretch of road with loose chippings. What do you do?",
+    "options": [
+      "Avoid braking if possible",
+      "Hold your course if possible",
+      "Brake hard using the handbrake"
+    ],
+    "correctAnswers": [
+      "Avoid braking if possible",
+      "Hold your course if possible"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie kommen unerwartet auf ein Straßenstück mit Rollsplitt. Wie verhalten Sie sich?",
+    "options_de": [
+      "Möglichst nicht bremsen",
+      "Möglichst Spur halten",
+      "Mit der Handbremse stark bremsen"
+    ],
+    "correctAnswers_de": [
+      "Möglichst nicht bremsen",
+      "Möglichst Spur halten"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "وصلت إلى شارع جزء منه مكسو بحصى صغير. كيف تتصرف في هذه الحالة؟",
+    "options_ar": [
+      "تجنب الفرملة قدر الإمكان",
+      "الالتزام بمسار الطريق قدر الإمكان",
+      "الفرملة بقوة عن طريق فرامل اليد"
+    ],
+    "correctAnswers_ar": [
+      "تجنب الفرملة قدر الإمكان",
+      "الالتزام بمسار الطريق قدر الإمكان"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.1.03-005",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can happen if you drive around a left-hand bend near the marked central line?",
+    "options": [
+      "Because of the inclined position, the upper part of your body could be hit by oncoming traffic",
+      "The motorcycle could catch the central line and slip from under you",
+      "There is no danger as long as the tyres are new"
+    ],
+    "correctAnswers": [
+      "Because of the inclined position, the upper part of your body could be hit by oncoming traffic",
+      "The motorcycle could catch the central line and slip from under you"
+    ],
+    "explanation": "When turning left, being near the central line is dangerous. Due to the inclination left, you could be hit by a vehicle going in the opposite direction. Road markings such as the central line are slippery, if your motorcycle run on it, it could slip resulting in a fall",
+    "text_de": "Was kann eintreten, wenn Sie eine Linkskurve nahe der markierten Mittellinie durchfahren?",
+    "options_de": [
+      "Ihr Oberkörper kann infolge der Schräglage vom Gegenverkehr erfasst werden",
+      "Das Motorrad kann auf die Markierung geraten und wegrutschen",
+      "Wenn die Reifen neuwertig sind, entsteht kein Risiko"
+    ],
+    "correctAnswers_de": [
+      "Ihr Oberkörper kann infolge der Schräglage vom Gegenverkehr erfasst werden",
+      "Das Motorrad kann auf die Markierung geraten und wegrutschen"
+    ],
+    "explanation_de": "Beim Linksabbiegen ist es gefährlich, sich in der Nähe der Mittellinie aufzuhalten. Aufgrund der Neigung nach links könnten Sie von einem Fahrzeug getroffen werden, das in die entgegengesetzte Richtung fährt. Fahrbahnmarkierungen wie die Mittellinie ist rutschig, wenn Ihr Motorrad darauf fährt, könnte es ausrutschen und zu einem Sturz führen.",
+    "text_ar": "ماذا يقع حين تعبر منعطفا على اليسار بالقرب من خط منتصف الطريق؟",
+    "options_ar": [
+      "يتأذى الجزء العلوي من جسدك بسبب وضعيته المائلة من قبل حركة المرور المعاكسة",
+      "يمكن للدراجة النارية أن تقع على خط منتصف الطرق وتنزلق",
+      "عندما تكون العجلات جديدة لا يتشكل أي خطر"
+    ],
+    "correctAnswers_ar": [
+      "يتأذى الجزء العلوي من جسدك بسبب وضعيته المائلة من قبل حركة المرور المعاكسة",
+      "يمكن للدراجة النارية أن تقع على خط منتصف الطرق وتنزلق"
+    ],
+    "explanation_ar": "عندما تحول اليسار، ويجري بالقرب من خط المركزي أمر خطير. ويرجع ذلك إلى ميل اليسار، هل يمكن أن يكون ضرب من قبل سيارة تسير في الاتجاه المعاكس. علامات الطريق مثل خط وسط وزلق، إذا دراجة نارية تعمل على ذلك، فإنه يمكن أن تنزلق مما أدى إلى سقوط - When turning left, being near the central line is dangerous. Due to the inclination left, you could be hit by a vehicle going in the opposite direction. Road markings such as the central line are slippery, if your motorcycle run on it, it could slip resulting in a fall - Beim Linksabbiegen ist es gefährlich, sich in der Nähe der Mittellinie aufzuhalten. Aufgrund der Neigung nach links könnten Sie von einem Fahrzeug getroffen werden, das in die entgegengesetzte Richtung fährt. Fahrbahnmarkierungen wie die Mittellinie ist rutschig, wenn Ihr Motorrad darauf fährt, könnte es ausrutschen und zu einem Sturz führen."
+  },
+  {
+    "id": "2.1.03-007",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the dangers on wet cobblestones?",
+    "options": [
+      "Increased tendency for the brakes to lock",
+      "Increased danger of falling",
+      "Spinning and skidding of the rear wheel when accelerating"
+    ],
+    "correctAnswers": [
+      "Increased tendency for the brakes to lock",
+      "Increased danger of falling",
+      "Spinning and skidding of the rear wheel when accelerating"
+    ],
+    "explanation": "Cobblestones are slippery and will therefore increase the risk of falling or tires to lose adhesion to the road and spin when accelerating as well as a tendency of breaks to lock",
+    "text_de": "Welche Gefahren bestehen auf nassem Kopfsteinpflaster?",
+    "options_de": [
+      "Erhöhte Blockierneigung beim Bremsen",
+      "Erhöhte Sturzgefahr",
+      "Durchdrehen und Wegrutschen des Hinterrades beim Beschleunigen"
+    ],
+    "correctAnswers_de": [
+      "Erhöhte Blockierneigung beim Bremsen",
+      "Erhöhte Sturzgefahr",
+      "Durchdrehen und Wegrutschen des Hinterrades beim Beschleunigen"
+    ],
+    "explanation_de": "Kopfsteinpflaster ist rutschig und erhöht daher die Sturzgefahr oder das Risiko, dass Reifen beim Beschleunigen die Haftung auf der Straße verlieren und durchdrehen, sowie die Tendenz, dass Bremsen blockieren.",
+    "text_ar": "ما هي المخاطر المحتملة بسبب حجارة رصف الشوارع المبللة؟",
+    "options_ar": [
+      "ارتفاع امكانية إعاقة عملية الفرملة",
+      "زيادة خطر السقوط",
+      "انزلاق العجلة الخلفية عند الإسراع"
+    ],
+    "correctAnswers_ar": [
+      "ارتفاع امكانية إعاقة عملية الفرملة",
+      "زيادة خطر السقوط",
+      "انزلاق العجلة الخلفية عند الإسراع"
+    ],
+    "explanation_ar": "الحصى وزلق، وبالتالي سوف تزيد من خطر السقوط أو الإطارات لالتصاق تفقد إلى الطريق وتدور عند التسارع، فضلا عن ميل فواصل لقفل - Cobblestones are slippery and will therefore increase the risk of falling or tires to lose adhesion to the road and spin when accelerating as well as a tendency of breaks to lock - Kopfsteinpflaster ist rutschig und erhöht daher die Sturzgefahr oder das Risiko, dass Reifen beim Beschleunigen die Haftung auf der Straße verlieren und durchdrehen, sowie die Tendenz, dass Bremsen blockieren."
+  },
+  {
+    "id": "2.1.03-009",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you particularly remember when it is raining?",
+    "options": [
+      "Visibility through goggles or helmet visor gets considerably worse",
+      "Road surface damage is less noticeable when the road is wet",
+      "Visibility is further reduced by water sprayed up by other vehicles"
+    ],
+    "correctAnswers": [
+      "Visibility through goggles or helmet visor gets considerably worse",
+      "Road surface damage is less noticeable when the road is wet",
+      "Visibility is further reduced by water sprayed up by other vehicles"
+    ],
+    "explanation": "Rain reduces visibility. The road surface is less visible when wet. The visibility can also be lowered by water particles coming from other vehicles. Your visor will also accumulate water droplets and further diminish your visibility.",
+    "text_de": "Worauf müssen Sie bei Regen besonders achten?",
+    "options_de": [
+      "Die Sicht durch die Brille oder das Visier des Schutzhelms wird erheblich schlechter",
+      "Straßenschäden sind bei regennasser Fahrbahn schlechter erkennbar",
+      "Durch Spritzwasser anderer Fahrzeuge wird die Sicht zusätzlich beeinträchtigt"
+    ],
+    "correctAnswers_de": [
+      "Die Sicht durch die Brille oder das Visier des Schutzhelms wird erheblich schlechter",
+      "Straßenschäden sind bei regennasser Fahrbahn schlechter erkennbar",
+      "Durch Spritzwasser anderer Fahrzeuge wird die Sicht zusätzlich beeinträchtigt"
+    ],
+    "explanation_de": "Regen vermindert die Sichtbarkeit. Bei Nässe ist die Straßenoberfläche weniger sichtbar. Die Sicht kann auch durch Wasserpartikel, die von anderen Fahrzeugen kommen, beeinträchtigt werden. Auch Ihr Visier sammelt Wassertropfen und verringert die Sicht weiter.",
+    "text_ar": "ما هو أهم ما يجب الانتباه إليه عند هطول الأمطار؟",
+    "options_ar": [
+      "الرؤية عبر النظارة أو الخوذة الواقية تكون أسوأ بكثير",
+      "يصعب التعرف على أخطار الطريق عندما تكون مبللة بفعل المطر",
+      "رذاذ الماء الذي تصدره السيارات الأخرى يعيق الرؤية"
+    ],
+    "correctAnswers_ar": [
+      "الرؤية عبر النظارة أو الخوذة الواقية تكون أسوأ بكثير",
+      "يصعب التعرف على أخطار الطريق عندما تكون مبللة بفعل المطر",
+      "رذاذ الماء الذي تصدره السيارات الأخرى يعيق الرؤية"
+    ],
+    "explanation_ar": "المطر يحد من مدى الرؤية. سطح الطريق هو أقل وضوحا عندما الرطب. يمكن أيضا رؤية أن يخفض من جزيئات المياه القادمة من المركبات الأخرى. واقي بك تتراكم أيضا قطرات الماء وزيادة يقلل مستوى الرؤية. - Rain reduces visibility. The road surface is less visible when wet. The visibility can also be lowered by water particles coming from other vehicles. Your visor will also accumulate water droplets and further diminish your visibility. - Regen vermindert die Sichtbarkeit. Bei Nässe ist die Straßenoberfläche weniger sichtbar. Die Sicht kann auch durch Wasserpartikel, die von anderen Fahrzeugen kommen, beeinträchtigt werden. Auch Ihr Visier sammelt Wassertropfen und verringert die Sicht weiter."
+  },
+  {
+    "id": "2.1.03-011",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you remember when there are tramlines in your lane?",
+    "options": [
+      "Tramlines should always be crossed at the widest angle possible",
+      "There is always greater danger of falling on tramlines",
+      "Tramlines should always be crossed at the narrowest angle possible"
+    ],
+    "correctAnswers": [
+      "Tramlines should always be crossed at the widest angle possible",
+      "There is always greater danger of falling on tramlines"
+    ],
+    "explanation": "Tramlines are made of metal which is slippery. A motorcycle therefore has a higher risk of sliding and falling on them. When crossing you should try to be as perpendicular to them as possible to avoid slipping",
+    "text_de": "Was müssen Sie beachten, wenn in Ihrem Fahrstreifen Straßenbahnschienen liegen?",
+    "options_de": [
+      "Straßenbahnschienen immer in möglichst großem Winkel überfahren",
+      "Auf Straßenbahnschienen besteht immer erhöhte Sturzgefahr",
+      "Straßenbahnschienen immer in möglichst spitzem Winkel überfahren"
+    ],
+    "correctAnswers_de": [
+      "Straßenbahnschienen immer in möglichst großem Winkel überfahren",
+      "Auf Straßenbahnschienen besteht immer erhöhte Sturzgefahr"
+    ],
+    "explanation_de": "Straßenbahnlinien bestehen aus Metall, das rutschig ist. Ein Motorrad hat daher ein höheres Risiko, zu rutschen und darauf zu fallen. Beim Überqueren sollten Sie versuchen, so senkrecht wie möglich zu ihnen zu sein, um ein Verrutschen zu vermeiden.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند وجود قضبان الترام على طريقك؟",
+    "options_ar": [
+      "عبور قضبان الترام من خلال تشكيل زاوية كبيرة قدر الإمكان",
+      "على قضبان الترام يكون خطر السقوط متزايد",
+      "عبور قضبان السكة دائما عن طريق تشكيل زاوية حادة"
+    ],
+    "correctAnswers_ar": [
+      "عبور قضبان الترام من خلال تشكيل زاوية كبيرة قدر الإمكان",
+      "على قضبان الترام يكون خطر السقوط متزايد"
+    ],
+    "explanation_ar": "مصنوعة من المعدن المترو وهو زلق. لذا، فإن دراجة نارية لديه أكثر عرضة للانزلاق والساقط عليها. عند عبور عليك أن تحاول أن تكون متعامدة لهم وقت ممكن لتجنب الانزلاق - Tramlines are made of metal which is slippery. A motorcycle therefore has a higher risk of sliding and falling on them. When crossing you should try to be as perpendicular to them as possible to avoid slipping - Straßenbahnlinien bestehen aus Metall, das rutschig ist. Ein Motorrad hat daher ein höheres Risiko, zu rutschen und darauf zu fallen. Beim Überqueren sollten Sie versuchen, so senkrecht wie möglich zu ihnen zu sein, um ein Verrutschen zu vermeiden."
+  },
+  {
+    "id": "2.1.03-012",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can cause the danger of falling on bends?",
+    "options": [
+      "Oil on the roadway",
+      "Lane markings",
+      "The outside edge of the bend is higher than the inside"
+    ],
+    "correctAnswers": [
+      "Oil on the roadway",
+      "Lane markings"
+    ],
+    "explanation": "When turning on bends, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand or leaves can lead to a fall",
+    "text_de": "Wodurch kann in Kurven Sturzgefahr entstehen?",
+    "options_de": [
+      "Durch Öl auf der Fahrbahn",
+      "Durch Fahrbahnmarkierungen",
+      "Durch Überhöhung der Kurve an der Außenseite"
+    ],
+    "correctAnswers_de": [
+      "Durch Öl auf der Fahrbahn",
+      "Durch Fahrbahnmarkierungen"
+    ],
+    "explanation_de": "Beim Abbiegen in Kurven können rutschige Oberflächen wie Fahrspurmarkierungen, Öl auf der Straße, Schmutz, Schächte, Sand oder Blätter zu einem Sturz führen.",
+    "text_ar": "كيف يمكن أن ينشأ خطر الانزلاق على المنعطف؟",
+    "options_ar": [
+      "عن طريق وجود الزيت على الطريق",
+      "عن طريق علامات التشوير الموجودة على الطريق",
+      "عن طريق تجاوز المنعطف من الجانب الخارجي"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق وجود الزيت على الطريق",
+      "عن طريق علامات التشوير الموجودة على الطريق"
+    ],
+    "explanation_ar": "عندما تحول على الانحناءات، وزلق السطوح مثل علامات المسارات على الطريق، زيت على الطريق، والأوساخ، وغرف التفتيش والرمل أو أوراق يمكن أن يؤدي إلى انخفاض - When turning on bends, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand or leaves can lead to a fall - Beim Abbiegen in Kurven können rutschige Oberflächen wie Fahrspurmarkierungen, Öl auf der Straße, Schmutz, Schächte, Sand oder Blätter zu einem Sturz führen."
+  },
+  {
+    "id": "2.1.03-013",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can cause the danger of falling on bends?",
+    "options": [
+      "Manhole covers on the roadway",
+      "Leaves on the roadway",
+      "Sand on the roadway"
+    ],
+    "correctAnswers": [
+      "Manhole covers on the roadway",
+      "Leaves on the roadway",
+      "Sand on the roadway"
+    ],
+    "explanation": "When turning on bends or braking, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand, dust, gravel, wet surfaces, cobblestones or leaves will increase the risk of falling",
+    "text_de": "Wodurch kann in Kurven Sturzgefahr entstehen?",
+    "options_de": [
+      "Durch Schachtdeckel in der Fahrbahn",
+      "Durch Laub auf der Fahrbahn",
+      "Durch Sand auf der Fahrbahn"
+    ],
+    "correctAnswers_de": [
+      "Durch Schachtdeckel in der Fahrbahn",
+      "Durch Laub auf der Fahrbahn",
+      "Durch Sand auf der Fahrbahn"
+    ],
+    "explanation_de": "Beim Abbiegen oder Bremsen erhöhen rutschige Oberflächen wie Fahrspurmarkierungen, Öl auf der Straße, Schmutz, Mannlöcher, Sand, Staub, Kies, nasse Oberflächen, Kopfsteinpflaster oder Blätter die Sturzgefahr.",
+    "text_ar": "ما الذي يمكن أن يؤدي إلى خطر الانزلاق على المنعطفات؟",
+    "options_ar": [
+      "أغطية المجاري الموجودة على الطريق",
+      "أوراق الأشجار المتساقطة على الطريق",
+      "وجود رمل على الطريق"
+    ],
+    "correctAnswers_ar": [
+      "أغطية المجاري الموجودة على الطريق",
+      "أوراق الأشجار المتساقطة على الطريق",
+      "وجود رمل على الطريق"
+    ],
+    "explanation_ar": "عندما تحول على المنعطفات أو الكبح، وزلق السطوح مثل علامات المسارات على الطريق، زيت على الطريق، والأوساخ، وغرف التفتيش والرمل والغبار والحصى والأسطح الرطبة، الحصى أو أوراق سيزيد من خطر السقوط - When turning on bends or braking, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand, dust, gravel, wet surfaces, cobblestones or leaves will increase the risk of falling - Beim Abbiegen oder Bremsen erhöhen rutschige Oberflächen wie Fahrspurmarkierungen, Öl auf der Straße, Schmutz, Mannlöcher, Sand, Staub, Kies, nasse Oberflächen, Kopfsteinpflaster oder Blätter die Sturzgefahr."
+  },
+  {
+    "id": "2.1.03-014",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When must you apply the brakes with particular care?",
+    "options": [
+      "When travelling on cobblestones",
+      "When it starts raining",
+      "On a concrete roadway with good grip"
+    ],
+    "correctAnswers": [
+      "When travelling on cobblestones",
+      "When it starts raining"
+    ],
+    "explanation": "Braking is less effective on slippery surfaces (wet road, cobblestones, dirt road) and needs to be applied with care",
+    "text_de": "Wann müssen Sie die Bremsen besonders vorsichtig betätigen?",
+    "options_de": [
+      "Bei Kopfsteinpflaster",
+      "Bei einsetzendem Regen",
+      "Bei griffiger Betonfahrbahn"
+    ],
+    "correctAnswers_de": [
+      "Bei Kopfsteinpflaster",
+      "Bei einsetzendem Regen"
+    ],
+    "explanation_de": "Das Bremsen ist auf rutschiger Oberfläche (nasse Straße, Kopfsteinpflaster, unbefestigte Straße) weniger effektiv und muss mit Vorsicht angewendet werden.",
+    "text_ar": "متى يجب عليك الحذر عند الفرملة؟",
+    "options_ar": [
+      "عند وجود حجارة رصف الشوارع",
+      "عند بداية تساقط المطر",
+      "على ممرات الطريق الإسمنتية الخشنة"
+    ],
+    "correctAnswers_ar": [
+      "عند وجود حجارة رصف الشوارع",
+      "عند بداية تساقط المطر"
+    ],
+    "explanation_ar": "الكبح أقل فعالية على الأسطح الزلقة (الطريق الرطب، والحصى، والطرق الترابية) والاحتياجات التي يجب تطبيقها بعناية - Braking is less effective on slippery surfaces (wet road, cobblestones, dirt road) and needs to be applied with care - Das Bremsen ist auf rutschiger Oberfläche (nasse Straße, Kopfsteinpflaster, unbefestigte Straße) weniger effektiv und muss mit Vorsicht angewendet werden."
+  },
+  {
+    "id": "2.1.03-015",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can cause in aquaplaning (sliding on wet roads) on wet road surfaces?",
+    "options": [
+      "High speed",
+      "Worn tyres",
+      "Grooves in the roadway"
+    ],
+    "correctAnswers": [
+      "High speed",
+      "Worn tyres",
+      "Grooves in the roadway"
+    ],
+    "explanation": "Aquaplaning - also known as hydroplaning - occurs when the tread depth of the tires is too low to displace the accumulated amount of water or when the amount of water to be discharged is too large due to a high speed (from 60 km/h). In addition, wheel ruts in the road, in which water accumulates, favor this effect.",
+    "text_de": "Was kann auf nasser Fahrbahn zu Aquaplaning (Wasserglätte) führen?",
+    "options_de": [
+      "Hohe Geschwindigkeit",
+      "Abgefahrene Reifen",
+      "Spurrillen in der Fahrbahn"
+    ],
+    "correctAnswers_de": [
+      "Hohe Geschwindigkeit",
+      "Abgefahrene Reifen",
+      "Spurrillen in der Fahrbahn"
+    ],
+    "explanation_de": "Aquaplaning - auch als Wasserglätte bezeichnet - entsteht dann, wenn die Profiltiefe der Reifen zu gering ist, um die angestaute Wassermenge zu verdrängen oder dadurch, dass die abzuleitende Wassermenge aufgrund einer hohen Geschwindigkeit (ab 60 km/h) zu groß ist. Darüber hinaus können Spurrillen in der Fahrbahn, in denen sich Wasser ansammelt, diesen Effekt zusätzlich begünstigen.",
+    "text_ar": "ما الذي يمكن أن يؤدي إلى الانزلاق المائي عندما يكون الطريق مبللا؟",
+    "options_ar": [
+      "السرعة المفرطة",
+      "العجلات المتهالكة",
+      "أخاذيذ على الطريق"
+    ],
+    "correctAnswers_ar": [
+      "السرعة المفرطة",
+      "العجلات المتهالكة",
+      "أخاذيذ على الطريق"
+    ],
+    "explanation_ar": "الانزلاق المائي- يسمى أيضا الانزلاق بفعل الماء- ينشأ عندما تكون خطوط نقش الإطار قليلة لا تكفيي لإزاحة الماء أو تكون كمية الماء كبيرة جدا بفعل السرعة الزائدة (أسرع من 60 كم/س). كما تساعد الخدود الموجودة في الأسفلت التي يتجمع الماء داخلها في زيادة هذا التأثير."
+  },
+  {
+    "id": "2.1.03-017-B",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-017-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-017-B.png"
+    ],
+    "videoUrls": [],
+    "text": "Why could overtaking be dangerous here?",
+    "options": [
+      "There is still slush on the overtaking lane",
+      "Slush could be thrown up and impair visibility",
+      "Because beneath the slush there could also be ice on the road"
+    ],
+    "correctAnswers": [
+      "There is still slush on the overtaking lane",
+      "Slush could be thrown up and impair visibility",
+      "Because beneath the slush there could also be ice on the road"
+    ],
+    "explanation": "Overtaking in slush can lead to many dangers. Under the snow there could be a layer of ice that makes overtaking dangerous. In addition, you could hurl snow masses at other vehicles or to start swerving back and forth yourself.",
+    "text_de": "Warum kann das Überholen hier gefährlich sein?",
+    "options_de": [
+      "Weil auf dem Überholstreifen noch Schneematsch liegt",
+      "Weil hochgeschleuderter Schneematsch die Sicht behindern kann",
+      "Weil die Straße unter dem Schneematsch zusätzlich noch vereist sein kann"
+    ],
+    "correctAnswers_de": [
+      "Weil auf dem Überholstreifen noch Schneematsch liegt",
+      "Weil hochgeschleuderter Schneematsch die Sicht behindern kann",
+      "Weil die Straße unter dem Schneematsch zusätzlich noch vereist sein kann"
+    ],
+    "explanation_de": "Überholen bei Schneematsch birgt viele Gefahren. Unter dem Schnee könnte sich eine Eisschicht befinden, die das Überholen gefährlich macht. Außerdem könnten Sie Schneemassen an andere Fahrzeuge schleudern oder selbst ins Schlingern geraten.",
+    "text_ar": "لماذا قد يكون التجاوز هنا خطيرا؟",
+    "options_ar": [
+      "لأنه مازال هناك ثلوج ذائبة على مسار التجاوز",
+      "لأن تطاير الثلوج الذائبة قد يعيق الرؤية",
+      "لأن علاوة على ذلك قد تكون الطريق متجمدة أيضا تحت طبقة الثلوج الذائبة"
+    ],
+    "correctAnswers_ar": [
+      "لأنه مازال هناك ثلوج ذائبة على مسار التجاوز",
+      "لأن تطاير الثلوج الذائبة قد يعيق الرؤية",
+      "لأن علاوة على ذلك قد تكون الطريق متجمدة أيضا تحت طبقة الثلوج الذائبة"
+    ],
+    "explanation_ar": "تؤدي محاولة التخطي في وجود جليد إلى مخاطر جمة، فقد توجد تحت الجليد طبقة ثلج تؤدي إلى مزيد من المخاطر عند التخطي. علاوة على ذلك قد تقوم بقذف المركبات الأخرى بكمية كبيرة من الجليد أو تنزلق بنفسك داخل أخدود الجليد."
+  },
+  {
+    "id": "2.1.03-018",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do if your vehicle is caught by a strong side wind?",
+    "options": [
+      "Steer against the wind",
+      "Reduce speed",
+      "Accelerate rapidly"
+    ],
+    "correctAnswers": [
+      "Steer against the wind",
+      "Reduce speed"
+    ],
+    "explanation": "If your vehicle is hit by strong crosswinds, you should not accelerate, slow down instead and countersteer. The faster you drive, the less secure you can keep your vehicle on the road, since crosswinds can lead to skidding of the vehicle.",
+    "text_de": "Wie müssen Sie sich verhalten, wenn Ihr Fahrzeug von starkem Seitenwind erfasst wird?",
+    "options_de": [
+      "Gegenlenken",
+      "Geschwindigkeit herabsetzen",
+      "Stark beschleunigen"
+    ],
+    "correctAnswers_de": [
+      "Gegenlenken",
+      "Geschwindigkeit herabsetzen"
+    ],
+    "explanation_de": "Wird Ihr Fahrzeug von starkem Seitenwind erfasst, sollten Sie keinesfalls beschleunigen, sondern die Geschwindigkeit drosseln und gegenlenken. Je schneller Sie fahren, umso unsicherer können Sie Ihr Fahrzeug auf der Fahrbahn halten, da Seitenwind zum Schleudern des Fahrzeuges führen kann.",
+    "text_ar": "كيف تتصرف عندما تتعرض سيارتك لرياح جانبية قوية؟",
+    "options_ar": [
+      "قيادة السيارة بعكس اتجاه الريح",
+      "تخفيض السرعة",
+      "الإسراع بقوة"
+    ],
+    "correctAnswers_ar": [
+      "قيادة السيارة بعكس اتجاه الريح",
+      "تخفيض السرعة"
+    ],
+    "explanation_ar": "في حالة هبوب رياح قوية من الجانب، يجب عليك عدم التسارع مطلقا، ولكن قم بتخفيف السرعة والتوجيه المعاكس. فكلما زادت سرعتك، تقل قدرتك على الحفاظ على المركبة داخل الحارة المرورية. لأن الرياح الجانبية قد تؤدي إلى انزلاق السيارة."
+  },
+  {
+    "id": "2.1.03-020",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When can strong side wind be particularly dangerous?",
+    "options": [
+      "When overtaking trucks",
+      "When driving across bridges",
+      "When driving past firebreaks in forests"
+    ],
+    "correctAnswers": [
+      "When overtaking trucks",
+      "When driving across bridges",
+      "When driving past firebreaks in forests"
+    ],
+    "explanation": "Changing wind directions are dangerous when driving. Sudden gusts can catch your vehicle and push it aside. You have to countersteer strongly to keep your vehicle in the lane. If the wind changes direction, you have to react quickly and adjust your steering behavior. Strong crosswind is a danger especially on bridges and on level, undeveloped and unwooded terrain. If you overtake one or more trucks, you will have to expect changing pressure conditions when entering the slipstream of the truck and when leaving the truck. At forest aisles or when leaving wooded areas, a strong crosswind can also hit you abruptly.",
+    "text_de": "Wann kann starker Seitenwind besonders gefährlich werden?",
+    "options_de": [
+      "Beim Überholen von Lastzügen",
+      "Beim Befahren von Brücken",
+      "Beim Vorbeifahren an Waldschneisen"
+    ],
+    "correctAnswers_de": [
+      "Beim Überholen von Lastzügen",
+      "Beim Befahren von Brücken",
+      "Beim Vorbeifahren an Waldschneisen"
+    ],
+    "explanation_de": "Wechselnde Windrichtungen sind beim Autofahren gefährlich. Plötzliche Böen können Ihr Fahrzeug erfassen und zur Seite drücken. Sie müssen stark gegenlenken, um Ihr Fahrzeug in der Spur zu halten. Ändert der Wind seine Richtung, müssen Sie schnell reagieren und Ihr Lenkverhalten anpassen. Starker Seitenwind ist besonders auf Brücken und auf ebenem, unbebautem und unbewaldetem Gelände eine Gefahr. Wenn Sie einen oder mehrere Lkw überholen, müssen Sie bei kräftigem Seitenwind mit veränderten Druckverhältnissen beim Eintritt in den Windschatten des Lkw und beim Wiederaustritt rechnen. An Waldschneisen oder beim Verlassen bewaldeter Gebiete kann ein starker Seitenwind Sie ebenfalls unvermittelt treffen.",
+    "text_ar": "متى يمكن أن تصبح الرياح الجانبية القوية خطيرة؟",
+    "options_ar": [
+      "عند تجاوز الشاحنات",
+      "عند عبور الجسور",
+      "عند عبور الممرات الغابوية"
+    ],
+    "correctAnswers_ar": [
+      "عند تجاوز الشاحنات",
+      "عند عبور الجسور",
+      "عند عبور الممرات الغابوية"
+    ],
+    "explanation_ar": "يعد هبوب الرياح من اتجاهات مختلفة خطيرا للغاية. فالرياح المفاجئة قد تضر بمركبتك وتضطرها إلى الانحراف جانبًا. يجب عليك القيام بالتوجيه المعاكس بشدة، بغرض الحفاظ على الالتزام بحارتك المرورية. وفي حالة تغيير الرياح لاتجاهها، يجب عليك التصرف بسرعة والقيادة بالشكل المناسب للموقف. وتوجد الرياح القوية بشكل خاص على الجسور والمناطق المكشوفة غير المغطاة بأشجار مما يشكل خطرا. عند قيامك بتخطي شاحنة أو أكثر، يجب عليك حساب ذلك عند هبوب رياح جانبية قوية بقوة ضغط مختلفة متى ستدخل منطقة الرياح ومتى ستخرج منها. في ممرات الغابات أو مغادرة المناطق المغطاة بأشجار قد تهب رياح قوية للغاية."
+  },
+  {
+    "id": "2.1.03-021-B",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-021-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-021-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you reckon with here?",
+    "options": [
+      "Your vehicle could be blown to the left by the strong side wind",
+      "When overtaking, your vehicle is pulling to the right when you enter the slipstream of the truck",
+      "The vehicle travelling in front of you can be blown to the right"
+    ],
+    "correctAnswers": [
+      "Your vehicle could be blown to the left by the strong side wind",
+      "When overtaking, your vehicle is pulling to the right when you enter the slipstream of the truck"
+    ],
+    "explanation": "If you drive on the motorway in a strong crosswind from the right, the crosswind constantly pushes the car to the left. You have to countersteer to the right to stay in the lane. If you overtake a truck, expect that the pressure from the crosswind is gone immediately as you enter the slipstream of the truck. If you continue to countersteer, there is a risk that you drive against the truck. Since the crosswind comes from the right, the front vehicle could be pushed to the left.",
+    "text_de": "Womit müssen Sie hier rechnen?",
+    "options_de": [
+      "Ihr Fahrzeug kann durch den starken Seitenwind nach links gedrückt werden",
+      "Wenn Sie überholen, zieht Ihr Fahrzeug beim Einfahren in den Windschatten des Lkws nach rechts",
+      "Das vor Ihnen fahrende Fahrzeug kann nach rechts gedrückt werden"
+    ],
+    "correctAnswers_de": [
+      "Ihr Fahrzeug kann durch den starken Seitenwind nach links gedrückt werden",
+      "Wenn Sie überholen, zieht Ihr Fahrzeug beim Einfahren in den Windschatten des Lkws nach rechts"
+    ],
+    "explanation_de": "Fahren Sie auf der Autobahn bei starkem Seitenwind von rechts, drückt der Seitenwind den Pkw ständig nach links. Sie müssen nach rechts gegenlenken, um in der Fahrspur zu bleiben. Überholen Sie einen Lastzug, rechnen Sie damit, dass der Druck vom Seitenwind sofort weg ist, da Sie in den Windschatten des Lastzuges einfahren. Wenn Sie weiter gegenlenken, besteht die Gefahr, dass Sie rechts gegen den Lkw fahren. Da der Seitenwind von rechts kommt, könnte das vordere Fahrzeug nach links gedrückt werden.",
+    "text_ar": "ماذا يجب عليك أن تضعه في الحسبان؟",
+    "options_ar": [
+      "من المحتمل أن تدفع الرياح العرضية الشديدة سيارتك يسارا",
+      "عندما تقوم بالتجاوز سوف تميل سيارتك يمينا عند دخولها في المجال المحمي من قوة الرياح للشاحنة",
+      "من المحتمل أن تُدفع السيارة التي تسبقك يمينا"
+    ],
+    "correctAnswers_ar": [
+      "من المحتمل أن تدفع الرياح العرضية الشديدة سيارتك يسارا",
+      "عندما تقوم بالتجاوز سوف تميل سيارتك يمينا عند دخولها في المجال المحمي من قوة الرياح للشاحنة"
+    ],
+    "explanation_ar": "عند السير أقصى اليمين أثناء هبوب الرياح الجانبية على الطريق، فإن الرياح الجانبية تدفع السيارة جهة اليسار. يجب عليك التوجيه العكسي لليمين، حتى تستطيع البقاء داخل الحارة المرورية. في حالة تخطيك لمقطورة ضع في حسبانك أن ضغط الرياح الجانبية سينتهي لأنك تقوم بدور الظل للرياح بالنسبة للمقطورة. عند قيامك بالتوجيه العكسي في تلك الحالة ينشأ خطر انحرافك يمينا عكس اتجاه الشاحنة. لأن الرياح الجانبية تهب من جهة اليمين، يمكن أن يتم دفع السيارة التي أمامك جهة اليسار."
+  },
+  {
+    "id": "2.1.03-022-B",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-022-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-022-B.png"
+    ],
+    "videoUrls": [],
+    "text": "A strong side wind is blowing from the right. When are you particularly exposed to danger when overtaking?",
+    "options": [
+      "When you enter the slipstream of the truck",
+      "When you leave the slipstream of the truck",
+      "When you change lane after overtaking"
+    ],
+    "correctAnswers": [
+      "When you enter the slipstream of the truck",
+      "When you leave the slipstream of the truck"
+    ],
+    "explanation": "If there is strong crosswind from the right, you are particularly at risk as a car driver if you enter the slipstream of a truck as part of an overtaking maneuver. This danger arises from the fact that strong side wind from the right pushes your vehicle to the left, whereupon you automatically start countersteering. As you overtake a truck, you fall into its slipstream; the crosswind is instantly gone and you have to adjust the steering. As soon as you get out of the slipstream, the pressure starts again with the crosswind; So, you have to countersteer again.",
+    "text_de": "Es herrscht starker Seitenwind von rechts. Wann sind Sie beim Überholen besonders gefährdet?",
+    "options_de": [
+      "Beim Einfahren in den Windschatten des Lkw",
+      "Beim Herausfahren aus dem Windschatten des Lkw",
+      "Beim Fahrstreifenwechsel nach dem Überholen"
+    ],
+    "correctAnswers_de": [
+      "Beim Einfahren in den Windschatten des Lkw",
+      "Beim Herausfahren aus dem Windschatten des Lkw"
+    ],
+    "explanation_de": "Wenn starker Seitenwind von rechts herrscht, sind Sie als Kfz-FahrerIn besonders gefährdet, wenn Sie von der Fahrt im freien Gelände im Zuge eines Überholmanövers in den Windschatten eines Lkw eintreten. Diese Gefährdung entsteht aus der Tatsache, dass starker Seitenwind von rechts Ihr Fahrzeug nach links drückt, woraufhin Sie automatisch gegenlenken. Während Sie einen Lkw überholen, geraten Sie in dessen Windschatten; der Seitenwind ist augenblicklich weg und Sie müssen die Lenkung anpassen. Sobald Sie aus dem Windschatten ausfahren, setzt mit dem Seitenwind der Druck wieder ein; Sie müssen erneut gegenlenken.",
+    "text_ar": "هناك رياح جانبية شديدة قادمة من اليمين. متى تكون معرضا للخطر بشكل واضح عندما تتجاوز؟",
+    "options_ar": [
+      "عند الدخول في المجال المحمي من قوة الرياح للشاحنة",
+      "عند الخروج في المجال المحمي من قوة الرياح للشاحنة",
+      "عند تغيير حارة السير بعد التجاوز"
+    ],
+    "correctAnswers_ar": [
+      "عند الدخول في المجال المحمي من قوة الرياح للشاحنة",
+      "عند الخروج في المجال المحمي من قوة الرياح للشاحنة"
+    ],
+    "explanation_ar": "عند هبوب رياح جانبية قوية من جهة اليمين، قد يعرضك ذلك كقائد للسيارة للخطر، عند دخولك في منطقة ظل السيارة أثناء مرورك في منطقة مكشوفة بجانب السيارة أثناء مناورة التخطي. ويتشكل هذا الخطر نتيجة حقيقة أن الرياح الجانبيةالقوية القادمة من اليمين تدفع سيارتك إلى اليسار، عند ذلك قم تلقائيا بالتوجيه العكسي. عند قيامك بتخطي شاحنة، فإنك تدخل في منطقة الظل بالنسبة لها، مما يؤدي إلى انتهاء هبوب الرياح الجانبية سريعا ويجب عليك حينها مواءمة التوجيه. عند خروجك من منطقة ظل السيارة تعود قوة ضغط الرياح مما يحتم عليك إعادة التوجيه."
+  },
+  {
+    "id": "2.1.03-023",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why must you reduce your speed in heavy rain?",
+    "options": [
+      "Because braking distance is increased",
+      "Because visibility is reduced",
+      "Because aquaplaning (sliding on wet roads) can occur"
+    ],
+    "correctAnswers": [
+      "Because braking distance is increased",
+      "Because visibility is reduced",
+      "Because aquaplaning (sliding on wet roads) can occur"
+    ],
+    "explanation": "Water on the windshield or visor breaks the light and worsens the view, whirling up water also obstructs the view. The braking distance is longer on wet roads because of lower grip. The profile of the tires drains the water. At high speed, the amount of water to be drained is too large, there is a risk of aquaplaning. In this case, there is no contact between the road and the tire. The vehicle cannot be controlled any longer.",
+    "text_de": "Warum müssen Sie bei starkem Regen die Geschwindigkeit verringern?",
+    "options_de": [
+      "Weil der Bremsweg länger wird",
+      "Weil die Sicht schlechter wird",
+      "Weil Aquaplaning (Wasserglätte) auftreten kann"
+    ],
+    "correctAnswers_de": [
+      "Weil der Bremsweg länger wird",
+      "Weil die Sicht schlechter wird",
+      "Weil Aquaplaning (Wasserglätte) auftreten kann"
+    ],
+    "explanation_de": "Wasser auf der Windschutzscheibe oder dem Visier bricht das Licht und verschlechtert die Sicht, aufgewirbeltes Wasser behindert ebenfalls die Sicht. Der Bremsweg ist auf nassen Straßen wegen geringerer Bodenhaftung länger. Das Profil der Reifen leitet das Wasser ab. Bei hoher Geschwindigkeit wird die abzuleitende Wassermenge zu groß, es besteht die Gefahr des Aquaplanings. Dabei besteht kein Kontakt zwischen Fahrbahn und Reifen. Das Fahrzeug lässt sich nicht mehr kontrollieren.",
+    "text_ar": "لماذا يجب عليك تخفيف السرعة أثناء هطول الأمطار القوية؟",
+    "options_ar": [
+      "لأن المسافة اللازمة للفرملة تصبح أطول",
+      "لأن الرؤية تصبح أسوأ",
+      "لأنه يمكن ظهور انزلاقات مائية"
+    ],
+    "correctAnswers_ar": [
+      "لأن المسافة اللازمة للفرملة تصبح أطول",
+      "لأن الرؤية تصبح أسوأ",
+      "لأنه يمكن ظهور انزلاقات مائية"
+    ],
+    "explanation_ar": "تؤدي المياه الموجودة على الزجاج الأمامي أو لوح الحماية الأمامي إلى انكسار الضوء وسوء الرؤية، كما تؤدي دوامة المياه إلى سوء الرؤية. تكون مسافة الكبح أطول في الشوارع المبللة بالماء بسبب سوء أرضية الطريق. كما تتحكم نقوش خطوط الإطارات في تأثير الماء. عند القيادة بسرعة عالية تكون كمية الماء في الدوامة كبيرة جدا، مما يشكل خطر الانزلاق المائي. حينها يقل الاحتكاك بين أرضية الطريق والإطار، مما يصعب التحكم في المركبة."
+  },
+  {
+    "id": "2.1.03-024-B",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-024-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-024-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What adversely affects road safety here?",
+    "options": [
+      "Poor visibility",
+      "Reduced grip of the tyres on the wet roadway",
+      "The dipped headlights of oncoming traffic"
+    ],
+    "correctAnswers": [
+      "Poor visibility",
+      "Reduced grip of the tyres on the wet roadway"
+    ],
+    "explanation": "The rain and the whirled-up water create a haze that can significantly affect traffic safety. Assume that the grip of the tires is significantly lower due to the wet road surface than on dry roads and that this prolongs your braking distance. The low beam of oncoming traffic does not affect the traffic safety, as the car driver is not dazzled by it.",
+    "text_de": "Was beeinträchtigt hier die Verkehrssicherheit?",
+    "options_de": [
+      "Die schlechte Sicht",
+      "Die verminderte Bodenhaftung der Reifen auf der nassen Fahrbahn",
+      "Das Abblendlicht des Gegenverkehrs"
+    ],
+    "correctAnswers_de": [
+      "Die schlechte Sicht",
+      "Die verminderte Bodenhaftung der Reifen auf der nassen Fahrbahn"
+    ],
+    "explanation_de": "Durch den Regen und das aufgewirbelte Wasser entsteht ein Dunstschleier, der die Verkehrssicherheit deutlich beeinträchtigen kann. Gehen Sie davon aus, dass die Bodenhaftung der Reifen aufgrund der nassen Fahrbahnoberfläche wesentlich geringer als bei trockener Fahrbahn ist und das sich hierdurch Ihr Bremsweg verlängert. Das Abblendlicht des Gegenverkehrs führt nicht zu einer Beeinträchtigung der Verkehrssicherheit, da der/die Kfz-FahrerIn hierdurch nicht geblendet wird.",
+    "text_ar": "ما الذي يشكل هنا عائقا على سلامة المرور؟",
+    "options_ar": [
+      "الرؤية السيئة",
+      "انخفاض تلاصق العجلات على طريق السير المبللة",
+      "أضواء المركبات الأمامية لحركة السير المعاكسة"
+    ],
+    "correctAnswers_ar": [
+      "الرؤية السيئة",
+      "انخفاض تلاصق العجلات على طريق السير المبللة"
+    ],
+    "explanation_ar": "تتسبب الأمطار ودوامة المياه في نشوء حالة ضبابية تعيق حركة المرور. ضع في حسبان ضعف الاحتكاك بين أرضية الطريق والإطارات بسبب تبلل سطح الأرض عن الوضع الطبيعي أثناء سطح الأرض الجاف، مما يزيد من مسافة الكبح. ولا يتسبب ضوء السيارة المقابلة المنخفض إلى تعطيل حركة المرور لأنه لا يعيق رؤية قائد المركبة."
+  },
+  {
+    "id": "2.1.03-025",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can be caused if the road surface suddenly becomes worse?",
+    "options": [
+      "Danger of sliding and skidding",
+      "Changes in tyre noise",
+      "Longer reaction distance"
+    ],
+    "correctAnswers": [
+      "Danger of sliding and skidding",
+      "Changes in tyre noise"
+    ],
+    "explanation": "As the road surface deteriorates, it always results in a change and deterioration of traction. As the wheels lose stiction, the vehicle is slipping and skidding faster. The tire noise also depends on the condition of the road surface and changes when, for example, the road turns from a paved road to a cobblestone track.",
+    "text_de": "Wozu kann eine plötzliche Verschlechterung des Fahrbahnzustandes führen?",
+    "options_de": [
+      "Zu Schleuder- und Rutschgefahr",
+      "Zu veränderten Reifengeräuschen",
+      "Zu längerem Reaktionsweg"
+    ],
+    "correctAnswers_de": [
+      "Zu Schleuder- und Rutschgefahr",
+      "Zu veränderten Reifengeräuschen"
+    ],
+    "explanation_de": "Wenn sich die Fahrbahnoberfläche verschlechtert, hat dies immer eine Veränderung und Verschlechterung der Bodenhaftung zur Folge. Da die Räder an Haftreibung verlieren, gerät das Fahrzeug schneller ins Rutschen und ins Schleudern. Auch die Reifengeräusche sind vom Zustand der Fahrbahnoberfläche abhängig und verändern sich, wenn die Fahrbahn beispielsweise von einer asphaltierten Straße in eine Strecke mit Kopfsteinpflaster übergeht.",
+    "text_ar": "إلى ماذا يمكن أن يؤدي التدهور المفاجئ لوضيعة الطريق؟",
+    "options_ar": [
+      "إلى خطر التزحلق أو انزلاق السيارة",
+      "إلى تغير صوت العجلات",
+      "طول المسافة اللازمة للقيام برد الفعل"
+    ],
+    "correctAnswers_ar": [
+      "إلى خطر التزحلق أو انزلاق السيارة",
+      "إلى تغير صوت العجلات"
+    ],
+    "explanation_ar": "عندما تسوء أرضية الطريق يؤثر ذلك على تغيير وسوء احتكاك الإطار مع الأرضية، مما يسبب انزلاق المركة وانحرافها. وأيضا صوت الإطار يتعلق بحالة سطح أرضية الطريق ويتغير على سبيل المثال عندما تنتقل المركبة من السير على طريق أسفلتي إلى طريق مليء بالحصى."
+  },
+  {
+    "id": "2.1.03-027",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the special conditions when driving along tree-lined avenues?",
+    "options": [
+      "Bends are often very narrow and blind",
+      "The narrow and often cambered roadway requires special caution when there is oncoming traffic",
+      "The trees provide protection from the sides"
+    ],
+    "correctAnswers": [
+      "Bends are often very narrow and blind",
+      "The narrow and often cambered roadway requires special caution when there is oncoming traffic"
+    ],
+    "explanation": "The road is usually very narrow. In addition, it is often heavily curved to drain rainwater. Therefore, special care should be taken with oncoming traffic. Curves are not clear due to the trees. You have to drive particularly careful because of the possible oncoming traffic in curves. Left turns are especially dangerous. The trees don't offer any protection to the driver, not even windbreak.",
+    "text_de": "Welche Besonderheiten ergeben sich beim Befahren von Alleen?",
+    "options_de": [
+      "Kurven sind oft besonders eng und unübersichtlich",
+      "Geringe Breite der Fahrbahn und ihre oft gewölbte Form zwingen bei Gegenverkehr zu besonderer Vorsicht",
+      "Die Bäume verschaffen seitlichen Schutz"
+    ],
+    "correctAnswers_de": [
+      "Kurven sind oft besonders eng und unübersichtlich",
+      "Geringe Breite der Fahrbahn und ihre oft gewölbte Form zwingen bei Gegenverkehr zu besonderer Vorsicht"
+    ],
+    "explanation_de": "Die Fahrbahn ist meist sehr schmal. Zudem ist sie häufig auch stark gewölbt, um Regenwasser abfließen zu lassen. Daher ist bei Gegenverkehr besondere Vorsicht geboten. Kurven sind durch die Bäume nicht übersichtlich. Sie müssen wegen des möglichen Gegenverkehrs besonders vorsichtig in Kurven einfahren. Linkskurven sind besonders gefährlich. Die Bäume bieten dem/der Kfz-FahrerIn in keiner Weise Schutz, auch keinen Windschutz.",
+    "text_ar": "ما هي الخصائص التي تنشأ عند السير على طرق بين صفين من الأشجار؟",
+    "options_ar": [
+      "كثيرا ما تكون المنعطفات ضيقة وغير واضحة",
+      "ضيق الطريق و شكله المقوس يجبر السائق على اتخاذ الحذر خاصة عند وجود حركة مرور معاكسة",
+      "توفر الأشجار حماية جانبية"
+    ],
+    "correctAnswers_ar": [
+      "كثيرا ما تكون المنعطفات ضيقة وغير واضحة",
+      "ضيق الطريق و شكله المقوس يجبر السائق على اتخاذ الحذر خاصة عند وجود حركة مرور معاكسة"
+    ],
+    "explanation_ar": "إذا كانت الحارة المرورية ضيقة جدا وشدشدة التقوس بغرض انسياب مياه الأمطار، يجب الانتباه إلى المركبات المقابلة. وإذا كانت المنحنيات غير واضحة بسبب الأشجار، يجب الحذر من احتمال وجود مركبات مقابلة. وتعد المنحنيات جهة اليسار شديدة الخطورة لأن الأشجار لا تحمي قائد المركبة، حتى من الرياح."
+  },
+  {
+    "id": "2.1.03-028",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-028_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-028_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-028.mp4"
+    ],
+    "text": "What is the right course of action?",
+    "options": [
+      "I brake",
+      "I drive over to the right-side as far as possible",
+      "I remain in the centre of my lane"
+    ],
+    "correctAnswers": [
+      "I brake",
+      "I drive over to the right-side as far as possible"
+    ],
+    "explanation": "While overtaking a cyclist, the oncoming truck also partly gets on your lane. Brake and drive as far to the right as possible.",
+    "text_de": "Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich bremse",
+      "Ich fahre möglichst weit rechts",
+      "Ich bleibe in der Mitte meines Fahrstreifens"
+    ],
+    "correctAnswers_de": [
+      "Ich bremse",
+      "Ich fahre möglichst weit rechts"
+    ],
+    "explanation_de": "Während des Überholens eines Radfahrers gerät der entgegenkommende Lkw zum Teil auch auf Ihren Fahrstreifen. Bremsen Sie ab und fahren Sie möglichst weit rechts.",
+    "text_ar": "كيف تتصرف بشكل صحيح؟",
+    "options_ar": [
+      "أفرمل",
+      "أسير يميناً بقدر الإمكان",
+      "أبقى في وسط مسار سيري"
+    ],
+    "correctAnswers_ar": [
+      "أفرمل",
+      "أسير يميناً بقدر الإمكان"
+    ],
+    "explanation_ar": "عند قيام شاحنة بتخطي دراجة فإنها تتسلل داخل حارتك المرورية."
+  },
+  {
+    "id": "2.1.03-029",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "L",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-029_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-029_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-029.mp4"
+    ],
+    "text": "Why should you brake now?",
+    "options": [
+      "- green car",
+      "- blue car",
+      "- tractor"
+    ],
+    "correctAnswers": [
+      "- green car"
+    ],
+    "explanation": "Snow is a special danger for you as a car driver. Your lane is covered in snow. In addition, your view is restricted by a heap of snow. The upcoming green car does not respect the right of way. Therefore, you should brake early, because due to the slipperiness of the braking distance is extended. Probably the green car is also hampered by the snow pile.",
+    "text_de": "Warum sollten Sie jetzt bremsen?",
+    "options_de": [
+      "- grünen Pkws",
+      "- blauen Pkws",
+      "- Traktors"
+    ],
+    "correctAnswers_de": [
+      "- grünen Pkws"
+    ],
+    "explanation_de": "Von rechts ist, wenn auch nur sehr schwer ein grünes Auto zu sehen. Bremse bitte rechtzeitig denn bei diesen Straßenverhältnissen kann sich der Bremsweg um ein vielfaches verlängern.",
+    "text_ar": "لماذا ينبغي عليك أن تفرمل الآن؟",
+    "options_ar": [
+      "- السيارة الخضراء",
+      "- السيارة الزرقاء",
+      "- الجرار"
+    ],
+    "correctAnswers_ar": [
+      "- السيارة الخضراء"
+    ],
+    "explanation_ar": "يشكل الجليد خطرا عليك كقائد مركبة إذا كانت حارتك المرورية مغطاة بالجليد، كما أنه تتم إعاقة رؤيتك بفعل كومة الثلج. إذا كانت السيارة الخضراء القادمة لا تراعي قواعد أولوية المرور، يجب عليك الكبح في الوقت المناسب، لأن مسافة الكبح تطول بسبب رطوبة سطح الطريق. ومن المحتمل أن تتم إعاقة السيارة الخضراء أيضا بسبب كومة الثلج."
+  },
+  {
+    "id": "2.1.03-030",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "L",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-030_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-030_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-030.mp4"
+    ],
+    "text": "Why should you ready yourself to have to stop here?",
+    "options": [
+      "Because of the truck",
+      "Because of the motorcyclist"
+    ],
+    "correctAnswers": [
+      "Because of the truck"
+    ],
+    "explanation": "The street looks very narrow. Expect that you have to stop when the truck approaches you. You should drive as far to the right as possible and prepare for a stop to avoid a collision.",
+    "text_de": "Warum müssen Sie sich hier darauf einstellen, anhalten zu müssen?",
+    "options_de": [
+      "Wegen des Lkws",
+      "Wegen des Motorradfahrers"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Lkws"
+    ],
+    "explanation_de": "Da die Fahrbahn sehr verengt ist und die Sicht durch den Baum (vorne links) verdeckt, solltest du dich besser darauf einstellen wegen des Lkws anhalten zu müssen.",
+    "text_ar": "لماذا يجب عليك هنا أن تضع احتمال وجوب التوقف في الحسبان؟",
+    "options_ar": [
+      "بسبب الشاحنة",
+      "بسبب سائق الدراجة النارية"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الشاحنة"
+    ],
+    "explanation_ar": "إذا كان الطريق ضيقا، يجب عليك حساب الوقت الصحيح للتوقف عند وجود شاحنة مقابلة. يجب عليك المرور أقصى اليمين والتحضير للتوقف، وذلك لتجنب الاصطدام."
+  },
+  {
+    "id": "2.1.03-031-M",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-031-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-031-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you be prepared here?",
+    "options": [
+      "- extend the braking distance",
+      "- negatively affect driving stability",
+      "- reduce the braking distance"
+    ],
+    "correctAnswers": [
+      "- extend the braking distance",
+      "- negatively affect driving stability"
+    ],
+    "explanation": "Dirt on the road can increase (not decrease) the braking distance and could make the road more slippery thus affecting the stability of your vehicles",
+    "text_de": "Worauf sollten Sie sich hier einstellen?",
+    "options_de": [
+      "- sich der Bremsweg verlängern",
+      "- die Fahrstabilität beeinträchtigt werden",
+      "- sich der Bremsweg verkürzen"
+    ],
+    "correctAnswers_de": [
+      "- sich der Bremsweg verlängern",
+      "- die Fahrstabilität beeinträchtigt werden"
+    ],
+    "explanation_de": "Schmutz auf der Straße kann den Bremsweg verlängern (nicht verkürzen) und die Straße rutschiger machen, wodurch die Statik Ihres Fahrzeugs beeinträchtigt wird.",
+    "text_ar": "ما الذي ينبغي عليك التكيف عليه هنا؟",
+    "options_ar": [
+      "- تزيد مسافة الفرملة",
+      "- يتضرر إتزان القيادة",
+      "- تقل مسافة الفرملة"
+    ],
+    "correctAnswers_ar": [
+      "- تزيد مسافة الفرملة",
+      "- يتضرر إتزان القيادة"
+    ],
+    "explanation_ar": "التراب على الطريق يمكن أن تزيد (ولا تنقص) مسافة الكبح، ويمكن أن تجعل الطريق أكثر الزلقة مما يؤثر على استقرار المركبات الخاصة بك - Dirt on the road can increase (not decrease) the braking distance and could make the road more slippery thus affecting the stability of your vehicles - Schmutz auf der Straße kann den Bremsweg verlängern (nicht verkürzen) und die Straße rutschiger machen, wodurch die Statik Ihres Fahrzeugs beeinträchtigt wird."
+  },
+  {
+    "id": "2.1.03-032",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "While driving, you unexpectedly come upon a straight section of road with loose chippings. What is the right course of action?",
+    "options": [
+      "I slow down carefully",
+      "I keep driving as straight as possible",
+      "I use my parking brake to brake sharply"
+    ],
+    "correctAnswers": [
+      "I slow down carefully",
+      "I keep driving as straight as possible"
+    ],
+    "explanation": "On the straight unexpected section with rolling gravel you should carefully reduce your speed for safety reasons and maintain your driving line as much as possible.",
+    "text_de": "Sie befahren unerwartet einen geraden Straßenabschnitt mit Rollsplitt. Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich verringere vorsichtig meine Geschwindigkeit",
+      "Ich behalte möglichst die Fahrlinie bei",
+      "Ich bremse stark mit der Handbremse"
+    ],
+    "correctAnswers_de": [
+      "Ich verringere vorsichtig meine Geschwindigkeit",
+      "Ich behalte möglichst die Fahrlinie bei"
+    ],
+    "explanation_de": "Auf dem geraden unerwarteten Abschnitt mit Rollsplitt solltest du deine Geschwindigkeit wegen der Sicherheit vorsichtig verringern und deine Fahrlinie möglichst beibehalten.",
+    "text_ar": "ظهور حصى غير ثابت فجأةً أثناء قيادتك على قطعة من طريق مُستقيم. كيف تتصرف بالشكل الصحيح؟",
+    "options_ar": [
+      "أخفض بحذر من سرعتي",
+      "أحتفظ قدر الإمكان بخط السير",
+      "أفرمل بقوة باستخدام فرملة اليد"
+    ],
+    "correctAnswers_ar": [
+      "أخفض بحذر من سرعتي",
+      "أحتفظ قدر الإمكان بخط السير"
+    ],
+    "explanation_ar": "في القسم على التوالي مع الحصى غير متوقع يجب تقليل حذرا حول الأمن والمحافظة على مسار الخاص بك ممكن سرعة."
+  },
+  {
+    "id": "2.1.03-033",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "C1",
+      "D",
+      "D1",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-033_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-033_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-033.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I reduce my speed",
+      "I avoid abrupt manoeuvres",
+      "I steer hard to the right"
+    ],
+    "correctAnswers": [
+      "I reduce my speed",
+      "I avoid abrupt manoeuvres"
+    ],
+    "explanation": "Due to the bad weather conditions, you should reduce your speed and avoid jerky steering movements (see danger sign) as you could otherwise skid.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich reduziere meine Geschwindigkeit",
+      "Ich vermeide ruckartige Lenkbewegungen",
+      "Ich lenke stark nach rechts"
+    ],
+    "correctAnswers_de": [
+      "Ich reduziere meine Geschwindigkeit",
+      "Ich vermeide ruckartige Lenkbewegungen"
+    ],
+    "explanation_de": "Aufgrund der schlechten Witterungsverhältnisse solltest du deine Geschwindigkeit reduzieren und ruckartige Lenkbewegungen (siehe Gefahrenschild) vermeiden da du ansonsten ins Schleudern geraten könntest.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أقلل من سرعتي",
+      "أتجنب حركات القيادة المفاجئة",
+      "أنعطف إلى اليمين بقوة"
+    ],
+    "correctAnswers_ar": [
+      "أقلل من سرعتي",
+      "أتجنب حركات القيادة المفاجئة"
+    ],
+    "explanation_ar": "نظرا لسوء الأحوال الجوية يجب تقليل السرعة والحركات المفاجئة القيادة (انظر علامة تحذير) تجنبها لأن خلاف ذلك يمكن زلق الخاص بك."
+  },
+  {
+    "id": "2.1.03-034",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can be the effect of aquaplaning?",
+    "options": [
+      "Reduced ability to steer the vehicle",
+      "Reduced vehicle braking capability",
+      "Increased tyre static friction"
+    ],
+    "correctAnswers": [
+      "Reduced ability to steer the vehicle",
+      "Reduced vehicle braking capability"
+    ],
+    "explanation": "In the event of aquaplaning, your vehicle has no direct contact with the road surface, so the steering command and the braking command cannot be implemented.",
+    "text_de": "Was kann Aquaplaning (Wasserglätte) zur Folge haben?",
+    "options_de": [
+      "Eine eingeschränkte Lenkfähigkeit des Fahrzeugs",
+      "Eine verringerte Bremsfähigkeit des Fahrzeugs",
+      "Eine vergrößerte Haftreibung der Reifen"
+    ],
+    "correctAnswers_de": [
+      "Eine eingeschränkte Lenkfähigkeit des Fahrzeugs",
+      "Eine verringerte Bremsfähigkeit des Fahrzeugs"
+    ],
+    "explanation_de": "Bei Aquaplaning hat Ihr Fahrzeug keinen direkten Kontakt zur Fahrbahnoberfläche, somit kann der Lenkbefehl, wie auch der Bremsbefehl nicht umgesetzt werden.",
+    "text_ar": "ما الذي يمكن أن يتسبب فيه الانزلاق المائي؟",
+    "options_ar": [
+      "قدرة محدودة على توجيه المركبة",
+      "ضعف القدرة الفرملية للمركبة",
+      "زيادة المقاومة الاحتكاكية للإطارات"
+    ],
+    "correctAnswers_ar": [
+      "قدرة محدودة على توجيه المركبة",
+      "ضعف القدرة الفرملية للمركبة"
+    ],
+    "explanation_ar": "مع الانزلاق المائي ، لا يوجد اتصال مباشر بين مركبتك وسطح الطريق ، لذلك لا يمكن تنفيذ أمر التوجيه وأمر الكبح."
+  },
+  {
+    "id": "2.1.03-035",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A strong side wind is blowing. When is there a risk that your motorcycle will be shifted sideways at high speed?",
+    "options": [
+      "- overtake a truck",
+      "- exit a tunnel passage",
+      "- cross a bridge"
+    ],
+    "correctAnswers": [
+      "- overtake a truck",
+      "- exit a tunnel passage",
+      "- cross a bridge"
+    ],
+    "explanation": "Wind conditions change when overtaking a truck, when driving up a bridge and when leaving a tunnel. Be prepared for crosswinds.",
+    "text_de": "Es herrscht starker Seitenwind. Wann besteht die Gefahr, dass Ihr Motorrad bei hoher Geschwindigkeit seitlich versetzt wird?",
+    "options_de": [
+      "- einen Lkw überhole",
+      "- eine Tunneldurchfahrt verlasse",
+      "- eine Brücke überfahre"
+    ],
+    "correctAnswers_de": [
+      "- einen Lkw überhole",
+      "- eine Tunneldurchfahrt verlasse",
+      "- eine Brücke überfahre"
+    ],
+    "explanation_de": "Die Windverhältnisse verändern sich beim Überholen eines Lkws, beim rauffahren auf eine Brücke und wenn Sie einen Tunnel verlassen. Stellen Sie sich auf Seitenwind ein.",
+    "text_ar": "توجد رياح عرضية شديدة. متي يوجد خطر في احتمال تعرض دراجتك الآلية للانقلاب على الجانب خلال السرعة العالية؟",
+    "options_ar": [
+      "- أتجاوز شاحنة",
+      "- أغادر ممرًا بالنفق",
+      "- أعبر أحد الجسور"
+    ],
+    "correctAnswers_ar": [
+      "- أتجاوز شاحنة",
+      "- أغادر ممرًا بالنفق",
+      "- أعبر أحد الجسور"
+    ],
+    "explanation_ar": "تتغير ظروف الرياح عندما تتخطى شاحنة ، وعندما تقود جسرًا وعندما تخرج من نفق. كن مستعدًا للرياح المتقاطعة."
+  },
+  {
+    "id": "2.1.03-036",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/2.1.03-036.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-04-01/2.1.03-036.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the correct course of action in this situation?",
+    "options": [
+      "I reduce my speed",
+      "I avoid abrupt steering movements",
+      "I brake hard"
+    ],
+    "correctAnswers": [
+      "I reduce my speed",
+      "I avoid abrupt steering movements"
+    ],
+    "explanation": "The traffic sign indicates a risk of skidding and sliding. To avoid skidding, you should reduce your speed, especially when it is raining and leaves are falling on the road, as is the case here. Braking hard, accelerating hard or steering jerkily can cause the tyres to lose their grip and you could skid or slide.",
+    "text_de": "Wie verhalten Sie sich in dieser Situation richtig?",
+    "options_de": [
+      "Ich verringere die Geschwindigkeit",
+      "Ich vermeide ruckartiges Lenken",
+      "Ich bremse stark ab"
+    ],
+    "correctAnswers_de": [
+      "Ich verringere die Geschwindigkeit",
+      "Ich vermeide ruckartiges Lenken"
+    ],
+    "explanation_de": "Das Verkehrsschild zeigt Schleuder- und Rutschgefahr an. Um nicht ins Schleudern zu geraten, solltest du deine Geschwindigkeit reduzieren, vor allem dann, wenn es, wie hier, regnet und Laub auf die Straße fällt. Durch starkes Bremsen, starkes Beschleunigen oder ruckartiges Lenken können die Reifen ihre Haftung verlieren und du könntest ins Rutschen oder Schleudern geraten.",
+    "text_ar": "كيف تتصرف في هذا الموقف بالشكل الصحيح؟",
+    "options_ar": [
+      "أقلل السرعة",
+      "أتجنب القيادة (التوجيه) المفاجيء",
+      "أفرمل بشدة"
+    ],
+    "correctAnswers_ar": [
+      "أقلل السرعة",
+      "أتجنب القيادة (التوجيه) المفاجيء"
+    ],
+    "explanation_ar": "تشير إشارة المرور إلى وجود خطر الانزلاق والانزلاق. لتجنب الانزلاق عليك أن تقلل من سرعتك خاصة عندما تمطر وتتساقط أوراق الشجر على الطريق كما هو الحال هنا. يمكن أن يؤدي استخدام المكابح بقوة ، أو الإسراع بقوة ، أو التوجيه بقوة إلى فقدان الإطارات للقبضة ، وقد يؤدي ذلك إلى الانزلاق أو الانزلاق."
+  },
+  {
+    "id": "2.1.03-037",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.03-037.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.03-037.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you be prepared for here?",
+    "options": [
+      "For an extended braking distance",
+      "For the poor visibility of my vehicle",
+      "For increased tyre traction"
+    ],
+    "correctAnswers": [
+      "For an extended braking distance",
+      "For the poor visibility of my vehicle"
+    ],
+    "explanation": "Because of the rain, you should be prepared for the fact that other vehicles will not be able to see your vehicle and that your braking distance will be longer due to the reduced grip.",
+    "text_de": "Worauf sollten Sie sich hier einstellen?",
+    "options_de": [
+      "Auf einen verlängerten Bremsweg",
+      "Auf eine schlechte Sichtbarkeit meines Fahrzeugs",
+      "Auf eine erhöhte Bodenhaftung der Reifen"
+    ],
+    "correctAnswers_de": [
+      "Auf einen verlängerten Bremsweg",
+      "Auf eine schlechte Sichtbarkeit meines Fahrzeugs"
+    ],
+    "explanation_de": "Durch den Regen solltest du dich darauf einstellen das andere Verkehrsteilnehmer dein Fahrzeug schlechter sehen können und das dein Bremsweg sich durch die verringerte Bodenhaftung verlängert.",
+    "text_ar": "ما الذي ينبغي عليك الاستعداد له بتوقع حدوثه هنا؟",
+    "options_ar": [
+      "مسافة فرملة مطولة",
+      "رؤية سيئة للمركبة الخاصة بي",
+      "زيادة التصاق الإطارات بالأرض"
+    ],
+    "correctAnswers_ar": [
+      "مسافة فرملة مطولة",
+      "رؤية سيئة للمركبة الخاصة بي"
+    ],
+    "explanation_ar": "نظرًا للمطر ، يجب أن تكون مستعدًا لحقيقة أن مستخدمي الطريق الآخرين سيواجهون صعوبة أكبر في رؤية سيارتك وأن مسافة الكبح ستكون أطول بسبب انخفاض تماسك السيارة."
+  },
+  {
+    "id": "2.1.03-038",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.03-038.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.03-038.png"
+    ],
+    "videoUrls": [],
+    "text": "Where are you particularly at risk during an overtaking manoeuvre here?",
+    "options": [
+      "When driving into the truck’s wind-sheltered area",
+      "When driving out of the truck’s wind-sheltered area",
+      "When changing lane after overtaking"
+    ],
+    "correctAnswers": [
+      "When driving into the truck’s wind-sheltered area",
+      "When driving out of the truck’s wind-sheltered area"
+    ],
+    "explanation": "If there is a strong side wind from the right, you as a motorist are particularly at risk if, when driving off-road, you overtake in the slipstream of a truck. This hazard arises from the fact that strong cross winds from the right push your vehicle to the left, whereupon you automatically countersteer. As you overtake a truck, you slipstream into it; the crosswind is gone instantly and you have to adjust the steering. As soon as you pull out of the slipstream, the pressure starts up again with the crosswind; You have to countersteer again.",
+    "text_de": "Wann sind Sie hier beim Überholvorgang besonders gefährdet?",
+    "options_de": [
+      "Beim Einfahren in den Windschatten des Lkws",
+      "Beim Herausfahren aus dem Windschatten des Lkws",
+      "Beim Fahrstreifenwechsel nach dem Überholen"
+    ],
+    "correctAnswers_de": [
+      "Beim Einfahren in den Windschatten des Lkws",
+      "Beim Herausfahren aus dem Windschatten des Lkws"
+    ],
+    "explanation_de": "Wenn starker Seitenwind von rechts herrscht, sind Sie als Kfz-FahrerIn besonders gefährdet, wenn Sie von der Fahrt im freien Gelände im Zuge eines Überholmanövers in den Windschatten eines Lkw eintreten. Diese Gefährdung entsteht aus der Tatsache, dass starker Seitenwind von rechts Ihr Fahrzeug nach links drückt, woraufhin Sie automatisch gegenlenken. Während Sie einen Lkw überholen, geraten Sie in dessen Windschatten; der Seitenwind ist augenblicklich weg und Sie müssen die Lenkung anpassen. Sobald Sie aus dem Windschatten ausfahren, setzt mit dem Seitenwind der Druck wieder ein; Sie müssen erneut gegenlenken.",
+    "text_ar": "متي تكون هنا معرضًا للخطر بشكل كبير خاصة أثناء عملية التجاوز؟",
+    "options_ar": [
+      "أثناء الدخول إلى ظلال ريح الشاحنة",
+      "أثناء الخروج من ظلال ريح الشاحنة",
+      "أثناء تغيير حارة السير بعد التجاوز"
+    ],
+    "correctAnswers_ar": [
+      "أثناء الدخول إلى ظلال ريح الشاحنة",
+      "أثناء الخروج من ظلال ريح الشاحنة"
+    ],
+    "explanation_ar": "إذا كانت هناك رياح جانبية قوية من اليمين ، فأنت كسائق سيارة معرض للخطر بشكل خاص إذا تجاوزت السيارة أثناء القيادة على الطرق الوعرة. ينشأ هذا الخطر من حقيقة أن الرياح المتقاطعة القوية من اليمين تدفع مركبتك إلى اليسار ، وعندها تقوم بالتوجيه العكسي تلقائيًا. عندما تتخطى الشاحنة ، فإنك تنزلق إلى داخلها ؛ اختفت الرياح المتقاطعة على الفور وعليك ضبط التوجيه. بمجرد الانسحاب من التيار المنزلق ، يبدأ الضغط مرة أخرى مع الريح المستعرضة ؛ عليك أن تعيد التوجيه مرة أخرى."
+  },
+  {
+    "id": "2.1.03-039-M",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.1.03-039-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.1.03-039-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What could happen if you pass through a bend close to the lane markings?",
+    "options": [
+      "- be struck by oncoming traffic",
+      "- lose control of my motorbike while attempting to avoid oncoming traffic",
+      "- be able to see well around the bend"
+    ],
+    "correctAnswers": [
+      "- be struck by oncoming traffic",
+      "- lose control of my motorbike while attempting to avoid oncoming traffic"
+    ],
+    "explanation": "Always make sure that you and your motorbike are not overhanging the centre line. If you take blind bends, you are unnecessarily endangering yourself and oncoming traffic. This is because you could be hit by oncoming traffic or lose control of your motorbike during evasive manoeuvres.",
+    "text_de": "Was kann die Folge sein, wenn Sie die Kurve nahe der Fahrbahnmarkierung durchfahren?",
+    "options_de": [
+      "- vom Gegenverkehr erfasst werden",
+      "- beim Versuch, Gegenverkehr auszuweichen, die Kontrolle über das Motorrad verlieren",
+      "- die Kurve sehr gut einsehen"
+    ],
+    "correctAnswers_de": [
+      "- vom Gegenverkehr erfasst werden",
+      "- beim Versuch, Gegenverkehr auszuweichen, die Kontrolle über das Motorrad verlieren"
+    ],
+    "explanation_de": "Achte stets darauf, dass du und dein Motorrad nicht die Mittellinie überragt. Wenn du uneinsichtige Kurven schneidest, gefährdest du dich und den Gegenverkehr unnötig. Denn du könntest von Gegenverkehr erfasst werden oder bei Ausweichmanövern die Kontrolle über dein Motorrad verlieren.",
+    "text_ar": "ما الذي يمكن أن ينتج عن قيامك بعبور منحنى بالقرب من علامة تحديد الطريق؟",
+    "options_ar": [
+      "- تلامسني حركة المرور المقابلة",
+      "- أن أفقد السيطرة على الدراجة النارية خلال محاولتي تفادي حركر المرور المقابلة",
+      "- أن أرى المنعطف بشكل جيد للغاية"
+    ],
+    "correctAnswers_ar": [
+      "- تلامسني حركة المرور المقابلة",
+      "- أن أفقد السيطرة على الدراجة النارية خلال محاولتي تفادي حركر المرور المقابلة"
+    ],
+    "explanation_ar": "تأكد دائمًا من عدم التغلب على خط الوسط أنت ودراجتك النارية. إذا قمت بقص المنحنيات غير المعقولة ، فإنك تعرض نفسك للخطر وحركة المرور القادمة دون داع. لأنه يمكن التقاطك من خلال حركة المرور القادمة أو فقدان السيطرة على دراجتك النارية أثناء المناورات البديلة."
+  },
+  {
+    "id": "2.1.03-040",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can increase the risk of a motorcycle fall while driving through road bends?",
+    "options": [
+      "An oil spill on the carriageway",
+      "A bump on the carriageway",
+      "A carriageway inclines towards the inside of the bend"
+    ],
+    "correctAnswers": [
+      "An oil spill on the carriageway",
+      "A bump on the carriageway"
+    ],
+    "explanation": "Oil on the road increases the risk of falling when cornering, as the tyres' grip is significantly reduced due to the slippery surface.\nUnevenness in the road surface, such as bumps, reduces the grip of the tyres and therefore increases the risk of falling.",
+    "text_de": "Was kann die Sturzgefahr in Kurven erhöhen?",
+    "options_de": [
+      "Eine Ölspur auf der Fahrbahn",
+      "Eine Bodenwelle in der Fahrbahn",
+      "Eine zum Kurveninneren geneigte Fahrbahn"
+    ],
+    "correctAnswers_de": [
+      "Eine Ölspur auf der Fahrbahn",
+      "Eine Bodenwelle in der Fahrbahn"
+    ],
+    "explanation_de": "Öl auf der Fahrbahn erhöht in Kurven die Sturzgefahr, da die Bodenhaftung der Reifen aufgrund der rutschigen Oberfläche deutlich eingeschränkt ist.\nUnebenheiten in der Fahrbahn, wie Bodenwellen, vermindern die Bodenhaftung der Reifen und erhöhen somit die Sturzgefahr.",
+    "text_ar": "ما الذي يمكن أن يزيد من خطر السقوط في المنعطفات؟",
+    "options_ar": [
+      "وجود آثار زيوت في حارة السير",
+      "وجود تموج أرضي في حارة السير",
+      "وجود حارة سير تميل إلى داخل المنعطف"
+    ],
+    "correctAnswers_ar": [
+      "وجود آثار زيوت في حارة السير",
+      "وجود تموج أرضي في حارة السير"
+    ],
+    "explanation_ar": "يزيد الزيت الموجود على الممر من خطر السقوط في المنحنيات ، حيث أن الإطارات مقيدة بشكل كبير بسبب السطح الزلقة.\nيقلل عدم المتكافئة في الطريق ، مثل المطبات ، من إطارات الإطارات وبالتالي يزيد من خطر السقوط."
+  },
+  {
+    "id": "2.1.03-041",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you reduce the risk of falling when encountering wet road markings?",
+    "options": [
+      "I avoid driving on the road markings as much as possible",
+      "I take the short distance possible when driving across the road markings",
+      "I brake as sharply as possible before encountering the road markings"
+    ],
+    "correctAnswers": [
+      "I avoid driving on the road markings as much as possible",
+      "I take the short distance possible when driving across the road markings"
+    ],
+    "explanation": "As the road markings are slippery, especially when wet, you should avoid driving over them if possible. If it is not possible to drive around them, you should take the shortest route across them to minimise the risk of falling.\nDue to the wetness, you should avoid accelerating or braking here to minimise the risk of falling.",
+    "text_de": "Wie verringern Sie die Sturzgefahr bei nassen Fahrbahnmarkierungen?",
+    "options_de": [
+      "Ich vermeide möglichst das Befahren der Fahrbahnmarkierungen",
+      "Ich überfahre die Fahrbahnmarkierungen möglichst auf kurzem Weg",
+      "Ich bremse vor den Fahrbahnmarkierungen möglichst stark ab"
+    ],
+    "correctAnswers_de": [
+      "Ich vermeide möglichst das Befahren der Fahrbahnmarkierungen",
+      "Ich überfahre die Fahrbahnmarkierungen möglichst auf kurzem Weg"
+    ],
+    "explanation_de": "Da die Fahrbahnmarkierungen vor allem bei Nässe glatt sind, solltest du das Befahren möglichst vermeiden. Ist das Umfahren nicht möglich, solltest du sie auf dem kürzesten Weg überqueren, um die Sturzgefahr zu vermindern.\nDurch die Nässe, solltest du vermeiden, hier zu beschleunigen oder zu bremsen, um die Sturzgefahr zu verringern.",
+    "text_ar": "كيف تقلل من خطر السقوط إذا كانت علامات تحديد الطريق مبللة؟",
+    "options_ar": [
+      "أتفادى قدر الإمكان السير على علامات تحديد الطريق",
+      "لا أعبر قدر الإمكان علامات تحديد الطريق إلا لمسافة وجيزة",
+      "أقوم قدر الإمكان بالفرملة الشديدة قبل علامات تحديد الطريق"
+    ],
+    "correctAnswers_ar": [
+      "أتفادى قدر الإمكان السير على علامات تحديد الطريق",
+      "لا أعبر قدر الإمكان علامات تحديد الطريق إلا لمسافة وجيزة"
+    ],
+    "explanation_ar": "نظرًا لأن علامات الممرات سلسة بشكل خاص عندما يتعلق الأمر بالرطوبة ، فيجب عليك تجنب القيادة قدر الإمكان. إذا لم يكن الالتفاف ممكنًا ، فيجب عليك عبوره على أقصر طريقة لتقليل خطر السقوط.\nبسبب الرطوبة ، يجب عليك تجنب تسريع أو الكبح هنا من أجل تقليل خطر السقوط."
+  },
+  {
+    "id": "2.1.03-042",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you anticipate when driving on wet cobblestones?",
+    "options": [
+      "A high tendency for the wheels to lock during braking",
+      "A rapid skidding of the rear wheel when accelerating",
+      "An increased traction of the front wheel during steering"
+    ],
+    "correctAnswers": [
+      "A high tendency for the wheels to lock during braking",
+      "A rapid skidding of the rear wheel when accelerating"
+    ],
+    "explanation": "An uneven and wet road surface and therefore less grip increases the risk of the rear wheel spinning or slipping when accelerating.\nWhen braking on wet cobblestones, the tendency to lock up is increased, which can cause the rear wheel to slip sideways more quickly.\nLocking tendency means that the front wheel is loaded more and the rear wheel is unloaded when braking.",
+    "text_de": "Womit müssen Sie beim Fahren auf nassem Kopfsteinpflaster rechnen?",
+    "options_de": [
+      "Mit einer erhöhten Blockierneigung der Räder beim Bremsen",
+      "Mit einem schnelleren Wegrutschen des Hinterrads beim Beschleunigen",
+      "Mit einer erhöhten Bodenhaftung des Vorderrads beim Lenken"
+    ],
+    "correctAnswers_de": [
+      "Mit einer erhöhten Blockierneigung der Räder beim Bremsen",
+      "Mit einem schnelleren Wegrutschen des Hinterrads beim Beschleunigen"
+    ],
+    "explanation_de": "Eine unebene und nasse Fahrbahn und somit eine geringere Bodenhaftung erhöht das Risiko, dass beim Beschleunigen das Hinterrad durchdreht oder wegrutscht.\nBeim Bremsen auf nassem Kopfsteinpflaster ist die Blockierneigung erhöht, wodurch das Hinterrad schneller seitlich wegrutschen kann.\nBlockierneigung bedeutet, dass beim Bremsen das Vorderrad stärker be- und das Hinterrad entlastet wird.",
+    "text_ar": "ما الذي يجب عليك توقعه عند القيادة على حجر رصف الشوارع؟",
+    "options_ar": [
+      "زيادة ميل العجلات للقفل عند الفرملة",
+      "انزلاق العجلة الخلفية بسرعة أكبر عند التسارع",
+      "زيادة قوة الجر للعجلة الأمامية عند التوجيه"
+    ],
+    "correctAnswers_ar": [
+      "زيادة ميل العجلات للقفل عند الفرملة",
+      "انزلاق العجلة الخلفية بسرعة أكبر عند التسارع"
+    ],
+    "explanation_ar": "الطريق غير المتكافئ والرطب وبالتالي قبضة أقل يزيد من خطر أنه عند تسريع العجلة الخلفية من خلال أو ينزلق.\nعند الكبح على الأحجار المرصوفة بالحصى الرطب ، يتم زيادة ميل الميل ، مما يعني أن العجلة الخلفية يمكن أن تفلت بشكل أسرع.\nميل الحظر يعني أنه عندما تكون الكبح ، تكون العجلة الأمامية أكثر قوة ويتم تخفيف العجلة الخلفية."
+  },
+  {
+    "id": "2.1.03-043",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you take into account when you drive a motorcycle during low ambient temperatures?",
+    "options": [
+      "The helmet visor is prone to misting up",
+      "The handbrake lever cannot be safely operated with cold fingers",
+      "Freezing improves the ability to concentrate"
+    ],
+    "correctAnswers": [
+      "The helmet visor is prone to misting up",
+      "The handbrake lever cannot be safely operated with cold fingers"
+    ],
+    "explanation": "If the temperature of the outside air differs from the air temperature in the helmet, the helmet will mist up. This greatly impairs visibility. \nIn addition, the handbrake lever is more difficult to operate with cold fingers.",
+    "text_de": "Was sollten Sie berücksichtigen, wenn Sie bei niedrigen Außentemperaturen mit einem Zweirad fahren?",
+    "options_de": [
+      "Das Helmvisier neigt zum Beschlagen",
+      "Der Handbremshebel lässt sich mit kalten Fingern nicht sicher bedienen",
+      "Die Konzentrationsfähigkeit verbessert sich durch Frieren"
+    ],
+    "correctAnswers_de": [
+      "Das Helmvisier neigt zum Beschlagen",
+      "Der Handbremshebel lässt sich mit kalten Fingern nicht sicher bedienen"
+    ],
+    "explanation_de": "Wenn die Temperatur der Außenluft von der Lufttemperatur im Helm abweicht, kommt es dazu das der Helm beschlägt. Dadurch wird die Sicht sehr stark beeinträchtigt. \nAußerdem lässt sich der Handbremshebel mit kalten Fingern schwerer bedienen.",
+    "text_ar": "ما الذي ينبغي عليك الانتباه إليه عند سفرك بدراجة ذات عجلتين مع وجود درجات حرارة خارجية منخفضة؟",
+    "options_ar": [
+      "تميل الخوذة إلى التكثف من الضباب",
+      "لا يمكن استخدام ذراع فرامل اليد بشكل آمن باستخدام الأصابع الباردة",
+      "تتحسن القدرة على التركيز جراء التجمد"
+    ],
+    "correctAnswers_ar": [
+      "تميل الخوذة إلى التكثف من الضباب",
+      "لا يمكن استخدام ذراع فرامل اليد بشكل آمن باستخدام الأصابع الباردة"
+    ],
+    "explanation_ar": "إذا كانت درجة حرارة الهواء الخارجي تنحرف من درجة حرارة الهواء في الخوذة ، فسيحدث أن ضبابي الخوذة. هذا يؤثر على الرأي كثيرا.\nبالإضافة إلى ذلك ، يصعب عمل ذراع فرملة اليد بأصابع باردة."
+  },
+  {
+    "id": "2.1.03-044-M",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.03-044-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.03-044-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate in this situation?",
+    "options": [
+      "My vehicle may be forced leftwards",
+      "When driving into the wind-protected area alongside the truck, my vehicle may be forced rightwards",
+      "The truck ahead of me may be forced rightwards"
+    ],
+    "correctAnswers": [
+      "My vehicle may be forced leftwards",
+      "When driving into the wind-protected area alongside the truck, my vehicle may be forced rightwards"
+    ],
+    "explanation": "You can see from the windsock that a strong wind is blowing from the right. The strong wind could move your vehicle to the left. Be prepared to steer to the right.\nIn addition, when entering the slipstream of the truck, you must be prepared for your vehicle to be moved to the right because its large surface area will keep out the crosswind. Be prepared to steer to the left to avoid colliding with the truck.",
+    "text_de": "Womit müssen Sie in dieser Situation rechnen?",
+    "options_de": [
+      "Mein Kraftfahrzeug kann nach links versetzt werden",
+      "Beim Einfahren in den Windschatten des Lkws kann mein Kraftfahrzeug nach rechts versetzt werden",
+      "Der vorausfahrende Lkw kann nach rechts versetzt werden"
+    ],
+    "correctAnswers_de": [
+      "Mein Kraftfahrzeug kann nach links versetzt werden",
+      "Beim Einfahren in den Windschatten des Lkws kann mein Kraftfahrzeug nach rechts versetzt werden"
+    ],
+    "explanation_de": "An der Windhose kannst du sehen, dass von rechts starker Wind weht. Durch den starken Wind könnte dein Kraftfahrzeug nach links versetzt werden. Sei bereit, nach rechts gegenzulenken.\nAußerdem musst du, beim Einfahren in den Windschatten des Lkws, damit rechnen das dein Kraftfahrzeug nach rechts versetzt werden könnte, weil seine große Fläche den Seitenwind abhält. Sei bereit, nach links gegenzulenken, um nicht mit dem Lkw zu kollidieren.",
+    "text_ar": "ما الذي يجب عليك توقعه في هذا الموقف؟",
+    "options_ar": [
+      "يمكن أن تتحرك مركبتي نحو اليسار",
+      "يمكن أن تتحرك مركبتي نحو اليمين أثناء الدخول إلى ظلال ريح الشاحنة",
+      "يمكن أن يتحرك قائد الشاحنة التي تسير أمامي نحو اليمين"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن تتحرك مركبتي نحو اليسار",
+      "يمكن أن تتحرك مركبتي نحو اليمين أثناء الدخول إلى ظلال ريح الشاحنة"
+    ],
+    "explanation_ar": "يمكنك أن ترى من سروال الريح أن هناك ريحًا قوية تهب من اليمين. قد تتسبب الرياح القوية في تحول سيارتك إلى اليسار. كن مستعدًا للتوجيه المضاد إلى اليمين.\nبالإضافة إلى ذلك، عند القيادة في مجرى الشاحنة، عليك أن تأخذ في الاعتبار أن سيارتك يمكن أن تنحرف إلى اليمين لأن سطحها الكبير يحجب الرياح المعاكسة. كن مستعدًا للتوجه المعاكس إلى اليسار لتجنب الاصطدام بالشاحنة."
+  },
+  {
+    "id": "2.1.03-045-M",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.03-045-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.1.03-045-M.png"
+    ],
+    "videoUrls": [],
+    "text": "Heavy rain has caused large puddles to form on the road surface. What is the right course of action now?",
+    "options": [
+      "- slowly to avoid create road spray",
+      "- quickly to maintain the stability of my motorbike",
+      "- with my feet elevated to prevent getting wet"
+    ],
+    "correctAnswers": [
+      "- slowly to avoid create road spray"
+    ],
+    "explanation": "You can easily lose control of your motorbike when riding through large puddles. Ride slowly and do not lift your feet to keep your motorbike stable and avoid splashing water.",
+    "text_de": "Durch Starkregen haben sich große Pfützen auf der Fahrbahn gebildet. Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "- langsam, um Spritzwasser zu vermeiden",
+      "- zügig, um mein Kraftrad stabil zu halten",
+      "- mit angehobenen Füßen, um nicht nass zu werden"
+    ],
+    "correctAnswers_de": [
+      "- langsam, um Spritzwasser zu vermeiden"
+    ],
+    "explanation_de": "Beim Durchfahren großer Pfützen kannst du leicht die Kontrolle über dein Kraftrad verlieren. Fahre langsam und hebe deine Füße nicht an, um dein Kraftrad stabil zu halten und Spritzwasser zu vermeiden.",
+    "text_ar": "تسببت الأمطار الغزيرة في تشكّل برك مائية كبيرة على الطريق. كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "- ببطء لتفادي رزاز الماء",
+      "- بسرعة للحفاظ على ثبات دراجتي النارية",
+      "- بأقدام مرفوعة حتى لا أتعرض للبلل"
+    ],
+    "correctAnswers_ar": [
+      "- ببطء لتفادي رزاز الماء"
+    ],
+    "explanation_ar": "من الممكن أن تفقد السيطرة على دراجتك النارية بسهولة عند القيادة عبر برك كبيرة. قم بالقيادة ببطء ولا ترفع قدميك للحفاظ على ثبات دراجتك النارية وتجنب تناثر الماء."
+  },
+  {
+    "id": "2.1.03-046",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you anticipate while driving, when it starts to rain after a long dry period?",
+    "options": [
+      "A particularly slippery road surface",
+      "Poor visibility through my helmet visor",
+      "A shorter braking distance"
+    ],
+    "correctAnswers": [
+      "A particularly slippery road surface",
+      "Poor visibility through my helmet visor"
+    ],
+    "explanation": "Basically, you must always expect visibility through your helmet visor to be poorer in the rain and, if it is dry for a long time, a layer of dirt will remain on the road which can form a slippery film on the road surface when it rains, so you must expect the road to be particularly slippery.",
+    "text_de": "Worauf müssen Sie sich während der Fahrt einstellen, wenn es nach längerer Trockenheit anfängt zu regnen?",
+    "options_de": [
+      "Auf eine besonders rutschige Fahrbahnoberfläche",
+      "Auf eine schlechte Sicht durch das Helmvisier",
+      "Auf einen kürzeren Bremsweg"
+    ],
+    "correctAnswers_de": [
+      "Auf eine besonders rutschige Fahrbahnoberfläche",
+      "Auf eine schlechte Sicht durch das Helmvisier"
+    ],
+    "explanation_de": "Grundsätzlich musst du bei Regen immer damit rechnen, dass die Sicht durch dein Helmvisier schlechter wird und bei längerer Trockenheit bleibt eine Schmutzschicht auf der Fahrbahn liegen, die bei Regen einen rutschigen Film auf der Fahrbahnoberfläche bilden kann, daher musst du mit einer besonders rutschigen Fahrbahn rechnen.",
+    "text_ar": "ما الذي يجب عليك توقعه أثناء القيادة عندما يبدأ المطر في الهطول بعد فترة جفاف طويلة؟",
+    "options_ar": [
+      "سطح طريق زلق للغاية",
+      "رؤية ضعيفة من خلال حاجب الخوذة",
+      "مسافة فرملة أقصر"
+    ],
+    "correctAnswers_ar": [
+      "سطح طريق زلق للغاية",
+      "رؤية ضعيفة من خلال حاجب الخوذة"
+    ],
+    "explanation_ar": "في الأساس، عندما تمطر، عليك دائمًا أن تتوقع أن الرؤية من خلال حاجب الخوذة الخاص بك ستصبح أسوأ، وإذا جف لفترة طويلة، تبقى طبقة من الأوساخ على الطريق، والتي يمكن أن تشكل طبقة زلقة على سطح الطريق عندما تمطر، لذلك عليك أن تتوقع سطح طريق زلق بشكل خاص."
+  },
+  {
+    "id": "2.1.03-101",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where does aquaplaning (sliding on wet roads) occur particularly often?",
+    "options": [
+      "In dips in the roadway",
+      "Where there are grooves in the roadway",
+      "At level crossings"
+    ],
+    "correctAnswers": [
+      "In dips in the roadway",
+      "Where there are grooves in the roadway"
+    ],
+    "explanation": "If the speed is too high and/or there is more water than can be drained from the tire profiles, aquaplaning occurs. A water film prevents contact between tires and the road. The vehicle is no longer controllable. The risk of aquaplaning exists in particular in ruts and road subsidence. Level crossings usually have no increased risk for aquaplaning, since water can usually run well here.",
+    "text_de": "Wo tritt besonders häufig Aquaplaning (Wasserglätte) auf?",
+    "options_de": [
+      "In Fahrbahnsenken",
+      "Bei Spurrillen in der Fahrbahn",
+      "An Bahnübergängen"
+    ],
+    "correctAnswers_de": [
+      "In Fahrbahnsenken",
+      "Bei Spurrillen in der Fahrbahn"
+    ],
+    "explanation_de": "Ist die Geschwindigkeit zu hoch und/oder mehr Wasser vorhanden, als von den Reifenprofilen abgeleitet werden kann, entsteht Aquaplaning. Ein Wasserfilm verhindert den Kontakt von Reifen und Fahrbahn. Das Fahrzeug ist nicht mehr kontrollierbar. Die Gefahr des Aquaplanings besteht insbesondere in Spurrillen und Fahrbahnsenken. An Bahnübergängen besteht in der Regel keine erhöhte Gefahr für Aquaplaning, Wasser kann dort meist gut ablaufen.",
+    "text_ar": "أين يظهر الانزلاق المائي (السلاسة المائية) في الغالب بشدة؟",
+    "options_ar": [
+      "في منخفضات الطريق",
+      "في الأخاديد التي تنشأ في الطريق",
+      "عند معابر السكك الحديدية"
+    ],
+    "correctAnswers_ar": [
+      "في منخفضات الطريق",
+      "في الأخاديد التي تنشأ في الطريق"
+    ],
+    "explanation_ar": "إذا كانت السرعة عالية و/أو توجد مياه، تتشكل بفعل نقوس خطوط الإطار، ينشأ خطر الانزلاق المائي. يتسبب وجود المياه في تقليل الاحتكاك بين الإطار وسطح الطريق. ينشأ خطر الاتزلاق المائي بشكل خاص في أخاديد الأسفلت ومطيات الهواء. في مزلقانات القطار لا يوجد خطر الانزلاق المائي، فالمياه يمكن أن تتسرب بشكل صحيح."
+  },
+  {
+    "id": "2.1.03-102",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What does aquaplaning (sliding on wet roads) lead to?",
+    "options": [
+      "The vehicle can no longer be steered and braked",
+      "The vehicle can leave the road",
+      "Steering becomes heavy"
+    ],
+    "correctAnswers": [
+      "The vehicle can no longer be steered and braked",
+      "The vehicle can leave the road"
+    ],
+    "explanation": "Aquaplaning or hydroplaning can lead to neither being able to brake or steer. As a result, conscious driving of the vehicle is no longer possible. It can get into a skid. This effect is caused by a kind of water gore, which slides between the tire and the road.",
+    "text_de": "Wozu führt Aquaplaning (Wasserglätte)?",
+    "options_de": [
+      "Das Fahrzeug lässt sich nicht mehr lenken und abbremsen",
+      "Das Fahrzeug kann von der Fahrbahn abkommen",
+      "Die Lenkung wird schwergängig"
+    ],
+    "correctAnswers_de": [
+      "Das Fahrzeug lässt sich nicht mehr lenken und abbremsen",
+      "Das Fahrzeug kann von der Fahrbahn abkommen"
+    ],
+    "explanation_de": "Aquaplaning oder Wasserglätte kann dazu führen, dass weder Brems- noch Lenkkräfte vom Fahrzeug auf die Fahrbahn übertragen werden. Dadurch ist ein bewusstes Steuern des Fahrzeugs nicht mehr möglich. Es kann ins Schleudern geraten. Verursacht wird dieser Effekt durch eine Art Wasserkeil, der sich zwischen Reifen und Fahrbahn schiebt.",
+    "text_ar": "إلى ماذا يؤدي الانزلاق المائي (السلاسة المائية)؟",
+    "options_ar": [
+      "لا يعد بالإمكان توجيه المركبة وخفض السرعة",
+      "قد تخرج المركبة عن الطريق",
+      "التوجيه يصبح شاقا"
+    ],
+    "correctAnswers_ar": [
+      "لا يعد بالإمكان توجيه المركبة وخفض السرعة",
+      "قد تخرج المركبة عن الطريق"
+    ],
+    "explanation_ar": "قد يؤدي الانزلاق المائي إلى إعاقة قوة الكبح وقوة التوجيه على الطريق. وبذلك لا يمكن التوجيه الآمن للمركبة. حيث ينشأ خطر الانحراف نتيجة إعاقة الماء للاحتكاك بين الإطار وسطح الطريق."
+  },
+  {
+    "id": "2.1.03-103",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you reckon with when it starts raining after a long period of dry weather?",
+    "options": [
+      "A dangerous greasy film on the surface of the road",
+      "Bad visibility immediately upon switching the windscreen wipers on",
+      "Shorter braking distance"
+    ],
+    "correctAnswers": [
+      "A dangerous greasy film on the surface of the road",
+      "Bad visibility immediately upon switching the windscreen wipers on"
+    ],
+    "explanation": "If rain sets in after prolonged drought, a dangerous film of lubricant forms on the road, which is only washed away after a long period of rain. This film is more dangerous than rain alone. Brake very carefully. This lubricating film is also deposited on the windscreen. After turning on the windscreen wipers, it first worsens the view drastically. The braking distance is extended by the poorer traction.",
+    "text_de": "Worauf müssen Sie sich einstellen, wenn es nach längerer Trockenheit anfängt zu regnen?",
+    "options_de": [
+      "Auf eine gefährliche Schmierschicht auf der Fahrbahn",
+      "Auf schlechtere Sicht gleich nach Einschalten der Scheibenwischer",
+      "Auf einen kürzeren Bremsweg"
+    ],
+    "correctAnswers_de": [
+      "Auf eine gefährliche Schmierschicht auf der Fahrbahn",
+      "Auf schlechtere Sicht gleich nach Einschalten der Scheibenwischer"
+    ],
+    "explanation_de": "Setzt nach längerer Trockenheit Regen ein, bildet sich auf der Fahrbahn ein gefährlicher Schmierfilm, der erst nach längerem Regen weggespült wird. Dieser Film ist gefährlicher als Regen allein. Bremsen Sie sehr vorsichtig. Auch auf den Windschutzscheiben lagert dieser Schmierfilm. Er verschlechtert nach dem Einschalten der Scheibenwischer die Sicht erst einmal drastisch. Der Bremsweg verlängert sich durch die schlechtere Bodenhaftung.",
+    "text_ar": "ما الذي يجب أن تستعد له عندما يبدأ المطر بالتساقط بعد فترة جفاف طويلة؟",
+    "options_ar": [
+      "طبقة خطيرة من الزيت تتشكل على الطريق",
+      "تسوء الرؤية مباشرة بعد تشغيل مساحات زجاج السيارة",
+      "قصر المسافة اللازمة للتوقف"
+    ],
+    "correctAnswers_ar": [
+      "طبقة خطيرة من الزيت تتشكل على الطريق",
+      "تسوء الرؤية مباشرة بعد تشغيل مساحات زجاج السيارة"
+    ],
+    "explanation_ar": "في حالة وجود أمطار بعد فترة طويلة من الجفاف، ينشأ خطر وجود طبقة تشحيم على الطريق تنجرف بعد فترة أمطار طويلة. هذه الطبقة تعد أكثر خطورة من الأمطار. قم بالكبح بكل حرص. كما توجد تلك الطبقة أيضا على زجاج السيارة الأمامي، والتي تقوم بتشويه الرؤية خلال الزجاج عند تشغيل مساحات الزجاج. وتطول مسافة الكبح من خلال سوء سطح الطريق."
+  },
+  {
+    "id": "2.1.03-104",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "It starts raining. Why must you immediately increase the safe distance?",
+    "options": [
+      "Because a greasy film may form which increases the braking distance",
+      "Because visibility may become worse and the windscreen wipers do not immediately provide a clear field of vision",
+      "Because the brakes react more quickly"
+    ],
+    "correctAnswers": [
+      "Because a greasy film may form which increases the braking distance",
+      "Because visibility may become worse and the windscreen wipers do not immediately provide a clear field of vision"
+    ],
+    "explanation": "When it starts raining, you must immediately increase the safety distance for the following reasons: Under the influence of moisture, the dirt, dust and fine deposits from tire abrasion or pollen on the road turn into a dangerous film of grease. This reduces the traction and thereby extends the braking distance. This lubricating film also forms on the windscreen and on the brake drums. If you use the windscreen wipers, they will first worsen your view and smudge the window. On the brake drums, this lubricating film leads to a slower response of the brakes in wet conditions.",
+    "text_de": "Es fängt an zu regnen. Warum müssen Sie den Sicherheitsabstand sofort vergrößern?",
+    "options_de": [
+      "Weil sich ein Schmierfilm bilden kann, der den Bremsweg verlängert",
+      "Weil die Sicht schlechter werden kann und die Scheibenwischer nicht sofort ein klares Sichtfeld schaffen",
+      "Weil die Bremsen schneller ansprechen"
+    ],
+    "correctAnswers_de": [
+      "Weil sich ein Schmierfilm bilden kann, der den Bremsweg verlängert",
+      "Weil die Sicht schlechter werden kann und die Scheibenwischer nicht sofort ein klares Sichtfeld schaffen"
+    ],
+    "explanation_de": "Wenn es zu regnen beginnt, müssen Sie den Sicherheitsabstand aus folgenden Gründen sofort vergrößern: Unter Einwirkung von Nässe verwandeln sich Verschmutzungen, Staub und feine Ablagerungen durch Reifenabrieb oder Blütenpollen auf der Fahrbahn in einen gefährlichen Schmierfilm. Der verringert die Bodenhaftung und verlängert dadurch den Bremsweg. Dieser Schmierfilm bildet sich auch auf der Windschutzscheibe und auf den Bremstrommeln. Betätigen Sie die Scheibenwischer, verschmieren zunächst die Scheiben und beeinträchtigen Ihre Sicht. Auf den Bremstrommeln führt dieser Schmierfilm bei Nässe zu einem verlangsamten Ansprechverhalten der Bremsen.",
+    "text_ar": "يبدأ المطر بالتساقط. لماذا يجب عليك فورا زيادة مسافة الأمان؟",
+    "options_ar": [
+      "يمكن أن تتشكل طبقة من الزيت تتسبب في زيادة المسافة اللازمة للفرملة",
+      "لأن الرؤية تصبح أكثر سوءا ومساحات الزجاج لا توفر مجال رؤية واضح على الفور",
+      "لأن الفرامل تستجيب بشكل أسرع"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن تتشكل طبقة من الزيت تتسبب في زيادة المسافة اللازمة للفرملة",
+      "لأن الرؤية تصبح أكثر سوءا ومساحات الزجاج لا توفر مجال رؤية واضح على الفور"
+    ],
+    "explanation_ar": "عند بداية الأمطار يجب زيادة مسافة الأمان بسبب العوامل التالية: بسبب تأثير الرطوبة تتحول الاتساخات والتراب والترسبات الخفيفة إلى مواد تسبب تآكل الإطارات أو مواد خطرة على طريق السير. مما يؤدي إلى تشويه سطح الطريق و زيادة مسافة الكبح. وتتكون تلك الطبقة الشحمية أيضا على زجاج السيارة الأمامي والمكبح الطبلي. وعند الضغط على مساحة الزجاج تفترش تلك الطبقة الشحمية على الزجاج مما يؤدي إلى إعاقة الرؤية. تؤدي تلك الطبقة الشحمية الموجودة على المكبح الطبلي عند وجود ندى إلى زيادة فترة رد الفعل عند الكبح."
+  },
+  {
+    "id": "2.1.03-105",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving in dense fog on a federal road (Bundesstraße) outside a built-up area. Are you allowed to drive in the middle of the road continuously straddling the broken white line?",
+    "options": [
+      "No, because it could represent a danger to oncoming traffic",
+      "Yes, if fog headlamps and rear fog lamps are switched on",
+      "Yes, because it reduces the risk of running off the road"
+    ],
+    "correctAnswers": [
+      "No, because it could represent a danger to oncoming traffic"
+    ],
+    "explanation": "Driving on the center line is not allowed even in dense fog, especially as drivers can always collide with oncoming traffic due to reduced visibility. If there's fog, slow down and orient yourself on the right side of the road for a safe ride.",
+    "text_de": "Sie fahren außerorts bei dichtem Nebel auf einer Bundesstraße. Dürfen Sie auf der Fahrbahnmitte ständig über der Leitlinie fahren?",
+    "options_de": [
+      "Nein, weil der Gegenverkehr gefährdet werden kann",
+      "Ja, wenn Nebelscheinwerfer und Nebelschlussleuchte eingeschaltet sind",
+      "Ja, weil man weniger in Gefahr gerät, von der Fahrbahn abzukommen"
+    ],
+    "correctAnswers_de": [
+      "Nein, weil der Gegenverkehr gefährdet werden kann"
+    ],
+    "explanation_de": "Das Fahren auf der Mittellinie ist auch bei dichtem Nebel nicht erlaubt, vor allem, da FahrerInnen aufgrund der verringerten Sicht nach vorne jederzeit mit dem Gegenverkehr kollidieren können. Verlangsamen Sie bei Nebel die Geschwindigkeit und orientieren Sie sich am rechten Fahrbahnrand für eine sichere Fahrt.",
+    "text_ar": "تقود سيارتك خارج المجال الحضري أثناء وجود ضباب كثيف على الطريق الوطنية. هل مسموح لك بقيادة السيارة وسط الطريق فوق الخطوط العريضة؟",
+    "options_ar": [
+      "لا، لأن هذا الأمر يشكل خطرا على حركة السير المعاكسة",
+      "نعم، لأن كشافات الضباب وأضواء الضباب الخلفية مشغلة",
+      "نعم، لأن نسبة خطرالخروج عن الطريق قليلة"
+    ],
+    "correctAnswers_ar": [
+      "لا، لأن هذا الأمر يشكل خطرا على حركة السير المعاكسة"
+    ],
+    "explanation_ar": "غير مسموح بالسير على الخط الأوسط حتى عند وجود ضباب كثيف، وبخاصة أن قائد المركبة قد يصطدم بالمركبات المقابلة عند إعاقة الرؤية. عند وجود ضباب قم بتخفيف السرعة والتزم بالسير أقصى اليمين."
+  },
+  {
+    "id": "2.1.03-106",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do on encountering sudden dense fog driving at daytime?",
+    "options": [
+      "Adapt speed immediately to visibility conditions",
+      "Switch on dipped headlights",
+      "Only switch on parking lights"
+    ],
+    "correctAnswers": [
+      "Adapt speed immediately to visibility conditions",
+      "Switch on dipped headlights"
+    ],
+    "explanation": "As a car driver you must turn on low beam during the day when there's fog, snowfall and other poor visibility. Because of the insufficient luminosity driving with parking light is not permitted. Adjust your speed to the visibility conditions and use the rear fog light when you can see less than 50 meters.",
+    "text_de": "Was müssen Sie am Tage bei einer plötzlich auftretenden Nebelbank tun?",
+    "options_de": [
+      "Geschwindigkeit sofort den Sichtverhältnissen anpassen",
+      "Abblendlicht einschalten",
+      "Nur Standlicht einschalten"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit sofort den Sichtverhältnissen anpassen",
+      "Abblendlicht einschalten"
+    ],
+    "explanation_de": "Als Kfz-FahrerIn müssen Sie auch am Tage bei Nebel, Schneefall und sonstiger schlechter Sicht das Abblendlicht einschalten. Wegen der nicht ausreichenden Leuchtkraft ist das Fahren mit Standlicht nicht gestattet. Passen Sie Ihre Geschwindigkeit den Sichtverhältnissen an und benutzen Sie bei Sichtweiten von unter 50 Metern die Nebelrückleuchte.",
+    "text_ar": "ماذا يجب أن تفعل عند حلول ضباب كثيف مفاجئ في النهار؟",
+    "options_ar": [
+      "جعل السرعة تتناسب مع حالة الرؤية على الفور",
+      "تشغيل أضواء السيارة الأمامية المنخفضة",
+      "تشغيل ضوء الركن فقط"
+    ],
+    "correctAnswers_ar": [
+      "جعل السرعة تتناسب مع حالة الرؤية على الفور",
+      "تشغيل أضواء السيارة الأمامية المنخفضة"
+    ],
+    "explanation_ar": "يجب عليك كقائد مركبة تشغيل الضوء الأمامي المنخفض في أيام تكاثف الضباب وسقوط الجليد وإعاقة الرؤية. غير مسموح بالسير مع تشغيل أضواء التوقف بسبب عدم كفاءة أضواء السيارة. قم بمواءمة سرعتك مع مدى رؤيتك واستخدم أضواء الضباب في حالة الرؤية لمسافة أقل من 50 متر."
+  },
+  {
+    "id": "2.1.03-107",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you achieve sufficient visibility through the windscreen?",
+    "options": [
+      "Switch on the windscreen wipers from time to time when it is foggy",
+      "When there is slush, switch on the windscreen wipers already before slush is thrown onto your windscreen by other vehicles",
+      "When the windscreen is steamed up, switch the ventilator off and keep the windows closed"
+    ],
+    "correctAnswers": [
+      "Switch on the windscreen wipers from time to time when it is foggy",
+      "When there is slush, switch on the windscreen wipers already before slush is thrown onto your windscreen by other vehicles"
+    ],
+    "explanation": "Turn your windscreen wipers to interval switching, during fog in order to remove fine water droplets from the mist. Turn on your windscreen wipers before overtaking or being overtaken so that obstructions caused by slush or spray water are immediately removed. Avoid fogged windows with the correct ventilation setting: Set ventilation to outside air supply and not to circulating air. Open the windows a gap to let the moisture escape. Briefly switching on the air conditioning dehumidifies the air very quickly.",
+    "text_de": "Wie können Sie ausreichende Sicht durch die Frontscheibe erhalten?",
+    "options_de": [
+      "Bei Nebel den Scheibenwischer von Zeit zu Zeit einschalten",
+      "Bei Schneematsch die Scheibenwischer schon einschalten, bevor Ihnen andere Fahrzeuge Matsch auf die Scheibe schleudern",
+      "Bei innen beschlagener Scheibe Lüftung ausschalten und Fenster geschlossen halten"
+    ],
+    "correctAnswers_de": [
+      "Bei Nebel den Scheibenwischer von Zeit zu Zeit einschalten",
+      "Bei Schneematsch die Scheibenwischer schon einschalten, bevor Ihnen andere Fahrzeuge Matsch auf die Scheibe schleudern"
+    ],
+    "explanation_de": "Bei Nebel Scheibenwischer auf Intervallschaltung stellen, damit feine Wassertröpfchen des Nebels entfernt werden. Vor dem Überholen oder Überholtwerden Scheibenwischer einstellen, damit Sichtbehinderung durch Schneematsch oder Spritzwasser sofort beseitigt wird. Von innen beschlagene Scheiben vermeiden Sie durch die richtige Lüftungseinstellung: Lüftung auf Außenluftzufuhr und nicht auf Umluft einstellen. Öffnen Sie die Fenster einen Spalt, um die Feuchtigkeit entweichen zu lassen. Kurzzeitiges Einschalten der Klimaanlage entfeuchtet die Luft sehr schnell.",
+    "text_ar": "كيف يمكنك الحصول على رؤية كافية من خلال الزجاج الأمامي؟",
+    "options_ar": [
+      "تشغيل مساحات الزجاج أثناء وجود الضباب بين الفينة والأخرى",
+      "تشغيل مساحات الزجاج عند وجود رداغ الثلوج، قبل أن تقذفك السيارات الأخرى بالثلج على الزجاج",
+      "الاحتفاظ بالنوافذ مغلقة وإغلاق تشغيل التهوية"
+    ],
+    "correctAnswers_ar": [
+      "تشغيل مساحات الزجاج أثناء وجود الضباب بين الفينة والأخرى",
+      "تشغيل مساحات الزجاج عند وجود رداغ الثلوج، قبل أن تقذفك السيارات الأخرى بالثلج على الزجاج"
+    ],
+    "explanation_ar": "قم بتشغيل مساحات الزجاج على فترات متقطعة حتى تزيل قطرات الماء من الزجاج. عند قيامك بالتخطي أو قيام سيارة أخرى بتخطيك قم بتشغيل مساحات الزجاج حتى تزيل إعاقة الرؤية بسبب وجود قطرات الماء أو الجليد على الزجاج. تجنب تكاثف الضباب على الزجاج من الداخل من خلال التهوية الصحيحة: قم بضبط التهوية على أساس درجة الحرارة الخارجية وليس الداخلية. وقم بفتح النافذة فتحة بسيطة حتى تسمح بخروج بخار الماء. ففتح مكيف الهواء لفترة قصيرة يؤدي إلى إزالة بخار الهواء بسرعة."
+  },
+  {
+    "id": "2.1.03-109",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to overtake on a narrow avenue not within a built-up area. What must you be aware of in particular?",
+    "options": [
+      "Even cyclists frequently cannot be overtaken when there is oncoming traffic due to the narrow width of the roadway",
+      "Misjudgements of distances and oncoming traffic frequently result in serious accidents",
+      "Vehicles with high superstructures frequently move to avoid branches"
+    ],
+    "correctAnswers": [
+      "Even cyclists frequently cannot be overtaken when there is oncoming traffic due to the narrow width of the roadway",
+      "Misjudgements of distances and oncoming traffic frequently result in serious accidents",
+      "Vehicles with high superstructures frequently move to avoid branches"
+    ],
+    "explanation": "Due to the narrow width of the lanes, even cyclists cannot be overtaken with oncoming traffic. Often, the road is heavily curved to drain rainwater, that means when crossing the center line, the vehicle tilts to the other side. This load change reduces the driving stability. Due to the trees, curves can be confusing. Vehicles with tall bodies often need to travel in the center to avoid colliding with branches and could reach into your lane.",
+    "text_de": "Sie möchten außerhalb geschlossener Ortschaften auf einer schmalen Allee überholen. Worauf müssen Sie besonders achten?",
+    "options_de": [
+      "Wegen der geringen Fahrbahnbreite können selbst Radfahrer bei Gegenverkehr häufig nicht überholt werden",
+      "Fehleinschätzungen von Abständen und Gegenverkehr führen häufig zu schweren Unfällen",
+      "Fahrzeuge mit hohen Aufbauten weichen häufig Ästen aus"
+    ],
+    "correctAnswers_de": [
+      "Wegen der geringen Fahrbahnbreite können selbst Radfahrer bei Gegenverkehr häufig nicht überholt werden",
+      "Fehleinschätzungen von Abständen und Gegenverkehr führen häufig zu schweren Unfällen",
+      "Fahrzeuge mit hohen Aufbauten weichen häufig Ästen aus"
+    ],
+    "explanation_de": "Durch die geringe Breite der Fahrbahnen können auch Radfahrer bei Gegenverkehr nicht überholt werden. Häufig ist die Fahrbahn stark gewölbt, um Regenwasser abfließen zu lassen, d.h. beim Überfahren der Mittellinie neigt sich das Fahrzeug zur anderen Seite. Dieser Lastwechsel reduziert die Fahrstabilität. Durch die Bäume sind Kurven unübersichtlich. Fahrzeuge mit hohen Aufbauten müssen häufig mittig fahren, um nicht mit Ästen zu kollidieren und könnten in Ihren Fahrstreifen hereinreichen.",
+    "text_ar": "ترغب بالتجاوز على طريق ضيق بين صفين من الأشجار خارج المناطق الحضرية. ماذا يجب عليك مراعاته بشكل خاص؟",
+    "options_ar": [
+      "كثيرا ما لا يمكن تجاوز حتى راكبي الدراجات الهوائية عند وجود حركة مرور معاكسة وذلك بسبب عرض الطريق الصغير",
+      "يؤدي سوء تقدير المسافات وحركة المرور المعاكسة في كثير من الأحيان إلى حوادث خطيرة",
+      "كثيرا ما تتفادى المركبات ذات الإرتفاع العالي أغصان الأشجار"
+    ],
+    "correctAnswers_ar": [
+      "كثيرا ما لا يمكن تجاوز حتى راكبي الدراجات الهوائية عند وجود حركة مرور معاكسة وذلك بسبب عرض الطريق الصغير",
+      "يؤدي سوء تقدير المسافات وحركة المرور المعاكسة في كثير من الأحيان إلى حوادث خطيرة",
+      "كثيرا ما تتفادى المركبات ذات الإرتفاع العالي أغصان الأشجار"
+    ],
+    "explanation_ar": "بسبب الاتساع المحدود للطريق يجب عدم تخطي الدراجات في الجهة المقابلة. فغاليا ما يكون الطريق مائلا حتى يسمح بسيلان الماء، ويعني ذلك أنه عند السير على الخط الأوسط تنحرف السيارة إلى الحارة المقابلة مما يقلل استقرار السيارة. تتسبب الأشجار في انعدام الرؤية في المنحنيات. ويجب على المركبات الضخمة السير في منتصف الطريق لتجنب الاصطدام بأفرع الأشجار ثم العودة إلى حارتك."
+  },
+  {
+    "id": "2.1.03-110",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-110.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-110.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to be aware of in this situation?",
+    "options": [
+      "The speed should be adjusted due to the visibility",
+      "Judging distances is made more difficult because of the constant changing of light and shadows",
+      "The constant changing of light and shadows makes it more difficult to detect other road users in good time"
+    ],
+    "correctAnswers": [
+      "The speed should be adjusted due to the visibility",
+      "Judging distances is made more difficult because of the constant changing of light and shadows",
+      "The constant changing of light and shadows makes it more difficult to detect other road users in good time"
+    ],
+    "explanation": "A sudden and strong change of lighting conditions, you must reduce your speed, because the human eye otherwise cannot react fast enough to the change of light. Other road users or obstacles are very difficult to perceive in dark areas.",
+    "text_de": "Was müssen Sie in dieser Situation beachten?",
+    "options_de": [
+      "Die Geschwindigkeit sollte wegen der Sichtverhältnisse angepasst werden",
+      "Das Schätzen von Entfernungen wird durch den ständigen Wechsel von Licht und Schatten erschwert",
+      "Der ständige Wechsel von Licht und Schatten erschwert es, andere Verkehrsteilnehmer rechtzeitig zu erkennen"
+    ],
+    "correctAnswers_de": [
+      "Die Geschwindigkeit sollte wegen der Sichtverhältnisse angepasst werden",
+      "Das Schätzen von Entfernungen wird durch den ständigen Wechsel von Licht und Schatten erschwert",
+      "Der ständige Wechsel von Licht und Schatten erschwert es, andere Verkehrsteilnehmer rechtzeitig zu erkennen"
+    ],
+    "explanation_de": "Bei der plötzlichen und starken Änderung der Lichtverhältnisse müssen Sie Ihre Geschwindigkeit reduzieren, da das menschliche Auge auf den Lichtwechsel sonst nicht schnell genug reagieren kann. Andere Verkehrsteilnehmer oder Hindernisse können in den dunklen Bereichen nur sehr schwer wahrgenommen werden.",
+    "text_ar": "ماذا يجب عليك أن تراعي في هذ الموقف؟",
+    "options_ar": [
+      "ينبغي ضبط السرعة بسبب احوال الرؤية",
+      "يصبح تقدير المسافات صعباً بفعل التغيير المستمر للضوء والظل",
+      "التغيير المستمر للضوء والظل يجعل من الصعب رؤية مستخدمي الطريق الآخرين في الوقت المناسب"
+    ],
+    "correctAnswers_ar": [
+      "ينبغي ضبط السرعة بسبب احوال الرؤية",
+      "يصبح تقدير المسافات صعباً بفعل التغيير المستمر للضوء والظل",
+      "التغيير المستمر للضوء والظل يجعل من الصعب رؤية مستخدمي الطريق الآخرين في الوقت المناسب"
+    ],
+    "explanation_ar": "عند حدوث تغيير مفاجئ وقوي في الإضاءة يجب عليك تقليل سرعتك لأن العين البشرية يكون رد فعلها بطئ مع تغيير الإضاءة. حيث يصعب إدراك مستخدمي الطريق الآخرين والعوائق بالطريق."
+  },
+  {
+    "id": "2.1.03-111",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-111.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-111.png"
+    ],
+    "videoUrls": [],
+    "text": "When overtaking several trucks, you are faced with this situation. What should you do now?",
+    "options": [
+      "I abort the overtaking manoeuvre",
+      "After pulling back into lane, I again establish an adequate safety distance",
+      "I continue overtaking quickly and pull back into lane in front of the red truck"
+    ],
+    "correctAnswers": [
+      "I abort the overtaking manoeuvre",
+      "After pulling back into lane, I again establish an adequate safety distance"
+    ],
+    "explanation": "The visibility is very poor due to the weather and the road is not sufficiently visible. In order not to endanger anyone, you should stop the overtaking process as quickly as possible and ensure that you are at a safe distance from the vehicle in front of you when you go back into lane.",
+    "text_de": "Sie sind beim Überholen mehrerer Lkws in diese Situation geraten. Wie verhalten Sie sich jetzt?",
+    "options_de": [
+      "Ich breche den Überholvorgang ab",
+      "Ich stelle nach dem Einscheren wieder ausreichenden Sicherheitsabstand her",
+      "Ich überhole zügig weiter und schere vor dem roten Lkw ein"
+    ],
+    "correctAnswers_de": [
+      "Ich breche den Überholvorgang ab",
+      "Ich stelle nach dem Einscheren wieder ausreichenden Sicherheitsabstand her"
+    ],
+    "explanation_de": "Die Sichtverhältnisse sind witterungsbedingt sehr schlecht und die Straße ist nicht ausreichend einsehbar. Um niemanden zu gefährden, sollten Sie den Überholvorgang so schnell wie möglich abbrechen und beim Wiedereinscheren auf ausreichenden Sicherheitsabstand zum Vorausfahrenden achten.",
+    "text_ar": "لقد تعرضت الى هذا الموقف بعد تجاوز عدة شاحنات. كيف تتصرف الآن؟",
+    "options_ar": [
+      "ألغي عملية التجاوز",
+      "أشكل مسافة أمان كافية بعد الانتقال من جديد إلى المسار",
+      "أتابع عملية التجاوز بسرعة وأدخل إلى المسار من جديد أمام الشاحنة الحمراء"
+    ],
+    "correctAnswers_ar": [
+      "ألغي عملية التجاوز",
+      "أشكل مسافة أمان كافية بعد الانتقال من جديد إلى المسار"
+    ],
+    "explanation_ar": "إذا كانت الرؤية معاقة بسبب العوامل الجوية ولا يمكن رؤية الطريق بالقدر الكافي. يجب عليك التخلي عن فكرة التخطي بسرعة حتى لا تسبب أذى لأي شخص والتركيز على الرؤية لمسافة كافية أمامك."
+  },
+  {
+    "id": "2.1.03-112",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving as part of a group of several motorcycles. What reduces the risk of accidents?",
+    "options": [
+      "- maintain their position",
+      "- assume smaller safety distances",
+      "- drive alongside one another in the same lane"
+    ],
+    "correctAnswers": [
+      "- maintain their position"
+    ],
+    "explanation": "When driving together with a group of motorcycles, all should keep their distance behind each other and have enough distance to brake and stop",
+    "text_de": "Sie fahren in einer Gruppe mit mehreren Krafträdern. Welches Verhalten verringert Unfallgefahren?",
+    "options_de": [
+      "- ihre Position beibehalten",
+      "- geringere Sicherheitsabstände einnehmen",
+      "- nebeneinander im selben Fahrstreifen fahren"
+    ],
+    "correctAnswers_de": [
+      "- ihre Position beibehalten"
+    ],
+    "explanation_de": "Wenn Sie mit einer Gruppe von Motorrädern zusammen fahren, sollten alle ihren Abstand hintereinander halten und genügend Abstand zum Bremsen und Anhalten haben.",
+    "text_ar": "أنت تسير ضمن مجموعة من عدة دراجات آلية. ما هو التصرف الذي يقلل من خطر حدوث الحوادث؟",
+    "options_ar": [
+      "- المحافظة على مواضعهم",
+      "- أخذ مسافات أمان أقل",
+      "- السير بجانب بعضهم في نفس المسار"
+    ],
+    "correctAnswers_ar": [
+      "- المحافظة على مواضعهم"
+    ],
+    "explanation_ar": "عند القيادة جنبا إلى جنب مع مجموعة من الدراجات النارية، وعلى الجميع أن يحافظ على المسافة بينهما وراء بعضها البعض ولها مسافة كافية على الفرامل وتوقف - When driving together with a group of motorcycles, all should keep their distance behind each other and have enough distance to brake and stop - Wenn Sie mit einer Gruppe von Motorrädern zusammen fahren, sollten alle ihren Abstand hintereinander halten und genügend Abstand zum Bremsen und Anhalten haben."
+  },
+  {
+    "id": "2.1.03-113",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When is there an increased risk of falling during steering and braking manoeuvres?",
+    "options": [
+      "On wet cobblestone pavement",
+      "On wet asphalt",
+      "On carriageways with loose chippings"
+    ],
+    "correctAnswers": [
+      "On wet cobblestone pavement",
+      "On wet asphalt",
+      "On carriageways with loose chippings"
+    ],
+    "explanation": "When turning on bends or braking, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand, dust, gravel, wet surfaces, cobblestones or leaves will increase the risk of falling",
+    "text_de": "Wo besteht bei Lenk- oder Bremsvorgängen erhöhte Sturzgefahr?",
+    "options_de": [
+      "Auf nassem Kopfsteinpflaster",
+      "Auf nassem Asphalt",
+      "Auf Fahrbahnen mit Rollsplitt"
+    ],
+    "correctAnswers_de": [
+      "Auf nassem Kopfsteinpflaster",
+      "Auf nassem Asphalt",
+      "Auf Fahrbahnen mit Rollsplitt"
+    ],
+    "explanation_de": "Beim Abbiegen in Kurven oder beim Bremsen erhöhen rutschige Oberflächen wie Fahrbahnmarkierungen, Öl auf der Straße, Schmutz, Schächte, Sand, Staub, Kies, nasse Oberflächen, Kopfsteinpflaster oder Blätter die Sturzgefahr.",
+    "text_ar": "أين يزداد خطر الانقلاب عند القيام بعمليات التوجيه والفرملة؟",
+    "options_ar": [
+      "على حجر رصف الشوارع المبللة",
+      "على الأسفلت المبلل",
+      "على الطرق التي يكون عليها حصى متدحرجة"
+    ],
+    "correctAnswers_ar": [
+      "على حجر رصف الشوارع المبللة",
+      "على الأسفلت المبلل",
+      "على الطرق التي يكون عليها حصى متدحرجة"
+    ],
+    "explanation_ar": "عندما تحول على المنعطفات أو الكبح، وزلق السطوح مثل علامات المسارات على الطريق، زيت على الطريق، والأوساخ، وغرف التفتيش والرمل والغبار والحصى والأسطح الرطبة، الحصى أو أوراق سيزيد من خطر السقوط - When turning on bends or braking, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand, dust, gravel, wet surfaces, cobblestones or leaves will increase the risk of falling - Beim Abbiegen in Kurven oder beim Bremsen erhöhen rutschige Oberflächen wie Fahrbahnmarkierungen, Öl auf der Straße, Schmutz, Schächte, Sand, Staub, Kies, nasse Oberflächen, Kopfsteinpflaster oder Blätter die Sturzgefahr."
+  },
+  {
+    "id": "2.1.03-114",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Wet road markings increase the risk of a fall. How can you reduce this danger of falling?",
+    "options": [
+      "Cross road markings at the interstice points",
+      "Do not accelerate or brake on markings",
+      "Cross long markings at a sharp angle"
+    ],
+    "correctAnswers": [
+      "Cross road markings at the interstice points",
+      "Do not accelerate or brake on markings"
+    ],
+    "explanation": "Wet markings similarly to tram tracks are slippery. You should cross them as perpendicularly as possible and try to no accelerate or brake on them.",
+    "text_de": "Von nassen Fahrbahnmarkierungen geht eine erhöhte Sturzgefahr aus. Wie kann man diese Sturzgefahr verringern?",
+    "options_de": [
+      "Fahrbahnmarkierungen in den Zwischenräumen überqueren",
+      "Auf Markierungen nicht beschleunigen und nicht bremsen",
+      "Längsmarkierungen in spitzem Winkel überqueren"
+    ],
+    "correctAnswers_de": [
+      "Fahrbahnmarkierungen in den Zwischenräumen überqueren",
+      "Auf Markierungen nicht beschleunigen und nicht bremsen"
+    ],
+    "explanation_de": "Nasse Markierungen sind ähnlich wie Straßenbahnschienen rutschig. Man sollte sie so senkrecht wie möglich überqueren und versuchen, nicht zu beschleunigen oder zu bremsen.",
+    "text_ar": "تزيد علامات الطريق المبللة من خطر الانقلاب. كيف يستطيع المرء التقليل من هذا الخطر؟",
+    "options_ar": [
+      "اجتياز علامات الطريق من على فجواتها",
+      "عدم زيادة السرعة وعدم الفرملة عند السير فوق علامات الطريق",
+      "اجتياز العلامات الطولية بزاوية حادة"
+    ],
+    "correctAnswers_ar": [
+      "اجتياز علامات الطريق من على فجواتها",
+      "عدم زيادة السرعة وعدم الفرملة عند السير فوق علامات الطريق"
+    ],
+    "explanation_ar": "علامات رطبة على نحو مماثل لمسارات الترام هي الزلقة. يجب عبورها كما عموديا ممكن، ومحاولة لم تسريع أو فرامل عليها. - Wet markings similarly to tram tracks are slippery. You should cross them as perpendicularly as possible and try to no accelerate or brake on them. - Nasse Markierungen sind ähnlich wie Straßenbahnschienen rutschig. Man sollte sie so senkrecht wie möglich überqueren und versuchen, nicht zu beschleunigen oder zu bremsen."
+  },
+  {
+    "id": "2.1.03-115",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-115_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-115_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-115.mp4"
+    ],
+    "text": "What is the right course of action?",
+    "options": [
+      "I continue slowing down",
+      "I wait before the obstruction",
+      "I switch to the left lane now"
+    ],
+    "correctAnswers": [
+      "I continue slowing down",
+      "I wait before the obstruction"
+    ],
+    "explanation": "There are two lanes in your direction of travel. You drive on the right side of the two tracks. In oncoming traffic, a snow plow truck approaches. You see in the mirror that a vehicle in the left lane next to you wants to overtake. Snowdrifts hinder you while driving on the lane. You cannot turn left unless the overtaking is completed. Therefore, you must delay further and wait in front of the obstacle until you can dodge to the left.",
+    "text_de": "Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich verzögere weiter",
+      "Ich warte vor dem Hindernis",
+      "Ich wechsle jetzt nach links"
+    ],
+    "correctAnswers_de": [
+      "Ich verzögere weiter",
+      "Ich warte vor dem Hindernis"
+    ],
+    "explanation_de": "Da von hinten auf dem linken Streifen ein Fahrzeug kommt, warte bitte vor dem Hindernis (Schneeverwehung voraus) und verzögere weiter.",
+    "text_ar": "كيف تتصرف بشكل صحيح؟",
+    "options_ar": [
+      "أتابع في التباطؤ",
+      "أنتظر قبل العائق",
+      "أغير مسار سيري نحو اليسار"
+    ],
+    "correctAnswers_ar": [
+      "أتابع في التباطؤ",
+      "أنتظر قبل العائق"
+    ],
+    "explanation_ar": "إذا كان الطريق أمامك ينقسم لحارتين، قم بسلك الحارة اليمنى. وعند مرور مركبة إزالة الجليد بجانبك ترى في المرآة وجود مركبة على يسارك تريد التخطي، وإذا اكنت حارتك معاقة بسبب انجراف الجليد، لا يجب قيامك بالتخطي، ولكن قم بالانتظار حتى يمكنك السير يسارا."
+  },
+  {
+    "id": "2.1.03-116-M",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-116-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-116-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you do here?",
+    "options": [
+      "- greatly reduce my speed",
+      "- continue driving in my lane",
+      "- drive to the left past the damaged road surface"
+    ],
+    "correctAnswers": [
+      "- greatly reduce my speed",
+      "- continue driving in my lane"
+    ],
+    "explanation": "In the event of lane damage before a turn, you should reduce your speed considerably to avoid damaging the vehicle. Due to the confusion of the curve, you should not drive past the lane damage on the left, but continue on the right on your lane.",
+    "text_de": "Wie sollten Sie sich hier verhalten?",
+    "options_de": [
+      "- die Geschwindigkeit stark reduzieren",
+      "- auf meinem Fahrstreifen weiterfahren",
+      "- links an den Fahrbahnschäden vorbeifahren"
+    ],
+    "correctAnswers_de": [
+      "- die Geschwindigkeit stark reduzieren",
+      "- auf meinem Fahrstreifen weiterfahren"
+    ],
+    "explanation_de": "Hier solltest du aufgrund der mangelnden Sicht die Geschwindigkeit stark reduzieren und auf deinem Fahrstreifen weiterfahren. Links dran vorbeifahren ist keine gute Idee, denn es könnte jemand von vorne kommen.",
+    "text_ar": "كيف ينبغي أن تتصرف هنا؟",
+    "options_ar": [
+      "- خفض السرعة كثيراً",
+      "- متابعة القيادة على مساري",
+      "- أن أمر يسارا من أعطاب الطريق"
+    ],
+    "correctAnswers_ar": [
+      "- خفض السرعة كثيراً",
+      "- متابعة القيادة على مساري"
+    ],
+    "explanation_ar": "عند وجود عائق في الحارة المرورية قبل المنحنى يجب عليك تقليل سرعتك بقدر كبير لتجنب حدوث أضرار بالمركبة. فبسبب إعاقة رؤية المنحنى بالقدر الكافي يجب عليك الالتزام بالحارة اليمنى وعدم الانحراف في الحارة اليسرى."
+  },
+  {
+    "id": "2.1.03-117",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-117_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-117_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.03-117.mp4"
+    ],
+    "text": "You are driving on the autobahn. What is the correct thing to do in this situation?",
+    "options": [
+      "- turn on the rear fog lights",
+      "- drive at 50 km/h maximum",
+      "- drive at 80 km/h maximum"
+    ],
+    "correctAnswers": [
+      "- turn on the rear fog lights",
+      "- drive at 50 km/h maximum"
+    ],
+    "explanation": "Due to the severely restricted view on the motorway, you can switch on your rear fog light and drive a maximum of 50 km / h.",
+    "text_de": "Sie fahren auf der Autobahn. Was ist in dieser Situation richtig?",
+    "options_de": [
+      "- die Nebelschlussleuchte einschalten",
+      "- höchstens 50 km/h fahren",
+      "- höchstens 80 km/h fahren"
+    ],
+    "correctAnswers_de": [
+      "- die Nebelschlussleuchte einschalten",
+      "- höchstens 50 km/h fahren"
+    ],
+    "explanation_de": "Durch die stark eingeschränkte Sicht auf der Autobahn darfst du deine Nebelschlussleuchte einschalten und höchstens 50 km/h fahren.",
+    "text_ar": "تقود في الطريق السريع. ما هو الصحيح في هذا الموقف؟",
+    "options_ar": [
+      "- تشغيل مصباح الضباب الخلفي",
+      "- القيادة بسرعة 50 كم/س بحد أقصى",
+      "- القيادة بسرعة 80 كم/س بحد أقصى"
+    ],
+    "correctAnswers_ar": [
+      "- تشغيل مصباح الضباب الخلفي",
+      "- القيادة بسرعة 50 كم/س بحد أقصى"
+    ],
+    "explanation_ar": "الرؤية محدودة بقوة على الطريق السريع قد دورك مصابيح الضباب الخلفية على وبالسيارة أكثر من 50 كم / ساعة."
+  },
+  {
+    "id": "2.1.03-118",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.1.03-118_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.1.03-118_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.1.03-118.mp4"
+    ],
+    "text": "The electronic stability programme (ESP) display has flashed several times. What is the correct course of action in this situation?",
+    "options": [
+      "I reduce my speed, because it is too high",
+      "I maintain my speed, because the ESP ensures I can continue driving safely",
+      "I go to a garage, because the ESP display is indicating a fault"
+    ],
+    "correctAnswers": [
+      "I reduce my speed, because it is too high"
+    ],
+    "explanation": "The Electronic Stability Program (ESP) is always active. If the ESP light flashes, it shows you that it is actively intervening in the driving behaviour of the vehicle and stabilising it. Therefore, the speed should be reduced.\nIf the ESP symbol is permanently lit, it is inactive or defective and needs to be checked.",
+    "text_de": "Die Anzeige für das Elektronische Stabilitätsprogramm (ESP) hat mehrfach geleuchtet. Wie verhalten Sie sich in dieser Situation richtig?",
+    "options_de": [
+      "Ich verringere meine Geschwindigkeit, da sie zu hoch ist",
+      "Ich behalte meine Geschwindigkeit bei, da das ESP eine sichere Weiterfahrt ermöglicht",
+      "Ich suche eine Werkstatt auf, da die ESP-Anzeige auf einen Defekt hinweist"
+    ],
+    "correctAnswers_de": [
+      "Ich verringere meine Geschwindigkeit, da sie zu hoch ist"
+    ],
+    "explanation_de": "Das  Elektronischen Stabilitätsprogramm (ESP) ist immer aktiv. Blinkt die ESP-Leuchte auf zeigt es dir an, dass es gerade aktiv in das Fahrverhalten des Fahrzeuges eingreift und es stabilisiert. Daher ist die\nGeschwindigkeit zu verringern.\nLeuchtet das ESP-Symbol dauerhaft ist es inaktiv oder defekt und bedarf einer Überprüfung",
+    "text_ar": "أضاءت إشارة برنامج تعزيز الاتزان الإلكتروني (ESP) مرارًا. كيف تتصرف في هذا الموقف بالشكل الصحيح؟",
+    "options_ar": [
+      "أخفض من سرعتي لأنها عالية جدًا",
+      "أحتفظ بسرعتي كما هي لأن برنامج تعزيز الاتزان الإلكتروني (ESP) يتيح مواصلة القيادة الآمنة",
+      "أتوجه إلى ورشة لأن برنامج تعزيز الاتزان الإلكتروني (ESP) يشير إلى وجود عطل"
+    ],
+    "correctAnswers_ar": [
+      "أخفض من سرعتي لأنها عالية جدًا"
+    ],
+    "explanation_ar": "برنامج الثبات الإلكتروني (ESP) نشط دائمًا. إذا ومض ضوء ESP ، فإنه يوضح لك أنه يتدخل بنشاط في سلوك قيادة السيارة وتثبيتها. لذلك ، يجب تقليل السرعة.\nإذا كان رمز ESP مضاء بشكل دائم ، فإنه غير نشط أو معيب ويحتاج إلى التحقق منه."
+  },
+  {
+    "id": "2.1.03-119",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.1.03-119.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.1.03-119.png"
+    ],
+    "videoUrls": [],
+    "text": "While driving, you use your vehicle’s adaptive cruise control (ACC) system. What must you anticipate in these weather conditions?",
+    "options": [
+      "The functionality of the ACC may be negatively affected",
+      "I have to personally control my speed and distance",
+      "The ACC stops the vehicle"
+    ],
+    "correctAnswers": [
+      "The functionality of the ACC may be negatively affected",
+      "I have to personally control my speed and distance"
+    ],
+    "explanation": "The adaptive cruise control system (ASC) independently estimates the distance and speed of the vehicle in front.  This can be limited in bad weather, e.g. due to snow and dirt. Therefore, you must regulate the distance and speed yourself.",
+    "text_de": "Sie benutzen auf Ihrer Fahrt die Adaptive Geschwindigkeitsregelanlage (AGR) Ihres Fahrzeugs. Womit müssen Sie bei dieser Witterung rechnen?",
+    "options_de": [
+      "Die AGR kann in ihrer Funktion beeinträchtigt sein",
+      "Ich muss die Geschwindigkeit und den Abstand selbst regulieren",
+      "Die AGR hält das Fahrzeug an"
+    ],
+    "correctAnswers_de": [
+      "Die AGR kann in ihrer Funktion beeinträchtigt sein",
+      "Ich muss die Geschwindigkeit und den Abstand selbst regulieren"
+    ],
+    "explanation_de": "Die Adaptive Geschwindigkeitsregelanlage (AGR) schätzt selbstständig die Distanz und die Geschwindigkeit des vorausfahrenden Fahrzeugs ein.  Diese kann bei schlechter Witterung eingeschränkt sein, durch z.B. Schnee und Dreck. Daher musst du den Abstand und die Geschwindigkeit selbst regulieren.",
+    "text_ar": "تستخدم في رحلتك النظام التواؤمي للسرعة ومسافة الأمان (AGR) الموجود بمركبتك. ما الذي يجب عليك توقعه عند وجود حالة الطقس هذه؟",
+    "options_ar": [
+      "يمكن أن تتعرض وظيفة النظام التواؤمي للسرعة ومسافة الأمان (AGR) للضرر",
+      "يجب علي أن أضبط بنفسي السرعة ومسافة التباعد",
+      "يقوم النظام التواؤمي للسرعة ومسافة الأمان (AGR) بإيقاف المركبة"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن تتعرض وظيفة النظام التواؤمي للسرعة ومسافة الأمان (AGR) للضرر",
+      "يجب علي أن أضبط بنفسي السرعة ومسافة التباعد"
+    ],
+    "explanation_ar": "يقوم نظام التحكم التكيفي في ثبات السرعة (ASC) بتقدير مسافة السيارة وسرعتها بشكل مستقل. يمكن أن يكون هذا محدودًا في الأحوال الجوية السيئة ، على سبيل المثال بسبب الثلوج والأوساخ. لذلك ، يجب عليك تنظيم المسافة والسرعة بنفسك."
+  },
+  {
+    "id": "2.1.03-120",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving along a narrow avenue. What must you be aware of?",
+    "options": [
+      "- be able to stop within half of the distance visible to me",
+      "- stop for oncoming traffic, if necessary",
+      "- anticipate unevenness at the edge of the road caused by tree roots"
+    ],
+    "correctAnswers": [
+      "- be able to stop within half of the distance visible to me",
+      "- stop for oncoming traffic, if necessary",
+      "- anticipate unevenness at the edge of the road caused by tree roots"
+    ],
+    "explanation": "The narrow width of the road and its often curved shape due to tree roots force you to take extra care when cornering and when facing oncoming traffic. Choose your speed in such a way that the vehicle can be brought to a halt within half the visible distance. Example: With a visibility of approx. 40 metres, you should choose your speed so that you come to a stop within approx. 20 metres. In purely mathematical terms, the stopping distance at 30 km/h is 18 metres.",
+    "text_de": "Sie befahren eine schmale Allee. Was müssen Sie beachten?",
+    "options_de": [
+      "- innerhalb der halben von mir übersehbaren Strecke anhalten können",
+      "- bei Gegenverkehr gegebenenfalls anhalten",
+      "- mit Unebenheiten am Fahrbahnrand durch Baumwurzeln rechnen"
+    ],
+    "correctAnswers_de": [
+      "- innerhalb der halben von mir übersehbaren Strecke anhalten können",
+      "- bei Gegenverkehr gegebenenfalls anhalten",
+      "- mit Unebenheiten am Fahrbahnrand durch Baumwurzeln rechnen"
+    ],
+    "explanation_de": "Die geringe Breite der Fahrbahn und ihre oft gewölbte Form durch Baumwurzeln zwingen zu besonderer Vorsicht in Kurven und bei Gegenverkehr. Wähle deine Geschwindigkeit so, dass innerhalb der halben eingesehenen Strecke das Fahrzeug zum Stehen gebracht werden kann. Beispiel: Bei einer Sichtweite von ca. 40 Metern, solltest du deine Geschwindigkeit so wählen, dass du innerhalb von ca. 20 Metern zum Stehen kommst. Rein rechnerisch beträgt der Anhalteweg bei 30km/h 18 Meter.",
+    "text_ar": "تسير في طريق أشجار ضيق. ما الذي يجب عليك الانتباه إليه؟",
+    "options_ar": [
+      "- أكون قادرًا على التوقف خلال نصف المسافة غير الواضحة لي",
+      "- أتوقف عند الضرورة عند وجود حركة مرور مقابلة",
+      "- أتوقع وجود مطبات في حافة طريق السير بسبب جذور الأشجار"
+    ],
+    "correctAnswers_ar": [
+      "- أكون قادرًا على التوقف خلال نصف المسافة غير الواضحة لي",
+      "- أتوقف عند الضرورة عند وجود حركة مرور مقابلة",
+      "- أتوقع وجود مطبات في حافة طريق السير بسبب جذور الأشجار"
+    ],
+    "explanation_ar": "يجبرك عرض الطريق الضيق وشكله المنحني غالبًا بسبب جذور الأشجار على توخي مزيد من الحذر عند الانعطاف وعند مواجهة حركة المرور القادمة. اختر سرعتك بحيث يمكن إيقاف السيارة في حدود نصف المسافة المرئية. مثال: مع إمكانية الرؤية تقريبًا. 40 مترًا ، يجب أن تختار سرعتك بحيث تتوقف في حدود ما يقرب من. 20 مترا. من الناحية الرياضية البحتة ، تبلغ مسافة التوقف عند 30 كم / ساعة 18 مترًا."
+  },
+  {
+    "id": "2.1.03-121",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.03-121_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.03-121_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2022-10-01/2.1.03-121.mp4"
+    ],
+    "text": "The electronic stability control (ESC) display light has flashed several times. What is the correct course of action in this situation?",
+    "options": [
+      "I reduce my speed, because it is too high",
+      "I maintain my speed, because the ESC system ensures I can continue driving safely",
+      "I go to a garage, because the ESC display is indicating a fault"
+    ],
+    "correctAnswers": [
+      "I reduce my speed, because it is too high"
+    ],
+    "explanation": "You have to reduce your speed. Due to the slippery road surface and the obviously too high speed in the curves for the road conditions, the wheels lose grip and the car could skid.",
+    "text_de": "Die Anzeige für die Fahrdynamikregelung (ESC) hat mehrfach geleuchtet. Wie verhalten Sie sich in dieser Situation richtig?",
+    "options_de": [
+      "Ich verringere meine Geschwindigkeit, da sie zu hoch ist",
+      "Ich behalte meine Geschwindigkeit bei, da das ESC-System eine sichere Weiterfahrt ermöglicht",
+      "Ich suche eine Werkstatt auf, da die ESC-Anzeige auf einen Defekt hinweist"
+    ],
+    "correctAnswers_de": [
+      "Ich verringere meine Geschwindigkeit, da sie zu hoch ist"
+    ],
+    "explanation_de": "Du musst deine Geschwindigkeit verringern. Durch die glatte Fahrbahn und die für die vorliegenden Straßenverhältnisse offensichtlich zu hohe Geschwindigkeit in den Kurven, verlieren die Räder an Bodenhaftung und das Auto könnte ins Schleudern geraten.",
+    "text_ar": "أضاء نظام التحكم في ديناميكية القيادة (ESC) مرارًا. كيف تتصرف في هذا الموقف بالشكل الصحيح؟",
+    "options_ar": [
+      "أخفض من سرعتي لأنها عالية جدًا",
+      "أحتفظ بسرعتي لأن نظام التحكم في ديناميكية القيادة (ESC) يتيح مواصلة القيادة الآمنة",
+      "أتوجه إلى ورشة لأن نظام التحكم في ديناميكية القيادة (ESC) يشير إلى وجود عطل"
+    ],
+    "correctAnswers_ar": [
+      "أخفض من سرعتي لأنها عالية جدًا"
+    ],
+    "explanation_ar": "عليك أن تقلل من سرعتك. نظرًا لسطح الطريق الزلق والسرعة العالية بشكل واضح في المنحنيات لظروف الطريق ، تفقد العجلات تماسكها ويمكن أن تنزلق السيارة."
+  },
+  {
+    "id": "2.1.03-122",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "CE",
+      "D",
+      "D1",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.03-122.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.1.03-122.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate here?",
+    "options": [
+      "Pedestrians on the carriageway",
+      "A reduced amount of side clearance from oncoming traffic",
+      "That you may be dazzled by the low-lying sun"
+    ],
+    "correctAnswers": [
+      "Pedestrians on the carriageway",
+      "A reduced amount of side clearance from oncoming traffic"
+    ],
+    "explanation": "The snow on the right and left sides of the road may limit the lane. Therefore, you must expect that the distance to oncoming traffic is reduced.\nIn addition, you can see from the traffic sign that there is a parking area for walkers on the right-hand side. Therefore, you must expect that there are pedestrians on the roadway.",
+    "text_de": "Womit müssen Sie hier rechnen?",
+    "options_de": [
+      "Mit Fußgängern auf der Fahrbahn",
+      "Mit einem verringerten Seitenabstand zum Gegenverkehr",
+      "Mit Blendung durch die tief stehende Sonne"
+    ],
+    "correctAnswers_de": [
+      "Mit Fußgängern auf der Fahrbahn",
+      "Mit einem verringerten Seitenabstand zum Gegenverkehr"
+    ],
+    "explanation_de": "Durch den Schnee rechts und links an den Straßenrändern kann die Fahrbahn verengt sein. Daher musst du damit rechnen, dass der Seitenabstand zum Gegenverkehr verringert ist.\nAußerdem kannst du anhand des Verkehrsschildes erkennen, dass auf der rechten Seite ein Parkplatz für Wanderer ist. Daher musst du damit rechnen, dass sich Fußgänger auf der Fahrbahn befinden.",
+    "text_ar": "ما الذي يجب عليك توقعه هنا؟",
+    "options_ar": [
+      "وجود مترجلين في حارة السير",
+      "قلة المسافة الجانبية نحو حركة السير المقابلة",
+      "التعرض للإبهار بسبب الشمس الغائرة"
+    ],
+    "correctAnswers_ar": [
+      "وجود مترجلين في حارة السير",
+      "قلة المسافة الجانبية نحو حركة السير المقابلة"
+    ],
+    "explanation_ar": "نظرًا للثلج على يمين ويسار جانب الطريق ، يمكن تضييق الممر. لذلك ، عليك أن تتوقع تقليل المسافة الجانبية لحركة المرور القادمة.\nيمكنك أيضًا أن ترى من إشارة المرور أن هناك ساحة انتظار للمتنزهين على الجانب الأيمن. لذلك عليك أن تتوقع أن يكون المشاة على الطريق ."
+  },
+  {
+    "id": "2.1.03-123",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "While driving straight ahead, you lose control of your vehicle due to aquaplaning. What is the proper response now?",
+    "options": [
+      "I gently take my foot off the accelerator",
+      "I keep the steering wheel as straight as possible",
+      "I brake firmly"
+    ],
+    "correctAnswers": [
+      "I gently take my foot off the accelerator",
+      "I keep the steering wheel as straight as possible"
+    ],
+    "explanation": "During aquaplaning, you cannot turn or change the direction of your car. You should also not accelerate or brake. So just carefully take your foot off the gas pedal and try to keep the wheel straight until your wheels touch the road again.",
+    "text_de": "Bei einer Geradeausfahrt verlieren Sie durch Aquaplaning die Kontrolle über Ihr Fahrzeug. Wie reagieren Sie jetzt richtig?",
+    "options_de": [
+      "Ich nehme vorsichtig den Fuß vom Gaspedal",
+      "Ich halte das Lenkrad möglichst gerade",
+      "Ich bremse stark ab"
+    ],
+    "correctAnswers_de": [
+      "Ich nehme vorsichtig den Fuß vom Gaspedal",
+      "Ich halte das Lenkrad möglichst gerade"
+    ],
+    "explanation_de": "Während des Aquaplanings kannst du nicht lenken oder die Fahrtrichtung verändern. Du solltest außerdem weder beschleunigen noch bremsen. Nimm also nur vorsichtig den Fuß vom Gaspedal und versuch das Lenkrad so lange gerade zu halten, bis deine Reifen wieder die Fahrbahn berühren.",
+    "text_ar": "خلال مخرج طريق مستقيم تفقد السيطرة على مركبتك بسبب انزلاق مائي. كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أرفع قدمي بحذر من فوق دواسة الوقود",
+      "أحافظ قدر الإمكان على بقاء عجلة القيادة في اتجاه مستقيم",
+      "أفرمل بشدة"
+    ],
+    "correctAnswers_ar": [
+      "أرفع قدمي بحذر من فوق دواسة الوقود",
+      "أحافظ قدر الإمكان على بقاء عجلة القيادة في اتجاه مستقيم"
+    ],
+    "explanation_ar": "لا يمكنك التوجيه أو تغيير الاتجاه أثناء الانزلاق المائي. يجب أيضًا عدم الإسراع أو الفرامل. لذا فقط ارفع قدمك بحذر عن دواسة الوقود وحاول إبقاء عجلة القيادة مستقيمة حتى تلمس إطاراتك الطريق مرة أخرى."
+  },
+  {
+    "id": "2.1.03-124",
+    "categoryId": "2.1.03",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/2.1.03-124.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-10-01/2.1.03-124.png"
+    ],
+    "videoUrls": [],
+    "text": "Why is it dangerous to overtake on this snow-covered carriageway?",
+    "options": [
+      "Because my vehicle may skid",
+      "Because parts of the carriageway may be iced over",
+      "Because my vision may become even more negatively affected"
+    ],
+    "correctAnswers": [
+      "Because my vehicle may skid",
+      "Because parts of the carriageway may be iced over",
+      "Because my vision may become even more negatively affected"
+    ],
+    "explanation": "In the event of sneaky, icy road, the tires have less liability and can slip. You should avoid sudden braking through slow, forward -looking driving so as not to skid.\nIn addition, the in front can also be thrown on the left lane due to the clearing/ stray vehicle in front and your view also deteriorates.",
+    "text_de": "Warum ist das Überholen auf dieser verschneiten Fahrbahn gefährlich?",
+    "options_de": [
+      "Weil mein Fahrzeug ins Schleudern geraten kann",
+      "Weil die Fahrbahn stellenweise vereist sein kann",
+      "Weil meine Sicht noch stärker beeinträchtigt werden kann"
+    ],
+    "correctAnswers_de": [
+      "Weil mein Fahrzeug ins Schleudern geraten kann",
+      "Weil die Fahrbahn stellenweise vereist sein kann",
+      "Weil meine Sicht noch stärker beeinträchtigt werden kann"
+    ],
+    "explanation_de": "Bei verschneiter, eisiger Fahrbahn haben die Reifen weniger Haftung und können ins Rutschen geraten. Du solltest plötzliches Bremsen durch langsames, vorausschauendes Fahren vermeiden, um nicht ins Schleudern zu geraten. \nAußerdem kann durch das vorausfahrende Räum-/ Streufahrzeug zusätzlich Schnee auf die linke Fahrbahn geschleudert werden und deine Sicht zusätzlich verschlechtern.",
+    "text_ar": "لماذا يُعد التجاوز خطيرًا في هذا الطريق المغطى بالجليد؟",
+    "options_ar": [
+      "لأن سيارتي قد تنحرف عن مسارها",
+      "لأن طريق السير قد تكون به ثلوج في بعض الأماكن",
+      "لأن هذا يمكن أن يتسبب في تضرر رؤيتي بشكل أكبر"
+    ],
+    "correctAnswers_ar": [
+      "لأن سيارتي قد تنحرف عن مسارها",
+      "لأن طريق السير قد تكون به ثلوج في بعض الأماكن",
+      "لأن هذا يمكن أن يتسبب في تضرر رؤيتي بشكل أكبر"
+    ],
+    "explanation_ar": "في حالة Sneaky ، طريق الجليدي ، فإن الإطارات لديها مسؤولية أقل ويمكن أن تنزلق. يجب أن تتجنب الكبح المفاجئ من خلال القيادة البطيئة والمظهر حتى لا تزلج.\nبالإضافة إلى ذلك ، يمكن أيضًا إلقاء الجبهة على الممر الأيسر بسبب السيارة المقطوعة/ الطائكة في المقدمة وتدهور وجهة نظرك أيضًا."
+  }
+]

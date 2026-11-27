@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "1.1.09-001",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A motorist has had too much alcohol to drink and therefore must not drive. How is it not possible for him to recover his ability to drive in a short time?",
+    "options": [
+      "- sleeping for half an hour",
+      "- drinking two cups of strong coffee",
+      "- going for a walk for half an hour"
+    ],
+    "correctAnswers": [
+      "- sleeping for half an hour",
+      "- drinking two cups of strong coffee",
+      "- going for a walk for half an hour"
+    ],
+    "explanation": "After heavy consumption of alcohol, there's no quick way to restore your ability to drive. Neither sleeping nor walking is enough. The alcohol concentration in the blood also does not change by drinking strong coffee. The body breaks down only about 0.1 permille alcohol per hour.",
+    "text_de": "Ein Kraftfahrer hat zu viel Alkohol getrunken und darf deshalb nicht mehr fahren. Wie kann er seine Fahrtüchtigkeit kurzfristig nicht wiederherstellen?",
+    "options_de": [
+      "- eine halbe Stunde schläft",
+      "- zwei Tassen starken Kaffee trinkt",
+      "- eine halbe Stunde spazieren geht"
+    ],
+    "correctAnswers_de": [
+      "- eine halbe Stunde schläft",
+      "- zwei Tassen starken Kaffee trinkt",
+      "- eine halbe Stunde spazieren geht"
+    ],
+    "explanation_de": "Kurzfristig können Sie Ihre Fahrtüchtigkeit nach starkem Konsum von Alkohol nicht wiederherstellen. Weder etwas Schlaf noch ein Spaziergang reichen dafür aus. Die Alkoholkonzentration im Blut ändert sich auch nicht durch das Trinken von starkem Kaffee. Pro Stunde baut der Körper nur etwa 0,1 Promille Alkohol ab.",
+    "text_ar": "لقد شرب سائق مركبة الكثير من الكحول ولذلك لم تعد القيادة مسموحة له القيادة. كيف لا يستطيع استعادة قدرته على القيادة خلال فترة قصيرة؟",
+    "options_ar": [
+      "- نومه لنصف ساعة",
+      "'- احتساء كوبين من القهوة \"الثقيلة\"'",
+      "- التمشي لمدة نصف ساعة"
+    ],
+    "correctAnswers_ar": [
+      "- نومه لنصف ساعة",
+      "'- احتساء كوبين من القهوة \"الثقيلة\"'",
+      "- التمشي لمدة نصف ساعة"
+    ],
+    "explanation_ar": "تناولك كميات كبيرة من الكحول قد يفقدك القدرة على استيعادة قدرتك على القيادة، إلا ان بعض النوم بل والمشى كفيلين بذلك. كما أنه ليس لإحتساء القهوة بصورة مكثفة تأثير على نسبة الكحول فى الدم فالجسم لا يحرق أكثر منحوالى 0.1 من الألف فى الساعة من الكحول."
+  },
+  {
+    "id": "1.1.09-003",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which substances can impair fitness to drive in a similar way to alcohol?",
+    "options": [
+      "Certain medicines and intoxicants",
+      "A cup of coffee",
+      "A cup of tea"
+    ],
+    "correctAnswers": [
+      "Certain medicines and intoxicants"
+    ],
+    "explanation": "Drugs, in particular, change perceptions and impair the ability to respond quickly and appropriately. Because of this, drug use of any kind make you unfit to drive. Even some medicines can impair your driving abilities. If you are prescribed medication by the doctor, pay attention to the instructions in the instruction leaflet.",
+    "text_de": "Welche Mittel können die Fahrtüchtigkeit ähnlich beeinträchtigen wie Alkohol?",
+    "options_de": [
+      "Bestimmte Medikamente und berauschende Mittel",
+      "Eine Tasse Kaffee",
+      "Eine Tasse Tee"
+    ],
+    "correctAnswers_de": [
+      "Bestimmte Medikamente und berauschende Mittel"
+    ],
+    "explanation_de": "Vor allem Drogen verändern die Wahrnehmung und beeinträchtigen die Fähigkeit, schnell und angemessen zu reagieren. Deswegen verursacht Drogenkonsum jeder Art Fahruntüchtigkeit. Auch manche Medikamente können zum Führen von Kraftfahrzeugen ungeeignet machen. Wenn Sie Medikamente vom Arzt verordnet bekommen, achten Sie auf entsprechende Hinweise im Beipackzettel.",
+    "text_ar": "ما هي المواد التي يمكن أن تؤثر مثل تأثير الكحول على جودة السياقة؟",
+    "options_ar": [
+      "بعض الأدوية والمواد المُسْكِرَة",
+      "فنجان من القهوة",
+      "كوب من الشاي"
+    ],
+    "correctAnswers_ar": [
+      "بعض الأدوية والمواد المُسْكِرَة"
+    ],
+    "explanation_ar": "وبصورة عامة يترك التدخين على وعى الفرد وقدرته على رد الفعل بصورة سريعة ومناسبة. لذلك تتسب نسبة المخدرات بكل الصور فى تقليل كفاءة السائقين. كذلك أيضا بعض الأدوية قد تتسبب فى قيادة السائقين إلى حالة من عدم اتزان المركبة.لذلك إذا كنت تتناول ادوية من الطبيب بانتظام عليك أ تلتفت إلى الإرشادلت بالنشرة الداخلية للدواء."
+  },
+  {
+    "id": "1.1.09-004",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can impair fitness to drive?",
+    "options": [
+      "Fatigue",
+      "Alcohol and other intoxicants",
+      "Certain medicines"
+    ],
+    "correctAnswers": [
+      "Fatigue",
+      "Alcohol and other intoxicants",
+      "Certain medicines"
+    ],
+    "explanation": "Anything that negatively affects the sense organs can reduce the ability to drive. In addition to drugs, this includes medications, so you should read the package leaflet before taking them. At a blood alcohol level of 0.3 permille, you are already unfit to drive. Fatigue is one of the most common causes of accidents. Here your attention and concentration cease, and this can lead to so-called microsleep.",
+    "text_de": "Wodurch kann die Fahrtüchtigkeit herabgesetzt werden?",
+    "options_de": [
+      "Durch Übermüdung",
+      "Durch Alkohol und andere berauschende Mittel",
+      "Durch bestimmte Medikamente"
+    ],
+    "correctAnswers_de": [
+      "Durch Übermüdung",
+      "Durch Alkohol und andere berauschende Mittel",
+      "Durch bestimmte Medikamente"
+    ],
+    "explanation_de": "Alles, was die Sinnesorgane negativ beeinflusst, kann die Fahrtüchtigkeit herabsetzen. Neben Drogen zählen hierzu auch Medikamente , weswegen Sie vor der Einnahme die Packungsbeilage lesen sollten. Bei einem Blutalkoholspiegel von 0,3 Promille kann bereits von Fahruntüchtigkeit gesprochen werden. Zu den häufigsten Unfallursachen gehört Übermüdung. Hierbei lassen Aufmerksamkeit und Konzentration nach, und es kann zum sogenannten Sekundenschlaf kommen.",
+    "text_ar": "باي سبب يمكن أن تقل القدرة على القيادة؟",
+    "options_ar": [
+      "بسبب التعب المفرط",
+      "بسبب الكحول و المواد المسكرة الأخرى",
+      "بسبب أدوية طبية معينة"
+    ],
+    "correctAnswers_ar": [
+      "بسبب التعب المفرط",
+      "بسبب الكحول و المواد المسكرة الأخرى",
+      "بسبب أدوية طبية معينة"
+    ],
+    "explanation_ar": "فكل ما يترك تأثير سلبى على الأعصاب يقلل من كفاءة السائق لذدلك عليك دائما قراءة الملحق قبل التناول ز فبداية من انعكاس نسبة 0.3 فى الألف من الكحول على الدم يمكن الحديث عن إمكانية السائق لفقد توازنه. كما أن الإرهاق يعد واحدة من من مسببات الحوادث.وقد يرجع فقد الأنتباه والتركيز لقلة فترات النوم."
+  },
+  {
+    "id": "1.1.09-006",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In general, how long does it take before an alcohol level of 1.0 per mille (100 mg/100 ml) is cleared from the blood stream?",
+    "options": [
+      "10 hours",
+      "5 hours",
+      "1 hour"
+    ],
+    "correctAnswers": [
+      "10 hours"
+    ],
+    "explanation": "The rule of thumb is: 0.1 permille is being broken down per hour. After 10 hours, 1.0 permille are completely degraded.",
+    "text_de": "Wie lange dauert es im Allgemeinen, bis 1,0 Promille Alkohol im Blut abgebaut ist?",
+    "options_de": [
+      "10 Stunden",
+      "5 Stunden",
+      "1 Stunde"
+    ],
+    "correctAnswers_de": [
+      "10 Stunden"
+    ],
+    "explanation_de": "Die Faustregel gilt: Pro Stunde baut der menschliche Körper etwa 0,1 Promille Alkohol ab. Nach zehn Stunden sind somit 1,0 Promille vollständig abgebaut.",
+    "text_ar": "ما هي المدة اللازمة على العموم لتحلل نسبة 1,0 في الألف من الكحول في الدم؟",
+    "options_ar": [
+      "عشر ساعات",
+      "خمس ساعات",
+      "ساعة واحدة"
+    ],
+    "correctAnswers_ar": [
+      "عشر ساعات"
+    ],
+    "explanation_ar": "تنص القاعدة العامة على: أن اجسم البشرى يحرق حوالى 0.1 فى الألفمن الكحول فى الساعة. فخلالعشر ساعاتيكون الجسم قد حرق إجمالى 1.0 فى الألف."
+  },
+  {
+    "id": "1.1.09-007",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can increase the intoxicating effect of alcohol?",
+    "options": [
+      "Sleeping pills, pain killers or sedatives",
+      "Drinking on an \"empty\" stomach",
+      "Downing alcoholic drinks in one"
+    ],
+    "correctAnswers": [
+      "Sleeping pills, pain killers or sedatives",
+      "Drinking on an \"empty\" stomach",
+      "Downing alcoholic drinks in one"
+    ],
+    "explanation": "The effect of alcohol is enhanced by medication. Especially large amounts of alcohol in combination with sleeping pills, painkillers or tranquilizers can be life-threatening. If you drink alcohol on an empty stomach or consume a large amount of alcohol in a short period of time, the alcohol enters your blood immediately: you are suddenly dead drunk.",
+    "text_de": "Was kann die berauschende Wirkung von Alkohol verstärken?",
+    "options_de": [
+      "Schlaf-, Schmerz- oder Beruhigungsmittel",
+      "Trinken auf \"nüchternen\" Magen",
+      "'\"Sturztrunk\"'"
+    ],
+    "correctAnswers_de": [
+      "Schlaf-, Schmerz- oder Beruhigungsmittel",
+      "Trinken auf \"nüchternen\" Magen",
+      "'\"Sturztrunk\"'"
+    ],
+    "explanation_de": "Die Wirkung von Alkohol wird durch Medikamente verstärkt. Besonders große Mengen Alkohol in Kombination mit Schlaf-, Schmerz- oder Beruhigungsmitteln können lebensbedrohlich sein. Trinken Sie Alkohol auf nüchternen Magen oder konsumieren Sie eine große Menge Alkohol in einer kurzen Zeitspanne, gelangt der Alkohol sofort in Ihr Blut: Sie sind schlagartig sturzbetrunken.",
+    "text_ar": "ما الذي يقوي التأثير المسكر للكحول؟",
+    "options_ar": [
+      "المواد المنومة أو المواد المسكنة للألم أو المواد المهدئة",
+      "الشرب على معدة فارغة",
+      "الشرب المفرط للكحول"
+    ],
+    "correctAnswers_ar": [
+      "المواد المنومة أو المواد المسكنة للألم أو المواد المهدئة",
+      "الشرب على معدة فارغة",
+      "الشرب المفرط للكحول"
+    ],
+    "explanation_ar": "يزداد تأثير الكحول مع الأدوية ، خاصة وأن كميات كبيرة من الكحول فى تناغم مع أدوية النوم والمسكنات والمهدئات التى تهدد الحياة. تناول الكحول على معدة خالية أو زيادة نسبة الكحول فى وقت قصيريرسخ نسبة الكحول بدمك: ما يجعلك تنهار مخمور مرة واحدة."
+  },
+  {
+    "id": "1.1.09-008",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can be the effects of even small quantities of alcohol?",
+    "options": [
+      "Delayed reactions",
+      "Reckless driving",
+      "Impairment of hearing and vision"
+    ],
+    "correctAnswers": [
+      "Delayed reactions",
+      "Reckless driving",
+      "Impairment of hearing and vision"
+    ],
+    "explanation": "Even small amounts of alcohol affect your central nervous system and worsen your perception: your hearing and vision, your ability to react and perform, your sense of balance. Your willingness to take risks increases, dangers are no longer recognized by you. You think you are roadworthy, even if that is not true.",
+    "text_de": "Wozu können bereits geringe Mengen Alkohol führen?",
+    "options_de": [
+      "Zu verzögerter Reaktion",
+      "Zu riskanter Fahrweise",
+      "Zu einem Nachlassen der Hör- und Sehleistung"
+    ],
+    "correctAnswers_de": [
+      "Zu verzögerter Reaktion",
+      "Zu riskanter Fahrweise",
+      "Zu einem Nachlassen der Hör- und Sehleistung"
+    ],
+    "explanation_de": "Bereits geringe Alkoholmengen wirken auf Ihr zentrales Nervensystem und verschlechtern Ihre Wahrnehmung: Ihre Hör- und Sehfähigkeit, Ihre Reaktions- und Leistungsfähigkeit, Ihren Gleichgewichtssinn. Ihre Risikobereitschaft wächst, Gefahren werden von Ihnen nicht mehr erkannt. Sie glauben, fahrtüchtig zu sein, auch wenn das nicht zutrifft.",
+    "text_ar": "إلى ماذا يمكن أن تؤدي جرعات قليلة من الكحول؟",
+    "options_ar": [
+      "تأخر في رد الفعل",
+      "قيادة السيارة بطريقة متهورة",
+      "نقص الكفاءة على مستوى السمع والبصر"
+    ],
+    "correctAnswers_ar": [
+      "تأخر في رد الفعل",
+      "قيادة السيارة بطريقة متهورة",
+      "نقص الكفاءة على مستوى السمع والبصر"
+    ],
+    "explanation_ar": "كما يؤثر تقليل نسبة الكحول على الجهاز العصبى المركزى ويؤدى إلى تدهور الإدراك: من قدرتك على السماع والنوم وردود افعالك وإنتاجك وتوازنك.فتكون اكثر عرضة للمخاطرة حيث أن المخاطر بالنسبة لك غير مدركة . فأنت تؤمن بأنك قادر على القيادة مع أن ذلك غير صحيح."
+  },
+  {
+    "id": "1.1.09-009",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What effects can drugs have?",
+    "options": [
+      "Intoxication",
+      "Dependence, addiction",
+      "Prolonged improvement in physical and mental capabilities"
+    ],
+    "correctAnswers": [
+      "Intoxication",
+      "Dependence, addiction"
+    ],
+    "explanation": "Drug substances affect the central nervous system and distort sensory perception. Although you will feel more efficient under the influence of drugs, your real performance will be reduced and makes you unable to drive. Compared to other intoxicants, drugs are more addictive.",
+    "text_de": "Was können Drogen bewirken?",
+    "options_de": [
+      "Rauschzustände",
+      "Abhängigkeit, Sucht",
+      "Anhaltende Verbesserung der körperlichen und geistigen Leistungsfähigkeit"
+    ],
+    "correctAnswers_de": [
+      "Rauschzustände",
+      "Abhängigkeit, Sucht"
+    ],
+    "explanation_de": "Wirkstoffe von Drogen beeinträchtigen das zentrale Nervensystem und verfälschen die Sinneswahrnehmung. Obwohl Sie sich unter Drogeneinfluss leistungsfähiger fühlen, wird Ihre reale Leistungsfähigkeit gesenkt und macht Sie fahruntüchtig. Im Vergleich mit anderen Rauschmitteln machen Drogen schneller abhängig.",
+    "text_ar": "ماذا يمكن أن تسبب المخدرات؟",
+    "options_ar": [
+      "حالات تخدير وثمل",
+      "الإدمان",
+      "تحسن مستمر على المستوى العقلي والجسدي"
+    ],
+    "correctAnswers_ar": [
+      "حالات تخدير وثمل",
+      "الإدمان"
+    ],
+    "explanation_ar": "تؤثر المواد الفعالة للمخدرات على الجهاز العصبى المركزى وتغيب الإدراك. فبالرغم من أنك تشعر وأنت تحت تأثير المخدرات بالقدرة على الإنتاج إلا أن قدرتك الحقيقية على الأنتاج قد انخفضت وأصبحت غير قادر على القيادة. فمقارة بأية مواد مسكرة أخرى تصيب المخدرات الشخص بالإدمان بصورة أسرع."
+  },
+  {
+    "id": "1.1.09-010",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which drugs can make a person temporarily unfit to drive even when consumed on a single occasion?",
+    "options": [
+      "Hashish, marijuana",
+      "Heroin, cocaine, amphetamines",
+      "LSD"
+    ],
+    "correctAnswers": [
+      "Hashish, marijuana",
+      "Heroin, cocaine, amphetamines",
+      "LSD"
+    ],
+    "explanation": "The use of drugs even in small quantities leads to temporary inability to drive. Unlike alcohol, there are no limits for drugs. Driving under the influence of drugs can mean the loss of your driver's license.",
+    "text_de": "Bei welchen Drogen kann schon einmaliger Konsum zu vorübergehender Fahruntüchtigkeit führen?",
+    "options_de": [
+      "Haschisch, Marihuana",
+      "Heroin, Kokain, Amphetamine",
+      "LSD"
+    ],
+    "correctAnswers_de": [
+      "Haschisch, Marihuana",
+      "Heroin, Kokain, Amphetamine",
+      "LSD"
+    ],
+    "explanation_de": "Schon der Drogenkonsum in kleinen Mengen führt zur vorübergehenden Fahruntüchtigkeit. Anders als beim Alkohol gibt es bei Drogen keine Grenzwerte. Fahren unter Drogeneinfluss kann den Verlust Ihres Führerscheins bedeuten.",
+    "text_ar": "ما هي المواد المخدرة التي يؤدي استعمالها ولو مرة واحدة فقط إلى فقدان مؤقت للقدرة على القيادة؟",
+    "options_ar": [
+      "الحشيش، القنب الهندي (ماريوانا)",
+      "الهروين، الكوكايين، منشطات الأمفيتامين",
+      "ثنائي إيثيل أميد حمض الليسرجيك (نوع من المهلوسات القوية)"
+    ],
+    "correctAnswers_ar": [
+      "الحشيش، القنب الهندي (ماريوانا)",
+      "الهروين، الكوكايين، منشطات الأمفيتامين",
+      "ثنائي إيثيل أميد حمض الليسرجيك (نوع من المهلوسات القوية)"
+    ],
+    "explanation_ar": "حقا فإن المخدرات حتى لو بنسب قليلة تؤدى إلى عدم القدرة على القيادة، فعل عكس الكحول لا يوجد حد للمخدرات. فالقيادت تحت تأثير المخدرات قد تؤدى إلى تفقد رخصتك."
+  },
+  {
+    "id": "1.1.09-014",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When is a drug-dependent person fit to drive a motor vehicle again?",
+    "options": [
+      "After he/she can be shown to have stopped taking drugs for at least one year and is not likely to have a relapse",
+      "If he/she has not taken drugs for one month",
+      "If he/she has not taken drugs for six months"
+    ],
+    "correctAnswers": [
+      "After he/she can be shown to have stopped taking drugs for at least one year and is not likely to have a relapse"
+    ],
+    "explanation": "Anyone who was caught driving under the influence of drugs had to hand in his driver's license. If he is a drug addict, the person must live drug-free for a full year before he can get back his driving license. Proof of this is given by the Appraisal Body (Ger. Begutachterstelle für Fahreignung (BfF)) in form of a report.",
+    "text_de": "Wann ist ein Drogenabhängiger zum Führen von Kraftfahrzeugen wieder geeignet?",
+    "options_de": [
+      "Erst wenn er mindestens 1 Jahr lang nachweisbar drogenfrei ist und zu erwarten ist, dass er nicht rückfällig wird",
+      "Wenn er seit 1 Monat kein Rauschgift genommen hat",
+      "Wenn er seit 6 Monaten kein Rauschgift genommen hat"
+    ],
+    "correctAnswers_de": [
+      "Erst wenn er mindestens 1 Jahr lang nachweisbar drogenfrei ist und zu erwarten ist, dass er nicht rückfällig wird"
+    ],
+    "explanation_de": "Wer beim Autofahren unter Drogen erwischt wurde, muss seinen Führerschein abgeben. Liegt eine Drogenabhängigkeit vor, muss der Betroffene ein ganzes Jahr drogenfrei gelebt haben, bevor er seinen Führerschein zurückerhalten kann. Den Nachweis darüber erteilt die Begutachterstelle für Fahreignung (BfF) in einem Gutachten.",
+    "text_ar": "متى يكون مدمن المخدرات كفأً لقيادة المركبات ذات المحرك من جديد؟",
+    "options_ar": [
+      "فقط عندما يتم الإثبات بانه خالٍ من المخدرات لمدة عام على الأقل ويكون من المتوقع أنه لن يعود مجدداً لتعاطيها",
+      "عندما يمر شهر واحد على عدم تعاطيه للمخدرات",
+      "عندما تمر6 شهور على عدم تعاطيه للمخدرات"
+    ],
+    "correctAnswers_ar": [
+      "فقط عندما يتم الإثبات بانه خالٍ من المخدرات لمدة عام على الأقل ويكون من المتوقع أنه لن يعود مجدداً لتعاطيها"
+    ],
+    "explanation_ar": "يجب على أي شخص تم القبض عليه وهو يقود سيارته تحت تأثير المخدرات تسليم رخصة قيادته , و قبل أن يتمكن من استعادة رخصة قيادتهيجب أن يظلالشخص لمدة عام كامل دون تعاطي المخدرات .كما يتم تقديم تقرير كدليل على ذلك من خلال مركز معالجة المخالفات المرورية ."
+  },
+  {
+    "id": "1.1.09-015",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How is the intoxicating substance in hashish broken down by the body?",
+    "options": [
+      "Unevenly over an indeterminate period",
+      "Evenly, 0.1 per mille per hour",
+      "Evenly, 0.1 gram per hour"
+    ],
+    "correctAnswers": [
+      "Unevenly over an indeterminate period"
+    ],
+    "explanation": "Drugs such as hashish are not broken down evenly in the body - in contrast to alcohol, for example. Therefore, one cannot make a reliable prediction in this regard.",
+    "text_de": "Wie wird der berauschende Wirkstoff von Haschisch im Körper abgebaut?",
+    "options_de": [
+      "Ungleichmäßig, zeitlich nicht abschätzbar",
+      "Gleichmäßig, 0,1 Promille je Stunde",
+      "Gleichmäßig, 0,1 Gramm je Stunde"
+    ],
+    "correctAnswers_de": [
+      "Ungleichmäßig, zeitlich nicht abschätzbar"
+    ],
+    "explanation_de": "Drogen wie Haschisch werden im Körper nicht gleichmäßig abgebaut - im Unterschied etwa zu Alkohol. Man kann daher keine verlässliche Voraussage diesbezüglich treffen.",
+    "text_ar": "كيف يتم تحليل المادة المخدرة في الحشيش داخل الجسم؟",
+    "options_ar": [
+      "بشكل غير محدد لا يمكن تقديره بالوقت",
+      "بشكل محدد، 0,1 في الألف من المادة في كل ساعة",
+      "بشكل محدد، 0,1 غرام في كل ساعة"
+    ],
+    "correctAnswers_ar": [
+      "بشكل غير محدد لا يمكن تقديره بالوقت"
+    ],
+    "explanation_ar": "لا تقل نسبة المخدرات مثل الحشيش في الجسم بالتساوي – وذلك مقارنة بالكحول على سبيل المثال ، لذلك لا يمكن لأحد أن يقدم تكهنات موثوقة في هذا الصدد."
+  },
+  {
+    "id": "1.1.09-017",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the consequences for a person driving a motor vehicle under the influence of drugs (e.g. hashish, heroin, cocaine)?",
+    "options": [
+      "Confiscation of driving licence or driving ban",
+      "Fine and/or imprisonment",
+      "Compulsory medical/psychological examination"
+    ],
+    "correctAnswers": [
+      "Confiscation of driving licence or driving ban",
+      "Fine and/or imprisonment",
+      "Compulsory medical/psychological examination"
+    ],
+    "explanation": "Driving a vehicle under the influence of drugs such as hashish, cocaine or heroin may result in: withdrawal of the license, a fine and/or imprisonment. Imprisonment may amount to up to five years if other persons were endangered. In order to get your driving license back, you have to undergo a medical-psychological assessment (MPA).",
+    "text_de": "Welche Folgen kann es haben, wenn man unter Einwirkung von Drogen (wie z. B. Haschisch, Heroin, Kokain) ein Kraftfahrzeug führt?",
+    "options_de": [
+      "Entzug der Fahrerlaubnis oder Fahrverbot",
+      "Geld- und/oder Freiheitsstrafe",
+      "Anordnung einer medizinisch-psychologischen Untersuchung"
+    ],
+    "correctAnswers_de": [
+      "Entzug der Fahrerlaubnis oder Fahrverbot",
+      "Geld- und/oder Freiheitsstrafe",
+      "Anordnung einer medizinisch-psychologischen Untersuchung"
+    ],
+    "explanation_de": "Das Führen eines Fahrzeuges unter Einwirkung von Drogen wie Haschisch, Kokain oder Heroin kann zur Folge haben: den Entzug der Fahrerlaubnis, eine Geldstrafe und/ oder eine Freiheitsstrafe. Der Freiheitsentzug kann bei Gefährdung anderer Personen bis zu fünf Jahre betragen. Die erneute Erteilung einer Fahrerlaubnis erfordert eine medizinisch-psychologische Untersuchung (MPU).",
+    "text_ar": "ما هي التبعات التي يمكن أن تنتج في حالة سياقة مركبة تحت تأثير المخدر (مثل الحشيش والهروين والكوكايين)؟",
+    "options_ar": [
+      "سحب رخصة السياقة أو منع السياقة",
+      "غرامة مالية و/أو عقوبة سجن",
+      "الإخضاع لفحص طبي ونفسي"
+    ],
+    "correctAnswers_ar": [
+      "سحب رخصة السياقة أو منع السياقة",
+      "غرامة مالية و/أو عقوبة سجن",
+      "الإخضاع لفحص طبي ونفسي"
+    ],
+    "explanation_ar": "إن قيادة مركبة تحت تأثير المخدرات مثل الحشيش أو الكوكايين أو الهيروين قد يؤدي إلى سحب الرخصة وغرامة و / أو السجن. قد تصل مدة السجن إلى خمس سنوات إذا تعرض أشخاص آخرون للخطر. كما تتطلب إعادة إصدار رخصة قيادة فحصًا طبيًا نفسيًا (MPU)."
+  },
+  {
+    "id": "1.1.09-018",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the possible effects of hashish consumption?",
+    "options": [
+      "Intoxication with dangerous hallucination and reduced reaction capability",
+      "Intoxication with confusion and depression",
+      "Improved judgement of time"
+    ],
+    "correctAnswers": [
+      "Intoxication with dangerous hallucination and reduced reaction capability",
+      "Intoxication with confusion and depression"
+    ],
+    "explanation": "The consumption of hashish leads to states of intoxication in which the feeling for time and space is lost. Attention is lowered, the perception of the environment is clearly obscured. There may be sensory illusions and states of confusion, as well as hallucinations.",
+    "text_de": "Was kann Haschischkonsum bewirken?",
+    "options_de": [
+      "Rausch mit gefährlichen Sinnestäuschungen und Herabsetzung des Reaktionsvermögens",
+      "Rausch mit Verwirrtheitszuständen und Depressionen",
+      "Verbesserte Zeiteinschätzung"
+    ],
+    "correctAnswers_de": [
+      "Rausch mit gefährlichen Sinnestäuschungen und Herabsetzung des Reaktionsvermögens",
+      "Rausch mit Verwirrtheitszuständen und Depressionen"
+    ],
+    "explanation_de": "Der Konsum von Haschisch führt zu Rauschzuständen, in welchen das Gefühl für Zeit und Raum verloren geht. Die Aufmerksamkeit ist herabgesetzt, die Wahrnehmung der Umgebung deutlich verschleiert. Es kann zu Sinnestäuschungen und Verwirrtheitszuständen sowie Halluzinationen kommen.",
+    "text_ar": "ما الذي يمكن أن ينتج عن استهلاك مادة الحشيش؟",
+    "options_ar": [
+      "حالة تخدير مصحوبة بخداعات حسية وانخفاض القدرة على رد الفعل",
+      "حالة تخدير وتصاحبها حالات اضطراب واكتئاب",
+      "تقدير أفضل للوقت"
+    ],
+    "correctAnswers_ar": [
+      "حالة تخدير مصحوبة بخداعات حسية وانخفاض القدرة على رد الفعل",
+      "حالة تخدير وتصاحبها حالات اضطراب واكتئاب"
+    ],
+    "explanation_ar": "يؤدي استهلاك الحشيش إلى حالة من السكر يضيع خلالها الإحساس بالزمان والمكان. تقل نسبة التركيز ويقل الإدراك بالبيئة المحيطة، وقد يؤديذلكإلى الخداع الحسي وحالات الارتباك والهلوسة."
+  },
+  {
+    "id": "1.1.09-019",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the possible effects of hashish consumption?",
+    "options": [
+      "Diminished awareness of danger",
+      "Increased likelihood of mistakes in assimilating information",
+      "Misjudgement of speed and distance"
+    ],
+    "correctAnswers": [
+      "Diminished awareness of danger",
+      "Increased likelihood of mistakes in assimilating information",
+      "Misjudgement of speed and distance"
+    ],
+    "explanation": "The use of hashish puts the user in a state of intoxication in which the ability to assess risks is lost. The feeling for time and place is lost and hallucinations as well as misperceptions can be the result. Distances and speeds can no longer be estimated correctly. The willingness to take risks as well as the tendency to misjudgments are increasing rapidly.",
+    "text_de": "Welche Auswirkungen kann Haschischkonsum haben?",
+    "options_de": [
+      "Das Gefahrenbewusstsein kann abnehmen",
+      "Fehler bei der Verarbeitung von Informationen können zunehmen",
+      "Fehleinschätzungen von Geschwindigkeit und Entfernung können eintreten"
+    ],
+    "correctAnswers_de": [
+      "Das Gefahrenbewusstsein kann abnehmen",
+      "Fehler bei der Verarbeitung von Informationen können zunehmen",
+      "Fehleinschätzungen von Geschwindigkeit und Entfernung können eintreten"
+    ],
+    "explanation_de": "Der Konsum von Haschisch versetzt den Anwender in einen Rauschzustand, in welchem die Fähigkeit, Risiken einzuschätzen abhanden kommt. Auch das Gefühl für Zeit und Ort geht verloren, Halluzinationen sowie Sinnestäuschungen können die Folge sein. Entfernungen und Geschwindigkeiten können nicht mehr richtig eingeschätzt werden. Die Risikobereitschaft sowie die Neigung zu Fehleinschätzungen steigen rapide.",
+    "text_ar": "ما هي التأثيرات الناتجة عن استهلاك مادة الحشيش؟",
+    "options_ar": [
+      "احتمال نقص الوعي بالخطر",
+      "احتمال ارتفاع نسبة الأخطاء عند استيعاب المعلومات",
+      "احتمال حدوث تقدير خاطئ للسرعة والمسافة"
+    ],
+    "correctAnswers_ar": [
+      "احتمال نقص الوعي بالخطر",
+      "احتمال ارتفاع نسبة الأخطاء عند استيعاب المعلومات",
+      "احتمال حدوث تقدير خاطئ للسرعة والمسافة"
+    ],
+    "explanation_ar": "إن استخدام الحشيش يضع المستخدم في حالة سكر يفقد فيها القدرة على تقييم المخاطر. كما ينعدم لديه الشعور بالزمان والمكان أيضًا ، وقد نتج عنه حالات الهلوسة والخداع الحسي. كما أنه لا يمكن تقدير المسافات والسرعات بشكل صحيح. وكذلك تزداد الرغبة في المجازفة وكذلك الميل إلى الأحكام الخاطئة بسرعة."
+  },
+  {
+    "id": "1.1.09-021",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Who is not allowed to drink alcohol when driving motor vehicles?",
+    "options": [
+      "All drivers under 21",
+      "All drivers during their probation period",
+      "All drivers"
+    ],
+    "correctAnswers": [
+      "All drivers under 21",
+      "All drivers during their probation period"
+    ],
+    "explanation": "During the probation period or before the age of 21, a limit of 0.0 permille applies to you before each journey and while driving a motor vehicle: an absolute alcohol ban.",
+    "text_de": "Für wen besteht ein Alkoholverbot beim Führen von Kraftfahrzeugen?",
+    "options_de": [
+      "Für alle Kraftfahrer unter 21 Jahren",
+      "Für alle Kraftfahrer in der Probezeit",
+      "Für alle Kraftfahrer"
+    ],
+    "correctAnswers_de": [
+      "Für alle Kraftfahrer unter 21 Jahren",
+      "Für alle Kraftfahrer in der Probezeit"
+    ],
+    "explanation_de": "In der Probezeit oder vor Vollendung des 21. Lebensjahres gilt für Sie vor jedem Fahrtantritt und während des Führens eines Kraftfahrzeugs eine Grenze von 0,0 Promille: ein absolutes Alkoholverbot.",
+    "text_ar": "من يخضع لقانون منع الكحول أثناء القيادة؟",
+    "options_ar": [
+      "كل السائقين دون عمر 21 عاما",
+      "كل السائقين في فترة الإختبار",
+      "كل السائقين"
+    ],
+    "correctAnswers_ar": [
+      "كل السائقين دون عمر 21 عاما",
+      "كل السائقين في فترة الإختبار"
+    ],
+    "explanation_ar": "خلال فترة الاختبار أو قبل إتمام سن 21 عامًا ، يسري عليك الحد الأقصى القانوني لتناول الكحول بنسبة 0.0 لكل ألف قبل كل رحلة وأثناء قيادة المركبة :أي فرض حظر مطلق على الكحول."
+  },
+  {
+    "id": "1.1.09-022",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Are drivers during their probation period allowed to be under the influence of alcohol when driving motor vehicles?",
+    "options": [
+      "No, definitely not",
+      "Yes, up to a blood alcohol level of 50 milligrams if they have not committed any alcohol related traffic violation",
+      "Yes, up to a blood alcohol level of 30 milligrams if they have not committed any alcohol related traffic violation"
+    ],
+    "correctAnswers": [
+      "No, definitely not"
+    ],
+    "explanation": "During the probationary period you must not drink any alcohol if you want to drive a motor vehicle. In general, you should stick to 0.0 permille when participating in traffic.",
+    "text_de": "Dürfen Kraftfahrer beim Führen von Kraftfahrzeugen während der Probezeit unter der Wirkung alkoholischer Getränke stehen?",
+    "options_de": [
+      "Nein, in keinem Fall",
+      "Ja, bis 0,5 Promille ohne alkoholbedingte Fahrauffälligkeit",
+      "Ja, bis 0,3 Promille ohne alkoholbedingte Fahrauffälligkeit"
+    ],
+    "correctAnswers_de": [
+      "Nein, in keinem Fall"
+    ],
+    "explanation_de": "Während der Probezeit dürfen Sie keinerlei Alkohol trinken, wenn Sie ein Kraftfahrzeug führen möchten. Generell sollten Sie sich bei der Teilnahme am Straßenverkehr an 0,0 Promille halten.",
+    "text_ar": "هل يسمح للسائقين خلال فترة الإختبار بالقيادة تحت تأثير المشروبات الكحولية؟",
+    "options_ar": [
+      "لا، إطلاقا",
+      "نعم، إلى غاية نسبة 0,5 في الألف ودون أسلوب قيادة لافت للانتباه بسبب الكحول",
+      "نعم، إلى غاية نسبة 0,3 في الألف ودون أسلوب قيادة لافت للانتباه بسبب الكحول"
+    ],
+    "correctAnswers_ar": [
+      "لا، إطلاقا"
+    ],
+    "explanation_ar": "خلال فترة الاختبار ، يجب ألا تشرب أي كحول إذا كنت ترغب في قيادة السيارة. يجب أن تستمر في القيادة بشكل عام بنسبة 0.0 لكل ألف."
+  },
+  {
+    "id": "1.1.09-024",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why can fitness to drive be impaired even by just a small quantity of alcohol?",
+    "options": [
+      "Because this reduces the field of vision",
+      "Because this diminishes spatial vision",
+      "Because this reduces the reaction time"
+    ],
+    "correctAnswers": [
+      "Because this reduces the field of vision",
+      "Because this diminishes spatial vision"
+    ],
+    "explanation": "Even small amounts of alcohol have a negative effect on vision, responsiveness and perception. The willingness for hasty actions increases and the estimation of distances as well as attention declines.",
+    "text_de": "Warum kann die Fahrtüchtigkeit bereits durch geringe Mengen Alkohol beeinträchtigt werden?",
+    "options_de": [
+      "Weil sich das Sichtfeld der Augen verkleinert",
+      "Weil sich das räumliche Sehen verschlechtert",
+      "Weil sich die Reaktionszeit verkürzt"
+    ],
+    "correctAnswers_de": [
+      "Weil sich das Sichtfeld der Augen verkleinert",
+      "Weil sich das räumliche Sehen verschlechtert"
+    ],
+    "explanation_de": "Bereits geringe Mengen Alkohol wirken sich negativ auf das Sehvermögen, die Reaktionsfähigkeit sowie das Wahrnehmungsvermögen aus. Die Bereitschaft zu unüberlegtem Handeln steigt und auch die Abschätzung von Entfernungen sowie die Aufmerksamkeit verschlechtern sich.",
+    "text_ar": "لماذا يمكن أن تتأثر القيادة سلباً حتى باحتساء كميات قليلة من الكحول؟",
+    "options_ar": [
+      "لأن مجال رؤية العيون يصبح أقل",
+      "لأن الرؤية المكانية تسوء",
+      "لأن فترة رد الفعل تصبح أقصر"
+    ],
+    "correctAnswers_ar": [
+      "لأن مجال رؤية العيون يصبح أقل",
+      "لأن الرؤية المكانية تسوء"
+    ],
+    "explanation_ar": "حتى ولو كميات صغيرة من الكحول لها تأثير سلبي أيضا على الرؤية والاستجابة والإدراك. فهي تزيد الرغبة في التصرف بشكل غير لائق كما أنها تخدعك في تقدير المسافات وتضعف التركيزو الانتباه."
+  },
+  {
+    "id": "1.1.09-025",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can the consumption of cannabis products affect driving performance?",
+    "options": [
+      "The awareness of other traffic decreases",
+      "Concentration on driving decreases",
+      "The glare sensitivity decreases"
+    ],
+    "correctAnswers": [
+      "The awareness of other traffic decreases",
+      "Concentration on driving decreases"
+    ],
+    "explanation": "The consumption of cannabis products is counterproductive to the ability to drive. Regardless of individually different manner of reactions and behaviors after consumption, the ability to focus on traffic generally decreases while the sensitivity to glare increases.",
+    "text_de": "Welche Auswirkung kann der Konsum von Cannabisprodukten auf das Fahrverhalten haben?",
+    "options_de": [
+      "Die Aufmerksamkeit für das Verkehrsgeschehen nimmt ab",
+      "Die Konzentration auf das Fahren nimmt ab",
+      "Die Blendempfindlichkeit nimmt ab"
+    ],
+    "correctAnswers_de": [
+      "Die Aufmerksamkeit für das Verkehrsgeschehen nimmt ab",
+      "Die Konzentration auf das Fahren nimmt ab"
+    ],
+    "explanation_de": "Der Konsum von Cannabisprodukten ist kontraproduktiv für die Fahrtüchtigkeit. Unabhängig von individuell unterschiedlichen Reaktions- und Verhaltensweisen nach dem Konsum nehmen generell die Fähigkeit zu fokussierter Aufmerksamkeit auf den Verkehr ab und die Blendempfindlichkeit zu.",
+    "text_ar": "ما هي تأثيرات تعاطي منتجات القنب الهندي على سلوك السير؟",
+    "options_ar": [
+      "يقل التركيز بشأن حركة السير",
+      "يقل التركيز في القيادة",
+      "تقل الحساسية للوهج"
+    ],
+    "correctAnswers_ar": [
+      "يقل التركيز بشأن حركة السير",
+      "يقل التركيز في القيادة"
+    ],
+    "explanation_ar": "يأتي تناول منتجات القنب(الحشيش)بنتائج عكسية على القدرة على القيادة. بغض النظر عن السلوكيات وردود الأفعال المختلفة بشكل فردي عقب تناوله ، تقل القدرة على التركيز على حركة المرور بشكل عام وتزداد حساسية الضوء."
+  },
+  {
+    "id": "1.1.09-026",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why is consuming drugs even just once, dangerous for driving on public roads?",
+    "options": [
+      "- can result in my unfitness to drive",
+      "- can result in an intoxication state lasting for several hours",
+      "- can cause faulty perceptions"
+    ],
+    "correctAnswers": [
+      "- can result in my unfitness to drive",
+      "- can result in an intoxication state lasting for several hours",
+      "- can cause faulty perceptions"
+    ],
+    "explanation": "Drugs usually cause perceptual disorders. Even the one-time use of drugs can lead to a high lasting several hours. You as a consumer would be unfit to drive.",
+    "text_de": "Warum ist bereits der einmalige Konsum von Drogen für die Teilnahme am Straßenverkehr gefährlich?",
+    "options_de": [
+      "- zur Fahruntüchtigkeit führen kann",
+      "- einen mehrstündigen Rausch verursachen kann",
+      "- Wahrnehmungsstörungen verursachen kann"
+    ],
+    "correctAnswers_de": [
+      "- zur Fahruntüchtigkeit führen kann",
+      "- einen mehrstündigen Rausch verursachen kann",
+      "- Wahrnehmungsstörungen verursachen kann"
+    ],
+    "explanation_de": "Drogen haben in der Regel Wahrnehmungsstörungen zur Folge. Bereits der einmalige Konsum von Drogen kann zu einem Rausch führen, der mehrere Stunden anhält. Sie als Konsument wären fahruntüchtig.",
+    "text_ar": "لماذا يشكل تعاطي المخدرات حتى لمرة واحدة خطراً على المشاركة في حركة السير؟",
+    "options_ar": [
+      "- يمكن أن يؤدي إلى عدم الموائمة للقيادة",
+      "- يمكن أن يؤدي إلى سكر لعدة ساعات",
+      "- يمكن أن يؤدي إلى إضطرابات في الإدارك"
+    ],
+    "correctAnswers_ar": [
+      "- يمكن أن يؤدي إلى عدم الموائمة للقيادة",
+      "- يمكن أن يؤدي إلى سكر لعدة ساعات",
+      "- يمكن أن يؤدي إلى إضطرابات في الإدارك"
+    ],
+    "explanation_ar": "عادةما ينجم عن المخدراتاضطرابات الإدراك الحسي. حتى استخدامها لمرة واحدة يمكن أن يؤدي إلى سُكر يدوم لعدة ساعات. فأنت كمستهلك ستكون غير لائق للقيادة."
+  },
+  {
+    "id": "1.1.09-027",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How long does cannabis and its degradation products remain detectable in urine?",
+    "options": [
+      "For some weeks",
+      "Several days at most",
+      "Only for a few hours"
+    ],
+    "correctAnswers": [
+      "For some weeks"
+    ],
+    "explanation": "Cannabis and its breakdown products are traceable in your urine for a period between ten days and three months after consumption. The exact amount of time depends on the consumption frequency and the accuracy of the test.",
+    "text_de": "Wie lange sind Cannabis und dessen Abbauprodukte im Urin nachweisbar?",
+    "options_de": [
+      "Noch nach Wochen",
+      "Höchstens mehrere Tage",
+      "Nur mehrere Stunden"
+    ],
+    "correctAnswers_de": [
+      "Noch nach Wochen"
+    ],
+    "explanation_de": "Cannabis und dessen Abbauprodukte sind im Urin bis zu einem Zeitraum zwischen zehn Tagen und drei Monaten nach dem Konsum nachweisbar. Die genaue Zeitspanne hängt von der Konsumfrequenz und von der Testgenauigkeit ab.",
+    "text_ar": "كم تبلغ المدة التي يمكن خلالها إثبات وجود القنب الهندي والمنتجات التي تزيل أثره في البول؟",
+    "options_ar": [
+      "حتى بعد أسبوع",
+      "بضعة أيام على الأكثر",
+      "بضع ساعات فقط"
+    ],
+    "correctAnswers_ar": [
+      "حتى بعد أسبوع"
+    ],
+    "explanation_ar": "يمكن اكتشاف الحشيش ومنتجاته في البول لفترة تتراوح بين عشرة أيام وثلاثة أشهر بعد الاستهلاك. ولكن تتعلق دقة هذا الوقت المحدد بتكرار وكمية الاستهلاك ودقة الاختبار."
+  },
+  {
+    "id": "1.1.09-028",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why is an individual unfit to drive after consuming the drug crystal meth?",
+    "options": [
+      "Because of the possibility of experiencing hallucinations",
+      "Because it is possible to over-estimate personal capabilities",
+      "Because of the possible sudden onset of fatigue"
+    ],
+    "correctAnswers": [
+      "Because of the possibility of experiencing hallucinations",
+      "Because it is possible to over-estimate personal capabilities",
+      "Because of the possible sudden onset of fatigue"
+    ],
+    "explanation": "\"Crystal Meth\" has a negative effect on the driving ability for the following reasons: The drug causes delusions. It caters the overestimation of one's own performance and sudden exhaustion. Even the consumption of small amounts makes you unfit for driving.",
+    "text_de": "Warum ist man nach dem Konsum der Droge „Crystal Meth“ fahruntauglich?",
+    "options_de": [
+      "Weil Wahnvorstellungen auftreten können",
+      "Weil die eigene Leistungsfähigkeit überschätzt werden kann",
+      "Weil plötzliche Erschöpfung eintreten kann"
+    ],
+    "correctAnswers_de": [
+      "Weil Wahnvorstellungen auftreten können",
+      "Weil die eigene Leistungsfähigkeit überschätzt werden kann",
+      "Weil plötzliche Erschöpfung eintreten kann"
+    ],
+    "explanation_de": "„Crystal Meth“ wirkt sich aus folgenden Gründen negativ auf die Fahrtauglichkeit aus: Die Droge ruft Wahnvorstellungen hervor. Sie sorgt für die Überschätzung der eigenen Leistungsfähigkeit und für plötzlich auftretende Erschöpfungszustände. Bereits der Konsum geringer Mengen macht Sie fahruntauglich.",
+    "text_ar": "لماذا يكون الإنسان غير مؤهل للقيادة بعد تعاطي عقار الميثامفيتامين (Crystal Meth)؟",
+    "options_ar": [
+      "لأنه من الممكن ظهور وساوس",
+      "لأنه من الممكن المبالغة في الكفاءة الذاتية",
+      "لأنه من الممكن حدوث إجهاد مفاجيء"
+    ],
+    "correctAnswers_ar": [
+      "لأنه من الممكن ظهور وساوس",
+      "لأنه من الممكن المبالغة في الكفاءة الذاتية",
+      "لأنه من الممكن حدوث إجهاد مفاجيء"
+    ],
+    "explanation_ar": "للكريستال ميث \"Crystal Meth\" تأثير سلبي على قدرة القيادة للأسباب التالية: تسبب المخدرات الأوهام. وتجعل الفرد يبالغ في تقدير أدائه كما تتسبب في حدوث إرهاق مفاجئ. حتى استهلاك كميات صغيرة يجعلك غير لائق للقيادة."
+  },
+  {
+    "id": "1.1.09-029",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can your fitness to drive be quickly restored following the excessive consumption of alcohol?",
+    "options": [
+      "Nothing can achieve this",
+      "By drinking two cups of coffee",
+      "By doing 15 minutes of sport"
+    ],
+    "correctAnswers": [
+      "Nothing can achieve this"
+    ],
+    "explanation": "As alcohol degrades very slowly in the body, nothing can restore your driving ability in the short term.",
+    "text_de": "Wodurch lässt sich die Fahrtüchtigkeit nach übermäßigem Alkoholkonsum kurzfristig wiederherstellen?",
+    "options_de": [
+      "Durch gar nichts",
+      "Durch das Trinken von 2 Tassen Kaffee",
+      "Durch 15 Minuten Sport"
+    ],
+    "correctAnswers_de": [
+      "Durch gar nichts"
+    ],
+    "explanation_de": "Da sich Alkohol im Körper sehr langsam abbaut, kannst du die Fahrtüchtigkeit kurzfristig durch gar nichts wiederherstellen.",
+    "text_ar": "كيف يتم استعادة أهلية القيادة لفترة قصيرة بعد تناول كمية زائدة من الكحول؟",
+    "options_ar": [
+      "ليس عن طريق أي شيء",
+      "عن طريق شرب كوبين من القهوة",
+      "عن طريق ممارسة الرياضة لفترة 15 دقيقة"
+    ],
+    "correctAnswers_ar": [
+      "ليس عن طريق أي شيء"
+    ],
+    "explanation_ar": "منذ الكحول في فواصل الجسم ببطء شديد، يمكنك استخدام قدرة القيادة على المدى القصير من خلال أي شيء لاستعادة."
+  },
+  {
+    "id": "1.1.09-030",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can affect ability to drive in a similar way to alcohol?",
+    "options": [
+      "Medications",
+      "Drugs",
+      "Soft drinks"
+    ],
+    "correctAnswers": [
+      "Medications",
+      "Drugs"
+    ],
+    "explanation": "Alcohol, drugs and medication have a negative effect on our reaction time, inhibition and motor skills.",
+    "text_de": "Was kann die Fahrtüchtigkeit ähnlich beeinträchtigen wie Alkohol?",
+    "options_de": [
+      "Medikamente",
+      "Drogen",
+      "Erfrischungsgetränke"
+    ],
+    "correctAnswers_de": [
+      "Medikamente",
+      "Drogen"
+    ],
+    "explanation_de": "Alkohol, Drogen und Medikamente wirken sich negativ auf unsere Reaktionszeit, Hemmschwelle und unsere motorischen Fähigkeiten aus.",
+    "text_ar": "ما الذي يمكن أن يضر بالقدرة على القيادة بشكل يشبه احتساء الكحول؟",
+    "options_ar": [
+      "الأدوية",
+      "العقاقير المخدرة",
+      "المشروبات المنعشة"
+    ],
+    "correctAnswers_ar": [
+      "الأدوية",
+      "العقاقير المخدرة"
+    ],
+    "explanation_ar": "الكحول والمخدرات والأدوية لها تأثير سلبي على وقت رد الفعل والتثبيط والمهارات الحركية."
+  },
+  {
+    "id": "1.1.09-031",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can the consumption of cannabis products affect the driver?",
+    "options": [
+      "It reduces the awareness of other traffic",
+      "It reduces the ability to concentrate on driving",
+      "It reduces sensitivity to glare"
+    ],
+    "correctAnswers": [
+      "It reduces the awareness of other traffic",
+      "It reduces the ability to concentrate on driving"
+    ],
+    "explanation": "After cannabis use, your perception is clouded and your ability to concentrate decreases.",
+    "text_de": "Welche Auswirkung kann der Konsum von Cannabisprodukten auf den Fahrer haben?",
+    "options_de": [
+      "Die Aufmerksamkeit für das Verkehrsgeschehen nimmt ab",
+      "Die Konzentration auf das Fahren nimmt ab",
+      "Die Blendempfindlichkeit nimmt ab"
+    ],
+    "correctAnswers_de": [
+      "Die Aufmerksamkeit für das Verkehrsgeschehen nimmt ab",
+      "Die Konzentration auf das Fahren nimmt ab"
+    ],
+    "explanation_de": "Nach dem Cannabiskonsum ist Ihre Wahrnehmung getrübt und Ihre Konzentrationsfähigkeit nimmt ab.",
+    "text_ar": "ما هو تأثير تعاطي منتجات القنب الهندي على السائق؟",
+    "options_ar": [
+      "يقل التركيز بشأن حركة السير",
+      "يقل التركيز في القيادة",
+      "تقل الحساسية للوهج"
+    ],
+    "correctAnswers_ar": [
+      "يقل التركيز بشأن حركة السير",
+      "يقل التركيز في القيادة"
+    ],
+    "explanation_ar": "بعد استخدام الحشيش ، يصبح إدراكك مشوشًا وتقل قدرتك على التركيز."
+  },
+  {
+    "id": "1.1.09-032",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What effects can result from taking drugs?",
+    "options": [
+      "Impairment of concentration",
+      "Increased readiness to take risks",
+      "A miscalculation of speeds"
+    ],
+    "correctAnswers": [
+      "Impairment of concentration",
+      "Increased readiness to take risks",
+      "A miscalculation of speeds"
+    ],
+    "explanation": "Drugs lead to noise. This also changes the perception of a person. These intoxicating states can cause various impairments, such as the impairment of the concentration and an incorrect assessment of the speed.\nFurthermore, there may be an increase in the risk of risk, since it is very common to misjudge critical situations or your own driving ability.",
+    "text_de": "Was kann der Konsum von Drogen bewirken?",
+    "options_de": [
+      "Eine Beeinträchtigung der Konzentration",
+      "Eine Erhöhung der Risikobereitschaft",
+      "Eine Fehleinschätzung von Geschwindigkeiten"
+    ],
+    "correctAnswers_de": [
+      "Eine Beeinträchtigung der Konzentration",
+      "Eine Erhöhung der Risikobereitschaft",
+      "Eine Fehleinschätzung von Geschwindigkeiten"
+    ],
+    "explanation_de": "Drogen führen zu Rauschzuständen. Dadurch verändert sich auch die Wahrnehmung eines Menschen. Diese Rauschzustände können verschiedene Beeinträchtigungen hervorrufen, wie z.B. die Beeinträchtigung der Konzentration und eine Fehleinschätzung der Geschwindigkeit.\nDes Weiteren kann es zu einer Erhöhung der Risikobereitschaft kommen, da es sehr häufig dazu kommen, dass man kritische Situationen oder das eigene Fahrvermögen falsch einschätzt.",
+    "text_ar": "ما الذي يمكن أن يتسبب فيه تعاطي المخدرات؟",
+    "options_ar": [
+      "ضعف التركيز",
+      "زيادة الاستعداد للمخاطرة",
+      "سوء تقدير السرعة"
+    ],
+    "correctAnswers_ar": [
+      "ضعف التركيز",
+      "زيادة الاستعداد للمخاطرة",
+      "سوء تقدير السرعة"
+    ],
+    "explanation_ar": "الأدوية تؤدي إلى الضوضاء. هذا يغير أيضا تصور الشخص. يمكن أن تسبب هذه الحالات المسكرة عيوبًا مختلفة ، مثل ضعف التركيز وتقييم غير صحيح للسرعة.\nعلاوة على ذلك ، قد تكون هناك زيادة في خطر المخاطر ، لأنه من الشائع جدًا سوء تقدير المواقف الحرجة أو قدرتك على القيادة."
+  },
+  {
+    "id": "1.1.09-033",
+    "categoryId": "1.1.09",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Consuming what substance before or while driving, can make you unfit to drive?",
+    "options": [
+      "Cocaine",
+      "Alcohol",
+      "Hashish"
+    ],
+    "correctAnswers": [
+      "Cocaine",
+      "Alcohol",
+      "Hashish"
+    ],
+    "explanation": "For all drugs and substances listed here, consumption will lead to driving inability.\nDrugs and alcohol at the wheel lead to a significant risk to road traffic because they significantly restrict attention and concentration. In addition, taking alcohol and drugs can have numerous physical and psychological effects, as can the misjudgments of critical situations or the overestimation of one's own driving ability.",
+    "text_de": "Bei welcher Substanz kann der Konsum vor oder während der Fahrt zu Fahruntüchtigkeit führen?",
+    "options_de": [
+      "Kokain",
+      "Alkohol",
+      "Haschisch"
+    ],
+    "correctAnswers_de": [
+      "Kokain",
+      "Alkohol",
+      "Haschisch"
+    ],
+    "explanation_de": "Bei allen hier aufgezählten Drogen und Substanzen wird der Konsum zur Fahruntüchtigkeit führen. \nDrogen und Alkohol am Steuer führen zu einer erheblichen Gefährdung des Straßenverkehrs, da sie die Aufmerksamkeit und Konzentration wesentlich einschränken. Darüber hinaus kann die Einnahme von Alkohol und Drogen zahlreiche körperliche und psychische Auswirkungen haben, wie auch die Fehleinschätzungen kritischer Situationen oder die Überschätzung des eigenen Fahrvermögens.",
+    "text_ar": "ما هي المادة التي يمكن أن يتسبب تعاطيها قبل أو أثناء الرحلة إلى عدم المقدرة على القيادة؟",
+    "options_ar": [
+      "الكوكايين",
+      "الكحول",
+      "الحشيش"
+    ],
+    "correctAnswers_ar": [
+      "الكوكايين",
+      "الكحول",
+      "الحشيش"
+    ],
+    "explanation_ar": "بالنسبة لجميع الأدوية والمواد المدرجة هنا ، سيؤدي الاستهلاك إلى عجز القيادة.\nالأدوية والكحول على عجلة القيادة تؤدي إلى خطر كبير على حركة المرور على الطرق لأنها تقيد الانتباه والتركيز بشكل كبير. بالإضافة إلى ذلك ، يمكن أن يكون لتناول الكحول والمخدرات آثارًا بدنية ونفسية عديدة ، كما يمكن أن تكون حالات الخاملة في المواقف الحرجة أو المبالغة في تقدير قدرة القيادة الخاصة."
+  }
+]

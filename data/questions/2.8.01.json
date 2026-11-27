@@ -1,0 +1,746 @@
+[
+  {
+    "id": "2.8.01-001",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the normal trial period?",
+    "options": [
+      "2 years",
+      "1 year",
+      "3 years"
+    ],
+    "correctAnswers": [
+      "2 years"
+    ],
+    "explanation": "Normally, the probationary period is 2 years. But there are also situations where it can be extended to up to 4 years.",
+    "text_de": "Wie lange dauert normalerweise die Probezeit?",
+    "options_de": [
+      "2 Jahre",
+      "1 Jahr",
+      "3 Jahre"
+    ],
+    "correctAnswers_de": [
+      "2 Jahre"
+    ],
+    "explanation_de": "Im Normalfall dauert die Probezeit 2 Jahre. Es gibt aber auch Situationen, in denen sie auf bis zu 4 Jahre verlängert werden kann.",
+    "text_ar": "كم تدوم المدة التجريبية عادة؟",
+    "options_ar": [
+      "سنتان",
+      "1 سنة",
+      "3 سنوات"
+    ],
+    "correctAnswers_ar": [
+      "سنتان"
+    ],
+    "explanation_ar": "عادة ما تستغرق فترة الاختبار عامين. ولكن هناك أيضا بعض الحالات يمكن تمديدها إلى 4 سنوات."
+  },
+  {
+    "id": "2.8.01-009",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are currently in the probationary period and to date have not come to the attention of the authorities. What consequences may result if you fail to observe the traffic sign \"Stop. Give way.\" and thereby endanger other road users?",
+    "options": [
+      "An order to attend an advanced seminar for new drivers",
+      "Entry into the Central Register of Road Traffic Offenders",
+      "An order to resit a theoretical driving licence test"
+    ],
+    "correctAnswers": [
+      "An order to attend an advanced seminar for new drivers",
+      "Entry into the Central Register of Road Traffic Offenders"
+    ],
+    "explanation": "Failure to observe the traffic sign \"Stop. Grant right of way\" is a serious violation, an A violation, which is recorded in the driving qualifying register. In the event of an A-violation or two minor violations (B-violations) within the probationary period, you will have to attend a retraining seminar as a novice driver. You will not have to take an exam again.",
+    "text_de": "Sie befinden sich in der Probezeit und sind bisher nicht auffällig geworden. Welche Folgen können eintreten, wenn Sie an dem Verkehrszeichen „Halt. Vorfahrt gewähren.“ nicht anhalten und dadurch andere Verkehrsteilnehmer gefährden?",
+    "options_de": [
+      "Anordnung zur Teilnahme an einem Aufbauseminar für Fahranfänger",
+      "Eintrag in das Fahreignungsregister",
+      "Anordnung zum erneuten Ablegen einer theoretischen Fahrerlaubnisprüfung"
+    ],
+    "correctAnswers_de": [
+      "Anordnung zur Teilnahme an einem Aufbauseminar für Fahranfänger",
+      "Eintrag in das Fahreignungsregister"
+    ],
+    "explanation_de": "Das Nichtbeachten des Verkehrszeichens „Halt. Vorfahrt gewähren“ ist ein schwerwiegender Verstoß, ein A-Verstoß, der in das Fahreignungsregister eingetragen wird. Bei einem A-Verstoß oder zwei weniger schwerwiegenden Verstößen (B-Verstößen) innerhalb der Probezeit müssen Sie als FahranfängerIn an einem Aufbauseminar teilnehmen. Die Prüfung müssen Sie deswegen nicht erneut ablegen.",
+    "text_ar": "إنك الآن في مرحلة المدة التجريبية دون أن تلفت أي نظر. ما هي النتائج المحتملة لعدم التوقف عند الإشارة المرورية \"قف، امنح الأولوية\" وتعريض الآخرين بذلك للخطر؟",
+    "options_ar": [
+      "تؤمر بالإشتراك بدورة تكميلية للمبتدئين في القيادة",
+      "إدراج ذلك في سجل أهلية القيادة",
+      "تؤمر بإجراء الفحص النظري مجدداً"
+    ],
+    "correctAnswers_ar": [
+      "تؤمر بالإشتراك بدورة تكميلية للمبتدئين في القيادة",
+      "إدراج ذلك في سجل أهلية القيادة"
+    ],
+    "explanation_ar": "عدم مراقبة علامة المرور \"توقف! منح أولوية الطريق \"يعد خرقا صريحا للقانون ، حيث يتم تسجيل المخالفة من الدرجة A بسجل المخالفات المرورية . في حالة حدوثالمخالفة من الدرجة A أو مخالفتينبسيطتين من الدرجة B خلال فترة الاختبار، سوف تضطر كقائد مبتدئ إلى حضور ندوة تدريبية. لذلك ليس عليك أن تدخل الاختبار مرة أخرى."
+  },
+  {
+    "id": "2.8.01-010",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should be achieved by attending an advanced seminar during the probationary period?",
+    "options": [
+      "A more considerate and risk-conscious attitude to driving on public roads",
+      "Improved risk awareness",
+      "Reducing the number of points in the Central Register of Road Traffic Offenders"
+    ],
+    "correctAnswers": [
+      "A more considerate and risk-conscious attitude to driving on public roads",
+      "Improved risk awareness"
+    ],
+    "explanation": "At the retraining seminar you will learn how to analyze your daily driving behavior and raise your awareness of dangerous situations in the probationary period. Points cannot be deducted with the seminar. This can be done in the driving ability seminar.",
+    "text_de": "Was soll mit der Teilnahme an einem Aufbauseminar innerhalb der Probezeit erreicht werden?",
+    "options_de": [
+      "Eine rücksichtsvollere und risikobewusstere Einstellung zum Straßenverkehr",
+      "Eine Verbesserung der Gefahrenerkennung",
+      "Ein Abbau der Punkte im Fahreignungsregister"
+    ],
+    "correctAnswers_de": [
+      "Eine rücksichtsvollere und risikobewusstere Einstellung zum Straßenverkehr",
+      "Eine Verbesserung der Gefahrenerkennung"
+    ],
+    "explanation_de": "Mit einer Teilnahme am Aufbauseminar für Fahranfänger in der Probezeit (ASF) sollen Sie als Kfz-FahrerIn Ihr tägliches Fahrverhalten analysieren lernen und Ihr Bewusstsein für Gefahrensituationen schärfen. Punkte können mit dem Seminar nicht abgebaut werden. Diese Aufgabe übernehmen die Fahreignungsseminare (FES).",
+    "text_ar": "ما الهدف من الاشتراك في الدورة التكميلية خلال المدة التجريبية؟",
+    "options_ar": [
+      "جعل السلوك المروري أكثر مراعاة للغير وأكثر وعياً للأخطار",
+      "تحسين التعرف على الأخطار",
+      "إزالة النقاط في سجل أهلية القيادة"
+    ],
+    "correctAnswers_ar": [
+      "جعل السلوك المروري أكثر مراعاة للغير وأكثر وعياً للأخطار",
+      "تحسين التعرف على الأخطار"
+    ],
+    "explanation_ar": "يجب عليكبصفتك قائد سيارة أن تتعلم كيفية تحليل سلوكك اليومي في القيادة وزيادة وعيك بالمواقف الخطرة من خلال المشاركة في الدورة التدريبية المتقدمة للسائقين المبتدئين في فترة الاختبار (ASF). ولا يمكن خصم نقاط أثناء الندوة, بلتتولى دورات التدريب على القيادة هذه المهمة."
+  },
+  {
+    "id": "2.8.01-011",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Having committed several violations during the probationary period, the authorities have ordered a driver to attend an advanced seminar. The new driver fails to comply with the order. What may he now anticipate?",
+    "options": [
+      "The withdrawal of the driving licence",
+      "A notice to pay a public fine",
+      "Additional points in the Central Register of Road Traffic Offenders"
+    ],
+    "correctAnswers": [
+      "The withdrawal of the driving licence"
+    ],
+    "explanation": "If the novice driver fails to attend the retraining seminar as required, he is threatened with the immediate loss of his driving license. An additional fine will not be imposed. Also, no points will be entered in the register of driver fitness.",
+    "text_de": "Aufgrund mehrerer Verstöße innerhalb der Probezeit hat die Behörde die Teilnahme an einem Aufbauseminar angeordnet. Der Fahranfänger kommt dieser Anordnung nicht nach. Womit muss er jetzt rechnen?",
+    "options_de": [
+      "Mit dem Entzug der Fahrerlaubnis",
+      "Mit einem Bußgeldbescheid",
+      "Mit zusätzlichen Punkten im Fahreignungsregister"
+    ],
+    "correctAnswers_de": [
+      "Mit dem Entzug der Fahrerlaubnis"
+    ],
+    "explanation_de": "Wenn der Fahranfänger einer Teilnahme am Aufbauseminar nicht wie gefordert nachkommt, droht ihm der sofortige Verlust seiner Fahrerlaubnis. Ein zusätzliches Bußgeld wird nicht verhängt. Auch eine Punkteeintragung im Fahreignungsregister findet nicht satt.",
+    "text_ar": "فرضت عليك الجهة الرسمية بالمشاركة بدورة تكميلية نتيجة عدة مخالفات خلال المدة التجريبية. ولكن السائق المبتدئ لم يتمثل لهذا الأمر. ما الذي يجب توقعه الآن؟",
+    "options_ar": [
+      "سحب رخصة القيادة",
+      "إخطار بغرامة مالية",
+      "نقاط إضافية في سجل أهلية القيادة"
+    ],
+    "correctAnswers_ar": [
+      "سحب رخصة القيادة"
+    ],
+    "explanation_ar": "إذا فشل السائق المبتدئ في حضور الندوة التدريبية المتقدمة كما هو مطلوب ، فهو مهدد بالخسارة الفورية لرخصة قيادته. لن يتم فرض غرامة إضافية, ولا يتم تسجيل نقاط في سجل المخالفات المرورية."
+  },
+  {
+    "id": "2.8.01-012",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "L",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should a driving licence applicant anticipate if he is found driving without a licence?",
+    "options": [
+      "The driving licence authority may withdraw the application inspection order",
+      "A test may be ordered to ascertain your aptitude for driving motor vehicles",
+      "No consequences, as long as you are registered with a driving school"
+    ],
+    "correctAnswers": [
+      "The driving licence authority may withdraw the application inspection order",
+      "A test may be ordered to ascertain your aptitude for driving motor vehicles"
+    ],
+    "explanation": "A person who wants to obtain a driving license not only has to bring along the necessary physical and mental requirements. In addition, he must not have repeatedly violated traffic regulations or penal laws. This would show that the applicant is not suitable for driving a motor vehicle. The same applies to driving without a license. Should a person, who wants to obtain a driving license, drive without one, the authorities might not allow you to attend the exam.",
+    "text_de": "Womit muss ein Fahrerlaubnisbewerber rechnen, wenn er beim Fahren ohne Fahrerlaubnis erwischt wird?",
+    "options_de": [
+      "Die Fahrerlaubnisbehörde kann den Prüfauftrag zurückziehen",
+      "Eine Überprüfung der Eignung zum Führen von Kraftfahrzeugen kann angeordnet werden",
+      "Mit keinen Auswirkungen, solange man in einer Fahrschule angemeldet ist"
+    ],
+    "correctAnswers_de": [
+      "Die Fahrerlaubnisbehörde kann den Prüfauftrag zurückziehen",
+      "Eine Überprüfung der Eignung zum Führen von Kraftfahrzeugen kann angeordnet werden"
+    ],
+    "explanation_de": "Ein Fahrerlaubnisbewerber muss nicht nur die dafür erforderlichen körperlichen und geistigen Anforderungen mitbringen. Zudem darf er nicht wiederholt gegen verkehrsrechtliche Vorschriften oder Strafgesetze verstoßen haben. Hierdurch würde der Bewerber zeigen, dass er sich nicht zum Führen eines Kraftfahrzeugs eignet. Ähnliches gilt für das Schwarzfahren. Sollte ein Fahrerlaubnisbewerber schwarzfahren, kann der Prüfauftrag von der Fahrerlaubnisbehörde zurückgezogen werden.",
+    "text_ar": "ما الذي يجب على المتقدم للحصول على رخصة قيادة توقعه إن تم الإمساك به أثناء القيادة دون رخصة قيادة؟",
+    "options_ar": [
+      "يمكن أن تقوم مصلحة الترخيص بسحب طلب اختباره",
+      "يمكن الأمر بمراجعة الملائمة لقيادة المركبات",
+      "لا يتوقع وجود أي تأثير لهذا طالما كان مُسجلاً بمدرسة قيادة"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن تقوم مصلحة الترخيص بسحب طلب اختباره",
+      "يمكن الأمر بمراجعة الملائمة لقيادة المركبات"
+    ],
+    "explanation_ar": "لا يتعين على مقدم طلب رخصة القيادة أن يحضر المتطلبات المادية والعقلية اللازمة. بالإضافة إلى ذلكيجب ألا يكون قد انتهك لوائح المرور أو قوانين العقوبات مرارا وتكرارا. لأنه بذلك يوضح مقدم الطلب أنه غير مناسب لقيادة سيارة, والأمر نفسه ينطبق على التهرب والسفر بدون تذاكر. إذا كان مقدم طلب رخصة القيادة ممن يتهربون من دفع تذاكر السفر، يمكن إلغاء طلب الاختبار من قبل مصلحة ترخيص المركبات."
+  },
+  {
+    "id": "2.8.01-013",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A learner driver has committed several violations during the probationary period. The authority has ordered that the driver attends a supplementary driving course. The learner driver fails to comply with this order. What can they expect to happen?",
+    "options": [
+      "The withdrawal of their driving licence",
+      "An extension of the probationary period by another 3 years",
+      "An order to attend a driver fitness session"
+    ],
+    "correctAnswers": [
+      "The withdrawal of their driving licence"
+    ],
+    "explanation": "The probationary period for novice drivers is 2 years. During this time, very strict penalties from the catalogue of fines apply. If you commit an A offence or two B offences during the probationary period, you will be ordered to attend an advanced training seminar (ASF). If you do not comply with this official order, your driving licence will be revoked.",
+    "text_de": "Ein Fahranfänger hat innerhalb der Probezeit mehrere Verstöße begangen. Die Behörde hat die Teilnahme an einem Aufbauseminar angeordnet. Der Fahranfänger kommt dieser Anordnung nicht nach. Womit muss er jetzt rechnen?",
+    "options_de": [
+      "Mit einem Entzug der Fahrerlaubnis",
+      "Mit einer Verlängerung der Probezeit um weitere 3 Jahre",
+      "Mit einer Anordnung für ein Fahreignungsseminar"
+    ],
+    "correctAnswers_de": [
+      "Mit einem Entzug der Fahrerlaubnis"
+    ],
+    "explanation_de": "Die Probezeit für Fahranfänger beträgt 2 Jahre. Während dieser Zeit gelten sehr strenge Strafen aus dem Bußgeldkatalog. Wenn du innerhalb der Probezeit einen A-Verstoß oder zwei B-Verstöße begehst wird ein Aufbauseminar (ASF) angeordnet. Solltest du dieser behördlichen Aufforderung nicht nachkommen, wird dir die Fahrerlaubnis entzogen.",
+    "text_ar": "ارتكب أحد السائقين المبتدئين العديد من الاصطدامات أثناء فترة التجربة. أمرت السلطة المختصة بالمشاركة في حلقة تدريب متقدمة. لكن السائق المبتديء لم يمتثل لهذا الأمر. ما الذي يجب عليه توقعه الآن؟",
+    "options_ar": [
+      "سحب رخصة القيادة",
+      "زيادة فترة التجربة لمدة 3 سنوات أخرى",
+      "الأمر بحضور حلقة تدريبية عن الأهلية للقيادة"
+    ],
+    "correctAnswers_ar": [
+      "سحب رخصة القيادة"
+    ],
+    "explanation_ar": "فترة الاختبار للسائقين المبتدئين هي سنتان. خلال هذا الوقت ، يتم تطبيق عقوبات صارمة للغاية من قائمة الغرامات. إذا ارتكبت مخالفة من فئة أ أو جريمتين من الفئة ب خلال فترة الاختبار ، فسيُطلب منك حضور ندوة تدريبية متقدمة (ASF). إذا لم تمتثل لهذا الأمر الرسمي ، فسيتم إلغاء رخصة قيادتك."
+  },
+  {
+    "id": "2.8.01-014",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "L",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A driving licence applicant practices practical driving skills without a driving instructor on public roads. What should he expect if the police perform a check on him?",
+    "options": [
+      "A criminal prosecution",
+      "A review of his fitness to drive a motor vehicle",
+      "No consequences provided he is accompanied in the vehicle by a holder of a driving licence"
+    ],
+    "correctAnswers": [
+      "A criminal prosecution",
+      "A review of his fitness to drive a motor vehicle"
+    ],
+    "explanation": "As a driving licence applicant, you are not allowed to drive on public roads without a instructor. Driving without a license is a criminal offence and can be punished with a fine or prison sentence.\nThe police can order a check of your ability to drive. As a driving license applicant, you run the risk of never receiving a driving license.",
+    "text_de": "Ein Fahrerlaubnisbewerber übt das praktische Fahren ohne Fahrlehrer im öffentlichen Verkehrsraum. Womit muss er rechnen, wenn er von der Polizei kontrolliert wird?",
+    "options_de": [
+      "Mit einem Strafverfahren",
+      "Mit einer Überprüfung der Eignung zum Führen von Kraftfahrzeugen",
+      "Mit keinen Auswirkungen, wenn ein Inhaber einer Fahrerlaubnis im Fahrzeug mitfährt"
+    ],
+    "correctAnswers_de": [
+      "Mit einem Strafverfahren",
+      "Mit einer Überprüfung der Eignung zum Führen von Kraftfahrzeugen"
+    ],
+    "explanation_de": "Als Fahrerlaubnisbewerber darfst du auf keinen Fall ohne Fahrlehrer im öffentliche Verkehr üben. Das Fahren ohne Fahrerlaubnis ist strafbar und kann mit einer Geld- oder Freiheitsstrafe bestraft werden.\nDie Polizei kann eine Überprüfung der Fahreignung anordnen. So riskiert du als Fahrerlaubnisbewerber, jemals einen Führerschein zu bekommen.",
+    "text_ar": "يقوم طالب رخصة القيادة بممارسة القيادة العملية بدون مدرب قيادة على بالطريق العام. ما الذي يجب أن يتوقعه إذا أوقفته الشرطة؟",
+    "options_ar": [
+      "قضية جنائية",
+      "التحقق من الصلاحية لقيادة المركبات",
+      "لا أتوقع أي عواقب في حالة تواجد شخص يحمل رخصة قيادة في المركبة"
+    ],
+    "correctAnswers_ar": [
+      "قضية جنائية",
+      "التحقق من الصلاحية لقيادة المركبات"
+    ],
+    "explanation_ar": "باعتبارك مقدم طلب للحصول على رخصة قيادة، لا يُسمح لك تحت أي ظرف من الظروف بالتدرب في وسائل النقل العام دون مدرب قيادة. تعتبر القيادة بدون رخصة جريمة جنائية ويمكن أن تؤدي إلى غرامة أو السجن.\nيمكن للشرطة أن تأمر بالتحقق من لياقتك للقيادة. باعتبارك مقدم طلب للحصول على رخصة قيادة، فإنك تخاطر بعدم الحصول على رخصة قيادة أبدًا."
+  },
+  {
+    "id": "2.8.01-201",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are transporting commercial goods with a truck. What is the purpose of the 35-hour further training course, which you must attend within 5 years?",
+    "options": [
+      "To increase awareness of health",
+      "To refresh my knowledge of the road haulage regulations",
+      "To acquire additional driving licence classes"
+    ],
+    "correctAnswers": [
+      "To increase awareness of health",
+      "To refresh my knowledge of the road haulage regulations"
+    ],
+    "explanation": "When transporting commercial goods, the aim of the 35-hour training course is to increase health awareness and refresh knowledge of the regulations for freight transport.",
+    "text_de": "Sie transportieren mit einem Lkw gewerblich Güter. Was ist das Ziel der 35-stündigen Weiterbildung, an der Sie innerhalb von 5 Jahren teilnehmen müssen?",
+    "options_de": [
+      "Die Erhöhung des Gesundheitsbewusstseins",
+      "Die Auffrischung der Kenntnisse über die Vorschriften für den Güterkraftverkehr",
+      "Der Erwerb einer zusätzlichen Fahrerlaubnisklasse"
+    ],
+    "correctAnswers_de": [
+      "Die Erhöhung des Gesundheitsbewusstseins",
+      "Die Auffrischung der Kenntnisse über die Vorschriften für den Güterkraftverkehr"
+    ],
+    "explanation_de": "Bei einem Transport mit gewerblichen Gütern ist das Ziel der 35-stündigen Weiterbildung die Erhöhung des Gesundheitsbewusstseins und die Auffrischung der Kenntnisse über die Vorschriften für den Güterverkehr.",
+    "text_ar": "تنقلُ بشاحنة بضائع لأغراض تجارية. ما هو هدف التعليم التكميلي الذي يدوم 35 ساعة الذي يجب عليك المشاركة فيه خلال 5 سنوات؟",
+    "options_ar": [
+      "زيادة الوعي الصحي",
+      "تحديث المعارف بشأن لوائح نقل البضائع",
+      "الحصول على فئة إضافية في رخصة القيادة"
+    ],
+    "correctAnswers_ar": [
+      "زيادة الوعي الصحي",
+      "تحديث المعارف بشأن لوائح نقل البضائع"
+    ],
+    "explanation_ar": "عند نقل مع السلع الصناعية، والهدف من التدريب لمدة 35 ساعة هو زيادة الوعي الصحي ومنعش معرفة القواعد لنقل البضائع."
+  },
+  {
+    "id": "2.8.01-202",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "CE",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Working as a professional driver requires you to complete a basic qualification and to regularly attend training programmes. Where will you find information concerning the validity period of your professional driver’s basic qualification?",
+    "options": [
+      "On my driving licence",
+      "On the driver card",
+      "On the website of the Federal Motor Transport Authority"
+    ],
+    "correctAnswers": [
+      "On my driving licence"
+    ],
+    "explanation": "You can find the information about the time limit on the back of your driving licence.",
+    "text_de": "Die Tätigkeit als Berufskraftfahrer erfordert das Absolvieren einer Grundqualifikation und die regelmäßige Teilnahme an Weiterbildungen. Wo finden Sie die Angaben zur Befristung Ihrer Grundqualifikation zum Berufskraftfahrer?",
+    "options_de": [
+      "Auf dem Führerschein",
+      "Auf der Fahrerkarte",
+      "Auf der Internetseite des Kraftfahrt-Bundesamtes (KBA)"
+    ],
+    "correctAnswers_de": [
+      "Auf dem Führerschein"
+    ],
+    "explanation_de": "Die Angaben zur Befristung findest du auf dem Führerschein auf der Rückseite.",
+    "text_ar": "يتطلب العمل كسائق نقل إنهاء تأهيل أساسي والمشاركة المنتظمة في دورات التعليم التكميلي. أين تجد المعلومات بشأن تحديد مهلة تأهيلك الأساسي لمهنة قائد محترف؟",
+    "options_ar": [
+      "في رخصة القيادة",
+      "في بطاقة السائق",
+      "في موقع الإنترنت للمكتب الاتحادي للسائقين (KBA)"
+    ],
+    "correctAnswers_ar": [
+      "في رخصة القيادة"
+    ],
+    "explanation_ar": "البيانات على حد ستجد على رخصة على ظهره."
+  },
+  {
+    "id": "2.8.01-203",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are a commercial bus driver. What is the purpose of the 35-hour further training course, which you must attend within 5 years?",
+    "options": [
+      "To increase awareness of health",
+      "To refresh my knowledge of the passenger transport regulations",
+      "To acquire additional driving licence classes"
+    ],
+    "correctAnswers": [
+      "To increase awareness of health",
+      "To refresh my knowledge of the passenger transport regulations"
+    ],
+    "explanation": "If you are transporting people commercially by bus, within 35-hour training course you will learn how to increase health awareness and refresh your knowledge of the regulations for passenger transport. Participation is compulsory.",
+    "text_de": "Sie befördern mit einem Bus gewerblich Personen. Was ist das Ziel der 35-stündigen Weiterbildung, an der Sie innerhalb von 5 Jahren teilnehmen müssen?",
+    "options_de": [
+      "Die Erhöhung des Gesundheitsbewusstseins",
+      "Die Auffrischung der Kenntnisse über die Vorschriften für den Personenverkehr",
+      "Der Erwerb einer zusätzlichen Fahrerlaubnisklasse"
+    ],
+    "correctAnswers_de": [
+      "Die Erhöhung des Gesundheitsbewusstseins",
+      "Die Auffrischung der Kenntnisse über die Vorschriften für den Personenverkehr"
+    ],
+    "explanation_de": "Wenn du gewerblich mit dem Bus Personen beförderst, lernst du innerhalb der 35-stündigen Weiterbildung die Erhöhung des Gesundheitsbewusstseins und die Auffrischung der Kenntnisse über die Vorschriften für den Personenverkehr. Die Teilnahme ist Pflicht.",
+    "text_ar": "تنقلُ بالحافلة أشخاصًا لأغراض تجارية. ما هو هدف التعليم التكميلي الذي يدوم 35 ساعة الذي يجب عليك المشاركة فيه خلال 5 سنوات؟",
+    "options_ar": [
+      "زيادة الوعي الصحي",
+      "تحديث المعارف بشأن لوائح نقل الأشخاص",
+      "الحصول على فئة إضافية في رخصة القيادة"
+    ],
+    "correctAnswers_ar": [
+      "زيادة الوعي الصحي",
+      "تحديث المعارف بشأن لوائح نقل الأشخاص"
+    ],
+    "explanation_ar": "إذا كنت beförderst الناس الحافلات التجارية، هل تعلم لزيادة الوعي الصحي ومنعش معرفة القواعد التي تحكم حركة الأشخاص داخل التدريب 35 ساعة. الحضور إلزامي."
+  },
+  {
+    "id": "2.8.01-204",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can lead to a review of your fitness to be a bus driver?",
+    "options": [
+      "- my physical capabilities",
+      "- my mental capacity",
+      "- the reliability of my employer"
+    ],
+    "correctAnswers": [
+      "- my physical capabilities",
+      "- my mental capacity"
+    ],
+    "explanation": "",
+    "text_de": "Was kann dazu führen, dass Ihre Eignung als Busfahrer überprüft werden muss?",
+    "options_de": [
+      "- meiner körperlichen Leistungsfähigkeit",
+      "- meiner geistigen Leistungsfähigkeit",
+      "- der Zuverlässigkeit meines Arbeitgebers"
+    ],
+    "correctAnswers_de": [
+      "- meiner körperlichen Leistungsfähigkeit",
+      "- meiner geistigen Leistungsfähigkeit"
+    ],
+    "explanation_de": "",
+    "text_ar": "ما الذي يمكن أن يؤدي إلى وجوب فحص أهليتك كقائد أتوبيس؟",
+    "options_ar": [
+      "- قدراتي الجسدية",
+      "- قدراتي العقلية",
+      "- موثوقية رب العمل لي"
+    ],
+    "correctAnswers_ar": [
+      "- قدراتي الجسدية",
+      "- قدراتي العقلية"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.8.01-205",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When can the authorities order a bus driver to undergo a fitness assessment?",
+    "options": [
+      "If the driver has seriously violated road traffic regulations",
+      "If the driver has committed a serious road traffic offence",
+      "If there are indications that the bus driver has a high potential for aggression"
+    ],
+    "correctAnswers": [
+      "If the driver has seriously violated road traffic regulations",
+      "If the driver has committed a serious road traffic offence",
+      "If there are indications that the bus driver has a high potential for aggression"
+    ],
+    "explanation": "",
+    "text_de": "Aus welchem Grund kann eine Eignungsuntersuchung gegenüber einem Busfahrer durch die Behörde angeordnet werden?",
+    "options_de": [
+      "Wenn ein erheblicher Verstoß gegen verkehrsrechtliche Vorschriften vorliegt",
+      "Wenn eine erhebliche Straftat, die im Zusammenhang mit dem Straßenverkehr steht, vorliegt",
+      "Wenn Anhaltspunkte für ein hohes Aggressionspotenzial des Busfahrers vorliegen"
+    ],
+    "correctAnswers_de": [
+      "Wenn ein erheblicher Verstoß gegen verkehrsrechtliche Vorschriften vorliegt",
+      "Wenn eine erhebliche Straftat, die im Zusammenhang mit dem Straßenverkehr steht, vorliegt",
+      "Wenn Anhaltspunkte für ein hohes Aggressionspotenzial des Busfahrers vorliegen"
+    ],
+    "explanation_de": "",
+    "text_ar": "ما هو السبب الذي يمكن أن يؤدي إلى أمر السلطات المختصة بخضوع قائد حافلة لاختبار الملائمة؟",
+    "options_ar": [
+      "عند وجود مخالفة شديدة لقوانين النقل والمواصلات",
+      "عند ارتكاب وجود عمل جنائي كبير له صلة بحركة المرور",
+      "إذا كانت هناك مؤشرات لوجود احتمال عدوانية شديدة من قائد الحافلة"
+    ],
+    "correctAnswers_ar": [
+      "عند وجود مخالفة شديدة لقوانين النقل والمواصلات",
+      "عند ارتكاب وجود عمل جنائي كبير له صلة بحركة المرور",
+      "إذا كانت هناك مؤشرات لوجود احتمال عدوانية شديدة من قائد الحافلة"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.8.01-206",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "C"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "After receiving your Class C driving licence for the first time, you want to transport goods commercially. How can you meet the requirements?",
+    "options": [
+      "- the accelerated initial qualification",
+      "- a professional driver training programme",
+      "- a 35-hour advanced training course"
+    ],
+    "correctAnswers": [
+      "- the accelerated initial qualification",
+      "- a professional driver training programme"
+    ],
+    "explanation": "",
+    "text_de": "Nach dem erstmaligen Erwerb der Fahrerlaubnis der Klasse C möchten Sie gewerblich Güter transportieren. Auf welche Weise können Sie die Voraussetzung erfüllen?",
+    "options_de": [
+      "- der beschleunigten Grundqualifikation",
+      "- einer Ausbildung zum Berufskraftfahrer",
+      "- einer 35-stündigen Weiterbildung"
+    ],
+    "correctAnswers_de": [
+      "- der beschleunigten Grundqualifikation",
+      "- einer Ausbildung zum Berufskraftfahrer"
+    ],
+    "explanation_de": "",
+    "text_ar": "بعد الحصول لأول مرة على رخصة القيادة من الفئة C ترغب في نقل بضائع لأغراض تجارية. بأي طريقة يمكنك تحقيق هذا الشرط اللازم لهذا؟",
+    "options_ar": [
+      "- على شهادة التأهيل الأساسي السريع",
+      "- على شهادة التأهيل المهني كسائق حافلة محترف",
+      "- على شهادة تأهيل تكميلي لمدة 35 ساعة"
+    ],
+    "correctAnswers_ar": [
+      "- على شهادة التأهيل الأساسي السريع",
+      "- على شهادة التأهيل المهني كسائق حافلة محترف"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.8.01-207",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "D"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "After receiving your Class D driving licence for the first time, you want to transport passengers commercially. How can you meet the requirements?",
+    "options": [
+      "- the accelerated initial qualification",
+      "- a professional driver training programme",
+      "- a 35-hour advanced training course"
+    ],
+    "correctAnswers": [
+      "- the accelerated initial qualification",
+      "- a professional driver training programme"
+    ],
+    "explanation": "",
+    "text_de": "Nach dem erstmaligen Erwerb der Fahrerlaubnis der Klasse D möchten Sie gewerblich Personen befördern. Auf welche Weise können Sie die Voraussetzung erfüllen?",
+    "options_de": [
+      "- der beschleunigten Grundqualifikation",
+      "- einer Ausbildung zum Berufskraftfahrer",
+      "- einer 35-stündigen Weiterbildung"
+    ],
+    "correctAnswers_de": [
+      "- der beschleunigten Grundqualifikation",
+      "- einer Ausbildung zum Berufskraftfahrer"
+    ],
+    "explanation_de": "",
+    "text_ar": "بعد الحصول لأول مرة على رخصة القيادة من الفئة D ترغب في نقل أشخاص لأغراض تجارية. بأي طريقة يمكنك تحقيق هذا الشرط اللازم لهذا؟",
+    "options_ar": [
+      "- على شهادة التأهيل الأساسي السريع",
+      "- على شهادة التأهيل المهني كسائق حافلة محترف",
+      "- على شهادة تأهيل تكميلي لمدة 35 ساعة"
+    ],
+    "correctAnswers_ar": [
+      "- على شهادة التأهيل الأساسي السريع",
+      "- على شهادة التأهيل المهني كسائق حافلة محترف"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.8.01-208",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "To be employed as a professional driver, you will need an initial qualification as well as regular training. How are the relevant proofs documented?",
+    "options": [
+      "On the driver qualification card",
+      "In the Federal Motor Vehicle and Transport Authority’s professional driver qualification register (KBA)",
+      "On the webpage of my driver licensing agency"
+    ],
+    "correctAnswers": [
+      "On the driver qualification card",
+      "In the Federal Motor Vehicle and Transport Authority’s professional driver qualification register (KBA)"
+    ],
+    "explanation": "Professional drivers who work in the transport of goods or passengers on public roads require an initial qualification and then regular further training. The validity of these trainings are documented on the driver qualification certificate.",
+    "text_de": "Ihre Tätigkeit als Berufskraftfahrer erfordert eine Grundqualifikation sowie regelmäßige Weiterbildungen. Wo werden die Nachweise dokumentiert?",
+    "options_de": [
+      "Auf dem Fahrerqualifizierungsnachweis",
+      "In dem Register des Kraftfahrt-Bundesamts (KBA) zur Berufskraftfahrerqualifikation",
+      "Auf der Internetseite der für mich zuständigen Führerscheinstelle"
+    ],
+    "correctAnswers_de": [
+      "Auf dem Fahrerqualifizierungsnachweis",
+      "In dem Register des Kraftfahrt-Bundesamts (KBA) zur Berufskraftfahrerqualifikation"
+    ],
+    "explanation_de": "Berufskraftfahrer, die im Güter- oder Personenverkehrs auf öffentlichen Straßen tätig sind, benötigen eine Grundqualifikation sowie anschließend eine regelmäßige Weiterbildung. Die Gültigkeit dieser Schulungen werden auf dem Fahrerqualifizierungsnachweis dokumentiert.",
+    "text_ar": "يتطلب عملك كسائق لحافلة (أتوبيس) تأهيلًا أساسيًا وكذلك الحصول على دورات تكميلية منتظمة. أين تُوثق الشهادات؟",
+    "options_ar": [
+      "في شهادة تأهيل السائق",
+      "في سجل المكتب الاتحادي لشؤون السير والمركبات (KBA) لمؤهلات السائقين المحترفين",
+      "بصفحة الإنترنت الخاصة بمصلحة تسجيل السيارات المختصة بي"
+    ],
+    "correctAnswers_ar": [
+      "في شهادة تأهيل السائق",
+      "في سجل المكتب الاتحادي لشؤون السير والمركبات (KBA) لمؤهلات السائقين المحترفين"
+    ],
+    "explanation_ar": "يحتاج السائقون المحترفون الذين ينشطون في نقل البضائع أو نقل الركاب على الطرق العامة إلى مؤهل أساسي ثم تدريب إضافي منتظم. يتم توثيق صلاحية هذا التدريب في شهادة تأهيل السائق."
+  },
+  {
+    "id": "2.8.01-209",
+    "categoryId": "2.8.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is documented on the driver qualification card?",
+    "options": [
+      "- initial qualification",
+      "- training",
+      "- the issued driver’s licence"
+    ],
+    "correctAnswers": [
+      "- initial qualification",
+      "- training"
+    ],
+    "explanation": "Professional drivers who work in the transport of goods or passengers on public roads require an initial qualification and then regular further training. The validity of these trainings are documented on the driver qualification certificate.",
+    "text_de": "Was wird auf dem Fahrerqualifizierungsnachweis dokumentiert?",
+    "options_de": [
+      "- Grundqualifikation",
+      "- Weiterbildung",
+      "- erteilten Fahrerlaubnis"
+    ],
+    "correctAnswers_de": [
+      "- Grundqualifikation",
+      "- Weiterbildung"
+    ],
+    "explanation_de": "Kraftfahrer, die im Güter- oder Personenverkehrs auf öffentlichen Straßen tätig sind, benötigen eine Grundqualifikation sowie anschließend eine regelmäßige Weiterbildung. Die Gültigkeit dieser Schulungen werden auf dem Fahrerqualifizierungsnachweis dokumentiert.",
+    "text_ar": "ما الذي يُوثق في شهادة تأهيل السائق؟",
+    "options_ar": [
+      "- التأهيل الأساسي",
+      "- الدورات التكميلية",
+      "- رخصة القيادة الممنوحة"
+    ],
+    "correctAnswers_ar": [
+      "- التأهيل الأساسي",
+      "- الدورات التكميلية"
+    ],
+    "explanation_ar": "يحتاج السائقون الذين ينشطون في الشحن أو نقل الركاب على الطرق العامة إلى مؤهل أساسي ثم تدريب إضافي منتظم. يتم توثيق صلاحية هذا التدريب في شهادة تأهيل السائق."
+  }
+]

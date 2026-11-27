@@ -1,0 +1,3449 @@
+[
+  {
+    "id": "2.7.06-001",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the benefit of having a motorbike with an anti-lock system (ALS)?",
+    "options": [
+      "During emergency braking manoeuvres the risk of falling is reduced",
+      "Driving faster does not increase the risk of having an accident",
+      "Braking requires less effort"
+    ],
+    "correctAnswers": [
+      "During emergency braking manoeuvres the risk of falling is reduced"
+    ],
+    "explanation": "During emergency braking, the wheels tend to lock and you could fall. An adaptive cruise control system counteracts wheel lock-up by regulating the brake pressure and thus reduces the risk of falling.",
+    "text_de": "Welchen Vorteil hat ein Motorrad mit Automatischem Blockierverhinderer (ABV)?",
+    "options_de": [
+      "Bei Gefahrbremsungen ist die Sturzgefahr geringer",
+      "Beim schnelleren Fahren entsteht kein höheres Unfallrisiko",
+      "Beim Bremsen ist weniger Kraftaufwand erforderlich"
+    ],
+    "correctAnswers_de": [
+      "Bei Gefahrbremsungen ist die Sturzgefahr geringer"
+    ],
+    "explanation_de": "Bei Gefahrenbremsungen neigen die Räder zum Blockieren und du könntest stürzen. Ein ABV wirkt durch die Regelung des Bremsdrucks einem Blockieren der Räder entgegen und vermindert so die Sturzgefahr.",
+    "text_ar": "ما الميزة التي تتوفر للدراجة النارية المزودة بنظام مانع انغلاق العجلات الآلي (ABV)؟",
+    "options_ar": [
+      "يكون خطر السقوط أقل عند الفرملة في حالات الخطر",
+      "عند القيادة بشكل أسرع لا ينشأ خطر أكبر في وقوع حوادث",
+      "مطلوب جهد أقل عند لفرملة"
+    ],
+    "correctAnswers_ar": [
+      "يكون خطر السقوط أقل عند الفرملة في حالات الخطر"
+    ],
+    "explanation_ar": "عند الكبح ، تميل العجلات إلى منعها ويمكن أن تسقط. ABV يعارض حجب الدراجات بسبب تنظيم ضغط الفرامل وبالتالي يقلل من خطر السقوط."
+  },
+  {
+    "id": "2.7.06-002",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are riding a motorbike equipped with an anti-lock braking system (ABS). What should you take into account if you have to brake while cornering?",
+    "options": [
+      "I should brake in a controlled manner despite my declined position",
+      "An activated ABS maintains manoeuvrability for longer",
+      "The braking force automatically increases in the declined position"
+    ],
+    "correctAnswers": [
+      "I should brake in a controlled manner despite my declined position",
+      "An activated ABS maintains manoeuvrability for longer"
+    ],
+    "explanation": "The automatic anti-lock brake helps to stabilise the braking process and prevent the wheels from locking.\nBecause the automatic anti-lock brake prevents the wheels from locking, you can also steer while braking.\nNevertheless, you should brake in a controlled manner when leaning, as the motorbike could slip sideways due to heavy braking.",
+    "text_de": "Sie fahren ein Motorrad mit Automatischem Blockierverhinderer (ABV). Was ist zu beachten, wenn Sie in einer Kurve bremsen müssen?",
+    "options_de": [
+      "Trotz Schräglage sollte ich dosiert bremsen",
+      "Mit regelndem ABV bleibt die Lenkfähigkeit länger erhalten",
+      "In Schräglage nimmt die Bremskraft automatisch zu"
+    ],
+    "correctAnswers_de": [
+      "Trotz Schräglage sollte ich dosiert bremsen",
+      "Mit regelndem ABV bleibt die Lenkfähigkeit länger erhalten"
+    ],
+    "explanation_de": "Der Automatische Blockierverhinderer (ABV) hilft dabei, den Bremsvorgang zu stabilisieren und das Blockieren der Räder zu verhindern.\nWeil der ABV das Blockieren der Räder verhindert, kannst du auch während des Bremsvorgangs lenken.\nTrotzdem solltest du in Schräglage dosiert bremsen, weil das Motorrad durch starkes Bremsen seitlich wegrutschen könnte.",
+    "text_ar": "أنت تقود دراجة نارية مزودة بخاصية مانع انغلاق العجلات الأوتوماتيكي (ABV). ما الذي يجب الانتباه إليه إن اضطررت للفرملة في مُنعطف؟",
+    "options_ar": [
+      "ينبغي أن أستخدم المكابح باعتدال بالرغم من الوضع المائل",
+      "يتم الحفاظ على القدرة على التوجيه لفترة أطول بفضل خاصية مانع انغلاق العجلات الأوتوماتيكي (ABV)",
+      "تزيد القوة الفرملية آليًا في الوضع المائل"
+    ],
+    "correctAnswers_ar": [
+      "ينبغي أن أستخدم المكابح باعتدال بالرغم من الوضع المائل",
+      "يتم الحفاظ على القدرة على التوجيه لفترة أطول بفضل خاصية مانع انغلاق العجلات الأوتوماتيكي (ABV)"
+    ],
+    "explanation_ar": "يساعد نظام منع القفل الأوتوماتيكي (ABV) على تثبيت عملية الكبح ومنع العجلات من الانغلاق.\nنظرًا لأن نظام ABS يمنع العجلات من الانغلاق، يمكنك أيضًا التوجيه أثناء الكبح.\nومع ذلك، يجب عليك الفرامل بعناية عند الميل، لأن الدراجة النارية يمكن أن تنزلق جانبًا إذا قمت بالفرملة بقوة."
+  },
+  {
+    "id": "2.7.06-003",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your motorbike is equipped with a cornering optimised anti-lock braking system (ABS). What is the purpose of this assist system?",
+    "options": [
+      "- enhances manoeuvrability during critical braking manoeuvres while cornering",
+      "- reduces the righting moment of the motorbike when braking while cornering",
+      "- increases the righting moment of the motorbike when braking while cornering"
+    ],
+    "correctAnswers": [
+      "- enhances manoeuvrability during critical braking manoeuvres while cornering",
+      "- reduces the righting moment of the motorbike when braking while cornering"
+    ],
+    "explanation": "The automatic anti-lock brake prevents the wheels from locking when braking. This allows you to brake and steer at the same time when cornering. In contrast to the standard anti-lock brake, the lean angle-optimised anti-lock brake increases the steering ability by reducing the set-up torque, especially during critical braking manoeuvres in bends.",
+    "text_de": "Ihr Motorrad ist mit einem schräglagenoptimierten Automatischen Blockierverhinderer (ABV) ausgerüstet. Welche Funktion hat dieses Assistenzsystem?",
+    "options_de": [
+      "- erhöht die Lenkfähigkeit bei kritischen Bremsmanövern in Kurven",
+      "- verringert das Aufstellmoment des Motorrads beim Bremsen in Kurven",
+      "- erhöht das Aufstellmoment des Motorrads beim Bremsen in Kurven"
+    ],
+    "correctAnswers_de": [
+      "- erhöht die Lenkfähigkeit bei kritischen Bremsmanövern in Kurven",
+      "- verringert das Aufstellmoment des Motorrads beim Bremsen in Kurven"
+    ],
+    "explanation_de": "Der ABV verhindert das Blockieren der Räder beim Bremsen. So kannst du in Kurven bremsen und gleichzeitig lenken. Im Gegensatz zum gewöhnlichen ABV erhöht der schräglagenoptimierte ABV die Lenkfähigkeit, durch Verringern des Aufstellmoments, besonders bei kritischen Bremsvorgängen in Kurven.",
+    "text_ar": "دراجتك النارية مزودة بنظام مانع انغلاق العجلات الأوتوماتيكي المحسّن بزاوية الميل (ABV). ما هي وظيفة نظام المساعدة هذا؟",
+    "options_ar": [
+      "- يزيد من القدرة على التوجيه أثناء مناورات الكبح الحرجة في المنعطفات",
+      "- يقلل من عزم دوران الدراجة النارية عند الكبح في المنعطفات",
+      "- يزيد من عزم دوران الدراجة النارية عند الكبح في المنعطفات"
+    ],
+    "correctAnswers_ar": [
+      "- يزيد من القدرة على التوجيه أثناء مناورات الكبح الحرجة في المنعطفات",
+      "- يقلل من عزم دوران الدراجة النارية عند الكبح في المنعطفات"
+    ],
+    "explanation_ar": "يمنع نظام ABS العجلات من الانغلاق عند الكبح. هذا يعني أنه يمكنك الفرامل والتوجيه في المنحنيات في نفس الوقت. وعلى النقيض من نظام ABS المعتاد، يعمل نظام ABS المحسّن للزاوية الهزيلة على زيادة قدرة التوجيه عن طريق تقليل لحظة التصحيح، خاصة أثناء عمليات الكبح الحرجة في المنحنيات."
+  },
+  {
+    "id": "2.7.06-101",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the effect of an automatic anti-locking device (ABS)?",
+    "options": [
+      "The vehicle is braked in the best possible way also on wet roadways",
+      "Steering control is largely retained when braking",
+      "Aquaplaning is prevented"
+    ],
+    "correctAnswers": [
+      "The vehicle is braked in the best possible way also on wet roadways",
+      "Steering control is largely retained when braking"
+    ],
+    "explanation": "An antilocking system ensures that the wheels of a vehicle do not block even when the car driver performs an emergency stop. The car remains at least limitedly steerable and the braking distance does not change even on slippery roads. In aquaplaning, a water gore between the road surface and the tires is created mainly by high speeds. Floating of the vehicle is not prevented by the antilocking system.",
+    "text_de": "Was bewirkt ein Antiblockiersystem (ABS)?",
+    "options_de": [
+      "Auch bei glatter Fahrbahn wird das Fahrzeug bestmöglich gebremst",
+      "Beim Bremsen bleibt die Lenkfähigkeit weitgehend erhalten",
+      "Aquaplaning wird verhindert"
+    ],
+    "correctAnswers_de": [
+      "Auch bei glatter Fahrbahn wird das Fahrzeug bestmöglich gebremst",
+      "Beim Bremsen bleibt die Lenkfähigkeit weitgehend erhalten"
+    ],
+    "explanation_de": "Ein Antiblockiersystem (ABS) bewirkt, dass die Räder eines Fahrzeugs auch dann nicht blockieren, wenn der/die Kfz-FahrerIn eine Vollbremsung durchführt. Das Kfz bleibt zumindest begrenzt lenkfähig und der Bremsweg ändert sich auch auf glatter Fahrbahn nicht. Beim Aquaplaning entsteht im Wesentlichen durch hohe Geschwindigkeiten ein Wasserkeil zwischen der Fahrbahnoberfläche und den Reifen. Das dadurch verursachte Aufschwimmen des Fahrzeugs wird auch durch ABS nicht verhindert.",
+    "text_ar": "ما هو تأثير نظام منع غلق العجلات (ABS)؟",
+    "options_ar": [
+      "يمكن فرملة المركبة بأفضل شكل ممكن حتى على الطرق الزلقة",
+      "تبقى إمكانية التوجيه متوفرة عند الفرملة إلى حد بعيد",
+      "إعاقة نشوء الإنزلاق المائي"
+    ],
+    "correctAnswers_ar": [
+      "يمكن فرملة المركبة بأفضل شكل ممكن حتى على الطرق الزلقة",
+      "تبقى إمكانية التوجيه متوفرة عند الفرملة إلى حد بعيد"
+    ],
+    "explanation_ar": "يضمننظام منع انغلاق المكابح (ABS) عدم انغلاق عجلات السيارة حتى عندما يقوم سائق السيارة بالكبح الكامل. كما تظل السيارة محدودة التوجيه على الأقل ولا تتغير مسافة الكبح حتى على الطرق الزلقة. وفي حالة الإنزلاق المائييتم إنشاء إسفين مائي بين سطح الطريق والإطارات بشكل رئيسي بسبب السرعات العالية. غير أننظام منع انغلاق المكابحلا يمكنه أن يوقفهاالمركبة العائمة على السطح نتيجة ذلك الانزلاق المائي."
+  },
+  {
+    "id": "2.7.06-103",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the advantages of an automatic anti-locking device (ABS)?",
+    "options": [
+      "The wheels do not lock when braking",
+      "Steering control is retained even when braking heavily",
+      "Bends can be taken considerably faster"
+    ],
+    "correctAnswers": [
+      "The wheels do not lock when braking",
+      "Steering control is retained even when braking heavily"
+    ],
+    "explanation": "The antilocking system has the advantage that it prevents locking of the wheels when braking on wet or dirty tracks. For this purpose, the brake pressure is regulated at short intervals. Normal driving characteristics are not affected by the ABS.",
+    "text_de": "Welche Vorteile bietet ein Antiblockiersystem (ABS)?",
+    "options_de": [
+      "Beim Bremsen wird das Blockieren der Räder verhindert",
+      "Selbst bei starkem Bremsen bleibt die Lenkfähigkeit erhalten",
+      "Kurven können wesentlich schneller durchfahren werden"
+    ],
+    "correctAnswers_de": [
+      "Beim Bremsen wird das Blockieren der Räder verhindert",
+      "Selbst bei starkem Bremsen bleibt die Lenkfähigkeit erhalten"
+    ],
+    "explanation_de": "Das Antiblockiersystem (ABS) bietet den Vorteil, dass es beim Bremsen auf nassen oder verschmutzten Strecken ein Blockieren der Räder verhindert. Dazu wird der Bremsdruck in kurzen Intervallen geregelt. Normale Fahreigenschaften werden durch das ABS nicht beeinflusst.",
+    "text_ar": "ما هي الميزات التي يقدمها نظام منع غلق العجلات (ABS)؟",
+    "options_ar": [
+      "منع غلق العجلات خلال الفرملة",
+      "الحفاظ على إمكانية التوجيه حتى عند الفرملة بشدة",
+      "من الممكن المرور عبر المنعطفات بسرعة أكبر"
+    ],
+    "correctAnswers_ar": [
+      "منع غلق العجلات خلال الفرملة",
+      "الحفاظ على إمكانية التوجيه حتى عند الفرملة بشدة"
+    ],
+    "explanation_ar": "يتمتع نظام منع انغلاق المكابح(ABS) بميزة أنه يمنعانغلاق العجلات عند الفرملة على المسارات الرطبة أو القذرة. لهذا الغرض يتم تنظيم ضغط الفرامل على فترات قصيرة ولا تتأثر خصائص القيادة العادية بنظام منع انغلاق المكابح."
+  },
+  {
+    "id": "2.7.06-104",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the advantages of an automatic anti-locking device (ABS)?",
+    "options": [
+      "It is possible to brake heavily and avoid an obstacle at the same time",
+      "On setting off, wheelspin is prevented",
+      "The danger of tipping over is reduced when braking on bends"
+    ],
+    "correctAnswers": [
+      "It is possible to brake heavily and avoid an obstacle at the same time"
+    ],
+    "explanation": "An anti-lock braking system is particularly useful for heavy braking on wet or dirty roads. It counteracts possible locking of the wheels by controlling the brake pressure at short intervals. This prevents the vehicle from breaking out of the lane. The antilocking system has no effect on driving in curves. Spinning of the wheels when starting can prevent the traction control system (TCS), not the antilocking system.",
+    "text_de": "Welche Vorteile bietet ein Antiblockiersystem (ABS)?",
+    "options_de": [
+      "Starkes Bremsen und gleichzeitiges Ausweichen ist möglich",
+      "Das Durchdrehen der Räder beim Anfahren wird verhindert",
+      "Beim Bremsen in Kurven wird die Kippgefahr vermindert"
+    ],
+    "correctAnswers_de": [
+      "Starkes Bremsen und gleichzeitiges Ausweichen ist möglich"
+    ],
+    "explanation_de": "Ein Antiblockiersystem ist besonders hilfreich bei starken Bremsungen auf nasser oder verschmutzter Fahrbahn. Es wirkt einem möglichen Blockieren der Räder durch Regelung des Bremsdrucks in kurzen Intervallen entgegen. So verhindert es das Ausbrechen des Fahrzeugs aus der Spur. Auf Fahreigenschaften in Kurven hat ABS keine Auswirkungen. Das Durchdrehen der Räder beim Anfahren kann die Antriebsschlupfregelung (ASR) verhindern, nicht ABS.",
+    "text_ar": "ما هي الميزات التي يقدمها نظام منع غلق العجلات (ABS)؟",
+    "options_ar": [
+      "يمكن القيام بالفرملة والتفادي بتغيير اتجاه السير في نفس الوقت",
+      "تجنب دوران العجلات المفرط في مكانها عند الإنطلاق",
+      "تقليل خطر الإنقلاب عند الفرملة على المنعطفات"
+    ],
+    "correctAnswers_ar": [
+      "يمكن القيام بالفرملة والتفادي بتغيير اتجاه السير في نفس الوقت"
+    ],
+    "explanation_ar": "يعتبر نظام منع انغلاق المكابح مفيد بشكل خاص للكبح الشديد على الطرق الرطبة أو القذرة. حيث يتصدى لإغلاق العجلات المحتمل عن طريق التحكم في ضغط الفرامل على فترات زمنية قصيرة. هذا يمنع السيارة من الخروج من الممر, ولكن ليس لنظام منع انغلاق المكابحأي تأثير على خصائص القيادة في المنحنيات. يمكن أن يؤدي نظام التحكم في الجر (ASR)إلى منع قلب العجلات عند بدء التشغيلوليس نظام منع انغلاق المكابح ABS."
+  },
+  {
+    "id": "2.7.06-105",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When does the braking action of a trailer with overrun brakes start?",
+    "options": [
+      "When the trailer runs up to the truck",
+      "When the brake pedal in the truck is activated",
+      "Before the braking action of the truck starts, so that the truck and trailer remain extended"
+    ],
+    "correctAnswers": [
+      "When the trailer runs up to the truck"
+    ],
+    "explanation": "When the trailer hangs on the towing vehicle, the braking effect occurs in a trailer with overrun brake. As the name implies, the trailer brake will not be released until the trailer reaches the towing vehicle.",
+    "text_de": "Wann tritt bei einem Anhänger mit Auflaufbremse die Bremswirkung ein?",
+    "options_de": [
+      "Beim Auflaufen des Anhängers auf das Zugfahrzeug",
+      "Zeitgleich mit der Betätigung des Bremspedals im Zugfahrzeug",
+      "Vor Eintreten der Bremswirkung beim Zugfahrzeug, damit der Zug gestreckt bleibt"
+    ],
+    "correctAnswers_de": [
+      "Beim Auflaufen des Anhängers auf das Zugfahrzeug"
+    ],
+    "explanation_de": "Beim Auflaufen des Anhängers auf das Zugfahrzeug tritt bei einem Anhänger mit Auflaufbremse die Bremswirkung ein. Wie der Name nahelegt, wird die Bremse des Anhängers erst ausgelöst, wenn der Anhänger auf das Zugfahrzeug auffährt.",
+    "text_ar": "متى ينشأ التأثير المفرمل لدى مقطورة مزودة بفرامل تجاوز؟",
+    "options_ar": [
+      "عندما تحاول المقطورة تجاوز القاطرة أي قبيل الارتطام بالقاطرة",
+      "في التزامن مع الدوس على دواسة الفرامل في القاطرة",
+      "قبل نشوء تأثير الفرملة في القاطرة حتى تبقى القاطرة والمقطورة مشدودة بشكل مستقيم"
+    ],
+    "correctAnswers_ar": [
+      "عندما تحاول المقطورة تجاوز القاطرة أي قبيل الارتطام بالقاطرة"
+    ],
+    "explanation_ar": "عندما يتم توصيل المقطورة بعربة القطار ، يحدث تأثير الكبح في المقطورة المزودة بمكابح زائدة. وكما يوحي الاسم ، لن يتم تحرير فرامل المقطورة حتى تصل المقطورة إلى عربة القطر."
+  },
+  {
+    "id": "2.7.06-107",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When is there a particularly high risk of a combination vehicle jack-knifing or skidding on a slippery road?",
+    "options": [
+      "If the driver steers abruptly",
+      "By applying maximum pressure on the service brake when driving around a bend",
+      "By accelerating gradually"
+    ],
+    "correctAnswers": [
+      "If the driver steers abruptly",
+      "By applying maximum pressure on the service brake when driving around a bend"
+    ],
+    "explanation": "In a vehicle combination, the danger is particularly great when steering is jerky and when braking when cornering with the service brake with maximum delay.",
+    "text_de": "Wann ist für eine Fahrzeugkombination die Gefahr besonders groß, auf glatter Fahrbahn einzuknicken oder zu schleudern?",
+    "options_de": [
+      "Wenn ruckartig gelenkt wird",
+      "Wenn bei Kurvenfahrten mit der Betriebsbremse mit maximaler Verzögerung gebremst wird",
+      "Wenn dosiert beschleunigt wird"
+    ],
+    "correctAnswers_de": [
+      "Wenn ruckartig gelenkt wird",
+      "Wenn bei Kurvenfahrten mit der Betriebsbremse mit maximaler Verzögerung gebremst wird"
+    ],
+    "explanation_de": "Bei einer Fahrzeugkombination ist die Gefahr dann besonders groß,  wenn ruckartig gelenkt wird und wenn bei Kurvenfahrten mit der Betriebsbremse mit maximaler Verzögerung gebremst wird.",
+    "text_ar": "متى يزيد الخطر بشكل كبير على السيارة عند الاانحناء أو الانزلاق على طريق أملس؟",
+    "options_ar": [
+      "إذا تمت تحريك المقود بشكل مفاجيء",
+      "إذا تمت الفرملة بالحد الأقصى من التردد بفرملة التشغيل في الرحلات التي يها منعرجات",
+      "إذا زادت السرعة بشكل قليل"
+    ],
+    "correctAnswers_ar": [
+      "إذا تمت تحريك المقود بشكل مفاجيء",
+      "إذا تمت الفرملة بالحد الأقصى من التردد بفرملة التشغيل في الرحلات التي يها منعرجات"
+    ],
+    "explanation_ar": "في مزيج السيارة، وخطر كبير لا سيما عندما التوجيه غير متشنج وعند الكبح عند المنعطفات مع فرامل الخدمة مع أقصى قدر من التأخير. - In a vehicle combination, the danger is particularly great when steering is jerky and when braking when cornering with the service brake with maximum delay. - Bei einer Fahrzeugkombination ist die Gefahr dann besonders groß,  wenn ruckartig gelenkt wird und wenn bei Kurvenfahrten mit der Betriebsbremse mit maximaler Verzögerung gebremst wird."
+  },
+  {
+    "id": "2.7.06-108",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When is there a particularly high risk of a semi-trailer truck with compressed-air brakes jack-knifing or skidding on a slippery road?",
+    "options": [
+      "If the retarder is fully engaged when driving around a bend",
+      "If the truck is braked harder than the trailer when driving around a bend",
+      "If the load largely impinges on the drive shaft"
+    ],
+    "correctAnswers": [
+      "If the retarder is fully engaged when driving around a bend",
+      "If the truck is braked harder than the trailer when driving around a bend"
+    ],
+    "explanation": "If the truck when cornering brake more than the trailer, the risk on a slippery surface is particularly large buckle or hurling. When the retarder (retarder) is fully actuated when cornering, it may / come to different braking forces effects.",
+    "text_de": "Wann ist für einen druckluftgebremsten Lastzug die Gefahr besonders groß, auf glatter Fahrbahn einzuknicken oder zu schleudern?",
+    "options_de": [
+      "Wenn der Retarder bei Kurvenfahrt voll betätigt wird",
+      "Wenn der Lkw bei Kurvenfahrt stärker bremst als der Anhänger",
+      "Wenn die Ladung überwiegend die Antriebsachse belastet"
+    ],
+    "correctAnswers_de": [
+      "Wenn der Retarder bei Kurvenfahrt voll betätigt wird",
+      "Wenn der Lkw bei Kurvenfahrt stärker bremst als der Anhänger"
+    ],
+    "explanation_de": "Wenn der Lkw bei Kurvenfahrt stärker bremst als der Anhänger, ist die Gefahr auf glatter Fahrbahn besonders groß einzuknicken oder zu schleudern. Wenn der Retarder (Dauerbremsanlage) bei Kurvenfahrt voll betätigt wird kann es zu unterschiedlichen Bremswirkungen/kräften kommen.",
+    "text_ar": "متى يزيد الخطر بشكل كبير على الشاحنة بمقطورتين عند الاانحناء أو الانزلاق على طريق أملس؟",
+    "options_ar": [
+      "إذا تم استخدام المُقاصر بشكل كامل في السير على المنعرجات",
+      "إذا قامت الشاحنة بفرملة شديدة على المنعرجات أكثر من المقطورة",
+      "إذا زادت حمولة الشحن بشكل كبير على محور ناقل الحركة"
+    ],
+    "correctAnswers_ar": [
+      "إذا تم استخدام المُقاصر بشكل كامل في السير على المنعرجات",
+      "إذا قامت الشاحنة بفرملة شديدة على المنعرجات أكثر من المقطورة"
+    ],
+    "explanation_ar": "إذا الشاحنة عند المنعطفات الفرامل أكثر من المقطورة، والخطر على سطح زلق بشكل خاص مشبك كبير أو ألقوا. عندما دفعتها للمثبط (مثبط) تماما عند المنعطفات، قد / تأتي لمختلف الكبح الآثار القوات. - If the truck when cornering brake more than the trailer, the risk on a slippery surface is particularly large buckle or hurling. When the retarder (retarder) is fully actuated when cornering, it may / come to different braking forces effects. - Wenn der Lkw bei Kurvenfahrt stärker bremst als der Anhänger, ist die Gefahr auf glatter Fahrbahn besonders groß einzuknicken oder zu schleudern. Wenn der Retarder (Dauerbremsanlage) bei Kurvenfahrt voll betätigt wird kann es zu unterschiedlichen Bremswirkungen/kräften kommen."
+  },
+  {
+    "id": "2.7.06-109",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "L"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are pulling a trailer with overrun brakes. What must you be aware of?",
+    "options": [
+      "- can reverse",
+      "- can forwards",
+      "- hitch the trailer"
+    ],
+    "correctAnswers": [
+      "- can reverse"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie nutzen einen Anhänger mit Auflaufbremse. Was müssen Sie beachten?",
+    "options_de": [
+      "- rückwärtsfahren kann",
+      "- vorwärtsfahren kann",
+      "- ankuppeln kann"
+    ],
+    "correctAnswers_de": [
+      "- rückwärtsfahren kann"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "على ماذا يجب الانتباه عندما تستعملون مقطورة بمكابح ذاتية (مكابح عطالة المقطورة)؟",
+    "options_ar": [
+      "- على الرجوع إلى الخلف",
+      "- على الحركة إلى الأمام",
+      "- على القطر"
+    ],
+    "correctAnswers_ar": [
+      "- على الرجوع إلى الخلف"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.06-110",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What could happen if the cruise control system (speed limiter) is switched off too late?",
+    "options": [
+      "Tailgating",
+      "Excessively high cornering speed",
+      "Exceeding the permissible maximum speed"
+    ],
+    "correctAnswers": [
+      "Tailgating",
+      "Excessively high cornering speed",
+      "Exceeding the permissible maximum speed"
+    ],
+    "explanation": "The speed controller constantly keeps a set speed. So, when driving into road sections with speed limits, you may exceed the maximum speed. You can drive in corners at too fast a speed. The controller cannot correct the distance. If you turn off the device too late, you might get too close.",
+    "text_de": "Was kann aus einem zu späten Ausschalten der Geschwindigkeitsregelanlage (Tempomat) folgen?",
+    "options_de": [
+      "Ein zu dichtes Auffahren",
+      "Eine zu hohe Kurvengeschwindigkeit",
+      "Eine Überschreitung der zulässigen Höchstgeschwindigkeit"
+    ],
+    "correctAnswers_de": [
+      "Ein zu dichtes Auffahren",
+      "Eine zu hohe Kurvengeschwindigkeit",
+      "Eine Überschreitung der zulässigen Höchstgeschwindigkeit"
+    ],
+    "explanation_de": "Aus einem zu späten Ausschalten der Geschwindigkeitsregelanlage (Tempomat) kann ein zu dichtes Auffahren folgen. Eine zu hohe Kurvengeschwindigkeit und aber auch eine Überschreitung der zulässigen Höchstgeschwindigkeit.",
+    "text_ar": "ما الذي يمكن أن ينتج عن الفصل المتأخر عن المطلوب لوحدة التحكم في السرعة (مثبت السرعة)؟",
+    "options_ar": [
+      "قيادة بشكل متقارب أكثر من اللازم بالآخرين",
+      "سرعة منحنيات أعلى من اللازم",
+      "تخطي السرعة القصوى المسموح بها"
+    ],
+    "correctAnswers_ar": [
+      "قيادة بشكل متقارب أكثر من اللازم بالآخرين",
+      "سرعة منحنيات أعلى من اللازم",
+      "تخطي السرعة القصوى المسموح بها"
+    ],
+    "explanation_ar": "تحافظ وحدة التحكم في السرعة على سرعة ثابتة. لكن عندما تقوم بالقيادة على الطريق ملتزما بحدود السرعة ، من الممكن أن تتجاوز الحد الأقصى للسرعة. وبذلك قد تدخل إلى المنعطفات بسرعة كبيرة جدًا, لكن وحدة التحكم في السرعة لا تنظم لك مسافة الأمان. وإذا أوقفت الجهاز بعد فوات الأوان ، فلربما تقترب كثيرا بسيارتك."
+  },
+  {
+    "id": "2.7.06-111",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "With what can a cruise control system (speed limiter) assist you?",
+    "options": [
+      "With maintaining a constant speed",
+      "With maintaining an energy-saving driving style",
+      "With maintaining the minimum distance to the vehicle ahead"
+    ],
+    "correctAnswers": [
+      "With maintaining a constant speed",
+      "With maintaining an energy-saving driving style"
+    ],
+    "explanation": "Cruise control keeps your car at a constant speed, but does not control the distance to the vehicle in front of you. While you take your foot off the gas pedal and focus solely on the road, you save fuel at the same time.",
+    "text_de": "Wobei kann Sie eine Geschwindigkeitsregelanlage (Tempomat) unterstützen?",
+    "options_de": [
+      "Beim Einhalten einer gleichbleibenden Geschwindigkeit",
+      "Bei einer energiesparenden Fahrweise",
+      "Beim Einhalten des Mindestabstands zum vorausfahrenden Fahrzeug"
+    ],
+    "correctAnswers_de": [
+      "Beim Einhalten einer gleichbleibenden Geschwindigkeit",
+      "Bei einer energiesparenden Fahrweise"
+    ],
+    "explanation_de": "Eine Geschwindigkeitsregelanlage (Tempomat) kann dich beim Einhalten einer gleichbleibenden Geschwindigkeit unterstützen. Außerdem bei einer energiesparenden Fahrweise.",
+    "text_ar": "في أي شيء يمكن أن تساعد وحدة التحكم في السرعة (مثبت السرعة)؟",
+    "options_ar": [
+      "في الالتزام بسرعة ثابتة",
+      "في طريقة قيادة موفرة للطاقة",
+      "في الالتزام بالحد الأدنى للمسافة تجاه السيارة المتواجدة أمامي"
+    ],
+    "correctAnswers_ar": [
+      "في الالتزام بسرعة ثابتة",
+      "في طريقة قيادة موفرة للطاقة"
+    ],
+    "explanation_ar": "يعمل نظام التحكم في السرعة على إبقاء سيارتك بسرعة ثابتة ، لكنه لا يتحكم في المسافة إلى السيارة التي أمامك. بينما ترفع قدمك عن دواسة الوقود وتركز فقط في الطريق ، فإنك توفر الوقود في نفس الوقت."
+  },
+  {
+    "id": "2.7.06-112",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should I be aware of when using an adaptive cruise control system?",
+    "options": [
+      "I must remain constantly attentive even when using the system for a longer period",
+      "The system can be affected by heavy rain or snow fall",
+      "Activating the accelerator or brake pedal can always override the system"
+    ],
+    "correctAnswers": [
+      "I must remain constantly attentive even when using the system for a longer period",
+      "The system can be affected by heavy rain or snow fall",
+      "Activating the accelerator or brake pedal can always override the system"
+    ],
+    "explanation": "An adaptive speed control system evaluates the position and the speed of the vehicle in front of you. By doing so, it aligns the speed and distance of your vehicle, including appropriate adaptive engine control and brake interventions (in-phase control). Nevertheless, you as a car driver, should not be distracted. You can influence the system at any time. Because the system function can be affected by weather conditions.",
+    "text_de": "Was sollten Sie bei der Benutzung einer adaptiven Geschwindigkeitsregelanlage beachten?",
+    "options_de": [
+      "Auch bei längerer Nutzung des Systems muss ich stets aufmerksam bleiben",
+      "Durch starken Regen oder Schneefall kann das System beeinträchtigt werden",
+      "Durch die Benutzung von Gas- oder Bremspedal kann das System jederzeit übersteuert werden"
+    ],
+    "correctAnswers_de": [
+      "Auch bei längerer Nutzung des Systems muss ich stets aufmerksam bleiben",
+      "Durch starken Regen oder Schneefall kann das System beeinträchtigt werden",
+      "Durch die Benutzung von Gas- oder Bremspedal kann das System jederzeit übersteuert werden"
+    ],
+    "explanation_de": "Bei der Benutzung einer adaptiven Geschwindigkeitsregelanlage solltest du beachten, dass du auch bei längerer Nutzung des Systems stets aufmerksam bleibst. Durch starken Regen oder Schneefall kann das System beeinträchtigt werden und durch die Benutzung von Gas- oder Bremspedal kann das System jederzeit übersteuert werden.",
+    "text_ar": "ما الذي ينبغي عليك الانتباه إليه عند استخدام وحدة التحكم المتوائمة في السرعة؟",
+    "options_ar": [
+      "حتى مع استخدام النظام لفترة طويلة يجب أن أظل منتبهاً دائماً",
+      "يمكن أن يتضرر النظام بسبب المطر الشديد أو تساقط الجليد",
+      "يمكن أن يزيد الحمل على النظام بسبب استخدام دواسة الوقود أو المكابح"
+    ],
+    "correctAnswers_ar": [
+      "حتى مع استخدام النظام لفترة طويلة يجب أن أظل منتبهاً دائماً",
+      "يمكن أن يتضرر النظام بسبب المطر الشديد أو تساقط الجليد",
+      "يمكن أن يزيد الحمل على النظام بسبب استخدام دواسة الوقود أو المكابح"
+    ],
+    "explanation_ar": "يستشعر نظام التحكم في السرعة موضع وسرعة السيارة التي أمامك. ومن خلال القيام يقوم بتنظيم السرعة والمسافة لسيارتك ، بما في ذلك العمليات المناسبة للمحرك والفرامل (تحكم طوارئ). ومع ذلكيجب عليككقائد سيارة أن لا تهمل. حيث يمكنك تجاوز النظام أو التأثير عليه في أي وقت, لأن وظيفة النظام يمكن أن تتأثر بالظروف الجوية."
+  },
+  {
+    "id": "2.7.06-113",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What function is performed by an adaptive cruise control system on a motor vehicle?",
+    "options": [
+      "- independently accelerates the vehicle to a previously configured speed",
+      "- brakes independently, when the vehicle ahead is moving slower",
+      "- automatically maintains the prescribed safety distance"
+    ],
+    "correctAnswers": [
+      "- independently accelerates the vehicle to a previously configured speed",
+      "- brakes independently, when the vehicle ahead is moving slower"
+    ],
+    "explanation": "An adaptive cruise control system, also known as adaptive cruise control, determines the position and the speed of the vehicle in front of you with a sensor and adjusts the speed and the distance of the subsequent vehicle. This is adaptively regulated with engine control and brake intervention (in-phase control). The system cannot recognize and set the prescribed safety distance.",
+    "text_de": "Welche Funktion übernimmt eine adaptive Geschwindigkeitsregelanlage bei Kraftfahrzeugen?",
+    "options_de": [
+      "- beschleunigt selbständig bis zu einer vorher eingestellten Geschwindigkeit",
+      "- bremst selbständig, wenn das vorausfahrende Fahrzeug langsamer fährt",
+      "- stellt den Abstand automatisch auf den vorgeschriebenen Sicherheitsabstand ein"
+    ],
+    "correctAnswers_de": [
+      "- beschleunigt selbständig bis zu einer vorher eingestellten Geschwindigkeit",
+      "- bremst selbständig, wenn das vorausfahrende Fahrzeug langsamer fährt"
+    ],
+    "explanation_de": "Die adaptive Geschwindigkeitsregelanlage übernimmt folgende Funktionen: Das System beschleunigt selbständig bis zu einer vorher eingestellten Geschwindigkeit und es bremst selbständig, wenn das vorausfahrende Fahrzeug langsamer fährt.",
+    "text_ar": "ما هي الوظيفة التي تقوم بها وحدة التحكم المتوائمة في السرعة لدى المركبات؟",
+    "options_ar": [
+      "- زيادة السرعة ذاتياً حتى الوصول إلى السرعة التي تم ضبطها مُسبقاً",
+      "- الفرملة ذاتياً إن سارت السيارة الأمامية بشكل أكثر بطئاً",
+      "- ضبط المسافة آلياً وفق مسافة الأمان المنصوص عليها"
+    ],
+    "correctAnswers_ar": [
+      "- زيادة السرعة ذاتياً حتى الوصول إلى السرعة التي تم ضبطها مُسبقاً",
+      "- الفرملة ذاتياً إن سارت السيارة الأمامية بشكل أكثر بطئاً"
+    ],
+    "explanation_ar": "يحدد نظام التحكم في السرعة ، والمعروف أيضًا باسم نظام التحكم في المسافات ، موقع وسرعة السيارة التي أمامك باستخدام مستشعر ويقوم بضبط سرعة ومسافة السيارة اللاحقة المجهزة طبقا لذلك. كما يتم تنظيم هذا الأمر مع العمليات المناسبة للمحرك والفرامل (تحكمطوارئ ). غير أنه لا يمكن للنظام اكتشاف مسافة الأمان المحددة وضبطها."
+  },
+  {
+    "id": "2.7.06-114",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What benefits does the driver of a motor vehicle have by using a cruise control system?",
+    "options": [
+      "- maintains a constant pre-set speed on a level carriageway",
+      "- makes it easier for the driver to operate the vehicle",
+      "- adjusts the speed to the traffic density"
+    ],
+    "correctAnswers": [
+      "- maintains a constant pre-set speed on a level carriageway",
+      "- makes it easier for the driver to operate the vehicle"
+    ],
+    "explanation": "The cruise control maintains a steady vehicle speed on a level road and relieves you in operating the vehicle. The traffic density cannot be adjusted to the speed.",
+    "text_de": "Welchen Vorteil bringt die Nutzung einer Geschwindigkeitsregelanlage (Tempomat) für den Fahrer eines Kraftfahrzeugs?",
+    "options_de": [
+      "- hält eine eingestellte Fahrgeschwindigkeit auf ebener Fahrbahn konstant",
+      "- entlastet den Fahrer bei der Fahrzeugbedienung",
+      "- passt die Geschwindigkeit an die Verkehrsdichte an"
+    ],
+    "correctAnswers_de": [
+      "- hält eine eingestellte Fahrgeschwindigkeit auf ebener Fahrbahn konstant",
+      "- entlastet den Fahrer bei der Fahrzeugbedienung"
+    ],
+    "explanation_de": "Der Tempomat hält eine konstant eingestellte Fahrgeschwindigkeit auf ebener Fahrbahn und entlastet dich bei der Fahrzeugbedienung. Die Verkehrsdichte kann nicht an die Geschwindigkeit angepasst werden.",
+    "text_ar": "ما هي ميزة استخدام نظام التحكم في السرعة (مثبت السرعة) لقائد المركبة؟",
+    "options_ar": [
+      "- يعمل على ثبات السرعة المضبوطة في حارة السير المستوية",
+      "- يخفف الأعباء على السائق خلال استخدام السيارة",
+      "- يوائم السرعة مع كثافة حركة المرور"
+    ],
+    "correctAnswers_ar": [
+      "- يعمل على ثبات السرعة المضبوطة في حارة السير المستوية",
+      "- يخفف الأعباء على السائق خلال استخدام السيارة"
+    ],
+    "explanation_ar": "تحتفظ مراقبة الرحلات البحرية سرعة السفر ثابت مسبقا على طريق مستوى ويخفف لك من قبل المشغل السيارة. لا يمكن تكييفها كثافة حركة المرور إلى سرعة."
+  },
+  {
+    "id": "2.7.06-115",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "CE",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In which situation is it helpful to use an adaptive cruise control system (ACC)?",
+    "options": [
+      "- motorways",
+      "- expressways",
+      "- winding roads"
+    ],
+    "correctAnswers": [
+      "- motorways",
+      "- expressways"
+    ],
+    "explanation": "Adaptive Cruise Control monitors the distance to the vehicle in front and adjusts your speed accordingly. When driving on motorways and highways, the use of an adaptive cruise control system is recommended.",
+    "text_de": "In welcher Situation ist die Nutzung einer Adaptiven Geschwindigkeitsregelanlage (AGR) zweckmäßig?",
+    "options_de": [
+      "- Autobahnen",
+      "- Kraftfahrstraßen",
+      "- kurvenreichen Straßen"
+    ],
+    "correctAnswers_de": [
+      "- Autobahnen",
+      "- Kraftfahrstraßen"
+    ],
+    "explanation_de": "Die Adaptive Geschwindigkeitsregelanlage kontrolliert den Abstand zum vorausfahrenden Fahrzeug und passt deine Geschwindigkeit dementsprechend an. Beim Fahren auf Autobahnen und auf Kraftfahrstraßen bietet sich die Nutzung einer Adaptiven Geschwindigkeitsregelanlage an.",
+    "text_ar": "في أي موقف يكون استخدام منظومة التحكم التوائمي في سرعة السيارة (AGR) مفيدًا؟",
+    "options_ar": [
+      "- طرق السيارات السريعة",
+      "- طرق المركبات السريعة",
+      "- الطرق كثيرة المنحنيات"
+    ],
+    "correctAnswers_ar": [
+      "- طرق السيارات السريعة",
+      "- طرق المركبات السريعة"
+    ],
+    "explanation_ar": "يراقب نظام تثبيت السرعة التكيفي المسافة بينك وبين السيارة التي أمامك ويضبط سرعتك وفقًا لذلك. عند القيادة على الطرق السريعة والطرق السريعة ، يوصى باستخدام نظام التحكم التكيفي في ثبات السرعة."
+  },
+  {
+    "id": "2.7.06-116",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you manually override an activated cruise control system?",
+    "options": [
+      "By braking",
+      "By accelerating",
+      "By steering"
+    ],
+    "correctAnswers": [
+      "By braking",
+      "By accelerating"
+    ],
+    "explanation": "An active cruise control system is overridden by applying the brakes or accelerating. That means the vehicle is slower or faster than the speed set in the cruise control",
+    "text_de": "Wie können Sie eine aktivierte Geschwindigkeitsregelanlage (einen Tempomaten) manuell übersteuern?",
+    "options_de": [
+      "Durch Bremsen",
+      "Durch Beschleunigen",
+      "Durch Lenken"
+    ],
+    "correctAnswers_de": [
+      "Durch Bremsen",
+      "Durch Beschleunigen"
+    ],
+    "explanation_de": "Eine aktive Geschwindigkeitregelanlage wird durch Betätigen der Bremse oder bei Beschleunigung übersteuert. Dass heißt das Fahrzeug wird langsamer oder schneller als die im Tempomat eingestellte Geschwindigkeit",
+    "text_ar": "كيف يمكنك التحكم في نظام التحكم في السرعة (مُثَبِّت السُرْعَة) بشكل يدوي أثناء عمل النظام؟",
+    "options_ar": [
+      "عن طريق الفرملة",
+      "عن طريق زيادة السرعة",
+      "عن طريق التوجيه"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق الفرملة",
+      "عن طريق زيادة السرعة"
+    ],
+    "explanation_ar": "يتم تجاوز نظام التحكم النشط في التطواف عن طريق الضغط على الفرامل أو التسريع. هذا يعني أن السيارة أبطأ أو أسرع من السرعة المحددة في مثبت السرعة"
+  },
+  {
+    "id": "2.7.06-117",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the purpose of an adaptive cruise control system (ACC) in motor vehicles?",
+    "options": [
+      "- independently accelerates the vehicle until it reaches a previously set speed",
+      "- independently slows the vehicle if it identifies a vehicle ahead travelling at a lower speed",
+      "- always maintains the prescribed safety distance to the vehicle ahead"
+    ],
+    "correctAnswers": [
+      "- independently accelerates the vehicle until it reaches a previously set speed",
+      "- independently slows the vehicle if it identifies a vehicle ahead travelling at a lower speed"
+    ],
+    "explanation": "The active cruise control system adjusts the vehicle to the speed you set, just like ordinary cruise control.\nIt also brakes when it detects vehicles ahead. It does not slow down if it cannot detect them, e.g. at night, in heavy rain, fog, etc.",
+    "text_de": "Welche Funktion übernimmt eine Adaptive Geschwindigkeitsregelanlage (AGR) bei Kraftfahrzeugen?",
+    "options_de": [
+      "- beschleunigt selbstständig bis zu einer vorher eingestellten Geschwindigkeit",
+      "- bremst selbstständig, wenn es ein vorausfahrendes Fahrzeug mit geringerer Geschwindigkeit erkannt hat",
+      "- hält immer den vorgeschriebenen Sicherheitsabstand zum vorausfahrenden Fahrzeug ein"
+    ],
+    "correctAnswers_de": [
+      "- beschleunigt selbstständig bis zu einer vorher eingestellten Geschwindigkeit",
+      "- bremst selbstständig, wenn es ein vorausfahrendes Fahrzeug mit geringerer Geschwindigkeit erkannt hat"
+    ],
+    "explanation_de": "Die AGR regelt das Fahrzeug auf die von dir eingestellte Geschwindigkeit ein, wie ein gewöhnlicher Tempomat.\nAußerdem bremst es ab, wenn es vorausfahrende Fahrzeuge erkennt. Es bremst nicht ab, wenn es diese nicht erkennen kann, wie z. B. nachts, bei starkem Regen, Nebel usw.",
+    "text_ar": "ما هي الوظيفة التي تقوم بها وحدة التحكم المتوائمة (AGR) في السرعة لدى المركبات؟",
+    "options_ar": [
+      "- زيادة السرعة بشكل ذاتي حتى الوصول إلى السرعة التي تم ضبطها مُسبقاً",
+      "- الفرملة بشكل ذاتي إذا تعرف على مركبة تسير أمام السيارة بسرعة أقل",
+      "- الحفاظ دائمًا على مسافة الأمان المقررة مع المركبة التي تسير أمامك"
+    ],
+    "correctAnswers_ar": [
+      "- زيادة السرعة بشكل ذاتي حتى الوصول إلى السرعة التي تم ضبطها مُسبقاً",
+      "- الفرملة بشكل ذاتي إذا تعرف على مركبة تسير أمام السيارة بسرعة أقل"
+    ],
+    "explanation_ar": "يقوم نظام تثبيت السرعة النشط بضبط السيارة على السرعة التي تحددها ، تمامًا مثل مثبت السرعة العادي.\nكما أنه يقوم بالفرامل عندما يكتشف وجود سيارات أمامك. لا يبطئ إذا لم يتمكن من اكتشافها ، على سبيل المثال. في الليل ، في ظل هطول أمطار غزيرة ، وضباب ، وما إلى ذلك."
+  },
+  {
+    "id": "2.7.06-118-M",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.7.06-118-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.7.06-118-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.7.06-118-M.mp4"
+    ],
+    "text": "While driving, you use the adaptive cruise control (ACC). The speed is set to 100 km/h. What must you be prepared for before entering a bend in the road?",
+    "options": [
+      "The ACC may cause my vehicle to accelerate",
+      "I have to adjust my speed to the situation",
+      "The ACC will prompt me to reduce my speed"
+    ],
+    "correctAnswers": [
+      "The ACC may cause my vehicle to accelerate",
+      "I have to adjust my speed to the situation"
+    ],
+    "explanation": "The adaptive cruise control system automatically maintains the speed you have set while keeping the correct distance from vehicles in front. \nYou have set the speed of the AGR to 100 km/h. Because the vehicle in front is now out of sight, the AGR will accelerate. Set a lower speed to safely negotiate the bend.",
+    "text_de": "Sie nutzen während der Fahrt die Adaptive Geschwindigkeitsregelanlage (AGR). Die Geschwindigkeit ist auf 100 km/h eingestellt. Worauf müssen Sie sich vor der Kurve einstellen?",
+    "options_de": [
+      "Durch die AGR kann mein Fahrzeug nun beschleunigt werden",
+      "Ich muss die Geschwindigkeit an die Situation anpassen",
+      "Die AGR fordert mich zur Verringerung der Geschwindigkeit auf"
+    ],
+    "correctAnswers_de": [
+      "Durch die AGR kann mein Fahrzeug nun beschleunigt werden",
+      "Ich muss die Geschwindigkeit an die Situation anpassen"
+    ],
+    "explanation_de": "Die Adaptive Geschwindigkeitsregelanlage hält automatisch die von dir eingestellte Geschwindigkeit und hält gleichzeitig den korrekten Abstand zu vorausfahrenden Fahrzeugen. \nDu hast die Geschwindigkeit der AGR auf 100 km/h eingestellt. Weil das vorausfahrende Fahrzeug jetzt außer Sicht ist, wird die AGR beschleunigen. Stelle eine niedrigere Geschwindigkeit ein, um die Kurve sicher zu befahren.",
+    "text_ar": "تستخدم أثناء الرحلة نظام التحكم في السرعة التوائمي (AGR). وقد تم ضبط السرعة على 100 كلم/س. ما الذي يجب عليك توقعه قبل المنحنى؟",
+    "options_ar": [
+      "يمكن أن تزيد سرعة مركبتي الآن بسبب نظام التحكم في السرعة التوائمي (AGR)",
+      "يجب أن أوائم السرعة بضبطها حسب الموقف",
+      "يطلب مني نظام التحكم في السرعة التوائمي (AGR) تقليل السرعة"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن تزيد سرعة مركبتي الآن بسبب نظام التحكم في السرعة التوائمي (AGR)",
+      "يجب أن أوائم السرعة بضبطها حسب الموقف"
+    ],
+    "explanation_ar": "يحتفظ نظام التحكم في السرعة التكيفية تلقائيًا بالسرعة التي تحددها وفي الوقت نفسه يحافظ على المسافة الصحيحة من المركبات في المقدمة.\nلقد حددت سرعة AGR إلى 100 كم/ساعة. لأن السيارة الأمامية الآن بعيدة عن الأنظار ، سوف تتسارع AGR. اضبط سرعة أقل لدفع المنحنى بأمان."
+  },
+  {
+    "id": "2.7.06-119",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the function of your vehicle’s emergency brake assist?",
+    "options": [
+      "- issues warnings about the immediate risk of a rear-end collision",
+      "- can reduce the risk of injury in the event of an unavoidable collision",
+      "- brakes the speed of my vehicle if the event I accidentally overrun the traffic lane boundary"
+    ],
+    "correctAnswers": [
+      "- issues warnings about the immediate risk of a rear-end collision",
+      "- can reduce the risk of injury in the event of an unavoidable collision"
+    ],
+    "explanation": "An emergency brake assist is a safety system for motor vehicles that warns you of a collision in critical situations. It also supports emergency braking if a collision is detected by increasing the brake pressure and thus reducing the collision speed.",
+    "text_de": "Welche Funktion erfüllt der Notbremsassistent?",
+    "options_de": [
+      "- warnt vor der unmittelbaren Gefahr eines Auffahrunfalls",
+      "- kann bei einer unvermeidbaren Kollision das Verletzungsrisiko reduzieren",
+      "- bremst mein Fahrzeug beim versehentlichen Überfahren der Fahrbahnbegrenzung ab"
+    ],
+    "correctAnswers_de": [
+      "- warnt vor der unmittelbaren Gefahr eines Auffahrunfalls",
+      "- kann bei einer unvermeidbaren Kollision das Verletzungsrisiko reduzieren"
+    ],
+    "explanation_de": "Ein Notbremsassistent ist ein Sicherheitssystem für Kraftfahrzeuge, das dich in kritischen Situationen vor einer Kollision warnt. Außerdem unterstützt er die Notbremsung, wenn eine Kollision erkennt, indem er den Bremsdruck verstärkt und somit die Kollisionsgeschwindigkeit herabsetzt.",
+    "text_ar": "ما الوظيفة التي يقوم بها مساعد فرملة الطوارئ؟",
+    "options_ar": [
+      "- يحذر من الخطر الوشيك اللناجم عن الاصطدام الخلفي",
+      "- يمكن أن يقلل من خطر الإصابة في حالة حدوث تصادم لا يمكن تفاديه",
+      "- يقوم بفرملة مركبتي إذا قمت بالقيادة عن طريق الخطأ فوق حاجز الطريق"
+    ],
+    "correctAnswers_ar": [
+      "- يحذر من الخطر الوشيك اللناجم عن الاصطدام الخلفي",
+      "- يمكن أن يقلل من خطر الإصابة في حالة حدوث تصادم لا يمكن تفاديه"
+    ],
+    "explanation_ar": "مساعد الفرامل الطارئ هو نظام أمان للسيارات التي تحذرك في المواقف الحرجة للتصادم. كما يدعم الكبح في حالات الطوارئ عندما يتعرف الاصطدام من خلال تعزيز ضغط الكبح وبالتالي تقليل سرعة التصادم."
+  },
+  {
+    "id": "2.7.06-202",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D",
+      "C1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What happens when the retarders are engaged and the service brake is applied?",
+    "options": [
+      "The wheels of the driven axle(s) brake more strongly",
+      "The retarders are automatically switched off",
+      "The front wheels do not brake"
+    ],
+    "correctAnswers": [
+      "The wheels of the driven axle(s) brake more strongly"
+    ],
+    "explanation": "When the service brake is applied with switched permanent brake, the following happens: The wheels of the driving axle (s) can be braked more sharply.",
+    "text_de": "Was geschieht, wenn bei eingeschalteter Dauerbremse die Betriebsbremse betätigt wird?",
+    "options_de": [
+      "Die Räder der Antriebsachse(n) werden stärker abgebremst",
+      "Die Dauerbremse wird automatisch abgeschaltet",
+      "Die Vorderräder werden nicht abgebremst"
+    ],
+    "correctAnswers_de": [
+      "Die Räder der Antriebsachse(n) werden stärker abgebremst"
+    ],
+    "explanation_de": "Wenn bei eingeschalteter Dauerbremse die Betriebsbremse betätigt wird, passiert folgendes: Die Räder der Antriebsachse(n) werden stärker abgebremst.",
+    "text_ar": "ماذا يحدث عند تشغيل الفرامل التشغيلية أثناء عمل الفرامل المستمرة؟",
+    "options_ar": [
+      "يتم تخفيف سرعة المحورالدافع (المحاور الدافعة) بشكل أقوى",
+      "يتم إيقاف تشغيل الفرامل المستمرة بشكل آلي",
+      "لن يتم تخفيف سرعة العجلات الأمامية"
+    ],
+    "correctAnswers_ar": [
+      "يتم تخفيف سرعة المحورالدافع (المحاور الدافعة) بشكل أقوى"
+    ],
+    "explanation_ar": "عند تطبيق الفرامل الخدمة مع الفرامل دائمة تحول، يحدث ما يلي: العجلات من محور القيادة (ق) يمكن فرمل بشكل أكثر حدة. - When the service brake is applied with switched permanent brake, the following happens: The wheels of the driving axle (s) can be braked more sharply. - Wenn bei eingeschalteter Dauerbremse die Betriebsbremse betätigt wird, passiert folgendes: Die Räder der Antriebsachse(n) werden stärker abgebremst."
+  },
+  {
+    "id": "2.7.06-203",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D",
+      "C1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the advantages of the speed control (cruise control) when driving a motor vehicle?",
+    "options": [
+      "Fuel saving due to more uniform style of driving",
+      "Ease of acceleration",
+      "Precise compliance with speed restrictions"
+    ],
+    "correctAnswers": [
+      "Fuel saving due to more uniform style of driving",
+      "Ease of acceleration",
+      "Precise compliance with speed restrictions"
+    ],
+    "explanation": "Advantages in a cruise control are relief during acceleration, fuel economy through more consistent driving style and also precise adherence to speed limits.",
+    "text_de": "Welche Vorteile bietet der Geschwindigkeitsregler (Tempomat) beim Fahren eines Kraftfahrzeuges?",
+    "options_de": [
+      "Kraftstoffeinsparung durch gleichmäßigere Fahrweise",
+      "Entlastung beim Gasgeben",
+      "Genaue Einhaltung von Geschwindigkeitsbeschränkungen"
+    ],
+    "correctAnswers_de": [
+      "Kraftstoffeinsparung durch gleichmäßigere Fahrweise",
+      "Entlastung beim Gasgeben",
+      "Genaue Einhaltung von Geschwindigkeitsbeschränkungen"
+    ],
+    "explanation_de": "Vorteile bei einem Tempomat sind Entlastung beim Gasgeben, Kraftstoffeinsparung durch gleichmäßigere Fahrweise und auch genaue Einhaltung von Geschwindigkeitsbeschränkungen.",
+    "text_ar": "ما هي ميزات معدِّل السرعة (مثبّت السرعة) عند القيادة؟",
+    "options_ar": [
+      "التوفير في استهلاك الوقود من خلال القيادة بتساوي",
+      "تخفيف عبئ الضغط على دواسة الوقود",
+      "المحافظة الدقيقة على تحديدات السرعة"
+    ],
+    "correctAnswers_ar": [
+      "التوفير في استهلاك الوقود من خلال القيادة بتساوي",
+      "تخفيف عبئ الضغط على دواسة الوقود",
+      "المحافظة الدقيقة على تحديدات السرعة"
+    ],
+    "explanation_ar": "مزايا في نظام تثبيت السرعة هي الإغاثة أثناء التسارع، والاقتصاد في استهلاك الوقود من خلال أسلوب القيادة أكثر اتساقا والالتزام أيضا دقيق لحدود السرعة. - Advantages in a cruise control are relief during acceleration, fuel economy through more consistent driving style and also precise adherence to speed limits. - Vorteile bei einem Tempomat sind Entlastung beim Gasgeben, Kraftstoffeinsparung durch gleichmäßigere Fahrweise und auch genaue Einhaltung von Geschwindigkeitsbeschränkungen."
+  },
+  {
+    "id": "2.7.06-206",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D",
+      "C1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When should the speed control (cruise control) be used?",
+    "options": [
+      "When traffic conditions allow you to drive at a constant speed",
+      "Only on upward or downward slopes",
+      "Only at high speeds"
+    ],
+    "correctAnswers": [
+      "When traffic conditions allow you to drive at a constant speed"
+    ],
+    "explanation": "Cruise control should be used if the traffic conditions permit a constant speed.",
+    "text_de": "Wann sollte der Geschwindigkeitsregler (Tempomat) benutzt werden?",
+    "options_de": [
+      "Wenn die Verkehrsverhältnisse eine gleichbleibende Geschwindigkeit zulassen",
+      "Nur in Steigungen oder Gefällen",
+      "Nur bei hohen Fahrgeschwindigkeiten"
+    ],
+    "correctAnswers_de": [
+      "Wenn die Verkehrsverhältnisse eine gleichbleibende Geschwindigkeit zulassen"
+    ],
+    "explanation_de": "Ein Tempomat sollte dann benutzt werden, wenn die Verkehrsverhältnisse eine gleich bleibende Geschwindigkeit zulassen.",
+    "text_ar": "متى ينبغي استخدام معدّل السرعة (مثبّت السرعة)؟",
+    "options_ar": [
+      "عندما تسمح طبيعة الحركة المرورية باستخدام سرعة ثابتة",
+      "فقط في المنحدرات أو الإرتفاعات",
+      "فقط في السرعات العالية"
+    ],
+    "correctAnswers_ar": [
+      "عندما تسمح طبيعة الحركة المرورية باستخدام سرعة ثابتة"
+    ],
+    "explanation_ar": "وينبغي استخدام نظام تثبيت السرعة إذا سمحت ظروف حركة المرور بسرعة ثابتة. - Cruise control should be used if the traffic conditions permit a constant speed. - Ein Tempomat sollte dann benutzt werden, wenn die Verkehrsverhältnisse eine gleich bleibende Geschwindigkeit zulassen."
+  },
+  {
+    "id": "2.7.06-208",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is understood by a braking system with an automatic load-dependent braking-force regulator (ALB)?",
+    "options": [
+      "The braking force is automatically regulated according to the load on the axles",
+      "When fully braking on a slippery roadway, locking of the wheels is automatically prevented",
+      "On setting off, wheelspin is prevented"
+    ],
+    "correctAnswers": [
+      "The braking force is automatically regulated according to the load on the axles"
+    ],
+    "explanation": "Among ALB (automatically loads dependent braking force control), it is understood that the braking force is controlled automatically according to the load on the axles. This is very useful at different loads.",
+    "text_de": "Was ist unter automatisch-lastabhängiger Bremskraftregelung (ALB) zu verstehen?",
+    "options_de": [
+      "Die Bremskraft wird entsprechend der Belastung der Achsen automatisch geregelt",
+      "Das Blockieren der Räder wird bei einer Vollbremsung auf glatter Fahrbahn automatisch verhindert",
+      "Das Durchdrehen der Antriebsräder wird beim Anfahren verhindert"
+    ],
+    "correctAnswers_de": [
+      "Die Bremskraft wird entsprechend der Belastung der Achsen automatisch geregelt"
+    ],
+    "explanation_de": "Unter ALB (automatisch-lasten Abhängige Bremskraftregelung) versteht man, dass die Bremskraft entsprechend der Belastung der Achsen automatisch geregelt wird. Das ist bei unterschiedlichen Lasten sehr nützlich.",
+    "text_ar": "ما المقصود بمنظم قوة الفرملة الآلي المعتمد على الحمل (ALB)؟",
+    "options_ar": [
+      "سيتم تعديل قوة الفرملة آلياً بما يتوافق مع حمولة المحاور",
+      "سيتم آلياً تجنب انغلاق العجلات خلال الفرملة بشكل كامل على طريق زلق",
+      "إعاقة الدوران المفرط للعجلات الدافعة في مكانها عند الإنطلاق"
+    ],
+    "correctAnswers_ar": [
+      "سيتم تعديل قوة الفرملة آلياً بما يتوافق مع حمولة المحاور"
+    ],
+    "explanation_ar": "بين ALB (يحمل تلقائيا تعتمد سيطرة قوة الكبح)، ومن المعلوم أن قوة الكبح يتم التحكم تلقائيا وفقا للحمولة على المحاور. وهذا مفيد جدا في الأحمال المختلفة. - Among ALB (automatically loads dependent braking force control), it is understood that the braking force is controlled automatically according to the load on the axles. This is very useful at different loads. - Unter ALB (automatisch-lasten Abhängige Bremskraftregelung) versteht man, dass die Bremskraft entsprechend der Belastung der Achsen automatisch geregelt wird. Das ist bei unterschiedlichen Lasten sehr nützlich."
+  },
+  {
+    "id": "2.7.06-209",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The rear wheels of an unloaded vehicle equipped with an automatic load-dependent braking force regulator (ALB) lock each time the brakes are strongly applied. What can be the cause?",
+    "options": [
+      "ALB is defect or wrongly adjusted",
+      "Several spring leaves on the rear axle have broken",
+      "Strong fading of the brakes"
+    ],
+    "correctAnswers": [
+      "ALB is defect or wrongly adjusted",
+      "Several spring leaves on the rear axle have broken"
+    ],
+    "explanation": "The causes can defective or incorrectly set ALB be, or the breaking of several spring blades of the rear axle.",
+    "text_de": "Die Hinterräder eines mit einer automatisch-lastabhängigen Bremskraftregelung (ALB) ausgerüsteten Fahrzeugs, das unbeladen ist, blockieren bei jeder stärkeren Bremsung. Welche Ursache kann das haben?",
+    "options_de": [
+      "Defekte oder falsch eingestellte ALB",
+      "Bruch mehrerer Federblätter an der Hinterachse",
+      "Starkes Bremsfading"
+    ],
+    "correctAnswers_de": [
+      "Defekte oder falsch eingestellte ALB",
+      "Bruch mehrerer Federblätter an der Hinterachse"
+    ],
+    "explanation_de": "Die Ursachen können defekte oder ein falsch eingestelltes ALB sein,  oder auch der Bruch mehrerer Federblätter der Hinterachse.",
+    "text_ar": "يتم إيقاف العجلات الخلفية لمركبة خاوية من الحمولة ومزودة بمنظم قوة الفرملة الآلي المعتمد على الحمل (ALB) عند كل فرملة قوية نوعا ما. ما قد تكون أسباب ذلك؟",
+    "options_ar": [
+      "(ALB) معطل أو تم ضبطه بطريقة خاطئة",
+      "انكسار عدة رقائق زنبركية (صفيحة النابض) عند المحور الخلفي",
+      "خفوت فرملي شديد"
+    ],
+    "correctAnswers_ar": [
+      "(ALB) معطل أو تم ضبطه بطريقة خاطئة",
+      "انكسار عدة رقائق زنبركية (صفيحة النابض) عند المحور الخلفي"
+    ],
+    "explanation_ar": "يمكن أن الأسباب المعيبة أو غير صحيح تعيين ALB يكون، أو كسر عدة شفرات ربيع المحور الخلفي. - The causes can defective or incorrectly set ALB be, or the breaking of several spring blades of the rear axle. - Die Ursachen können defekte oder ein falsch eingestelltes ALB sein,  oder auch der Bruch mehrerer Federblätter der Hinterachse."
+  },
+  {
+    "id": "2.7.06-210",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How does the effect of automatic load-dependent braking-force regulators (ALB) and automatic anti-locking devices (ABS) differ?",
+    "options": [
+      "An anti-locking device (ABS) prevents the wheels from locking irrespective of the weight and the condition of the roadway",
+      "An automatic load-dependent braking-force regulator (ALB) automatically adjusts the braking force to the axle load",
+      "An automatic load-dependent braking-force regulator (ALB) automatically adjusts the braking force to the condition of the roadway"
+    ],
+    "correctAnswers": [
+      "An anti-locking device (ABS) prevents the wheels from locking irrespective of the weight and the condition of the roadway",
+      "An automatic load-dependent braking-force regulator (ALB) automatically adjusts the braking force to the axle load"
+    ],
+    "explanation": "When ABS brakes automatically preventing the wheels from locking. For ALB, the braking force of the axle load automatically adjusts. Automatically adjusting the braking force at the road condition is irrelevant.",
+    "text_de": "Wie unterscheiden sich automatisch-lastabhängige Bremskraftregelung (ALB) und Antiblockiersystem (ABS) in ihrer Wirkung?",
+    "options_de": [
+      "ABS verhindert beim Bremsen unabhängig von Gewicht und Fahrbahnzustand automatisch das Blockieren der Räder",
+      "ALB passt die Bremskraft automatisch der Achslast an",
+      "ALB passt die Bremskraft automatisch dem Fahrbahnzustand an"
+    ],
+    "correctAnswers_de": [
+      "ABS verhindert beim Bremsen unabhängig von Gewicht und Fahrbahnzustand automatisch das Blockieren der Räder",
+      "ALB passt die Bremskraft automatisch der Achslast an"
+    ],
+    "explanation_de": "Beim ABS verhindern die Bremsen automatisch die Blockierung der Räder. Bei ALB passt sich die Bremskraft der Achslast automatisch an. Die automatische Anpassung der Bremskraft beim Fahrbahnzustand ist irrelevant.",
+    "text_ar": "كيف يختلف تأثير منظم قوة الفرملة الآلي المعتمد على الحمل (ALB) عن تأثير نظام منع غلق العجلات (ABS)؟",
+    "options_ar": [
+      "نظام (ABS) يمنع غلق العجلات آلياً عند الفرملة بغض النظر عن الوزن وحالة الطريق",
+      "يغير (ALB) قوة الفرملة آلياً بما يتوافق مع حمل المحور",
+      "يغير (ALB) قوة الفرملة آلياً بما يتوافق مع حالة الطريق"
+    ],
+    "correctAnswers_ar": [
+      "نظام (ABS) يمنع غلق العجلات آلياً عند الفرملة بغض النظر عن الوزن وحالة الطريق",
+      "يغير (ALB) قوة الفرملة آلياً بما يتوافق مع حمل المحور"
+    ],
+    "explanation_ar": "عندما ABS فرامل منع العجلات تلقائيا من تأمين. لALB، قوة الكبح من الحمولة المحورية يضبط تلقائيا. ضبط تلقائيا إلى قوة الكبح في حالة الطريق غير ذي صلة. - When ABS brakes automatically preventing the wheels from locking. For ALB, the braking force of the axle load automatically adjusts. Automatically adjusting the braking force at the road condition is irrelevant. - Beim ABS verhindern die Bremsen automatisch die Blockierung der Räder. Bei ALB passt sich die Bremskraft der Achslast automatisch an. Die automatische Anpassung der Bremskraft beim Fahrbahnzustand ist irrelevant."
+  },
+  {
+    "id": "2.7.06-211",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which brakes are not subject to significant wear?",
+    "options": [
+      "Exhaust brake",
+      "Retarder (eddy current brake, hydrodynamic brake)",
+      "Air brake system"
+    ],
+    "correctAnswers": [
+      "Exhaust brake",
+      "Retarder (eddy current brake, hydrodynamic brake)"
+    ],
+    "explanation": "Without significant wear the retarder (eddy-current brake) working the lock.",
+    "text_de": "Welche Bremsen arbeiten ohne nennenswerten Verschleiß?",
+    "options_de": [
+      "Motorbremse",
+      "Retarder (Wirbelstrombremse, Strömungsbremse)",
+      "Druckluftbremsanlage"
+    ],
+    "correctAnswers_de": [
+      "Motorbremse",
+      "Retarder (Wirbelstrombremse, Strömungsbremse)"
+    ],
+    "explanation_de": "Ohne nennenswerten Verschleiß arbeiten die Retarder (Wirbelstrombremse, Strömungsbremse) & die Motorbremse.",
+    "text_ar": "ما هي الفرامل التي تعمل دون تآكل يُذكر؟",
+    "options_ar": [
+      "فرامل المحرك",
+      "مُقاصر (فرامل التيار الدوامي، فرامل هيدرولية)",
+      "نظام فرامل ضغط الهواء"
+    ],
+    "correctAnswers_ar": [
+      "فرامل المحرك",
+      "مُقاصر (فرامل التيار الدوامي، فرامل هيدرولية)"
+    ],
+    "explanation_ar": "دون ارتداء كبيرة على (الفرامل إيدي الحالي) مثبط العمل القفل. - Without significant wear the retarder (eddy-current brake) working the lock. - Ohne nennenswerten Verschleiß arbeiten die Retarder (Wirbelstrombremse, Strömungsbremse) & die Motorbremse."
+  },
+  {
+    "id": "2.7.06-213",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What produces the braking action in a spring-loaded brake cylinder?",
+    "options": [
+      "The spring power",
+      "The incoming compressed air",
+      "The force applied by the driver"
+    ],
+    "correctAnswers": [
+      "The spring power"
+    ],
+    "explanation": "The spring-loaded brake is effected by the spring force. Here, the spring is vented.",
+    "text_de": "Wodurch wird bei einer Federspeicher-Bremse die Bremsung bewirkt?",
+    "options_de": [
+      "Durch Federkraft",
+      "Durch einströmende Druckluft",
+      "Durch die Betätigungskraft des Fahrers"
+    ],
+    "correctAnswers_de": [
+      "Durch Federkraft"
+    ],
+    "explanation_de": "Die Federspeicher-Bremse wird durch die Federkraft bewirkt. Dabei wird der Federspeicher entlüftet.",
+    "text_ar": "كيف ينشأ التأثير المفرمل لدى فرامل الخازن النابضي (الفرامل بالنوابض)؟",
+    "options_ar": [
+      "من خلال قوة توتر النابض (قوة الياي)",
+      "من خلال تدفق الهواء المضغوط",
+      "من خلال قوة فرملة السائق"
+    ],
+    "correctAnswers_ar": [
+      "من خلال قوة توتر النابض (قوة الياي)"
+    ],
+    "explanation_ar": "وتنفذ الفرامل بنابض من قبل قوة فصل الربيع. هنا، هو تنفيس الربيع. - The spring-loaded brake is effected by the spring force. Here, the spring is vented. - Die Federspeicher-Bremse wird durch die Federkraft bewirkt. Dabei wird der Federspeicher entlüftet."
+  },
+  {
+    "id": "2.7.06-214",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How does a spring-loaded brake system work?",
+    "options": [
+      "When the handbrake valve is activated, the spring-loaded brake cylinder is purged of air. The spring power thus activates the brakes",
+      "When the handbrake valve is activated, compressed air flows into the spring-loaded brake cylinder. The compressed air thus activates the brakes",
+      "When the brake pedal is applied at standstill, compressed air flows into the spring-loaded brake cylinder. The compressed air thus activates the brakes"
+    ],
+    "correctAnswers": [
+      "When the handbrake valve is activated, the spring-loaded brake cylinder is purged of air. The spring power thus activates the brakes"
+    ],
+    "explanation": "When operating the hand brake valve, the spring-loaded brake cylinder is vented and thereby effects by the resilience of the braking. Because of the safety, the spring-loaded brake more without pressure.",
+    "text_de": "Wie funktioniert die Federspeicher-Bremse?",
+    "options_de": [
+      "Beim Betätigen des Handbremsventils wird der Federspeicher-Bremszylinder entlüftet. Dabei bewirkt die Federkraft die Bremsung",
+      "Beim Betätigen des Handbremsventils strömt Druckluft in den Federspeicher-Bremszylinder. Dabei bewirkt die Druckluft die Bremsung",
+      "Beim Betätigen des Bremspedals im Stand strömt Druckluft in den Federspeicher-Bremszylinder. Dabei bewirkt die Druckluft die Bremsung"
+    ],
+    "correctAnswers_de": [
+      "Beim Betätigen des Handbremsventils wird der Federspeicher-Bremszylinder entlüftet. Dabei bewirkt die Federkraft die Bremsung"
+    ],
+    "explanation_de": "Beim Betätigen des Handbremsventils wird der Federspeicher-brems Zylinder entlüftet und bewirkt dabei durch die Federkraft die Bremsung. Wegen der Sicherheit wirk die Federspeicher-Bremse ohne Druck.",
+    "text_ar": "كيف تعمل فرامل الخازن النابضي (الفرامل بالنوابض)؟",
+    "options_ar": [
+      "يتسرب الهواء من أسطوانة فرملة الخازن النابضي من خلال تشغيل صمام فرامل اليد وهكذا تؤدي قوة توتر النابض إلى نشوء الفرملة",
+      "يتدفق الهواء المضغوط إلى داخل أسطوانة فرملة الخازن النابضي من خلال تشغيل صمام فرامل اليد وهكذا يؤدي الهواء المضغوط إلى نشوء الفرملة",
+      "يتدفق الهواء المضغوط إلى داخل أسطوانة فرملة الخازن النابضي من خلال الدوس على دواسة الفرامل خلال الوقوف وهكذا يؤدي الهواء المضغوط إلى نشوء الفرملة"
+    ],
+    "correctAnswers_ar": [
+      "يتسرب الهواء من أسطوانة فرملة الخازن النابضي من خلال تشغيل صمام فرامل اليد وهكذا تؤدي قوة توتر النابض إلى نشوء الفرملة"
+    ],
+    "explanation_ar": "عند تشغيل الفرامل صمام جهة، وتنفيس اسطوانة الفرامل بنابض وبالتالي الآثار التي كتبها صمود الكبح. ونظرا للسلامة، وبنابض الفرامل أكثر من دون ضغوط. - When operating the hand brake valve, the spring-loaded brake cylinder is vented and thereby effects by the resilience of the braking. Because of the safety, the spring-loaded brake more without pressure. - Beim Betätigen des Handbremsventils wird der Federspeicher-brems Zylinder entlüftet und bewirkt dabei durch die Federkraft die Bremsung. Wegen der Sicherheit wirk die Federspeicher-Bremse ohne Druck."
+  },
+  {
+    "id": "2.7.06-215",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The spring-loaded brake has been applied on a truck which has broken down with engine failure. The air supply is exhausted. What effect does this have?",
+    "options": [
+      "The spring-loaded brake does not react to activation of the handbrake valve",
+      "To enable the vehicle to be towed away, the spring-loaded brake must be released by the emergency release device",
+      "The spring-loads must be removed before the vehicle can be towed"
+    ],
+    "correctAnswers": [
+      "The spring-loaded brake does not react to activation of the handbrake valve",
+      "To enable the vehicle to be towed away, the spring-loaded brake must be released by the emergency release device"
+    ],
+    "explanation": "If you want your vehicle towed, must be the spring-loaded brake is released with the auxiliary device. Another effect of the exhausted air pressure, the spring-loaded brake does not respond to press the hand brake valve. The spring-loaded brake must not be replaced in order to be towed.",
+    "text_de": "Bei einem wegen Motorschaden liegen gebliebenen Kraftfahrzeug ist die Federspeicher-Bremse eingelegt. Der Luftvorrat ist erschöpft. Wie wirkt sich das aus?",
+    "options_de": [
+      "Die Federspeicher-Bremse reagiert nicht auf das Betätigen des Handbremsventils",
+      "Um das Fahrzeug abschleppen zu können, muss die Federspeicher-Bremse mit der Hilfslöseeinrichtung gelöst werden",
+      "Um das Fahrzeug abschleppen zu können, müssen die Federspeicher ausgebaut werden"
+    ],
+    "correctAnswers_de": [
+      "Die Federspeicher-Bremse reagiert nicht auf das Betätigen des Handbremsventils",
+      "Um das Fahrzeug abschleppen zu können, muss die Federspeicher-Bremse mit der Hilfslöseeinrichtung gelöst werden"
+    ],
+    "explanation_de": "Wenn du dein Fahrzeug abschleppen lassen möchtest, muss die Federspeicher-Bremse mit der Hilfseinrichtung gelöst werden. Eine weitere Wirkung des erschöpften Luftdruckes ist, die Federspeicher-Bremse reagiert nicht auf das betätigen des Handbremsventils. Die Federspeicher-Bremse muss nicht ausgetauscht werden, um abgeschleppt zu werden.",
+    "text_ar": "تم تفعيل فرامل الخازن النابضي (الفرامل بالنوابض) لدى مركبة واقفة نتيجة أضرار في المحرك واستنفذ مخزون الهواء. ما تأثير ذلك؟",
+    "options_ar": [
+      "لا تتجاوب فرامل الخازن النابضي (الفرامل بالنوابض) مع تفعيل فرامل اليد",
+      "يجب حل (إيقاف عمل) فرامل الخازن النابضي (الفرامل بالنوابض) من خلال نظام الحل المساعد ليكون من الممكن قطر المركبة",
+      "يجب فك واستخراج فرامل الخازن النابضي (الفرامل بالنوابض) ليكون من الممكن قطر المركبة"
+    ],
+    "correctAnswers_ar": [
+      "لا تتجاوب فرامل الخازن النابضي (الفرامل بالنوابض) مع تفعيل فرامل اليد",
+      "يجب حل (إيقاف عمل) فرامل الخازن النابضي (الفرامل بالنوابض) من خلال نظام الحل المساعد ليكون من الممكن قطر المركبة"
+    ],
+    "explanation_ar": "إذا كنت تريد سيارتك سحبها، يجب أن يكون يتم تحرير الفرامل بنابض مع الجهاز المساعد. تأثير آخر للضغط الهواء استنفدت، الفرامل الربيع تحميل لا يستجيب للضغط على صمام فرامل اليد. يجب أن لا يتم استبدال الفرامل بنابض من أجل سحبها. - If you want your vehicle towed, must be the spring-loaded brake is released with the auxiliary device. Another effect of the exhausted air pressure, the spring-loaded brake does not respond to press the hand brake valve. The spring-loaded brake must not be replaced in order to be towed. - Wenn du dein Fahrzeug abschleppen lassen möchtest, muss die Federspeicher-Bremse mit der Hilfseinrichtung gelöst werden. Eine weitere Wirkung des erschöpften Luftdruckes ist, die Federspeicher-Bremse reagiert nicht auf das betätigen des Handbremsventils. Die Federspeicher-Bremse muss nicht ausgetauscht werden, um abgeschleppt zu werden."
+  },
+  {
+    "id": "2.7.06-216",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What kind of emergency release devices exist for spring-loaded brake cylinders?",
+    "options": [
+      "Pneumatic",
+      "Mechanical",
+      "Automatic"
+    ],
+    "correctAnswers": [
+      "Pneumatic",
+      "Mechanical"
+    ],
+    "explanation": "There are both mechanical and pneumatic auxiliary equipment for spring brake cylinders.",
+    "text_de": "Welche Hilfslöseeinrichtungen für Federspeicher-Bremszylinder gibt es?",
+    "options_de": [
+      "Pneumatische",
+      "Mechanische",
+      "Automatische"
+    ],
+    "correctAnswers_de": [
+      "Pneumatische",
+      "Mechanische"
+    ],
+    "explanation_de": "Es gibt sowohl mechanische als auch pneumatische Hilfseinrichtungen für Federspeicher-Bremszylinder.",
+    "text_ar": "ما هي الأنظمة المساعدة لفك أسطوانة فرامل الخازن النابضي؟",
+    "options_ar": [
+      "الهوائية",
+      "الميكانيكية",
+      "الآلية"
+    ],
+    "correctAnswers_ar": [
+      "الهوائية",
+      "الميكانيكية"
+    ],
+    "explanation_ar": "هناك على حد سواء الميكانيكية والهوائية المعدات المساعدة للاسطوانات الفرامل الربيع. - There are both mechanical and pneumatic auxiliary equipment for spring brake cylinders. - Es gibt sowohl mechanische als auch pneumatische Hilfseinrichtungen für Federspeicher-Bremszylinder."
+  },
+  {
+    "id": "2.7.06-217",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "D",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a bus equipped with a bus-stop brake. When are you allowed to use the bus-stop brake?",
+    "options": [
+      "When stopping at bus stops",
+      "Instead of the parking brake, when parking the bus",
+      "When braking on a steep downhill slope"
+    ],
+    "correctAnswers": [
+      "When stopping at bus stops"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie fahren einen Bus, der mit einer Haltestellenbremse ausgerüstet ist. Wann dürfen Sie die Haltestellenbremse benutzen?",
+    "options_de": [
+      "Während des Haltens an Haltestellen",
+      "Beim Abstellen des Busses anstatt der Feststellbremse",
+      "Beim Abbremsen in starkem Gefälle"
+    ],
+    "correctAnswers_de": [
+      "Während des Haltens an Haltestellen"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "تقود حافلة مزودة بالفرامل المخصصة للمحطات. متى يُسمح باستخدام هذه الفرامل؟",
+    "options_ar": [
+      "عند التوقف على المحطات",
+      "عند ترك الحافلة واقفة بدلاً عن فرامل التثبيت",
+      "عند تخفيف السرعة في المنحدرات الشديدة"
+    ],
+    "correctAnswers_ar": [
+      "عند التوقف على المحطات"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.06-220",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you remember with an air brake system with air-drier?",
+    "options": [
+      "To check the water-drainage valves of the air tanks regularly to see whether the air-drier is working correctly",
+      "To service the air-drier regularly",
+      "To check the level of antifreeze in the air-drier regularly"
+    ],
+    "correctAnswers": [
+      "To check the water-drainage valves of the air tanks regularly to see whether the air-drier is working correctly",
+      "To service the air-drier regularly"
+    ],
+    "explanation": "In a pneumatic brake system with air dryer you should make sure that it is regularly maintained. The drain valves of air tanks you should regularly check the air dryer is working properly. If not, please exchange this out. They do not last forever.",
+    "text_de": "Worauf ist bei einer Druckluftbremsanlage mit Lufttrockner zu achten?",
+    "options_de": [
+      "An den Entwässerungsventilen der Luftbehälter regelmäßig kontrollieren, ob der Lufttrockner richtig arbeitet",
+      "Lufttrockner regelmäßig warten",
+      "Stand des Frostschutzmittels im Lufttrockner regelmäßig kontrollieren"
+    ],
+    "correctAnswers_de": [
+      "An den Entwässerungsventilen der Luftbehälter regelmäßig kontrollieren, ob der Lufttrockner richtig arbeitet",
+      "Lufttrockner regelmäßig warten"
+    ],
+    "explanation_de": "Bei einer Druckluftbremsanlage mit Lufttrockner solltest du darauf  achten, dass dieser regelmäßig gewartet wird. An den Entwässerungsventilen der Luftbehälter solltest du regelmäßig prüfen, ob der Lufttrockner richtig arbeitet. Wenn nicht, tausche diesen bitte aus. Sie halten nicht ewig.",
+    "text_ar": "علام يجب الانتباه لدى نظام فرملة ضغط الهواء بمجفف هواء؟",
+    "options_ar": [
+      "التحقق بانتظام من أن مجفف الهواء يعمل كما يجب من خلال صمامات إخراج الماء على خزان الهواء",
+      "صيانة مجفف الهواء بانتظام",
+      "التحقق من مستوى المادة المضادة للتجمد في مجفف الهواء بشكل منتظم"
+    ],
+    "correctAnswers_ar": [
+      "التحقق بانتظام من أن مجفف الهواء يعمل كما يجب من خلال صمامات إخراج الماء على خزان الهواء",
+      "صيانة مجفف الهواء بانتظام"
+    ],
+    "explanation_ar": "في نظام الفرامل الهوائية مع مجفف الهواء يجب عليك التأكد من أن يتم الاحتفاظ بشكل منتظم. الصمامات استنزاف خزانات الهواء يجب أن تحقق بانتظام يعمل مجفف الهواء بشكل صحيح. إن لم يكن، يرجى تبادل ذلك. أنها لا تدوم إلى الأبد. - In a pneumatic brake system with air dryer you should make sure that it is regularly maintained. The drain valves of air tanks you should regularly check the air dryer is working properly. If not, please exchange this out. They do not last forever. - Bei einer Druckluftbremsanlage mit Lufttrockner solltest du darauf  achten, dass dieser regelmäßig gewartet wird. An den Entwässerungsventilen der Luftbehälter solltest du regelmäßig prüfen, ob der Lufttrockner richtig arbeitet. Wenn nicht, tausche diesen bitte aus. Sie halten nicht ewig."
+  },
+  {
+    "id": "2.7.06-222",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When you depress the brake pedal completely, what fall in pressure in the air tank of a motor vehicle (cut-off pressure approx. 7 - 8 bar overpressure) gives no cause for concern?",
+    "options": [
+      "0.7 bar",
+      "1.2 bar",
+      "1.5 bar"
+    ],
+    "correctAnswers": [
+      "0.7 bar"
+    ],
+    "explanation": "If you are the brake pedal fully durchtrittst (cut about 7 to 8 bar pressure) is a pressure drop of 0.7 bar harmless.",
+    "text_de": "Welcher Druckabfall im Luftbehälter eines Kraftfahrzeugs ist unbedenklich, wenn Sie das Bremspedal voll durchtreten (Abschaltdruck ca. 7 bis 8 bar Überdruck)?",
+    "options_de": [
+      "0,7 bar",
+      "1,2 bar",
+      "1,5 bar"
+    ],
+    "correctAnswers_de": [
+      "0,7 bar"
+    ],
+    "explanation_de": "Wenn du das Bremspedal voll durchtrittst (Abschaltdruck ca. 7 bis 8 bar Überdruck) ist ein Druckabfall von 0,7 Bar unbedenklich.",
+    "text_ar": "ما هو انخفاض الضغط الذي لا يشكل خطراً على خزان الهواء في مركبة عند الدوس على دواسة الفرامل لأقصى درجة ممكنة (ضغط إيقاف التشغيل يعادل حوالي 7 بار لغاية 8 بار من الضغط الزائد)؟",
+    "options_ar": [
+      "0,7 بار",
+      "1,2 بار",
+      "1,5 بار"
+    ],
+    "correctAnswers_ar": [
+      "0,7 بار"
+    ],
+    "explanation_ar": "إذا كنت دواسة الفرامل تماما durchtrittst (قطع حوالي 7-8 ضغط بار) هو انخفاض ضغط 0.7 بار غير مؤذية. - If you are the brake pedal fully durchtrittst (cut about 7 to 8 bar pressure) is a pressure drop of 0.7 bar harmless. - Wenn du das Bremspedal voll durchtrittst (Abschaltdruck ca. 7 bis 8 bar Überdruck) ist ein Druckabfall von 0,7 Bar unbedenklich."
+  },
+  {
+    "id": "2.7.06-223",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the function of a multiple-circuit safety valve in an air brake system?",
+    "options": [
+      "To seal off a leaking circuit from the other circuits",
+      "To ensure the supply of compressed air to the intact circuits",
+      "To protect all the circuits of the compressed air system from excessive pressure"
+    ],
+    "correctAnswers": [
+      "To seal off a leaking circuit from the other circuits",
+      "To ensure the supply of compressed air to the intact circuits"
+    ],
+    "explanation": "A four-circuit protection valve in an air brake system, the air supply to the intact Keise safe and also has the task of concluding a leaky become county against the other circles.",
+    "text_de": "Welche Aufgabe hat ein Vierkreisschutzventil in einer Druckluftbremsanlage?",
+    "options_de": [
+      "Einen undicht gewordenen Kreis gegen die anderen Kreise abzuschließen",
+      "Die Druckluftversorgung der intakten Kreise sicherzustellen",
+      "Alle Kreise der Druckluftanlage vor zu hohem Druck zu schützen"
+    ],
+    "correctAnswers_de": [
+      "Einen undicht gewordenen Kreis gegen die anderen Kreise abzuschließen",
+      "Die Druckluftversorgung der intakten Kreise sicherzustellen"
+    ],
+    "explanation_de": "Ein Vierkreisschutzventil in einer Druckluftbremsanlage stellt die Druckluftversorgung der intakten Keise sicher und hat auch die Aufgabe einen undichten gewordenen Kreis gegen die anderen Kreise abzuschließen.",
+    "text_ar": "ما هي وظيفة صمام الحماية رباعي الدوائر في نظام فرملة ضغط الهواء؟",
+    "options_ar": [
+      "عزل الدائرة التي تعاني تسريباً عن بقية الدوائر",
+      "ضمان تزويد الدوائر السليمة بالهواء المضغوط",
+      "حماية جميع الدوائر في نظام فرملة ضغط الهواء من ضغط هواء عالي للغاية"
+    ],
+    "correctAnswers_ar": [
+      "عزل الدائرة التي تعاني تسريباً عن بقية الدوائر",
+      "ضمان تزويد الدوائر السليمة بالهواء المضغوط"
+    ],
+    "explanation_ar": "صمام حماية أربعة الدوائر في نظام فرامل الهواء، والعرض الجوي لآمنة Keise سليمة وأيضا لديه مهمة إبرام راشح تصبح مقاطعة ضد دوائر أخرى. - A four-circuit protection valve in an air brake system, the air supply to the intact Keise safe and also has the task of concluding a leaky become county against the other circles. - Ein Vierkreisschutzventil in einer Druckluftbremsanlage stellt die Druckluftversorgung der intakten Keise sicher und hat auch die Aufgabe einen undichten gewordenen Kreis gegen die anderen Kreise abzuschließen."
+  },
+  {
+    "id": "2.7.06-224",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which inspections and servicing measures are regularly required for an air compressor?",
+    "options": [
+      "Inspection of the delivery line connection",
+      "Cleaning of the intake filter and control of the fan belt",
+      "Inspection of the revolution controller"
+    ],
+    "correctAnswers": [
+      "Inspection of the delivery line connection",
+      "Cleaning of the intake filter and control of the fan belt"
+    ],
+    "explanation": "one of the regular inspection and maintenance of an air compressor: Cleaning the suction filter and control the V-belt and testing the connection of the pressure line. The control of the speed controller is not helpful.",
+    "text_de": "Welche regelmäßigen Kontroll- und Wartungsarbeiten sind an einem Luftpresser erforderlich?",
+    "options_de": [
+      "Prüfung des Anschlusses der Druckleitung",
+      "Reinigung des Ansaugfilters und Kontrolle des Keilriemens",
+      "Kontrolle des Drehzahlreglers"
+    ],
+    "correctAnswers_de": [
+      "Prüfung des Anschlusses der Druckleitung",
+      "Reinigung des Ansaugfilters und Kontrolle des Keilriemens"
+    ],
+    "explanation_de": "Zu den Regelmäßigen Kontroll- und Wartungsarbeiten eines Luftpresser gehört: Reinigung des Ansaugfilters und Kontrolle des Keilriemens und die Prüfung des Anschlusses der Druckleitung. Die Kontrolle des Drehzahlreglers ist nicht hilfreich.",
+    "text_ar": "ما هي الإجراءات الضرورية المنتظمة لفحص وصيانة ضاغط الهواء؟",
+    "options_ar": [
+      "التحقق من وصلات ناقلات الضغط",
+      "تنظيف المرشح الماص وفحص حزام ناقل الحركة",
+      "فحص مُنظّم سرعة الدوران"
+    ],
+    "correctAnswers_ar": [
+      "التحقق من وصلات ناقلات الضغط",
+      "تنظيف المرشح الماص وفحص حزام ناقل الحركة"
+    ],
+    "explanation_ar": "واحدة من عمليات تفتيش منتظمة وصيانة ضاغط الهواء: تنظيف فلتر الشفط والسيطرة على V-الحزام واختبار الاتصال من خط الضغط. السيطرة على وحدة تحكم السرعة ليست مفيدة. - one of the regular inspection and maintenance of an air compressor: Cleaning the suction filter and control the V-belt and testing the connection of the pressure line. The control of the speed controller is not helpful. - Zu den Regelmäßigen Kontroll- und Wartungsarbeiten eines Luftpresser gehört: Reinigung des Ansaugfilters und Kontrolle des Keilriemens und die Prüfung des Anschlusses der Druckleitung. Die Kontrolle des Drehzahlreglers ist nicht hilfreich."
+  },
+  {
+    "id": "2.7.06-226",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why is a pressure drop of more than 0.7 bar in the air tank of a vehicle problematic when you fully depress the brake pedal (cut-off pressure approximately 7 - 8 bar)?",
+    "options": [
+      "Because the air supply in the system drops too quickly when you brake again",
+      "Because the wheels will lock when braking fully",
+      "Because a vacuum is created in the brake system"
+    ],
+    "correctAnswers": [
+      "Because the air supply in the system drops too quickly when you brake again"
+    ],
+    "explanation": "If the pressure drop in the air tank to be higher than 0.7 bar, while the brake pedal fully durchtrittst (cut approximately 7 - 8 bar) this is problematic because the air supply drops in the system when further braking quickly.",
+    "text_de": "Warum ist ein Druckabfall über 0,7 bar im Luftbehälter eines Kraftfahrzeuges problematisch, wenn Sie das Bremspedal voll durchtreten (Abschaltdruck ca. 7 - 8 bar)?",
+    "options_de": [
+      "Weil der Luftvorrat in der Anlage bei weiteren Bremsvorgängen zu schnell abfällt",
+      "Weil die Räder bei einer Vollbremsung blockieren",
+      "Weil in der Bremsanlage ein Vakuum entsteht"
+    ],
+    "correctAnswers_de": [
+      "Weil der Luftvorrat in der Anlage bei weiteren Bremsvorgängen zu schnell abfällt"
+    ],
+    "explanation_de": "Sollte der Druckabfall im Luftbehälter höher als 0,7 bar sein, während du das Bremspedal voll durchtrittst (Abschaltdruck ca. 7 - 8 bar) ist dies problematisch, weil der Luftvorrat in der Anlage bei weiteren Bremsvorgängen zu schnell abfällt.",
+    "text_ar": "لماذا يعتبر انخفاض الضغط بمقدار 0,7 بار في خزان الهواء مشكلة عند الدوس على دواسة الفرامل لأقصى درجة ممكنة (ضغط إيقاف التشغيل يعادل حوالي 7 - 8 بار)؟",
+    "options_ar": [
+      "لأن احتياطي الهواء سيتناقص بشدة في الجهاز عند استخدام الفرامل مجدداً",
+      "لأنه سيتم إغلاق العجلات عند الفرملة التامة",
+      "بسبب تشكل تفريغ في نظام الفرامل"
+    ],
+    "correctAnswers_ar": [
+      "لأن احتياطي الهواء سيتناقص بشدة في الجهاز عند استخدام الفرامل مجدداً"
+    ],
+    "explanation_ar": "إذا كان انخفاض الضغط في خزان الهواء لتكون أعلى من 0.7 بار، في حين أن دواسة الفرامل تماما durchtrittst (قطع ما يقرب من 7-8 بار) وهذه مشكلة لأن العرض الجوي ينخفض ​​في النظام عند الكبح مزيد بسرعة. - If the pressure drop in the air tank to be higher than 0.7 bar, while the brake pedal fully durchtrittst (cut approximately 7 - 8 bar) this is problematic because the air supply drops in the system when further braking quickly. - Sollte der Druckabfall im Luftbehälter höher als 0,7 bar sein, während du das Bremspedal voll durchtrittst (Abschaltdruck ca. 7 - 8 bar) ist dies problematisch, weil der Luftvorrat in der Anlage bei weiteren Bremsvorgängen zu schnell abfällt."
+  },
+  {
+    "id": "2.7.06-227",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The braking force on the rear wheels of a vehicle with automatic load-dependent braking force regulator (ALB) fails. What can be the reason?",
+    "options": [
+      "Incorrect ALB setting",
+      "Driver has applied too much force",
+      "Supply pressure in the brake system is too high"
+    ],
+    "correctAnswers": [
+      "Incorrect ALB setting"
+    ],
+    "explanation": "This is due to the faulty ALB setting. Please check so that you can safely and continue the braking force is working again on the rear wheels.",
+    "text_de": "Bei einem Kraftfahrzeug mit einer automatisch-lastabhängigen Bremskraftregelung (ALB) fällt die Bremskraft an den Hinterrädern aus. Woran kann das liegen?",
+    "options_de": [
+      "Fehlerhafte ALB-Einstellung",
+      "Zu hohe Betätigungskraft des Fahrers",
+      "Vorratsdruck in der Bremsanlage zu hoch"
+    ],
+    "correctAnswers_de": [
+      "Fehlerhafte ALB-Einstellung"
+    ],
+    "explanation_de": "Die Ursache liegt in der fehlerhaften ALB-Einstellung. Bitte überprüfe Sie damit du sicher weiterfahren kannst und die Bremskraft an den Hinterrädern wieder funktioniert.",
+    "text_ar": "تعطلت قوة الفرملة في العجلات الخلفية لمركبة مزودة بمنظم قوة الفرملة الآلي المعتمد على الحمل (ALB). ما السبب المحتمل وراء ذلك؟",
+    "options_ar": [
+      "ضبط منظم (ALB) بطريقة خاطئة",
+      "قوة تفعيل الفرامل التي استخدمها السائق كانت أعلى من اللازم",
+      "ضغط المخزون في نظام الفرامل أعلى من اللازم"
+    ],
+    "correctAnswers_ar": [
+      "ضبط منظم (ALB) بطريقة خاطئة"
+    ],
+    "explanation_ar": "ويرجع ذلك إلى الإعداد ALB الخاطئ. يرجى مراجعة بحيث يمكنك بأمان ومواصلة قوة الكبح تعمل مرة أخرى على العجلات الخلفية. - This is due to the faulty ALB setting. Please check so that you can safely and continue the braking force is working again on the rear wheels. - Die Ursache liegt in der fehlerhaften ALB-Einstellung. Bitte überprüfe Sie damit du sicher weiterfahren kannst und die Bremskraft an den Hinterrädern wieder funktioniert."
+  },
+  {
+    "id": "2.7.06-228",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your motor vehicle is equipped with an electronic braking system (EBS). What happens in the event of a failure of the EBS?",
+    "options": [
+      "The error in the system will be indicated by an indicator light",
+      "The vehicle is braked with the assistance of the pneumatic redundancy pressure",
+      "The vehicle can now only be braked using the parking brake"
+    ],
+    "correctAnswers": [
+      "The error in the system will be indicated by an indicator light",
+      "The vehicle is braked with the assistance of the pneumatic redundancy pressure"
+    ],
+    "explanation": "In case of failure of the EBS (electronic brake system) the vehicle is braked by means of the pneumatic redundancy pressure. An indication you get when the error appears in the system by means of a warning light.",
+    "text_de": "Ihr Kraftfahrzeug verfügt über ein Elektronisches Bremssystem (EBS). Was passiert beim Ausfall des EBS?",
+    "options_de": [
+      "Der Fehler im System wird mittels Kontrollleuchte angezeigt",
+      "Das Kraftfahrzeug wird mithilfe des pneumatischen Redundanzdrucks gebremst",
+      "Das Kraftfahrzeug lässt sich nur noch mit der Feststellbremse abbremsen"
+    ],
+    "correctAnswers_de": [
+      "Der Fehler im System wird mittels Kontrollleuchte angezeigt",
+      "Das Kraftfahrzeug wird mithilfe des pneumatischen Redundanzdrucks gebremst"
+    ],
+    "explanation_de": "Beim Ausfall des EBS (Elektronisches Bremssystem) wird das Kraftfahrzeug mithilfe des pneumatischen Redundanzdrucks gebremst. Einen Hinweis darauf erhältst du, wenn der Fehler im System mittels einer Kontrollleuchte angezeigt wird.",
+    "text_ar": "تحتوي مركبتك على نظام الفرملة الإلكتروني (EBS) ماذا يحدث عند تعطل نظام الفرملة الإلكتروني؟",
+    "options_ar": [
+      "سيتم إظهار الخطأ في النظام بواسطة ضوء تحذير للمراقبة",
+      "سيتم فرملة المركبة بمساعدة الضغط البنيومتري المساعد",
+      "لن يتم فرملة المركبة إلا بفرملة التثبيت"
+    ],
+    "correctAnswers_ar": [
+      "سيتم إظهار الخطأ في النظام بواسطة ضوء تحذير للمراقبة",
+      "سيتم فرملة المركبة بمساعدة الضغط البنيومتري المساعد"
+    ],
+    "explanation_ar": "في حالة فشل EBS (نظام الفرامل الإلكترونية) وفرمل السيارة عن طريق الضغط التكرار هوائي. مؤشرا تحصل عندما يظهر الخطأ في النظام عن طريق ضوء تحذير. - In case of failure of the EBS (electronic brake system) the vehicle is braked by means of the pneumatic redundancy pressure. An indication you get when the error appears in the system by means of a warning light. - Beim Ausfall des EBS (Elektronisches Bremssystem) wird das Kraftfahrzeug mithilfe des pneumatischen Redundanzdrucks gebremst. Einen Hinweis darauf erhältst du, wenn der Fehler im System mittels einer Kontrollleuchte angezeigt wird."
+  },
+  {
+    "id": "2.7.06-229",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your motor vehicle is equipped with an electronic braking system (EBS). What does the EBS perform?",
+    "options": [
+      "Optimum coordination of braking force between the individual wheel brakes",
+      "Automatic monitoring of the braking system",
+      "Automatic braking the event of obstructions on the carriageway"
+    ],
+    "correctAnswers": [
+      "Optimum coordination of braking force between the individual wheel brakes",
+      "Automatic monitoring of the braking system"
+    ],
+    "explanation": "An EBS causes an optimal adjustment of the braking forces takes place between the individual wheel brakes. Automatic monitoring of the brake system is made by EBS.",
+    "text_de": "Ihr Kraftfahrzeug verfügt über ein Elektronisches Bremssystem (EBS). Was bewirkt das EBS?",
+    "options_de": [
+      "Eine optimale Abstimmung der Bremskräfte zwischen den einzelnen Radbremsen",
+      "Eine automatische Überwachung der Bremsanlage",
+      "Eine automatische Bremsung bei Hindernissen auf der Fahrbahn"
+    ],
+    "correctAnswers_de": [
+      "Eine optimale Abstimmung der Bremskräfte zwischen den einzelnen Radbremsen",
+      "Eine automatische Überwachung der Bremsanlage"
+    ],
+    "explanation_de": "Ein EBS bewirkt, dass eine optimale Abstimmung der Bremskräfte zwischen den einzelnen Radbremsen stattfindet. Eine automatische Überwachung der Bremsanlage erfolgt durch EBS.",
+    "text_ar": "تحتوي مركبتك على نظام الفرملة الإلكتروني (EBS) ماذا يُحدث نظام الفرملة الإلكتروني (EBS)؟",
+    "options_ar": [
+      "تحديد مثالي لقوة الفرملة بين فرامل العجلات",
+      "مراقبة أوتوماتيكية لنظام الفرامل",
+      "فرملة أوتوماتيكية عند وجود معوقات على طريق السير"
+    ],
+    "correctAnswers_ar": [
+      "تحديد مثالي لقوة الفرملة بين فرامل العجلات",
+      "مراقبة أوتوماتيكية لنظام الفرامل"
+    ],
+    "explanation_ar": "يسبب EBS تعديلا الأمثل للقوى الكبح يحدث بين فرامل العجلات الفردية. يتم الرصد الآلي لنظام الفرامل التي كتبها EBS. - An EBS causes an optimal adjustment of the braking forces takes place between the individual wheel brakes. Automatic monitoring of the brake system is made by EBS. - Ein EBS bewirkt, dass eine optimale Abstimmung der Bremskräfte zwischen den einzelnen Radbremsen stattfindet. Eine automatische Überwachung der Bremsanlage erfolgt durch EBS."
+  },
+  {
+    "id": "2.7.06-230",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What happens if the service brake is activated while the permanent brake is switched on?",
+    "options": [
+      "A stronger braking force is applied to the wheels of the drive axle(s)",
+      "The permanent brake will be switched off automatically",
+      "The wheels of the drive axle(s) will become locked"
+    ],
+    "correctAnswers": [
+      "A stronger braking force is applied to the wheels of the drive axle(s)"
+    ],
+    "explanation": "Applying the service brake when the permanent brake is on has the following effects: The wheels of the drive axles are braked more strongly and thus bring you to a standstill more quickly.",
+    "text_de": "Was geschieht, wenn bei eingeschalteter Dauerbremse die Betriebsbremse betätigt wird?",
+    "options_de": [
+      "Die Räder der Antriebsachse(n) werden stärker abgebremst",
+      "Die Dauerbremse wird automatisch abgeschaltet",
+      "Die Räder der Antriebsachse(n) werden blockieren"
+    ],
+    "correctAnswers_de": [
+      "Die Räder der Antriebsachse(n) werden stärker abgebremst"
+    ],
+    "explanation_de": "Bei eingeschalteter Dauerbremse die Betriebsbremse zu betätigen wirkt sich wie folgt aus: Die Räder der Antriebsachsen werden stärker abgebremst und bringen dich somit schneller zum stehen.",
+    "text_ar": "ماذا يحدث إن تم تفعيل فرملة التشغيل رغم أن خاصية الكبح المستمر تعمل؟",
+    "options_ar": [
+      "سيتم فرملة عجلات محرك/محركات المحور بشكل أقوى",
+      "سيتم فصل خاصية الكبح المستمر آلياً",
+      "سيتم وقف عجلات محرك/محركات المحور"
+    ],
+    "correctAnswers_ar": [
+      "سيتم فرملة عجلات محرك/محركات المحور بشكل أقوى"
+    ],
+    "explanation_ar": "للعمل يتم فيها تشغيل الفرامل الخدمة على الفرامل دائم يؤثر على النحو التالي: يتم فرمل عجلات المحور محرك أكثر حدة وتجلب لك بسرعة على التوقف."
+  },
+  {
+    "id": "2.7.06-231",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You press the brake pedal of your motor vehicle fully down. What is the maximum safe decrease of pressure in the braking system if the air tanks are full?",
+    "options": [
+      "0.7 bar",
+      "1.2 bar",
+      "1.5 bar"
+    ],
+    "correctAnswers": [
+      "0.7 bar"
+    ],
+    "explanation": "A maximum pressure drop of 0.7 bar is harmless when the air tank is completely filled.",
+    "text_de": "Sie treten das Bremspedal Ihres Kraftfahrzeugs voll durch. Welcher maximale Druckabfall in der Bremsanlage ist bei vollständig gefülltem Luftbehälter unbedenklich?",
+    "options_de": [
+      "0,7 bar",
+      "1,2 bar",
+      "1,5 bar"
+    ],
+    "correctAnswers_de": [
+      "0,7 bar"
+    ],
+    "explanation_de": "Ein maximaler Druckabfall von 0,7 Bar ist bei vollständig gefülltem Luftbehälter unbedenklich.",
+    "text_ar": "قمت بالضغط بشكل كامل على دواسة الفرامل بسيارتك. ما هو الحد الأقصى لانخفاض الضغط الذي يكون غير مؤذي إن كان خزان الهواء ممتليء تماماً؟",
+    "options_ar": [
+      "0,7 بار",
+      "1,2 بار",
+      "1,5 بار"
+    ],
+    "correctAnswers_ar": [
+      "0,7 بار"
+    ],
+    "explanation_ar": "انخفاض أقصى ضغط 0.7 بار غير مؤذية تماما شغل في خزانات الهواء."
+  },
+  {
+    "id": "2.7.06-232",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why is a decrease of pressure of more than 0.7 bar problematic in the compressed air system of a motor vehicle, if you press the brake pedal fully down one time (cut-off pressure around 10 to 13 bar)?",
+    "options": [
+      "Because the air supply decreases too quickly for additional braking manoeuvres",
+      "Because the braking action of the motor vehicle will deteriorate",
+      "Because a vacuum is created within the braking system"
+    ],
+    "correctAnswers": [
+      "Because the air supply decreases too quickly for additional braking manoeuvres",
+      "Because the braking action of the motor vehicle will deteriorate"
+    ],
+    "explanation": "If the pressure in the compressed air system of your vehicle drops by more than 0.7 bar, the air supply for further braking will drop too quickly and the braking effect of your vehicle will deteriorate.",
+    "text_de": "Warum ist ein Druckabfall über 0,7 bar in der Druckluftanlage eines Kraftfahrzeugs problematisch, wenn Sie das Bremspedal einmal voll durchtreten (Abschaltdruck etwa 10 bis 13 bar)?",
+    "options_de": [
+      "Weil der Luftvorrat für weitere Bremsvorgänge zu schnell abfällt",
+      "Weil die Bremswirkung des Kraftfahrzeugs schlechter wird",
+      "Weil in der Bremsanlage ein Vakuum entsteht"
+    ],
+    "correctAnswers_de": [
+      "Weil der Luftvorrat für weitere Bremsvorgänge zu schnell abfällt",
+      "Weil die Bremswirkung des Kraftfahrzeugs schlechter wird"
+    ],
+    "explanation_de": "Bei einem Druckabfall über 0,7 Bar in der Druckluftanlage deines Kraftfahrzeugs, fällt der Luftvorrat für weitere Bremsvorgänge zu schnell ab und die Bremswirkung deines Kfz wird schlechter.",
+    "text_ar": "لماذا يشكل انخفاض الضغط لأكثر من 0,7 بار في نظام الهواء المضغوط بالسيارة مشكلة إن قمت بالضغط مرة واحدة بشكل كامل على دواسة الفرامل (ضغط الإيقاف حوالي 10 حتى 13 بار)؟",
+    "options_ar": [
+      "لأن مخزون الهواء يُفقَد بشكلٍ سريعٍ لعمليات الفرملة الإضافية",
+      "لأن تأثير الفرملة بالسيارة يصبح أكثر سوءاً",
+      "لأنه ينشأ فراغ في نظام الفرامل"
+    ],
+    "correctAnswers_ar": [
+      "لأن مخزون الهواء يُفقَد بشكلٍ سريعٍ لعمليات الفرملة الإضافية",
+      "لأن تأثير الفرملة بالسيارة يصبح أكثر سوءاً"
+    ],
+    "explanation_ar": "في انخفاض الضغط فوق 0.7 بار في نظام هوائي سيارتك، والعرض الجوي لالكبح أكثر إلى قطرات بسرعة وتأثير الكبح من سيارتك هو أسوأ."
+  },
+  {
+    "id": "2.7.06-233",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the purpose of an automatic load-sensitive braking system (ALB)?",
+    "options": [
+      "- adjusted to the actual vehicle mass",
+      "- adjusted to the condition of the road surface",
+      "- adjusted to the vehicle speed"
+    ],
+    "correctAnswers": [
+      "- adjusted to the actual vehicle mass"
+    ],
+    "explanation": "The braking force function with ALB is adjusted to the actual vehicle mass.",
+    "text_de": "Welche Funktion hat eine automatisch-lastabhängige Bremskraftregelung (ALB)?",
+    "options_de": [
+      "- der tatsächlichen Fahrzeugmasse angepasst",
+      "- dem Fahrbahnzustand angepasst",
+      "- der Fahrzeuggeschwindigkeit angepasst"
+    ],
+    "correctAnswers_de": [
+      "- der tatsächlichen Fahrzeugmasse angepasst"
+    ],
+    "explanation_de": "Die Funktion der Bremskraft mit ALB wird der tatsächlichen Fahrzeugmasse angepasst.",
+    "text_ar": "ما هي وظيفة منظم القوة الفرملية الآلية المرتبطة بالحمل (ALB)؟",
+    "options_ar": [
+      "- يتم موائمتها مع الكتلة الفعلية للمركبة",
+      "- يتم موائمتها مع حالة طريق السير",
+      "- يتم موائمتها مع سرعة المركبة"
+    ],
+    "correctAnswers_ar": [
+      "- يتم موائمتها مع الكتلة الفعلية للمركبة"
+    ],
+    "explanation_ar": "ويتم تكييف وظيفة الفرامل مع ALB إلى كتلة السيارة الفعلية."
+  },
+  {
+    "id": "2.7.06-234",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which brake system of a motor vehicle functions without any appreciable wear?",
+    "options": [
+      "The engine brake",
+      "The retarder",
+      "The compressed air-braking system"
+    ],
+    "correctAnswers": [
+      "The engine brake",
+      "The retarder"
+    ],
+    "explanation": "The engine brake and the retarder (electrodynamic permanent brake) work without significant wear.",
+    "text_de": "Welches Bremssystem an Kraftfahrzeugen arbeitet ohne nennenswerten Verschleiß?",
+    "options_de": [
+      "Die Motorbremse",
+      "Der Retarder",
+      "Die Druckluftbremsanlage"
+    ],
+    "correctAnswers_de": [
+      "Die Motorbremse",
+      "Der Retarder"
+    ],
+    "explanation_de": "Ohne nennenswerten Verschleiß arbeiten die Motorbremse und der Retarder (elektrodynamische Dauerbremse)",
+    "text_ar": "ما هو النظام الفرملي الذي يعمل مع السيارات دون تآكل يُذكر؟",
+    "options_ar": [
+      "فرملة المحرك",
+      "المُقاصر",
+      "منظومة الفرامل البنيوماتية"
+    ],
+    "correctAnswers_ar": [
+      "فرملة المحرك",
+      "المُقاصر"
+    ],
+    "explanation_ar": "دون ارتداء ملموس، ومكابح المحرك وعمل مثبط (كهروديناميكي الفرامل مثبط)"
+  },
+  {
+    "id": "2.7.06-235",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your motor vehicle is equipped with an electronic braking system (EBS). What is the effect of the EBS?",
+    "options": [
+      "The braking distance is reduced",
+      "The braking stability is improved",
+      "The wear characteristics of the brake pads are optimised"
+    ],
+    "correctAnswers": [
+      "The braking distance is reduced",
+      "The braking stability is improved",
+      "The wear characteristics of the brake pads are optimised"
+    ],
+    "explanation": "All answers are correct. The braking distance with EBS is shortened, braking stability improves and the wear behaviour of the brake pads is optimised.",
+    "text_de": "Ihr Kraftfahrzeug verfügt über ein Elektronisches Bremssystem (EBS). Was bewirkt das EBS?",
+    "options_de": [
+      "Der Bremsweg verkürzt sich",
+      "Die Bremsstabilität verbessert sich",
+      "Das Verschleißverhalten der Bremsbeläge wird optimiert"
+    ],
+    "correctAnswers_de": [
+      "Der Bremsweg verkürzt sich",
+      "Die Bremsstabilität verbessert sich",
+      "Das Verschleißverhalten der Bremsbeläge wird optimiert"
+    ],
+    "explanation_de": "Alle Antworten sind richtig. Der Bremsweg mit EBS verkürzt sich, die Bremsstabilität verbessert sich und das Verschleiß Verhalten der Bremsbeläge wird optimiert.",
+    "text_ar": "تحتوي مركبتك على نظام الفرملة الإليكتروني (EBS) ماذا يُحدث نظام الفرملة الإليكتروني (EBS)؟",
+    "options_ar": [
+      "مسافة الفرملة تقل",
+      "يتحسن ثبات الفرملة",
+      "يتحسن نظام التآكل لبطانات الفرامل"
+    ],
+    "correctAnswers_ar": [
+      "مسافة الفرملة تقل",
+      "يتحسن ثبات الفرملة",
+      "يتحسن نظام التآكل لبطانات الفرامل"
+    ],
+    "explanation_ar": "كل الإجابات صحيحة. المسافة الكبح مع EBS يقصر تم تحسين استقرار الكبح وتحسين سلوك ارتداء الفرامل."
+  },
+  {
+    "id": "2.7.06-236",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a laden motor vehicle equipped with a manual gearbox. On a steep descent your speed is steadily increasing even though the permanent brake is activated. What should you do?",
+    "options": [
+      "I brake using the service brake and select a lower gear",
+      "I brake using the service brake and select a higher gear",
+      "I deactivate the permanent brake and solely use the service brake"
+    ],
+    "correctAnswers": [
+      "I brake using the service brake and select a lower gear"
+    ],
+    "explanation": "If your speed increases on a steep incline, brake with the service brake and shift into a lower gear in order to brake with the additional help of the engine brake.",
+    "text_de": "Sie fahren ein beladenes Kraftfahrzeug mit manuellem Schaltgetriebe. Auf einem starken Gefälle nimmt die Geschwindigkeit trotz eingeschalteter Dauerbremse kontinuierlich zu. Was sollten Sie tun?",
+    "options_de": [
+      "Ich bremse mit der Betriebsbremse ab und schalte in einen niedrigeren Gang",
+      "Ich bremse mit der Betriebsbremse ab und schalte in einen höheren Gang",
+      "Ich schalte die Dauerbremse aus und nutze nur die Betriebsbremse"
+    ],
+    "correctAnswers_de": [
+      "Ich bremse mit der Betriebsbremse ab und schalte in einen niedrigeren Gang"
+    ],
+    "explanation_de": "Wenn deine Geschwindigkeit auf einem starken Gefälle zunimmt bremse mit der Betriebsbremse ab und schalte in einen niedriegeren Gang, um mit zusätzlicher Hilfe der Motorbremse zu bremsen.",
+    "text_ar": "تقودُ مركبة مُحملة تعمل بناقل حركة يدوي. وفي منحدر قوي تزيد سرعة المركبة باستمرار بالرغم من الضغط باستمرار على الفرامل. ماذا يتعين عليك فعله؟",
+    "options_ar": [
+      "أفرمل باستخدام فرامل التشغيل وأنتقل إلى ناقل حركة أقل",
+      "أفرمل باستخدام فرامل التشغيل وأنتقل إلى ناقل حركة أعلى",
+      "أتخلى عن استخدام الفرملة المستمر وأستخدم فرامل التشغيل فقط"
+    ],
+    "correctAnswers_ar": [
+      "أفرمل باستخدام فرامل التشغيل وأنتقل إلى ناقل حركة أقل"
+    ],
+    "explanation_ar": "إذا سرعتك على زيادات حادة المنحدر الفرامل من الفرامل الخدمة وتتحول إلى انتقال niedriegeren على الفرامل مع مساعدة إضافية للمكابح المحرك."
+  },
+  {
+    "id": "2.7.06-237",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your motor vehicle is equipped with an emergency brake assist. Which is correct?",
+    "options": [
+      "- always be activated",
+      "- only be activated in heavy traffic",
+      "- never be activated on motorways"
+    ],
+    "correctAnswers": [
+      "- always be activated"
+    ],
+    "explanation": "If it is present, it should be activated. It is a great help during emergency braking.",
+    "text_de": "Ihr Kraftfahrzeug ist mit einem Notbremsassistenten ausgerüstet. Was ist richtig?",
+    "options_de": [
+      "- immer aktiviert sein",
+      "- nur bei dichtem Verkehr aktiviert sein",
+      "- nie auf Autobahnen aktiviert sein"
+    ],
+    "correctAnswers_de": [
+      "- immer aktiviert sein"
+    ],
+    "explanation_de": "Ist er vorhanden, sollte er aktiviert sein. Er stellt eine große Hilfe bei der Gefahrenbremsung dar.",
+    "text_ar": "مركبتك مزودة بمساعد فرملة الطوارئ. ما هو الصحيح؟",
+    "options_ar": [
+      "- مفعلًا بشكل مستمر",
+      "- مفعلاً في حال وجود حركة مرور كثيفة فقط",
+      "- غير مفعل أبدًا بالطريق السريع"
+    ],
+    "correctAnswers_ar": [
+      "- مفعلًا بشكل مستمر"
+    ],
+    "explanation_ar": "إذا كان موجودًا ، فيجب تنشيطه. إنها مساعدة كبيرة في الكبح في حالات الطوارئ."
+  },
+  {
+    "id": "2.7.06-238",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your motor vehicle is equipped with an emergency brake assist. Which is correct?",
+    "options": [
+      "- always be activated",
+      "- only be activated in dangerous situations",
+      "- only be activated with the onset of tiredness"
+    ],
+    "correctAnswers": [
+      "- always be activated"
+    ],
+    "explanation": "If it is present, it should be activated. It is a great help during emergency braking.",
+    "text_de": "Ihr Kraftfahrzeug ist mit einem Notbremsassistenten ausgerüstet. Was ist richtig?",
+    "options_de": [
+      "- immer aktiviert sein",
+      "- nur in Gefahrensituationen aktiviert sein",
+      "- nur bei aufkommender Müdigkeit aktiviert sein"
+    ],
+    "correctAnswers_de": [
+      "- immer aktiviert sein"
+    ],
+    "explanation_de": "Ist er vorhanden, sollte er aktiviert sein. Er stellt eine große Hilfe bei der Gefahrenbremsung dar.",
+    "text_ar": "مركبتك مزودة بمساعد فرملة الطوارئ. ما هو الصحيح؟",
+    "options_ar": [
+      "- مفعلًا بشكل مستمر",
+      "- مفعلًا فقط في حالات الخطر",
+      "- مفعلاً فقط في حال ظهور الإجهاد"
+    ],
+    "correctAnswers_ar": [
+      "- مفعلًا بشكل مستمر"
+    ],
+    "explanation_ar": "إذا كان موجودًا ، فيجب تنشيطه. إنها مساعدة كبيرة في الكبح في حالات الطوارئ."
+  },
+  {
+    "id": "2.7.06-239",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why should you use the permanent brake (retarder) of your motor vehicle?",
+    "options": [
+      "- operates without wear",
+      "- can relieve the service braking device",
+      "- can brake the vehicle to a standstill"
+    ],
+    "correctAnswers": [
+      "- operates without wear",
+      "- can relieve the service braking device"
+    ],
+    "explanation": "A continuous brake is a device that allows braking for a longer period of time and without wear, without reducing its braking power.",
+    "text_de": "Warum sollten Sie die Dauerbremse (Retarder) in Ihrem Kraftfahrzeug nutzen?",
+    "options_de": [
+      "- verschleißfrei arbeitet",
+      "- die Betriebsbremsanlage entlasten kann",
+      "- das Fahrzeug bis zum Stillstand abbremsen kann"
+    ],
+    "correctAnswers_de": [
+      "- verschleißfrei arbeitet",
+      "- die Betriebsbremsanlage entlasten kann"
+    ],
+    "explanation_de": "Eine Dauerbremse ist eine Einrichtung, die länger andauerndes und auch verschleißfreies Bremsen ermöglicht, ohne in ihrer Bremsleistung nachzulassen.",
+    "text_ar": "لماذا ينبغي عليك استخدام الفرملة المتواصلة (المُقَاصِر) في مركبتك؟",
+    "options_ar": [
+      "- تعمل بدون تآكل",
+      "- يمكن أن تخفف العبء على نظام فرملة التشغيل",
+      "- يمكن أن تفرمل المركبة حتى التوقف التام"
+    ],
+    "correctAnswers_ar": [
+      "- تعمل بدون تآكل",
+      "- يمكن أن تخفف العبء على نظام فرملة التشغيل"
+    ],
+    "explanation_ar": "المكابح المستمرة هي جهاز يسمح بالفرملة لفترة أطول وبدون اهتراء ، دون التقليل من قوة الكبح."
+  },
+  {
+    "id": "2.7.06-240",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the benefit of using adaptive cruise control (ACC) on motorways?",
+    "options": [
+      "It reduces the probability of rear-end collisions",
+      "The driver is assisted in maintaining the chosen distance",
+      "It means that the safety distance cannot be undercut"
+    ],
+    "correctAnswers": [
+      "It reduces the probability of rear-end collisions",
+      "The driver is assisted in maintaining the chosen distance"
+    ],
+    "explanation": "The driver assistance system ensures the correct safety distance to the vehicle in front.",
+    "text_de": "Welchen Vorteil hat die Nutzung einer Adaptiven Geschwindigkeitsregelanlage (AGR) auf Autobahnen?",
+    "options_de": [
+      "Die Wahrscheinlichkeit von Auffahrunfällen reduziert sich",
+      "Der Fahrer wird bei der Einhaltung des gewählten Abstands unterstützt",
+      "Die Unterschreitung des Sicherheitsabstands ist ausgeschlossen"
+    ],
+    "correctAnswers_de": [
+      "Die Wahrscheinlichkeit von Auffahrunfällen reduziert sich",
+      "Der Fahrer wird bei der Einhaltung des gewählten Abstands unterstützt"
+    ],
+    "explanation_de": "Das Fahrerassistenzsystem sorgt für den richtigen Sicherheitsabstand zum vorausfahrenden Fahrzeug.",
+    "text_ar": "ما هي فائدة استخدام منظومة التحكم التوائمية في سرعة السيارة (AGR) في الطرق السريعة؟",
+    "options_ar": [
+      "يقل احتمال وقوع حوادث الاصطدام الخلفية",
+      "يساعد هذا السائق خلال الالتزام بمسافة الأمان المطلوبة",
+      "يُستبعد بهذا إمكانية أن تقل مسافة الأمان عن المطلوب"
+    ],
+    "correctAnswers_ar": [
+      "يقل احتمال وقوع حوادث الاصطدام الخلفية",
+      "يساعد هذا السائق خلال الالتزام بمسافة الأمان المطلوبة"
+    ],
+    "explanation_ar": "يضمن نظام مساعدة السائق مسافة الأمان الصحيحة من السيارة التي أمامك."
+  },
+  {
+    "id": "2.7.06-241",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox. What is the logical thing to do so that the cruise control system can contribute to a fuel-efficient driving style?",
+    "options": [
+      "Selecting the right gear",
+      "Using the cruise control in stop-and-go traffic conditions",
+      "Accelerating in good time at long inclines"
+    ],
+    "correctAnswers": [
+      "Selecting the right gear"
+    ],
+    "explanation": "The speed must be as low as possible.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe. Welches Verhalten ist sinnvoll, damit eine Geschwindigkeitsregelanlage (Tempomat) zu einer kraftstoffsparenden Fahrweise beitragen kann?",
+    "options_de": [
+      "Das Auswählen des richtigen Ganges",
+      "Die Nutzung des Tempomaten bei Stop-and-go-Verkehr",
+      "Das rechtzeitige Beschleunigen an langen Steigungen"
+    ],
+    "correctAnswers_de": [
+      "Das Auswählen des richtigen Ganges"
+    ],
+    "explanation_de": "Die Drehzahl muss so niedrig wie möglich sein.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي. ما هو السلوك المفيد لكي يساهم نظام التحكم في السرعة (مثبت السرعة) في طريقة قيادة موفرة للوقود؟",
+    "options_ar": [
+      "اختيار المستوى المناسب في ناقل الحركة",
+      "استخدام نظام التحكم في السرعة (مُثبّت السرعة) في حركة المرور القائمة على التوقف والسير باستمرار (السير المتقطع)",
+      "التسارع المناسب أثناء صعود مرتفعات طويلة"
+    ],
+    "correctAnswers_ar": [
+      "اختيار المستوى المناسب في ناقل الحركة"
+    ],
+    "explanation_ar": "يجب أن تكون السرعة منخفضة قدر الإمكان."
+  },
+  {
+    "id": "2.7.06-242",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can cause the emergency brake assist of a vehicle to deactivate automatically?",
+    "options": [
+      "The functionality of the radar sensor is impeded due to snow",
+      "Because the position of the sensors has shifted due to collision damage",
+      "Because the adaptive cruise control (ACC) is switched on"
+    ],
+    "correctAnswers": [
+      "The functionality of the radar sensor is impeded due to snow",
+      "Because the position of the sensors has shifted due to collision damage"
+    ],
+    "explanation": "",
+    "text_de": "Aus welchem Grund kann sich der Notbremsassistent in einem Kraftfahrzeug automatisch deaktivieren?",
+    "options_de": [
+      "Weil die Funktion des Radarsensors durch Schnee beeinträchtigt ist",
+      "Weil sich die Position der Sensoren durch einen Unfallschaden verändert hat",
+      "Weil die Adaptive Geschwindigkeitsregelanlage (AGR) eingeschaltet ist"
+    ],
+    "correctAnswers_de": [
+      "Weil die Funktion des Radarsensors durch Schnee beeinträchtigt ist",
+      "Weil sich die Position der Sensoren durch einen Unfallschaden verändert hat"
+    ],
+    "explanation_de": "",
+    "text_ar": "ما الذي يمكن أن يتسبب في إلغاء تشغيل مساعد فرملة الطواريء آليًا في المركبة؟",
+    "options_ar": [
+      "بسبب تضرر وظيفة حساس الرادار جراء الجليد",
+      "بسبب تغير مكان المستشعرات جراء الضرر الناجم عن حادث",
+      "بسبب تشغيل منظومة التحكم التوائمي في سرعة السيارة (AGR)"
+    ],
+    "correctAnswers_ar": [
+      "بسبب تضرر وظيفة حساس الرادار جراء الجليد",
+      "بسبب تغير مكان المستشعرات جراء الضرر الناجم عن حادث"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.7.06-243",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your vehicle is equipped with an emergency brake assistant. What is correct?",
+    "options": [
+      "- must be switched on at a speed of more than 30 km/h",
+      "- may be switched off at high speed on the motorway",
+      "- should only be switched on in dangerous situations"
+    ],
+    "correctAnswers": [
+      "- must be switched on at a speed of more than 30 km/h"
+    ],
+    "explanation": "As a truck driver, you are obliged to keep the emergency braking assistant activated at speeds above 30 km/h, as this system helps prevent rear-end collisions and thus increases road safety.",
+    "text_de": "Ihr Kraftfahrzeug ist mit einem Notbremsassistenten ausgestattet. Was ist richtig?",
+    "options_de": [
+      "- muss bei einer Geschwindigkeit von mehr als 30 km/h eingeschaltet sein",
+      "- darf auf der Autobahn bei hoher Geschwindigkeit ausgeschaltet sein",
+      "- sollte nur in Gefahrensituationen eingeschaltet sein"
+    ],
+    "correctAnswers_de": [
+      "- muss bei einer Geschwindigkeit von mehr als 30 km/h eingeschaltet sein"
+    ],
+    "explanation_de": "Als Fahrer eines Lkw bist du verpflichtet, den Notbremsassistenten bei Geschwindigkeiten über 30 km/h aktiviert zu lassen, da dieses System dazu beiträgt , Auffahrunfälle zu verhindern und somit die Verkehrssicherheit zu erhöhen.",
+    "text_ar": "سيارتك مجهزة بمساعد مكابح الطوارئ. ما الصواب؟",
+    "options_ar": [
+      "- يجب تشغيله مع السرعة الأعلى من 30 كم/س",
+      "- يمكن إيقاف تشغيله على الطريق السريع مع السرعة العالية",
+      "- ينبغي تشغيله في حالات الخطر فقط"
+    ],
+    "correctAnswers_ar": [
+      "- يجب تشغيله مع السرعة الأعلى من 30 كم/س"
+    ],
+    "explanation_ar": "باعتبارك سائق شاحنة، يتعين عليك إبقاء مساعد مكابح الطوارئ نشطًا عند السرعات التي تزيد عن 30 كم/ساعة، حيث يساعد هذا النظام على منع الاصطدامات الخلفية وبالتالي يزيد من السلامة على الطريق."
+  },
+  {
+    "id": "2.7.06-303",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What happens to a truck and trailer combination when the spring-loaded braking system of the truck is activated?",
+    "options": [
+      "The truck is mechanically braked",
+      "The trailer is normally braked pneumatically via its service brake system",
+      "The trailer is mechanically braked"
+    ],
+    "correctAnswers": [
+      "The truck is mechanically braked",
+      "The trailer is normally braked pneumatically via its service brake system"
+    ],
+    "explanation": "If you are the spring-brake your Zugafahrzeuges einlegst in your truck, (vent) is normally the trailer brakes with compressed air through its operating system (yellow) and the towing vehicle is braked mechanically.",
+    "text_de": "Wie wirkt es sich bei einem Lastzug aus, wenn die Federspeicher-Bremse des Zugfahrzeugs eingelegt wird?",
+    "options_de": [
+      "Das Zugfahrzeug wird mechanisch gebremst",
+      "Der Anhänger wird normalerweise mit Druckluft durch seine Betriebsbremsanlage gebremst",
+      "Der Anhänger wird mechanisch gebremst"
+    ],
+    "correctAnswers_de": [
+      "Das Zugfahrzeug wird mechanisch gebremst",
+      "Der Anhänger wird normalerweise mit Druckluft durch seine Betriebsbremsanlage gebremst"
+    ],
+    "explanation_de": "Wenn du bei deinem Lastzug die Federspeicher-Bremse deines Zugafahrzeuges einlegst, (entlüften) wird der Anhänger normalerweise mit Druckluft durch seine Betriebsanlage (gelb) gebremst und das Zugfahrzeug wird mechanisch gebremst.",
+    "text_ar": "ما تأثير استخدام فرامل الخازن النابضي لقاطرة تسحب وراءها مقطورة؟",
+    "options_ar": [
+      "تتم فرملة القاطرة ميكانيكياً",
+      "تتم عادةً فرملة المقطورة بهواء مضغوط من خلال نظام الفرامل التشغيلية التابع لها",
+      "تتم فرملة المقطورة ميكانيكياً"
+    ],
+    "correctAnswers_ar": [
+      "تتم فرملة القاطرة ميكانيكياً",
+      "تتم عادةً فرملة المقطورة بهواء مضغوط من خلال نظام الفرامل التشغيلية التابع لها"
+    ],
+    "explanation_ar": "إذا كنت الفرامل الربيع Zugafahrzeuges بك einlegst في شاحنة الخاص بك، (تنفيس) هو عادة مقطورة الفرامل مع الهواء المضغوط من خلال نظام التشغيل (الصفراء) وسحب السيارة وفرمل ميكانيكيا. - If you are the spring-brake your Zugafahrzeuges einlegst in your truck, (vent) is normally the trailer brakes with compressed air through its operating system (yellow) and the towing vehicle is braked mechanically. - Wenn du bei deinem Lastzug die Federspeicher-Bremse deines Zugafahrzeuges einlegst, (entlüften) wird der Anhänger normalerweise mit Druckluft durch seine Betriebsanlage (gelb) gebremst und das Zugfahrzeug wird mechanisch gebremst."
+  },
+  {
+    "id": "2.7.06-306",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In which cases must you activate the release valve?",
+    "options": [
+      "When the air tanks are full, the brake lines are not connected and the trailer has to be moved",
+      "Before setting off, so that the air tanks of the trailer can be filled",
+      "Before setting off, so that the parking brake of the trailer can be released"
+    ],
+    "correctAnswers": [
+      "When the air tanks are full, the brake lines are not connected and the trailer has to be moved"
+    ],
+    "explanation": "The release valve you need to press when the trailer with filled air tanks and disconnected brake lines should be ranked. It opens the service brake.",
+    "text_de": "In welchen Fällen müssen Sie das Löseventil betätigen?",
+    "options_de": [
+      "Wenn der Anhänger bei gefüllten Luftbehältern und nicht angeschlossenen Bremsleitungen rangiert werden soll",
+      "Vor Antritt der Fahrt, damit die Luftbehälter des Anhängers aufgefüllt werden können",
+      "Vor Antritt der Fahrt, damit die Feststellbremse des Anhängers gelöst wird"
+    ],
+    "correctAnswers_de": [
+      "Wenn der Anhänger bei gefüllten Luftbehältern und nicht angeschlossenen Bremsleitungen rangiert werden soll"
+    ],
+    "explanation_de": "Das Löseventil musst du betätigen wenn der Anhänger bei gefüllten Luftbehältern und nicht angeschlossenen Bremsleitungen rangiert werden soll. So öffnet es die Betriebsbremse.",
+    "text_ar": "في أي الحالات يجب تشغيل صمام الإطلاق؟",
+    "options_ar": [
+      "عندما يجب تحريك المقطورة مع كون خزان الهواء ممتلئ ووصلات الفرامل غير موصولة",
+      "قبل بدء السير ليتسنى ملء خزان هواء المقطورة",
+      "قبل بدء السير حتى تنحل فرامل تثبيت المقطورة"
+    ],
+    "correctAnswers_ar": [
+      "عندما يجب تحريك المقطورة مع كون خزان الهواء ممتلئ ووصلات الفرامل غير موصولة"
+    ],
+    "explanation_ar": "صمام الإفراج تحتاج إلى الصحافة عندما المقطورة بالدبابات الجو العابق وخطوط الفرامل قطع يجب أن يكون في المرتبة. فإنه يفتح الفرامل الخدمة. - The release valve you need to press when the trailer with filled air tanks and disconnected brake lines should be ranked. It opens the service brake. - Das Löseventil musst du betätigen wenn der Anhänger bei gefüllten Luftbehältern und nicht angeschlossenen Bremsleitungen rangiert werden soll. So öffnet es die Betriebsbremse."
+  },
+  {
+    "id": "2.7.06-307",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the effect when the brake line (hose) between the truck (dual-circuit brake system) and trailer breaks on braking?",
+    "options": [
+      "The four-circuit safety valve maintains safety pressure of the truck's brake system",
+      "The emergency line is automatically vented, the trailer is braked",
+      "The brake system of the trailer fails"
+    ],
+    "correctAnswers": [
+      "The four-circuit safety valve maintains safety pressure of the truck's brake system",
+      "The emergency line is automatically vented, the trailer is braked"
+    ],
+    "explanation": "At a fraction of the braking line (hose) between the towing vehicle (two-circuit brake system) and the trailer during braking, the following happens: The supply line is automatically vented the trailer is braked and the four-circuit protection valve holds the fuse pressure for the operating system of the towing vehicle upright.",
+    "text_de": "Welche Auswirkung hat der Bruch der Bremsleitung (Schlauch) zwischen Zugfahrzeug (Zweikreis-Bremsanlage) und Anhänger beim Bremsen?",
+    "options_de": [
+      "Das Vierkreisschutzventil hält den Sicherungsdruck für die Betriebsbremsanlage des Zugfahrzeugs aufrecht",
+      "Die Vorratsleitung wird automatisch entlüftet, der Anhänger wird gebremst",
+      "Die Bremsanlage des Anhängers fällt aus"
+    ],
+    "correctAnswers_de": [
+      "Das Vierkreisschutzventil hält den Sicherungsdruck für die Betriebsbremsanlage des Zugfahrzeugs aufrecht",
+      "Die Vorratsleitung wird automatisch entlüftet, der Anhänger wird gebremst"
+    ],
+    "explanation_de": "Bei einem Bruch der Bremsleitung (Schlauch) zwischen Zugfahrzeug (Zweikreis-Bremsanlage) und Anhänger während des Bremsens passiert folgendes: Die Vorratsleitung wird automatisch entlüftet der Anhänger wird gebremst und das Vierkreisschutzventil hält den Sicherungsdruck für die Betriebsanlage des Zugfahrzeugs aufrecht.",
+    "text_ar": "ما عواقب تكسر وصلة الفرامل (الخرطوم) بين القاطرة (نظام فرملة ثنائي الدوائر) والمقطورة عند الفرملة؟",
+    "options_ar": [
+      "يحافظ صمام الحماية رباعي الدوائر على ضغط الأمان لنظام الفرامل التشغيلية",
+      "يتفرغ توصيل الإمداد تلقائيا من الهواء وتتوقف المقطورة",
+      "تتعطل منظومة الفرامل للمقطورة"
+    ],
+    "correctAnswers_ar": [
+      "يحافظ صمام الحماية رباعي الدوائر على ضغط الأمان لنظام الفرامل التشغيلية",
+      "يتفرغ توصيل الإمداد تلقائيا من الهواء وتتوقف المقطورة"
+    ],
+    "explanation_ar": "في جزء صغير من الخط الكبح (خرطوم) بين سحب السيارة (اثنين من الدائرة نظام الفرامل) والمقطورة أثناء الكبح، يحدث ما يلي: يتم تنفيس خط العرض تلقائيا وفرمل المقطورة وحماية صمام أربعة الدوائر تحمل ضغط الصمامات لنظام التشغيل المستقيمين سحب السيارة. - At a fraction of the braking line (hose) between the towing vehicle (two-circuit brake system) and the trailer during braking, the following happens: The supply line is automatically vented the trailer is braked and the four-circuit protection valve holds the fuse pressure for the operating system of the towing vehicle upright. - Bei einem Bruch der Bremsleitung (Schlauch) zwischen Zugfahrzeug (Zweikreis-Bremsanlage) und Anhänger während des Bremsens passiert folgendes: Die Vorratsleitung wird automatisch entlüftet der Anhänger wird gebremst und das Vierkreisschutzventil hält den Sicherungsdruck für die Betriebsanlage des Zugfahrzeugs aufrecht."
+  },
+  {
+    "id": "2.7.06-308",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The brake line to the front right-hand wheel ruptures on a truck which is fitted with an air-hydraulic dual-circuit braking system with pre-loaded cylinder and a pneumatic trailer-control valve. What effect does this have on the truck and trailer?",
+    "options": [
+      "The service brake system of the trailer remains fully operative",
+      "Only the rear wheels of the truck can be braked by means of the service brake systems",
+      "The trailer is braked automatically at once"
+    ],
+    "correctAnswers": [
+      "The service brake system of the trailer remains fully operative",
+      "Only the rear wheels of the truck can be braked by means of the service brake systems"
+    ],
+    "explanation": "The effects are as follows: For the trailer, the service brake is fully functional and the Zugfahzeug only the rear wheels can be braked with the service brake.",
+    "text_de": "Bei einem Zugfahrzeug mit druckluft-hydraulischer Zweikreisbremsanlage mit Vorspannzylinder und luftgesteuertem Anhängersteuerventil bricht die Bremsleitung am rechten Vorderrad. Wie wirkt sich das auf den Zug aus?",
+    "options_de": [
+      "Beim Anhänger bleibt die Betriebsbremse voll funktionsfähig",
+      "Beim Zugfahrzeug können nur noch die Hinterräder mit der Betriebsbremse gebremst werden",
+      "Der Anhänger wird sofort selbsttätig gebremst"
+    ],
+    "correctAnswers_de": [
+      "Beim Anhänger bleibt die Betriebsbremse voll funktionsfähig",
+      "Beim Zugfahrzeug können nur noch die Hinterräder mit der Betriebsbremse gebremst werden"
+    ],
+    "explanation_de": "Die Wirkungen sind folgende: Beim Anhänger bleibt die Betriebsbremse voll funktionsfähig und beim Zugfahzeug können nur noch die Hinterräder mit der Betriebsbremse gebremst werden.",
+    "text_ar": "انكسرت وصلة الفرامل للعجلة الأمامية اليمنى لقاطرة ذات نظام فرملة هدروليكي ثنائي الدوائر ومعزز بضغط الهواء وذات أسطوانة ذات توتر أولي وصمام تحكم بالمقطورة موجه بالهواء. ما تأثير ذلك على الموكب كله؟",
+    "options_ar": [
+      "تبقى الفرامل التشغيلية للمقطورة فعّالة بشكل كامل",
+      "الفرامل التشغيلية لا تستطيع إلا كبح العجلات الخلفية للقاطرة",
+      "تفرمل المقطورة فورا من تلقاء نفسها"
+    ],
+    "correctAnswers_ar": [
+      "تبقى الفرامل التشغيلية للمقطورة فعّالة بشكل كامل",
+      "الفرامل التشغيلية لا تستطيع إلا كبح العجلات الخلفية للقاطرة"
+    ],
+    "explanation_ar": "الآثار هي كما يلي: بالنسبة للمقطورة، والفرامل الخدمة تعمل بكامل طاقتها وZugfahzeug فقط العجلات الخلفية يمكن فرمل مع الفرامل الخدمة. - The effects are as follows: For the trailer, the service brake is fully functional and the Zugfahzeug only the rear wheels can be braked with the service brake. - Die Wirkungen sind folgende: Beim Anhänger bleibt die Betriebsbremse voll funktionsfähig und beim Zugfahzeug können nur noch die Hinterräder mit der Betriebsbremse gebremst werden."
+  },
+  {
+    "id": "2.7.06-309",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What danger arises if the brake cylinder pistons of a trailer air brake system protrude to their limit stop on braking?",
+    "options": [
+      "Complete brake failure",
+      "Excessive braking",
+      "The braking-force regulator no longer reacts"
+    ],
+    "correctAnswers": [
+      "Complete brake failure"
+    ],
+    "explanation": "The danger that exists when the pistons of the brake cylinders is to eject a compressed air-braked trailer to stop until that the braking action can fail completely.",
+    "text_de": "Welche Gefahr besteht, wenn die Kolben der Bremszylinder eines druckluftgebremsten Anhängers beim Bremsen bis zum Anschlag ausstoßen?",
+    "options_de": [
+      "Die Bremswirkung kann vollständig ausfallen",
+      "Es tritt eine Überbremsung ein",
+      "Der Bremskraftregler spricht nicht mehr an"
+    ],
+    "correctAnswers_de": [
+      "Die Bremswirkung kann vollständig ausfallen"
+    ],
+    "explanation_de": "Die Gefahr die besteht, wenn die Kolben der Bremszylinder eines druckluftgebremsten Anhängers bis um Anschlag ausstoßen ist, dass die Bremswirkung vollständig ausfallen kann.",
+    "text_ar": "ما الخطر الناجم عن خروج مكبس أسطوانة الفرملة لمقطورة ذات فرامل تعمل بضغط الهواء إلى الحد الأقصى عند الفرملة؟",
+    "options_ar": [
+      "من المحتمل أن يتعطل تأثير الفرملة كليا",
+      "ستحدث فرملة شديدة زائدة عن حدها",
+      "منظم قوة الفرملة لن يتجاوب"
+    ],
+    "correctAnswers_ar": [
+      "من المحتمل أن يتعطل تأثير الفرملة كليا"
+    ],
+    "explanation_ar": "الخطر موجود عند المكابس من اسطوانات الفرامل هي إخراج مقطورة فرمل الهواء المضغوط لوقف حتى يمكن أن تفشل عمل الكبح تماما. - The danger that exists when the pistons of the brake cylinders is to eject a compressed air-braked trailer to stop until that the braking action can fail completely. - Die Gefahr die besteht, wenn die Kolben der Bremszylinder eines druckluftgebremsten Anhängers bis um Anschlag ausstoßen ist, dass die Bremswirkung vollständig ausfallen kann."
+  },
+  {
+    "id": "2.7.06-310",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can happen if a truck and trailer are continuously braked with the service brakes on a long downhill slope?",
+    "options": [
+      "The wheel brakes heat up to such an extent that the braking action is dangerously reduced",
+      "The air supply to the brake system is not supplemented",
+      "The action of the retarder is reduced"
+    ],
+    "correctAnswers": [
+      "The wheel brakes heat up to such an extent that the braking action is dangerously reduced"
+    ],
+    "explanation": "After a long gap, the wheel brakes are heated so much that the braking effect wears off dangerous.",
+    "text_de": "Was kann eintreten, wenn ein Lastzug in einem langen Gefälle ständig nur mit der Betriebsbremse abgebremst wird?",
+    "options_de": [
+      "Die Radbremsen werden so stark erhitzt, dass die Bremswirkung gefährlich nachlässt",
+      "Der Luftvorrat der Bremsanlage wird nicht ergänzt",
+      "Die Wirkung des Retarders lässt nach"
+    ],
+    "correctAnswers_de": [
+      "Die Radbremsen werden so stark erhitzt, dass die Bremswirkung gefährlich nachlässt"
+    ],
+    "explanation_de": "Bei einem langen Gefälle werden die Radbremsen so stark erhitzt, dass die Bremswirkung gefährlich nachlässt.",
+    "text_ar": "ما النتيجة المحتملة عند فرملة شاحنة مؤلفة من قاطرة ومقطورة على منحدر طويل فقط باستخدام الفرامل التشغيلية باستمرار؟",
+    "options_ar": [
+      "ستسخن فرامل العجلات إلى درجة يَضعَف فيها تأثير الفرملة إلى حد خطير",
+      "لن يكتمل المخزون الهوائي لمنظومة الفرملة",
+      "يضعف تأثيرالمُقاصر"
+    ],
+    "correctAnswers_ar": [
+      "ستسخن فرامل العجلات إلى درجة يَضعَف فيها تأثير الفرملة إلى حد خطير"
+    ],
+    "explanation_ar": "بعد فترة انقطاع طويلة، يتم تسخين المكابح عجلة كثيرا أن تأثير الكبح يلبس خطورة. - After a long gap, the wheel brakes are heated so much that the braking effect wears off dangerous. - Bei einem langen Gefälle werden die Radbremsen so stark erhitzt, dass die Bremswirkung gefährlich nachlässt."
+  },
+  {
+    "id": "2.7.06-311",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving downhill with fully loaded truck and trailer and have underestimated the slope. Despite retarders being engaged, the speed increases appreciably. What must you do?",
+    "options": [
+      "Engage the service brakes to be able to change down gear",
+      "Release the retarders and regulate speed with the service brakes only"
+    ],
+    "correctAnswers": [
+      "Engage the service brakes to be able to change down gear"
+    ],
+    "explanation": "You should with the service brake to slow down to be able to switch back if you have underestimated with a loaded truck a long slope.",
+    "text_de": "Sie befahren mit einem beladenen Lastzug ein Gefälle und haben dieses unterschätzt. Die Geschwindigkeit nimmt trotz eingeschalteter Dauerbremse merklich zu. Was müssen Sie tun?",
+    "options_de": [
+      "Mit der Betriebsbremse abbremsen, um zurückschalten zu können",
+      "Dauerbremse ausschalten und Geschwindigkeit nur mit der Betriebsbremse halten"
+    ],
+    "correctAnswers_de": [
+      "Mit der Betriebsbremse abbremsen, um zurückschalten zu können"
+    ],
+    "explanation_de": "Du solltest mit der Betriebsbremse abbremsen um zurückschalten zu können, wenn du mit einem beladenen Lastzug ein langes Gefälle unterschätzt hast.",
+    "text_ar": "تقود شاحنة محملة على شارع منحدر واستهنت بالأمر. زادت السرعة بشكل واضح رغم تشغيل الفرامل المستمرة. ماذا يجب عليك أن تفعل؟",
+    "options_ar": [
+      "تخفيف السرعة باستخدام الفرامل التشغيلية ليكون بالإمكان إعادة ناقل السرعة إلى درجة أكثر انخفاضاً",
+      "إيقاف تشغيل الفرامل المستمرة والحفاظ على السرعة باستخدام الفرامل التشغيلية فقط"
+    ],
+    "correctAnswers_ar": [
+      "تخفيف السرعة باستخدام الفرامل التشغيلية ليكون بالإمكان إعادة ناقل السرعة إلى درجة أكثر انخفاضاً"
+    ],
+    "explanation_ar": "يجب عليك مع الفرامل خدمة لإبطاء لتكون قادرة على التحول مرة أخرى إذا كنت قد استخف مع شاحنة محملة منحدر طويل. - You should with the service brake to slow down to be able to switch back if you have underestimated with a loaded truck a long slope. - Du solltest mit der Betriebsbremse abbremsen um zurückschalten zu können, wenn du mit einem beladenen Lastzug ein langes Gefälle unterschätzt hast."
+  },
+  {
+    "id": "2.7.06-313",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You park a trailer with compressed air-braking system for a short period. How can you disengage the service brake of the trailer?",
+    "options": [
+      "By activating the release valve",
+      "By venting the brake line",
+      "By releasing the parking brake"
+    ],
+    "correctAnswers": [
+      "By activating the release valve"
+    ],
+    "explanation": "By pressing the release valve, you can release the service brake of the trailer. Now you can leave your Arnold Böcklin trailers with pneumatic brakes.",
+    "text_de": "Sie stellen einen Anhänger mit Druckluft-Bremsanlage kurzzeitig ab. Wie können Sie die Betriebsbremse des Anhängers lösen?",
+    "options_de": [
+      "Durch Betätigen des Löseventils",
+      "Durch Belüften der Bremsleitung",
+      "Durch Lösen der Feststellbremse"
+    ],
+    "correctAnswers_de": [
+      "Durch Betätigen des Löseventils"
+    ],
+    "explanation_de": "Durch das Betätigen des Löseventils kannst du die Betriebsbremse des Anhängers lösen. Jetzt kannst du deinen Anhänger mit Druckluft-Bremsanlage kurzeitig abstellen.",
+    "text_ar": "تقوم لفترة وجيزة بركن مقطورة بنظام فرامل ضغط الهواء. كيف يمكنك فك فرملة التشغيل بالمقطورة؟",
+    "options_ar": [
+      "عن طريق تشغيل صمام الإعتاق",
+      "عن طريق تهوية وصلة الفرامل",
+      "عن طريق فك فرملة التثبيت"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق تشغيل صمام الإعتاق"
+    ],
+    "explanation_ar": "عن طريق الضغط على صمام الإفراج عنهم، يمكنك تحرير الفرامل خدمة للمقطورة. الآن يمكنك ترك المقطورات أرنولد بوكلين مع الفرامل الهوائية. - By pressing the release valve, you can release the service brake of the trailer. Now you can leave your Arnold Böcklin trailers with pneumatic brakes. - Durch das Betätigen des Löseventils kannst du die Betriebsbremse des Anhängers lösen. Jetzt kannst du deinen Anhänger mit Druckluft-Bremsanlage kurzeitig abstellen."
+  },
+  {
+    "id": "2.7.06-314",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Only the towing vehicle of a semi-trailer unit is equipped with an anti-lock braking system (ABS). What could the effect of this be when performing an emergency braking manoeuvre on a wet carriageway?",
+    "options": [
+      "- extend the braking distance",
+      "- cause the trailer to jack-knife",
+      "- maintain the stability of the truck and trailer during braking"
+    ],
+    "correctAnswers": [
+      "- extend the braking distance",
+      "- cause the trailer to jack-knife"
+    ],
+    "explanation": "During emergency braking in blocking the wheels of the trailer can break out and extend the braking distance because of the ABV (automatic blocking those) is regulated only by your tow vehicle.",
+    "text_de": "Bei einem Lastzug ist nur das Zugfahrzeug mit einem Automatischen Blockierverhinderer (ABV) ausgerüstet. Wie kann sich das bei einer Vollbremsung auf nasser Fahrbahn auswirken?",
+    "options_de": [
+      "- sich der Bremsweg verlängern",
+      "- der Anhänger ausbrechen",
+      "- der Zug sicher gestreckt werden"
+    ],
+    "correctAnswers_de": [
+      "- sich der Bremsweg verlängern",
+      "- der Anhänger ausbrechen"
+    ],
+    "explanation_de": "Bei einer Vollbremsung kann beim Blockieren der Räder der Anhänger ausbrechen und sich der Bremsweg verlängern da der ABV (Automatischer Blockierverhinderer) nur bei deinem Zugfahrzeug geregelt wird.",
+    "text_ar": "في قاطرة ومقطورة كانت المركبة القاطرة مزودة فقط بالمانع الأوتوماتيكي لانغلاق العجلات (ABV). كيف يمكن أن يؤثر هذا عند الفرملة المفاجئة على طريق سير مُبلل؟",
+    "options_ar": [
+      "- تزيد مسافة الفرملة",
+      "- تنكسر المقطورة",
+      "- تتمدد القاطرة بشكل آمن"
+    ],
+    "correctAnswers_ar": [
+      "- تزيد مسافة الفرملة",
+      "- تنكسر المقطورة"
+    ],
+    "explanation_ar": "أثناء الطوارئ الكبح في منع العجلات من المقطورة يمكن أن تندلع وتمتد مسافة الكبح بسبب ABV (التلقائي منع هؤلاء) ينظم فقط من سحب السيارة الخاصة بك. - During emergency braking in blocking the wheels of the trailer can break out and extend the braking distance because of the ABV (automatic blocking those) is regulated only by your tow vehicle. - Bei einer Vollbremsung kann beim Blockieren der Räder der Anhänger ausbrechen und sich der Bremsweg verlängern da der ABV (Automatischer Blockierverhinderer) nur bei deinem Zugfahrzeug geregelt wird."
+  },
+  {
+    "id": "2.7.06-315",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The connection between the electronic braking system (EBS) and the trailer is interrupted. What effect could this have on the trailer when braking?",
+    "options": [
+      "The anti-lock braking system (ABS) can be deactivated",
+      "The trailer is be braked with the assistance of the pneumatic redundancy pressure",
+      "The brake lights no longer function"
+    ],
+    "correctAnswers": [
+      "The anti-lock braking system (ABS) can be deactivated",
+      "The trailer is be braked with the assistance of the pneumatic redundancy pressure"
+    ],
+    "explanation": "When an interruption of the connection of the EBS electronic braking system) of the ABV (automatic blocking) can be switched off and the trailer is braked mithile the pneumatic Redundandzdruckes.",
+    "text_de": "Die Verbindung des Elektronischen Bremssystems (EBS) zum Anhänger ist unterbrochen. Welche Auswirkung kann dies beim Bremsen für den Anhänger haben?",
+    "options_de": [
+      "Der Automatische Blockierverhinderer (ABV) kann abgeschaltet sein",
+      "Der Anhänger wird mithilfe des pneumatischen Redundanzdrucks gebremst",
+      "Die Bremsleuchten funktionieren nicht mehr"
+    ],
+    "correctAnswers_de": [
+      "Der Automatische Blockierverhinderer (ABV) kann abgeschaltet sein",
+      "Der Anhänger wird mithilfe des pneumatischen Redundanzdrucks gebremst"
+    ],
+    "explanation_de": "Bei einer Unterbrechung der Verbindung des EBS Elektronisches Bremssystem) kann der ABV (Automatischer Blockierverhinderer) abgeschaltet und der Anhänger wird mithile des pneumatischen Redundandzdruckes gebremst.",
+    "text_ar": "قُطع اتصال نظام الفرملة الأوتوماتيكي (EBS) بالمقطورة. ما هي التأثيرات الممكنة لهذا على المقطورة عند الفرملة؟",
+    "options_ar": [
+      "مانع انغلاق العجلات الأوتوماتيكي (ABV) يمكن أن يفصل",
+      "سيتم فرملة المقطورة بمساعدة الضغط البنيومتري المساعد",
+      "مصابيح الفرامل لم تعد تعمل"
+    ],
+    "correctAnswers_ar": [
+      "مانع انغلاق العجلات الأوتوماتيكي (ABV) يمكن أن يفصل",
+      "سيتم فرملة المقطورة بمساعدة الضغط البنيومتري المساعد"
+    ],
+    "explanation_ar": "عندما انقطاع الاتصال من نظام الكبح الإلكتروني EBS) من ABV (الحجب التلقائي) يمكن أن تنتقل من وفرمل المقطورة mithile وRedundandzdruckes الهوائية. - When an interruption of the connection of the EBS electronic braking system) of the ABV (automatic blocking) can be switched off and the trailer is braked mithile the pneumatic Redundandzdruckes. - Bei einer Unterbrechung der Verbindung des EBS Elektronisches Bremssystem) kann der ABV (Automatischer Blockierverhinderer) abgeschaltet und der Anhänger wird mithile des pneumatischen Redundandzdruckes gebremst."
+  },
+  {
+    "id": "2.7.06-316",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Towing vehicle and trailer are equipped with an electronic braking system (EBS). How can you check the electronic connection to the trailer when the reservoirs are full?",
+    "options": [
+      "Disconnect the yellow and red coupling heads, switch on the ignition, release the parking brake, apply the service brake",
+      "Connect the yellow and red coupling heads, disconnect the EBS connection, apply the service brake, release the parking brake",
+      "Disconnect the yellow and red coupling heads, establish the EBS connection, release the service brake, apply the parking brake"
+    ],
+    "correctAnswers": [
+      "Disconnect the yellow and red coupling heads, switch on the ignition, release the parking brake, apply the service brake"
+    ],
+    "explanation": "The electronic with filled reservoirs connection to the trailer you test by you separate the yellow and red coupling head, ignition powering up, releases the parking brake and betätigst the service brake.",
+    "text_de": "Zugfahrzeug und Anhänger verfügen über ein Elektronisches Bremssystem (EBS). Wie können Sie bei gefüllten Vorratsbehältern die elektronische Verbindung zum Anhänger prüfen?",
+    "options_de": [
+      "Den gelben und roten Kupplungskopf trennen, Zündung einschalten, Feststellbremse lösen, Betriebsbremse betätigen",
+      "Den gelben und roten Kupplungskopf verbinden, EBS-Verbindung trennen, Betriebsbremse betätigen, Feststellbremse lösen",
+      "Den gelben und roten Kupplungskopf trennen, EBS-Verbindung herstellen, Betriebsbremse lösen, Feststellbremse betätigen"
+    ],
+    "correctAnswers_de": [
+      "Den gelben und roten Kupplungskopf trennen, Zündung einschalten, Feststellbremse lösen, Betriebsbremse betätigen"
+    ],
+    "explanation_de": "Die bei gefüllten Vorratsbehältern elektronische Verbindung zum Anhänger prüfst du, indem du den gelben und roten Kupplungskopf trennst, die Zündung einschaltest, die Feststellbremse löst und die Betriebsbremse betätigst.",
+    "text_ar": "المركبة القاطرة والمقطورة مزودتان بنظام الفرملة الأوتوماتيكي (EBS). كيف يمكنك اختبار الوصلة الإلكترونية بالمقطورة مع وجود خزانات إمداد ممتلئة؟",
+    "options_ar": [
+      "فصل رأس التوصيل الأصفر والأحمر، وتشغيل الإشعال، وفك فرملة التثبيت، والضغط على فرملة التشغيل",
+      "توصيل رأس التوصيل الأصفر والأحمر، فصل نظام الفرملة الأوتوماتيكي (EBS)، الضغط على فرملة التشغيل، فك فرملة التثبيت",
+      "فصل رأس التوصيل الأصفر والأحمر، إعادة نظام الفرملة الأوتوماتيكي (EBS)، فك فرملة التثبيت، الضغط على فرملة التشغيل"
+    ],
+    "correctAnswers_ar": [
+      "فصل رأس التوصيل الأصفر والأحمر، وتشغيل الإشعال، وفك فرملة التثبيت، والضغط على فرملة التشغيل"
+    ],
+    "explanation_ar": "والإلكترونية مع اتصال الخزانات لشغل مقطورة يمكنك اختبار من قبلك فصل رئيس اقتران الأصفر والأحمر، واشتعال المحرك تصل، والنشرات فرامل اليد وbetätigst الفرامل الخدمة. - The electronic with filled reservoirs connection to the trailer you test by you separate the yellow and red coupling head, ignition powering up, releases the parking brake and betätigst the service brake. - Die bei gefüllten Vorratsbehältern elektronische Verbindung zum Anhänger prüfst du, indem du den gelben und roten Kupplungskopf trennst, die Zündung einschaltest, die Feststellbremse löst und die Betriebsbremse betätigst."
+  },
+  {
+    "id": "2.7.06-317",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What will be the effect if the brake line hose with the yellow coupling head tears between the towing vehicle and trailer during braking?",
+    "options": [
+      "The four-way protection valve will secure the safety pressure for the service brake system of the towing vehicle",
+      "The supply line will be automatically vented and the trailer braked",
+      "The service brake system of the trailer will fail"
+    ],
+    "correctAnswers": [
+      "The four-way protection valve will secure the safety pressure for the service brake system of the towing vehicle",
+      "The supply line will be automatically vented and the trailer braked"
+    ],
+    "explanation": "If the brake hose (with yellow coupling head) between the towing vehicle and the trailer comes off, the four-circuit protection valve secures the backup pressure for the service brake system of the towing vehicle and the supply distribution is automatically vented and the trailer is braked.",
+    "text_de": "Welche Auswirkung hat der Abriss des Bremsschlauchs mit gelbem Kupplungskopf zwischen Zugfahrzeug und Anhänger beim Bremsen?",
+    "options_de": [
+      "Das Vierkreisschutzventil sichert den Sicherungsdruck für die Betriebsbremsanlage des Zugfahrzeugs",
+      "Die Vorratsleitung wird automatisch entlüftet und der Anhänger wird gebremst",
+      "Die Betriebsbremsanlage des Anhängers fällt aus"
+    ],
+    "correctAnswers_de": [
+      "Das Vierkreisschutzventil sichert den Sicherungsdruck für die Betriebsbremsanlage des Zugfahrzeugs",
+      "Die Vorratsleitung wird automatisch entlüftet und der Anhänger wird gebremst"
+    ],
+    "explanation_de": "Wenn der Bremsschlauch (mit gelbem Kupplungskopf) zwichen Zugfahrzeug und Anhänger abreist, sichert das Vierkreisschutzventil den Sicherungsdruck für die Betriebsbremsanlage des Zugfahrzeugs und die Vorratsverteilung wird automatisch entlüftet und der Anhänger wird abgebremst.",
+    "text_ar": "ما هو تأثير قطع خرطوم الفرامل ذو رأس القارنة الأصفر الموجود بين عربة الجرّ والمقطورة خلال الفرملة؟",
+    "options_ar": [
+      "صمَّام الأمان رُباعي الدَّوائر يقوم بتأمين ضغط السلامة لوحدة فرملة التشغيل بعربة الجرّ",
+      "يتم تفريغ هواء خط الإمداد آلياً وفرملة المقطورة",
+      "تسقط وحدة فرملة التشغيل بالمقطورة"
+    ],
+    "correctAnswers_ar": [
+      "صمَّام الأمان رُباعي الدَّوائر يقوم بتأمين ضغط السلامة لوحدة فرملة التشغيل بعربة الجرّ",
+      "يتم تفريغ هواء خط الإمداد آلياً وفرملة المقطورة"
+    ],
+    "explanation_ar": "عندما خرطوم الفرامل (مع رئيس مقرنة الأصفر) يغادر سحب السيارة zwichen ومقطورة، وحماية صمام أربعة الدوائر يؤمن هو تنفيس الضغط قفل لنظام الفرامل خدمة سحب السيارة وتوزيع العرض تلقائيا وفرمل المقطورة."
+  },
+  {
+    "id": "2.7.06-318",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A piston belonging to the pneumatic brake cylinders of your trailer is extended to its maximum during braking. What danger can this present?",
+    "options": [
+      "The braking action of the trailer is reduced",
+      "The trailer overbrakes",
+      "The functionality of the brake power regulator is negatively impacted"
+    ],
+    "correctAnswers": [
+      "The braking action of the trailer is reduced"
+    ],
+    "explanation": "The danger for you is that the braking effect of the trailer is reduced. There is no over-braking and the functionality is not affected.",
+    "text_de": "Ein Kolben der druckluftbetätigten Bremszylinder Ihres Anhängers fährt beim Bremsen bis zum Anschlag aus. Welche Gefahr kann hieraus entstehen?",
+    "options_de": [
+      "Die Bremswirkung des Anhängers vermindert sich",
+      "Es kommt zur Überbremsung des Anhängers",
+      "Der Bremskraftregler ist in seiner Funktion beeinträchtigt"
+    ],
+    "correctAnswers_de": [
+      "Die Bremswirkung des Anhängers vermindert sich"
+    ],
+    "explanation_de": "Die Gefahr die für dich entstehen kann ist, dass die Bremswirkung des Anhängers vermindert wird. Es kommt nicht zu einer Überbremsung und die Funktionalität wird auch nicht beeinträchtigt.",
+    "text_ar": "يتحرك كبّاس أسطوانة الفرامل التي تعمل بالهواء المضغوط بمقطورتك أثناء الفرملة حتى تحدث ضربة. ما هو الخطر الذي قد يحدث جرّاء هذا؟",
+    "options_ar": [
+      "يقل تأثير فرملة المقطورة",
+      "تحدث فرملة زائدة للمقطورة",
+      "تتضرر وظيفة منظم القوة الفرملية"
+    ],
+    "correctAnswers_ar": [
+      "يقل تأثير فرملة المقطورة"
+    ],
+    "explanation_ar": "المخاطر التي يمكن أن تنشأ بالنسبة لك أن تأثير الكبح من المقطورة يتم تقليل هو. وليس من المبالغة في الكبح ولا يتأثر الأداء الوظيفي."
+  },
+  {
+    "id": "2.7.06-319",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a towing vehicle equipped with a compressed air-braking system. The brake line to the front-right wheel severs. What impact does this have when towing a trailer?",
+    "options": [
+      "The service brake of the trailer remains fully functional",
+      "The brake power of the towing vehicle is limited",
+      "The trailer will be automatically braked immediately"
+    ],
+    "correctAnswers": [
+      "The service brake of the trailer remains fully functional",
+      "The brake power of the towing vehicle is limited"
+    ],
+    "explanation": "If the brake line on the right front wheel breaks, you can still brake with your trailer with the service brake in full function and the braking power of the towing vehicle is reduced, which affects the overall safety.",
+    "text_de": "Sie fahren ein Zugfahrzeug mit Druckluftbremsanlage. Die Bremsleitung am rechten Vorderrad bricht. Wie wirkt sich das im Anhängerbetrieb aus?",
+    "options_de": [
+      "Beim Anhänger bleibt die Betriebsbremse voll funktionsfähig",
+      "Die Bremsleistung des Zugfahrzeugs ist eingeschränkt",
+      "Der Anhänger wird sofort selbsttätig gebremst"
+    ],
+    "correctAnswers_de": [
+      "Beim Anhänger bleibt die Betriebsbremse voll funktionsfähig",
+      "Die Bremsleistung des Zugfahrzeugs ist eingeschränkt"
+    ],
+    "explanation_de": "Sollte die am rechten Vorderrad befindliche Bremsleitung brechen, kannst du mit deinem Anhänger immer noch mit der Betriebsbremse voll funktionstüchtig bremsen und die Bremsleistung des Zugfahrzeugs ist eingeschränkt, was sich auf die Sicherheit insgesamt auswirkt.",
+    "text_ar": "تقود عربة الجر المزودة بمنظومة فرامل بنيوماتية. وتنقطع وصلة الفرامل الموجودة بالعجلة الأمامية اليمنى. كيف يؤثر هذا على جر المقطورة؟",
+    "options_ar": [
+      "تظل فرملة التشغيل بالمقطورة تعمل بكفاءة تامة",
+      "تصبح كفاءة الفرملة بعربة الجرّ محدودة",
+      "يتم فرملة المقطورة بشكل ذاتي على الفور"
+    ],
+    "correctAnswers_ar": [
+      "تظل فرملة التشغيل بالمقطورة تعمل بكفاءة تامة",
+      "تصبح كفاءة الفرملة بعربة الجرّ محدودة"
+    ],
+    "explanation_ar": "إذا كان أنبوب الفرامل الموجود في حق كسر العجلات الأمامية، يمكنك الفرامل تعمل بكامل طاقتها وقوة الفرملة للسيارة سحب محدودة، ما هو التأثير العام على سلامة مع متابعيك لا يزال مع الفرامل الخدمة."
+  },
+  {
+    "id": "2.7.06-320",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a truck and trailer with a common compressed air-braking system. What is the function of the handbrake valve control setting here?",
+    "options": [
+      "The towing vehicle is braked via the spring-loaded brakes",
+      "The service brake of the trailer is released",
+      "The service brake of the trailer is activated"
+    ],
+    "correctAnswers": [
+      "The towing vehicle is braked via the spring-loaded brakes",
+      "The service brake of the trailer is released"
+    ],
+    "explanation": "The function of the control position of the handbrake valve (on your truck with a continuous air brake system) means that the towing vehicle is braked by the spring brake and the trailer's service brake is released.",
+    "text_de": "Sie fahren einen Lkw mit Anhänger und durchgehender Druckluftbremsanlage. Welche Funktion übernimmt dabei die Kontrollstellung des Handbremsventils?",
+    "options_de": [
+      "Das Zugfahrzeug wird über die Federspeicherbremse gebremst",
+      "Die Betriebsbremse des Anhängers wird gelöst",
+      "Die Betriebsbremse des Anhängers wird betätigt"
+    ],
+    "correctAnswers_de": [
+      "Das Zugfahrzeug wird über die Federspeicherbremse gebremst",
+      "Die Betriebsbremse des Anhängers wird gelöst"
+    ],
+    "explanation_de": "Die Funktion der Kontrollstellung des Handbremsventils (bei deinem Lkw mit durchgehender Druckluftbremsanlage) hat zur Folge, dass das Zugfahrzeug über die Federspeicherbremse gebremst wird und die Betriebsbremse des Anhängers gelöst wird.",
+    "text_ar": "أنت تقود شاحنة بها مقطورة ومنظومة فرامل بنيوماتية مستمرة. ما هي الوظيفة التي يقوم بها وضع فحص صمام فرملة اليد؟",
+    "options_ar": [
+      "يتم فرملة عربة الجرّ من خلال الفرامل ذات الخازن النابضي",
+      "تُحل فرملة تشغيل المقطورة",
+      "يتم تفعيل فرملة تشغيل المقطورة"
+    ],
+    "correctAnswers_ar": [
+      "يتم فرملة عربة الجرّ من خلال الفرامل ذات الخازن النابضي",
+      "تُحل فرملة تشغيل المقطورة"
+    ],
+    "explanation_ar": "وظيفة موقف السيطرة على صمام فرامل اليد (في شاحنة الخاص بك مع نظام الكبح الجوي المستمر) لديه كانت النتيجة أن سحب السيارة هو فرمل من الفرامل الربيع تحميل ويتم تحرير الفرامل خدمة للمقطورة."
+  },
+  {
+    "id": "2.7.06-321",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the effect on a truck-trailer combination when the parking brake in the towing vehicle is engaged (not in the test position)?",
+    "options": [
+      "The towing vehicle will be mechanically braked",
+      "At this point, the trailer will usually only be braked with compressed air through the service brake system",
+      "The trailer will be mechanically braked"
+    ],
+    "correctAnswers": [
+      "The towing vehicle will be mechanically braked",
+      "At this point, the trailer will usually only be braked with compressed air through the service brake system"
+    ],
+    "explanation": "",
+    "text_de": "Wie wirkt es sich bei einem Lastzug aus, wenn der Feststellbremshebel im Zugfahrzeug betätigt wird (nicht in Kontrollstellung)?",
+    "options_de": [
+      "Das Zugfahrzeug wird mechanisch gebremst",
+      "Der Anhänger wird dabei üblicherweise nur mit Druckluft durch die Betriebsbremsanlage gebremst",
+      "Der Anhänger wird mechanisch gebremst"
+    ],
+    "correctAnswers_de": [
+      "Das Zugfahrzeug wird mechanisch gebremst",
+      "Der Anhänger wird dabei üblicherweise nur mit Druckluft durch die Betriebsbremsanlage gebremst"
+    ],
+    "explanation_de": "",
+    "text_ar": "ما هو التأثير الذي يحدث مع شاحنة بمقطورتين إذا تم تشغيل ذراع فرملة التثبيت بالعربة القاطرة (ليس في وضع التحكم)؟",
+    "options_ar": [
+      "ستتم فرملة العربة القاطرة ميكانيكياً",
+      "ستتم فرملة المقطورة هنا عادة فقط باستخدام الهواء المضغوط بنظام مكبح التشغيل",
+      "ستتم فرملة المقطورة ميكانيكياً"
+    ],
+    "correctAnswers_ar": [
+      "ستتم فرملة العربة القاطرة ميكانيكياً",
+      "ستتم فرملة المقطورة هنا عادة فقط باستخدام الهواء المضغوط بنظام مكبح التشغيل"
+    ],
+    "explanation_ar": ""
+  },
+  {
+    "id": "2.7.06-402",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to drive an agricultural tractor with two trailers equipped with compressed-air brakes. What do you have to ensure you do with the manual brake power regulator on each of the trailers?",
+    "options": [
+      "Adjust the regulator setting to the load on the trailer",
+      "Adjust the regulator setting to the actual gross weight of the tractor",
+      "Adjust the regulator setting to the gross weight rating of the tractor"
+    ],
+    "correctAnswers": [
+      "Adjust the regulator setting to the load on the trailer"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie möchten eine landwirtschaftliche Zugmaschine mit zwei druckluftgebremsten Anhängern fahren. Was müssen Sie hinsichtlich des handbetätigten Bremskraftreglers am jeweiligen Anhänger beachten?",
+    "options_de": [
+      "Die Reglerstellung der Beladung des Anhängers anpassen",
+      "Die Reglerstellung der tatsächlichen Gesamtmasse der Zugmaschine anpassen",
+      "Die Reglerstellung der zulässigen Zuggesamtmasse anpassen"
+    ],
+    "correctAnswers_de": [
+      "Die Reglerstellung der Beladung des Anhängers anpassen"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "تريد قيادة قاطرة زراعية تجر مقطورتين ذات فرامل تعمل بضغط الهواء. إلام يجب عليك الانتباه بخصوص معدِّل قوة الفرملة اليدوي لكل مقطورة؟",
+    "options_ar": [
+      "تعديل وضعية المعدِّل وفق حمولة المقطورة",
+      "تعديل وضعية المعدِّل وفق الوزن الكلي الفعلي للقاطرة",
+      "تعديل وضعية المعدِّل وفق وزن السحب الكلي المرخّص"
+    ],
+    "correctAnswers_ar": [
+      "تعديل وضعية المعدِّل وفق حمولة المقطورة"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.06-403",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D",
+      "C1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is needed to ensure that the cruise control can contribute to fuel-efficiency?",
+    "options": [
+      "Proper gear selection",
+      "Accelerating in good time for long inclines",
+      "Fully using the maximum gross vehicle weight rating"
+    ],
+    "correctAnswers": [
+      "Proper gear selection"
+    ],
+    "explanation": "Selecting the right gear can contribute to a more fuel-efficient driving style with a cruise control.",
+    "text_de": "Was ist erforderlich, damit ein Geschwindigkeitsregler (Tempomat) zu einer kraftstoffsparenden Fahrweise beitragen kann?",
+    "options_de": [
+      "Die Auswahl des richtigen Ganges",
+      "Das rechtzeitige Beschleunigen an langen Steigungen",
+      "Die Ausnutzung der maximal zulässigen Gesamtmasse"
+    ],
+    "correctAnswers_de": [
+      "Die Auswahl des richtigen Ganges"
+    ],
+    "explanation_de": "Die Auswahl des richtigen Ganges kann zu einer Kraftstoffsparenden Fahrweise mit einem Tempomat beitragen.",
+    "text_ar": "ما الشروط لجعل معدِّل السرعة (مثبّت السرعة) يساهم في توفير الوقود أثناء القيادة؟",
+    "options_ar": [
+      "اختيار الوضعية الصحيحة لناقل الحركة",
+      "الإسراع في الوقت المناسب على المنحدرات الطويلة",
+      "استغلال الحد الأقصى للوزن الكلي المرخص"
+    ],
+    "correctAnswers_ar": [
+      "اختيار الوضعية الصحيحة لناقل الحركة"
+    ],
+    "explanation_ar": "يمكن اختيار الحق والعتاد تسهم في المزيد من كفاءة في استهلاك الوقود أسلوب القيادة مع نظام تثبيت السرعة. - Selecting the right gear can contribute to a more fuel-efficient driving style with a cruise control. - Die Auswahl des richtigen Ganges kann zu einer Kraftstoffsparenden Fahrweise mit einem Tempomat beitragen."
+  },
+  {
+    "id": "2.7.06-404",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What function is performed by an automatic load-sensitive braking system?",
+    "options": [
+      "- adjusted to the actual gross weight of the vehicle",
+      "- adjusted to the condition of the road surface",
+      "- adjusted to the vehicle speed"
+    ],
+    "correctAnswers": [
+      "- adjusted to the actual gross weight of the vehicle"
+    ],
+    "explanation": "causes the function of the load sensing valve, that the braking force of the actual total mass is adjusted of the vehicle.",
+    "text_de": "Welche Funktion übernimmt eine automatisch-lastabhängige Bremskraftregelung?",
+    "options_de": [
+      "- der tatsächlichen Gesamtmasse des Fahrzeugs angepasst",
+      "- dem Fahrbahnzustand angepasst",
+      "- der Fahrzeuggeschwindigkeit angepasst"
+    ],
+    "correctAnswers_de": [
+      "- der tatsächlichen Gesamtmasse des Fahrzeugs angepasst"
+    ],
+    "explanation_de": "Die Funktion des ALB-Reglers bewirkt, dass die Bremskraft der tatsächlichen Gesamtmasse des Fahrzeugs angepasst wird.",
+    "text_ar": "ما هي وظيفة منظم قوة الفرملة الآلي المعتمد على الحمل؟",
+    "options_ar": [
+      "- حسب الوزن الكلي الفعلي للمركبة",
+      "- حسب حالة الطريق",
+      "- حسب سرعة المركبة"
+    ],
+    "correctAnswers_ar": [
+      "- حسب الوزن الكلي الفعلي للمركبة"
+    ],
+    "explanation_ar": "يسبب وظيفة صمام الحمل الاستشعار عن بعد، أن قوة الكبح من الكتلة الإجمالية الفعلية يتم ضبط السيارة. - causes the function of the load sensing valve, that the braking force of the actual total mass is adjusted of the vehicle. - Die Funktion des ALB-Reglers bewirkt, dass die Bremskraft der tatsächlichen Gesamtmasse des Fahrzeugs angepasst wird."
+  },
+  {
+    "id": "2.7.06-405",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to drive a vehicle with a trailer equipped with overrun braking. What do you have to check before beginning the journey?",
+    "options": [
+      "- that the connecting device is locked",
+      "- that the lighting system is working",
+      "- that the breakaway cable is attached"
+    ],
+    "correctAnswers": [
+      "- that the connecting device is locked",
+      "- that the lighting system is working",
+      "- that the breakaway cable is attached"
+    ],
+    "explanation": "Note that an overrun brake is a mechanical device whose interlock must be checked before starting to drive. Also check the function of the entire lighting system and the correct attachment of the tear-off brake cable.",
+    "text_de": "Sie möchten mit einem Fahrzeug mit auflaufgebremstem Anhänger fahren. Was müssen Sie vor Fahrtantritt überprüfen?",
+    "options_de": [
+      "- Verriegelung der Verbindungseinrichtung",
+      "- Funktion der Beleuchtungsanlage",
+      "- Anbringung des Abreiß-Bremsseils"
+    ],
+    "correctAnswers_de": [
+      "- Verriegelung der Verbindungseinrichtung",
+      "- Funktion der Beleuchtungsanlage",
+      "- Anbringung des Abreiß-Bremsseils"
+    ],
+    "explanation_de": "Beachten Sie, dass eine Auflaufbremse eine mechanische Einrichtung ist, deren Verriegelung vor dem Fahrtantritt geprüft werden muss. Kontrollieren Sie auch die Funktion der gesamten Beleuchtungsanlage sowie die richtige Anbringung des Abreiß-Bremsseils.",
+    "text_ar": "تريد قيادة مركبة ذات مقطورة مزودة بفرامل ذاتية (مكابح عطالة المقطورة). ماذا يجب عليك أن تفعل قبل بدء القيادة؟",
+    "options_ar": [
+      "- إغلاق نظام الوصل",
+      "- عمل نظام الإضاءة",
+      "- توصيل حبل فرامل انفصالي"
+    ],
+    "correctAnswers_ar": [
+      "- إغلاق نظام الوصل",
+      "- عمل نظام الإضاءة",
+      "- توصيل حبل فرامل انفصالي"
+    ],
+    "explanation_ar": "لاحظ أن فرامل العربة المقطورة عبارة عن جهاز ميكانيكي يجب فحص تعشيقته قبل البدء في القيادة. تحقق أيضًا من وظيفة نظام الإضاءة بالكامل والملحق الصحيح لكابل الفرامل لضمان السلامة."
+  },
+  {
+    "id": "2.7.06-406",
+    "categoryId": "2.7.06",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What do you have to regularly check on the air compressor?",
+    "options": [
+      "The pressure line connection",
+      "The V-belt",
+      "The speed governor"
+    ],
+    "correctAnswers": [
+      "The pressure line connection",
+      "The V-belt"
+    ],
+    "explanation": "On the air compressor, you should regularly check the connection of the pressure line and the V-belts.",
+    "text_de": "Was müssen Sie regelmäßig am Luftpresser kontrollieren?",
+    "options_de": [
+      "Den Anschluss der Druckleitung",
+      "Den Keilriemen",
+      "Den Drehzahlregler"
+    ],
+    "correctAnswers_de": [
+      "Den Anschluss der Druckleitung",
+      "Den Keilriemen"
+    ],
+    "explanation_de": "Am Luftpresser solltest du regelmäßig den Anschluss der Druckleitung und die Keilriemen überprüfen.",
+    "text_ar": "ما الذي يجب عليك فحصه بانتظام في مضخة الهواء؟",
+    "options_ar": [
+      "وصلة مجرى الضغط",
+      "قشاط المحرك",
+      "مُنظّم سرعة الدوران"
+    ],
+    "correctAnswers_ar": [
+      "وصلة مجرى الضغط",
+      "قشاط المحرك"
+    ],
+    "explanation_ar": "على ضاغط الهواء يجب أن تحقق بانتظام الاتصال من خط الضغط والخامس الحزام."
+  }
+]

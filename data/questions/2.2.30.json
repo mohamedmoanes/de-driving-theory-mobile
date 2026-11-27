@@ -1,0 +1,273 @@
+[
+  {
+    "id": "2.2.30-101",
+    "categoryId": "2.2.30",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Between what hours does the sunday and public holiday driving ban apply?",
+    "options": [],
+    "correctAnswers": [
+      "0"
+    ],
+    "explanation": "The driving ban, for trucks over 7.5t gross vehicle weight and for all trucks regardless of their gross vehicle weight, which carries a trailer, is valid on Sundays and public holidays from 0 to 22 o'clock.",
+    "text_de": "Auf welche Zeit erstreckt sich das Fahrverbot an Sonn- und Feiertagen?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "0"
+    ],
+    "explanation_de": "Das Fahrverbot, für Lkw über 7,5t zul. Gesamtmasse sowie für alle Lkw ungeachtet ihrer zul. Gesamtmasse, die einen Anhänger mit sich führen, gilt an Sonn- und Feiertagen in der Zeit von 0 bis 22 Uhr.",
+    "text_ar": "ما هي الفترة التي يشملها حظر السير خلال أيام العطل والأحد؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "0"
+    ],
+    "explanation_ar": "يسري حظر القيادةعلى الشاحنات التي يزيد وزنها الإجمالي عن 7.5 طن وكذلك وعلى جميع الشاحناتالتي تحمل مقطورة بغض النظر عن الوزن الإجمالي للمركبة ، وذلك أيام الأحد والعطلات الرسمية من الساعة 0 صباحًا إلى الساعة 10 مساءً."
+  },
+  {
+    "id": "2.2.30-102",
+    "categoryId": "2.2.30",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "To which vehicles does the sunday and public holiday driving ban apply?",
+    "options": [
+      "Trucks with a permissible total mass exceeding 7.5 t",
+      "All trucks with trailers",
+      "Truck tractors with trailers"
+    ],
+    "correctAnswers": [
+      "Trucks with a permissible total mass exceeding 7.5 t",
+      "All trucks with trailers"
+    ],
+    "explanation": "Trucks over 7.5 tons and trucks with trailers may not be moved on public roads on Sundays and public holidays. However, trailers may be towed behind tractors.",
+    "text_de": "Für welche Fahrzeuge gilt das Fahrverbot an Sonn- und Feiertagen?",
+    "options_de": [
+      "Für Lkw mit einer zulässigen Gesamtmasse über 7,5 t",
+      "Für alle Lkw mit Anhänger",
+      "Für Zugmaschinen mit Anhängern"
+    ],
+    "correctAnswers_de": [
+      "Für Lkw mit einer zulässigen Gesamtmasse über 7,5 t",
+      "Für alle Lkw mit Anhänger"
+    ],
+    "explanation_de": "Lkw über 7,5 Tonnen und Lkw mit Anhängern dürfen an Sonn- und Feiertagen nicht auf öffentlichen Straßen bewegt werden. Allerdings dürfen Anhänger hinter Zugmaschinen befördert werden.",
+    "text_ar": "ماهي المركبات التي يسري عليها منع القيادة في أيام الأحد والعطل؟",
+    "options_ar": [
+      "الشاحنات التي يزيد وزنها الكلي المرخّص عن 7,5 طن",
+      "جميع الشاحنات المزودة بمقطورة",
+      "جميع القاطرات المزودة بمقطورة"
+    ],
+    "correctAnswers_ar": [
+      "الشاحنات التي يزيد وزنها الكلي المرخّص عن 7,5 طن",
+      "جميع الشاحنات المزودة بمقطورة"
+    ],
+    "explanation_ar": "يُمنع سير الشاحنات التي تزيد عن 7.5 طن والشاحنات المزودة بمقطورات في الطرق العمومية أيام الأحد وفي العطلات الرسمية، ولكن يُسمح بنقل مقطورات مسحوبة في جرارات."
+  },
+  {
+    "id": "2.2.30-103",
+    "categoryId": "2.2.30",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What motor vehicles engaged in the commercial or paid transport of goods, are prohibited from driving on Sundays and public holidays?",
+    "options": [
+      "Trucks with a gross vehicle weight rating in excess of 7.5 t",
+      "Trucks towing a trailer",
+      "Cars towing a trailer"
+    ],
+    "correctAnswers": [
+      "Trucks with a gross vehicle weight rating in excess of 7.5 t",
+      "Trucks towing a trailer"
+    ],
+    "explanation": "The driving ban on Sundays and public holidays applies to License C, i.e. trucks with trailers or trucks with a maximum permissible mass of more than 7.5 tonnes. Cars can still drive.",
+    "text_de": "Für welche Kraftfahrzeuge gilt bei einer geschäftsmäßigen oder entgeltlichen Beförderung von Gütern das Fahrverbot an Sonn- und Feiertagen?",
+    "options_de": [
+      "Für Lkws mit einer zulässigen Gesamtmasse über 7,5 t",
+      "Für Lkws mit einem Anhänger",
+      "Für Pkws mit einem Anhänger"
+    ],
+    "correctAnswers_de": [
+      "Für Lkws mit einer zulässigen Gesamtmasse über 7,5 t",
+      "Für Lkws mit einem Anhänger"
+    ],
+    "explanation_de": "Das Fahrverbot an Sonn- und Feiertagen gilt für die Klasse C, also Lkws mit Anhänger oder Lkws mit einer zulässigen Gesamtmasse über 7,5 t. Pkws können weiterhin fahren.",
+    "text_ar": "ما هي السيارات التي يُطبَّق عليها حظر القيادة في أيام الأحد وفي الإجازات الرسميَّة في حال قيامها بنقل البضائع بشكل تجاري أو بمقابل مالي؟",
+    "options_ar": [
+      "الشاحنات التي تبلغ كتلتها الإجمالية المسموح بها أكثر من 7,5 طن",
+      "الشاحنات ذات المقطورة",
+      "سيارات الركوب ذات المقطورة"
+    ],
+    "correctAnswers_ar": [
+      "الشاحنات التي تبلغ كتلتها الإجمالية المسموح بها أكثر من 7,5 طن",
+      "الشاحنات ذات المقطورة"
+    ],
+    "explanation_ar": "حظر القيادة في أيام الأحد والعطلات الرسمية ينطبق على الفئة C، لذلك شاحنة مع مقطورة أو شاحنات مع الكتلة الاجمالية تتجاوز مركبة 7.5 طن. قد يستمر سيارات لمحرك الأقراص."
+  },
+  {
+    "id": "2.2.30-201",
+    "categoryId": "2.2.30",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The German summer holiday traffic regulations apply to which vehicles used in the transport of goods for hire or reward?",
+    "options": [
+      "To trucks with a gross vehicle weight rating in excess of 7.5 t",
+      "To trucks with a trailer",
+      "To tractors"
+    ],
+    "correctAnswers": [
+      "To trucks with a gross vehicle weight rating in excess of 7.5 t",
+      "To trucks with a trailer"
+    ],
+    "explanation": "The Holiday Travel Regulation applies to trucks for the commercial or paid transport of goods with a total permissible mass of more than 7.5 t and to trucks with trailers.",
+    "text_de": "Für welche Fahrzeuge zur geschäftsmäßigen oder entgeltlichen Beförderung von Gütern gilt die Ferienreiseverordnung?",
+    "options_de": [
+      "Für Lkws mit einer zulässigen Gesamtmasse über 7,5 t",
+      "Für Lkws mit Anhänger",
+      "Für Zugmaschinen"
+    ],
+    "correctAnswers_de": [
+      "Für Lkws mit einer zulässigen Gesamtmasse über 7,5 t",
+      "Für Lkws mit Anhänger"
+    ],
+    "explanation_de": "Die Ferienreiseverordnung gilt für Lkws zur geschäftlichen oder entgeltlichen Beförderung von Gütern mit einer zulässigen Gesamtmasse über 7,5 t und für Lkws mit Anhängern.",
+    "text_ar": "ما هي المركبات المخصصة لنقل السلع بشكل تجاري أو بأجر التي تُطبق بحقها لائحة رحلة العطلة؟",
+    "options_ar": [
+      "الشاحنات التي تبلغ كتلتها الإجمالية المسموح بها أكثر من 7,5 طن",
+      "الشاحنات ذات المقطورة",
+      "العربات القاطرة"
+    ],
+    "correctAnswers_ar": [
+      "الشاحنات التي تبلغ كتلتها الإجمالية المسموح بها أكثر من 7,5 طن",
+      "الشاحنات ذات المقطورة"
+    ],
+    "explanation_ar": "تنظيم السفر لقضاء العطلات ينطبق ر للشاحنات للعمل أو لنقل البضائع المهنية مع أقصى كتلة فوق 7.5 وللشاحنات مع المقطورات."
+  },
+  {
+    "id": "2.2.30-202",
+    "categoryId": "2.2.30",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When does the driving ban contained in the German summer holiday traffic regulations apply?",
+    "options": [],
+    "correctAnswers": [
+      "7"
+    ],
+    "explanation": "On all Saturdays in July and August from 7 to 20, you are subject to the driving ban from the Holiday Travel Ordinance. This is added to the Sunday driving ban.",
+    "text_de": "Wann gilt das Fahrverbot der Ferienreiseverordnung?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "7"
+    ],
+    "explanation_de": "An allen Samstagen im Juli und August in der Zeit von 7 bis 20 Uhr gilt für dich das Fahrverbot aus der Ferienreiseverordnung. Diese kommt zum Sonntagsfahrverbot dazu.",
+    "text_ar": "متى يُطبق حظر القيادة وفق لائحة رحلة العطلة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "7"
+    ],
+    "explanation_ar": "كل يوم سبت في شهري يوليو وأغسطس في الفترة من 7 إلى 20 صباحا، وينطبق الحظر على خروجك من تنظيم السفر لقضاء العطلات. يأتي هذا الحظر الاحد انها."
+  },
+  {
+    "id": "2.2.30-203",
+    "categoryId": "2.2.30",
+    "part1": false,
+    "licenses": [
+      "C",
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a truck with a gross vehicle weight rating of 18 t. During what hours does the driving ban on the transport of goods for hire or reward apply on Sundays and public holidays?",
+    "options": [],
+    "correctAnswers": [
+      "0"
+    ],
+    "explanation": "For the paid transport of goods or business trips, the driving ban applies to the trucks with a permissible total weight of 18 t between midnight and 10 p.m.",
+    "text_de": "Sie fahren einen Lkw mit 18 t zulässiger Gesamtmasse. Auf welche Zeit erstreckt sich das Fahrverbot an Sonn- und Feiertagen zur geschäftsmäßigen oder entgeltlichen Beförderung von Gütern?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "0"
+    ],
+    "explanation_de": "Zur entgeltlichen Beförderung von Gütern oder geschäftsmäßigen Fahrten, gilt für dich mit deinem Lkw mit einer zulässigen Gesamtmasse von 18 t, das Fahrverbot in der Zeit von 0 bis 22 Uhr.",
+    "text_ar": "تقود شاحنة تبلغ الكتلة الإجمالية المسموح بها لها 18 طن. ما هو الوقت المعني بحظر القيادة أيام الأحد والعطلات لأغراض نقل السلع بشكل تجاري أو بأجر؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "0"
+    ],
+    "explanation_ar": "لقاء مكافأة أو نقل البضائع أو الأعمال التجارية مثل ركوب الخيل، وغني لك مع شاحنة الخاص بك مع كتلة السيارة الإجمالية 18 ر، وحظر القيادة في الفترة 0-22 PM."
+  },
+  {
+    "id": "2.2.30-204",
+    "categoryId": "2.2.30",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to transport goods on a commercial basis or for payment. For which vehicles or vehicle combinations does the holiday travel regulation apply?",
+    "options": [
+      "- a maximum permissible mass of over 7.5 t",
+      "- a trailer",
+      "- a maximum permissible mass of up to 7.5 t"
+    ],
+    "correctAnswers": [
+      "- a maximum permissible mass of over 7.5 t",
+      "- a trailer"
+    ],
+    "explanation": "The holiday regulations apply to all trucks with a permissible total mass of over 7.5 tonnes and to trucks with trailers.",
+    "text_de": "Sie möchten geschäftsmäßig oder entgeltlich Güter befördern. Für welches Kraftfahrzeug oder welche Fahrzeugkombination gilt die Ferienreiseverordnung?",
+    "options_de": [
+      "- einer zulässigen Gesamtmasse über 7,5 t",
+      "- einem Anhänger",
+      "- einer zulässigen Gesamtmasse bis 7,5 t"
+    ],
+    "correctAnswers_de": [
+      "- einer zulässigen Gesamtmasse über 7,5 t",
+      "- einem Anhänger"
+    ],
+    "explanation_de": "Die Ferienverordnung gilt für alle Lkw mit einer zulässigen Gesamtmasse über 7,5 Tonnen sowie für Lkw mit Anhängern.",
+    "text_ar": "أنت تريد نقل بضائع لأغراض تجارية أو مقابل رسوم. على أي سيارة أو أي مركبة ذات مقطورة تنطبق لائحة رحلات العطلات؟",
+    "options_ar": [
+      "- كتلة إجمالية مسموح بها تزيد عن 7.5 طن",
+      "- مقطورة",
+      "- كتلة إجمالية مسموح بها حتى 7.5 طن"
+    ],
+    "correctAnswers_ar": [
+      "- كتلة إجمالية مسموح بها تزيد عن 7.5 طن",
+      "- مقطورة"
+    ],
+    "explanation_ar": "تنطبق لوائح العطلات على جميع الشاحنات التي يزيد وزنها الإجمالي المسموح به عن 7.5 طن وعلى الشاحنات ذات المقطورات."
+  }
+]

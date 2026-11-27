@@ -1,0 +1,1375 @@
+[
+  {
+    "id": "2.2.17-001",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you tell whether the rear fog lamp is switched on?",
+    "options": [
+      "By the amber indicator light",
+      "By the blue indicator light",
+      "By the red indicator light"
+    ],
+    "correctAnswers": [
+      "By the amber indicator light"
+    ],
+    "explanation": "A look at the dashboard is enough and the car driver immediately recognizes from the yellow warning light that the rear fog-lamp is in operation. According to the highway traffic act, the warning light must be in direct field of vision.",
+    "text_de": "Woran können Sie erkennen, ob die Nebelschlussleuchte eingeschaltet ist?",
+    "options_de": [
+      "An der gelben Kontrollleuchte",
+      "An der blauen Kontrollleuchte",
+      "An der roten Kontrollleuchte"
+    ],
+    "correctAnswers_de": [
+      "An der gelben Kontrollleuchte"
+    ],
+    "explanation_de": "Ein Blick auf das Armaturenbrett genügt und der/die Kfz-FahrerIn erkennt sofort an der gelben Kontrollleuchte, dass die Nebelschlussleuchte in Betrieb ist. Laut Straßenverkehrs-Zulassung-Ordnung muss sich die Kontrollleuchte im direkten Sichtfeld befinden.",
+    "text_ar": "كيف يمكن لك أن تعرف فيما إن كان ضوء الضباب الخلفي يعمل؟",
+    "options_ar": [
+      "من خلال ضوء المراقبة الأصفر",
+      "من خلال ضوء المراقبة الأزرق",
+      "من خلال ضوء المراقبة الأحمر"
+    ],
+    "correctAnswers_ar": [
+      "من خلال ضوء المراقبة الأصفر"
+    ],
+    "explanation_ar": "إلقاء نظرة على لوحة العدادات تكفي ليدرك سائق السيارة على الفور من ضوء المؤشر الأصفر أن مصباح الضباب الخلفي قيد التشغيل، ووفقًا لنظام الترخيص يجب أن يكون ضوء التحذير في مجال الرؤية المباشر."
+  },
+  {
+    "id": "2.2.17-002",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your motorcycle is fitted with a fog headlamp. What must you remember about lighting when it is foggy?",
+    "options": [
+      "The fog headlamp may be used instead of dipped headlight",
+      "The fog headlamp may be used with dipped headlight",
+      "You may drive with parking lights only"
+    ],
+    "correctAnswers": [
+      "The fog headlamp may be used instead of dipped headlight",
+      "The fog headlamp may be used with dipped headlight"
+    ],
+    "explanation": "When it is foggy, you are less visible to other people on the road. To increase your visibility you may use your headlamp instead or with dipped headlights",
+    "text_de": "Ihr Motorrad ist mit einem Nebelscheinwerfer ausgerüstet. Was müssen Sie hinsichtlich der Beleuchtung bei Nebel beachten?",
+    "options_de": [
+      "Anstatt des Abblendlichts kann der Nebelscheinwerfer benutzt werden",
+      "Zum Abblendlicht darf zusätzlich der Nebelscheinwerfer eingeschaltet werden",
+      "Es darf mit Standlicht allein gefahren werden"
+    ],
+    "correctAnswers_de": [
+      "Anstatt des Abblendlichts kann der Nebelscheinwerfer benutzt werden",
+      "Zum Abblendlicht darf zusätzlich der Nebelscheinwerfer eingeschaltet werden"
+    ],
+    "explanation_de": "Wenn es neblig ist, sind Sie für andere Menschen auf der Straße weniger sichtbar. Um Ihre Sicht zu verbessern, können Sie Ihren Scheinwerfer stattdessen oder mit Abblendlicht verwenden.",
+    "text_ar": "دراجتك النارية مجهزة بكشاف أمامي للضباب. ما الذي يجب عليك الانتباه إليه فيما يتعلق بالإضاءة في الضباب؟",
+    "options_ar": [
+      "يمكن استعمال الكشاف الأمامي للضباب عوض الأضواء الأمامية المنخفضة",
+      "بالإضافة إلى أضواء السيارة المنخفضة يمكن تشغيل الكشاف الأمامي للضباب",
+      "يمكن السير بضوء الركن فقط"
+    ],
+    "correctAnswers_ar": [
+      "يمكن استعمال الكشاف الأمامي للضباب عوض الأضواء الأمامية المنخفضة",
+      "بالإضافة إلى أضواء السيارة المنخفضة يمكن تشغيل الكشاف الأمامي للضباب"
+    ],
+    "explanation_ar": "عندما يكون ضبابي، أنت أقل مرئية لأشخاص آخرين على الطريق. لتحسين ظهورك يمكنك استخدام كشافات بدلا أو مع المصابيح الأمامية انخفض - When it is foggy, you are less visible to other people on the road. To increase your visibility you may use your headlamp instead or with dipped headlights - Wenn es neblig ist, sind Sie für andere Menschen auf der Straße weniger sichtbar. Um Ihre Sicht zu verbessern, können Sie Ihren Scheinwerfer stattdessen oder mit Abblendlicht verwenden."
+  },
+  {
+    "id": "2.2.17-004",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "It is dark and the main beam fails because the bulb filament has burnt out. What must you do?",
+    "options": [
+      "Immediately switch to dipped headlight",
+      "Replace the bulb as soon as possible",
+      "Proceed slowly to the nearest garage using parking lights"
+    ],
+    "correctAnswers": [
+      "Immediately switch to dipped headlight",
+      "Replace the bulb as soon as possible"
+    ],
+    "explanation": "You need to make sure that you are both visible to other people on the road and that you are yourself able to see the road. Make sure to replace the bulb as soon as possible in the meantime immediately switch on dipped headlights.",
+    "text_de": "Bei Dunkelheit fällt plötzlich das Fernlicht aus, weil der Glühfaden durchgebrannt ist. Was müssen Sie tun?",
+    "options_de": [
+      "Sofort auf Abblendlicht umschalten",
+      "Glühlampe möglichst bald auswechseln",
+      "Mit Standlicht langsam bis zur nächsten Werkstatt weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Sofort auf Abblendlicht umschalten",
+      "Glühlampe möglichst bald auswechseln"
+    ],
+    "explanation_de": "Sie müssen sicherstellen, dass Sie sowohl für andere Menschen auf der Straße sichtbar sind als auch selbst die Straße sehen können. Achten Sie darauf, die Glühbirne so schnell wie möglich zu wechseln und in der Zwischenzeit sofort das Abblendlicht einzuschalten.",
+    "text_ar": "أثناء الظلام تتعطل الأضواء الأمامية العالية فجأة بسبب احتراق فتيلة المصباح، ما الذي يجب عليك أن تفعله في هذه الحالة؟",
+    "options_ar": [
+      "الانتقال إلى الأضواء الأمامية المنخفضة مباشرة",
+      "استبدال المصباح بأسرع ما يمكن",
+      "يمكن متابعة القيادة بضوء الركن ببطء حتى الوصول إلى أقرب ورشة"
+    ],
+    "correctAnswers_ar": [
+      "الانتقال إلى الأضواء الأمامية المنخفضة مباشرة",
+      "استبدال المصباح بأسرع ما يمكن"
+    ],
+    "explanation_ar": "كنت بحاجة للتأكد من أن كنت على حد سواء مرئية لأشخاص آخرين على الطريق، وأنك نفسك قادرا على رؤية الطريق. تأكد من استبدال لمبة في أقرب وقت ممكن في غضون ذلك التبديل فورا على المصابيح الأمامية انخفض. - You need to make sure that you are both visible to other people on the road and that you are yourself able to see the road. Make sure to replace the bulb as soon as possible in the meantime immediately switch on dipped headlights. - Sie müssen sicherstellen, dass Sie sowohl für andere Menschen auf der Straße sichtbar sind als auch selbst die Straße sehen können. Achten Sie darauf, die Glühbirne so schnell wie möglich zu wechseln und in der Zwischenzeit sofort das Abblendlicht einzuschalten."
+  },
+  {
+    "id": "2.2.17-005",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Visibility is considerably reduced. When are you allowed to switch on fog headlamps?",
+    "options": [
+      "In rain",
+      "In falling snow",
+      "In fog"
+    ],
+    "correctAnswers": [
+      "In rain",
+      "In falling snow",
+      "In fog"
+    ],
+    "explanation": "If the visibility during the day is badly affected by fog, snowfall or rain, then you, as a car driver, have to switch on to low beam. Only in weather conditions with strong visual impairment you may also turn on the fog lights.",
+    "text_de": "Die Sicht ist erheblich behindert. Wann dürfen Sie Nebelscheinwerfer einschalten?",
+    "options_de": [
+      "Bei Regen",
+      "Bei Schneefall",
+      "Bei Nebel"
+    ],
+    "correctAnswers_de": [
+      "Bei Regen",
+      "Bei Schneefall",
+      "Bei Nebel"
+    ],
+    "explanation_de": "Wenn die Sicht tagsüber witterungsbedingt durch Nebel, Schneefall oder Regen stark beeinträchtigt ist, dann müssen Sie als Kfz-FahrerIn das Abblendlicht einschalten. Nur bei solcher Witterung mit starker Sichtbehinderung dürfen Sie zusätzlich auch die Nebelscheinwerfer einschalten.",
+    "text_ar": "في حالة تعذر الرؤية بشكل كبير. متى يمكنك استعمال مصابيح الضباب؟",
+    "options_ar": [
+      "عند تساقط الأمطار",
+      "عند تساقط الثلوج",
+      "عند وجود الضباب"
+    ],
+    "correctAnswers_ar": [
+      "عند تساقط الأمطار",
+      "عند تساقط الثلوج",
+      "عند وجود الضباب"
+    ],
+    "explanation_ar": "إذا تأثرت الرؤية أثناء النهار بسبب بالضباب أو تساقط الثلوج أو شدة المطر، فعندئذ يتعين عليك كسائق سيارة أن تقوم بتشغيل ضوء السيارة الأمامي المنخفض، كما يمكنك أيضًا تشغيل كشافات الضباب فقط في مثل هذه الظروف الجوية التي تعيق الرؤية بشدة."
+  },
+  {
+    "id": "2.2.17-008",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "L",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving at night on an unlit road. There is a motor vehicle travelling a short distance in front of you. Which lights must you have on?",
+    "options": [
+      "Dipped headlights",
+      "Full beam",
+      "Only side lights"
+    ],
+    "correctAnswers": [
+      "Dipped headlights"
+    ],
+    "explanation": "The car driver must turn on the low beam on his own vehicle in order not to blind vehicles driving in front of you nor oncoming traffic. Using high beam is out of the question, as it would dazzle the other driver.",
+    "text_de": "Sie fahren nachts auf unbeleuchteter Straße. Ein Fahrzeug fährt in geringem Abstand voraus. Welches Licht müssen Sie dabei eingeschaltet haben?",
+    "options_de": [
+      "Abblendlicht",
+      "Fernlicht",
+      "Standlicht allein"
+    ],
+    "correctAnswers_de": [
+      "Abblendlicht"
+    ],
+    "explanation_de": "Der/die Kfz-FahrerIn muss an seinem eigenen Fahrzeug das Abblendlicht einschalten, um weder vorausfahrende Fahrzeuge noch den entgegenkommenden Verkehr zu blenden. Die Benutzung des Fernlichts kommt nicht infrage, da es den anderen Fahrer blenden würde.",
+    "text_ar": "أثناء سيرك ليلاً على شارع غير مضاء تسير أمامك بمسافة قصيرة سيارة أخرى. أي الأضواء يجب عليك تشغيلها في هذه الحالة؟",
+    "options_ar": [
+      "الضوء المنخفض",
+      "الضوء العالي",
+      "ضوء الوقوف فقط"
+    ],
+    "correctAnswers_ar": [
+      "الضوء المنخفض"
+    ],
+    "explanation_ar": "يجب أن يقوم سائق السيارة بتشغيل ضوء السيارة الأمامي المنخفض في سيارته حتى لا يعدم الرؤية علي أي من المركبات التي تجاوزها أو حركة المرور أمامه. إن استخدام أضواء السيارة الأمامية العالية أمر غير وارد لأنه سيعمي السائق الآخر عن الرؤية."
+  },
+  {
+    "id": "2.2.17-010",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The rear lighting systems of your car are covered. What has to be done?",
+    "options": [
+      "- must be attached in any case",
+      "- need only be attached for journeys at dusk or during the hours of darkness",
+      "- need only be attached on journeys longer than 5 km"
+    ],
+    "correctAnswers": [
+      "- must be attached in any case"
+    ],
+    "explanation": "You must always attach a light carrier with all the rear lights to your vehicle. Keep in mind that you as a car driver are responsible for the effectiveness of the lighting equipment. A kilometer limit does not exist in this situation.",
+    "text_de": "Die hinteren Beleuchtungseinrichtungen Ihres Kraftfahrzeugs sind verdeckt. Was ist zu tun?",
+    "options_de": [
+      "- in jedem Fall anzubringen",
+      "- nur bei Fahrten bei Dämmerung oder Dunkelheit anzubringen",
+      "- nur bei Strecken über 5 km anzubringen"
+    ],
+    "correctAnswers_de": [
+      "- in jedem Fall anzubringen"
+    ],
+    "explanation_de": "Sie müssen in jedem Fall einen Leuchtenträger mit sämtlichen hinteren Beleuchtungseinrichtungen an Ihrem Fahrzeug anbringen. Bedenken Sie, dass Sie als Kfz-FahrerIn für die Wirksamkeit der Beleuchtungseinrichtung verantwortlich sind. Eine Kilometer-Begrenzung gibt es in dieser Situation nicht.",
+    "text_ar": "إن الأضواء الخلفية لسيارتك محجوبة. ما الذي يجب فعله؟",
+    "options_ar": [
+      "- في جميع الحالات",
+      "- فقط عند القيادة خلال الشفق أو الغسق أو الظلام",
+      "- فقط عند السير لمسافات تزيد عن 5 كلم"
+    ],
+    "correctAnswers_ar": [
+      "- في جميع الحالات"
+    ],
+    "explanation_ar": "يجب عليك دائمًا وضع حامل إضاءة مع جميع المصابيح الخلفية لسيارتك. ضع في اعتبارك أنك كسائق سيارة مسؤول عن فعالية معدات الإضاءة. علمًا بأنه لا يوجد حد للمسافة المقطوعة في هذه الحالة."
+  },
+  {
+    "id": "2.2.17-011",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "L",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Depending on the motor vehicle, how can you tell if the main beam is switched on?",
+    "options": [
+      "- position of the control switch",
+      "- blue indicator light",
+      "- green indicator light"
+    ],
+    "correctAnswers": [
+      "- position of the control switch",
+      "- blue indicator light"
+    ],
+    "explanation": "The blue indicator with the headlight symbol indicates that the high beam is on. In addition, you can recognize the position of the switch by touching it whether the main beam is turned on or not. The green warning light does not represent high beam, but low beam.",
+    "text_de": "Woran können Sie je nach Kraftfahrzeug erkennen, ob das Fernlicht eingeschaltet ist?",
+    "options_de": [
+      "- Schalterstellung",
+      "- blauen Kontrollleuchte",
+      "- grünen Kontrollleuchte"
+    ],
+    "correctAnswers_de": [
+      "- Schalterstellung",
+      "- blauen Kontrollleuchte"
+    ],
+    "explanation_de": "Die blaue Kontrollleuchte mit dem Scheinwerfersymbol zeigt Ihnen an, dass das Fernlicht eingeschaltet ist. Zudem können Sie an der Schalterstellung erkennen und so ohne Hinzusehen erfühlen, ob das Fernlicht eingeschalten ist. Die grüne Kontrollleuchte steht nicht für Fernlicht, sondern für das Abblendlicht.",
+    "text_ar": "كيف يمكنك حسب المركبة أن تعرف ما إن كانت المصابيح الأمامية العالية في وضع التشغيل؟",
+    "options_ar": [
+      "- وضعيّة مفتاح التشغيل",
+      "- ضوء المراقبة الأزرق",
+      "- ضوء المراقبة الأخضر"
+    ],
+    "correctAnswers_ar": [
+      "- وضعيّة مفتاح التشغيل",
+      "- ضوء المراقبة الأزرق"
+    ],
+    "explanation_ar": "يشير ضوء المؤشر الأزرق مع شكل المصباح إلى تشغيل ضوء السيارة الأمامي العالي، كما يمكنك أن تدرك مفتاح التحكم وبالتالي الشعور دون النظر ما إذا كان ضوء السيارة الأمامي العالي في وضع التشغيل أم لا، بينما لا يرمز ضوء المؤشر الأخضر إلي ضوء السيارة الأمامي العالي، وإنما يرمز إلي تشغيل ضوء السيارة الأمامي المنخفض."
+  },
+  {
+    "id": "2.2.17-012",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "L",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "As a basic rule, what lights of a motor vehicle must be turned on when driving in darkness?",
+    "options": [
+      "The dipped headlight",
+      "Only the parking light",
+      "The driving beam"
+    ],
+    "correctAnswers": [
+      "The dipped headlight"
+    ],
+    "explanation": "In Germany it is compulsory to switch on the dipped headlights in the dark. When the low beam is switched on, you see more and you are also seen better.",
+    "text_de": "Welche Beleuchtungseinrichtung müssen Sie bei einer Fahrt in Dunkelheit an Ihrem Kraftfahrzeug grundsätzlich einschalten?",
+    "options_de": [
+      "Das Abblendlicht",
+      "Nur das Standlicht",
+      "Das Fernlicht"
+    ],
+    "correctAnswers_de": [
+      "Das Abblendlicht"
+    ],
+    "explanation_de": "In Deutschland ist es vorgeschrieben das Abblendlicht bei Dunkelheit einzuschalten. Bei eingeschaltetem Abblendlicht sehen Sie mehr und Sie werden auch besser gesehen.",
+    "text_ar": "ما هي معدات الإضاءة التي يجب عليك من حيث المبدأ تشغيلها في مركبتك عند القيادة في الظلام؟",
+    "options_ar": [
+      "الضوء المنخفض",
+      "ضَوءُ الوُقوف فقط",
+      "المصابيح الأمامية العالية"
+    ],
+    "correctAnswers_ar": [
+      "الضوء المنخفض"
+    ],
+    "explanation_ar": "في ألمانيا كان مطلوبا من قبل شعاع منخفض عندما يكون الظلام بدوره. مع شعاع منخفض سترى أكثر، وسوف أيضا أن ينظر إليه على نحو أفضل.\n\nIn Germany it is required by the low beam when it is dark turn. With the low beam you will see more and you will also be better seen.\n\nIn Deutschland ist es vorgeschrieben das Abblendlicht bei Dunkelheit einzuschalten. Bei eingeschaltetem Abblendlicht sehen Sie mehr und Sie werden auch besser gesehen."
+  },
+  {
+    "id": "2.2.17-013",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "L",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you tell that your main beam lights are switched on?",
+    "options": [
+      "- blue indicator lamp",
+      "- green indicator lamp",
+      "- red indicator lamp"
+    ],
+    "correctAnswers": [
+      "- blue indicator lamp"
+    ],
+    "explanation": "The blue control light indicates that the high beam is switched on.",
+    "text_de": "Woran können Sie erkennen, ob das Fernlicht eingeschaltet ist?",
+    "options_de": [
+      "- blauen Kontrollleuchte",
+      "- grünen Kontrollleuchte",
+      "- roten Kontrollleuchte"
+    ],
+    "correctAnswers_de": [
+      "- blauen Kontrollleuchte"
+    ],
+    "explanation_de": "Die blaue Kontrollleuchte weist auf das eingeschaltete Fernlicht hin.",
+    "text_ar": "كيف يمكنك أن تعرف ما إن كانت المصابيح الأمامية العالية في وضع التشغيل؟",
+    "options_ar": [
+      "- مصباح البيان الأزرق",
+      "- مصباح البيان الأخضر",
+      "- مصباح البيان الأحمر"
+    ],
+    "correctAnswers_ar": [
+      "- مصباح البيان الأزرق"
+    ],
+    "explanation_ar": "يشير مصباح التحكم الأزرق إلى تشغيل الضوء العالي."
+  },
+  {
+    "id": "2.2.17-101",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When are you allowed to use fog headlamps also during the day?",
+    "options": [
+      "- by fog or falling snow",
+      "- by rain",
+      "- by ice on the windscreen"
+    ],
+    "correctAnswers": [
+      "- by fog or falling snow",
+      "- by rain"
+    ],
+    "explanation": "In the event of heavy weather-related visibility restriction due to fog, snow or rain, fog lights may be switched on during the day. These strong weather-related restrictions of visibility usually only occur in autumn and winter months. You are generally not allowed to drive with ice on the windscreen. You need to remove it before starting your journey.",
+    "text_de": "Wann dürfen Sie auch am Tage Nebelscheinwerfer einschalten?",
+    "options_de": [
+      "- Nebel oder Schneefall",
+      "- Regen",
+      "- Eis auf der Windschutzscheibe"
+    ],
+    "correctAnswers_de": [
+      "- Nebel oder Schneefall",
+      "- Regen"
+    ],
+    "explanation_de": "Bei starker witterungsbedingter Sichteinschränkung durch Nebel, Schneefall oder Regen dürfen Nebelscheinwerfer tagsüber eingeschaltet werden. Diese starken witterungsbedingten Einschränkungen der Sicht sind in der Regel nur in Herbst- und Wintermonaten gegeben. Mit Eis auf der Windschutzscheibe darf generell nicht gefahren werden. Es ist vor der Fahrt zu entfernen.",
+    "text_ar": "متى يمكنك تشغيل أضواء الضباب أثناء النهار أيضا؟",
+    "options_ar": [
+      "- الضباب أو التساقطات الثلجية",
+      "- تساقط الأمطار",
+      "- وجود جليد على الزجاج الأمامي"
+    ],
+    "correctAnswers_ar": [
+      "- الضباب أو التساقطات الثلجية",
+      "- تساقط الأمطار"
+    ],
+    "explanation_ar": "في حالة وجود معوقات للرؤية شديدة متعلقة بالطقس بسبب الضباب أو هطول الثلج أو المطر يُسمح بتشغيل أضواء الضباب أثناء النهار. عادة ما تكون معوقات الرؤية الشديدة المتعلقة بالطقس فقط في أشهر الخريف والشتاء. لا داعي للاحساس بالخطر في حالة وجود ثلج علي زجاج السيارة الامامي, يجب فقط إزالته قبل التحرك."
+  },
+  {
+    "id": "2.2.17-102",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When are you allowed to switch on rear fog lamps?",
+    "options": [
+      "When fog reduces visibility to less than 50 m",
+      "When fog reduces visibility to 100 m",
+      "When visibility is reduced by heavy rain"
+    ],
+    "correctAnswers": [
+      "When fog reduces visibility to less than 50 m"
+    ],
+    "explanation": "The rear fog-lamps of your vehicle may only be used if the visibility is less than 50 m in heavy fog. Due to the high risk of glare, the lights can otherwise become a security risk for subsequent traffic.",
+    "text_de": "Wann dürfen Sie Nebelschlussleuchten einschalten?",
+    "options_de": [
+      "Wenn durch Nebel die Sichtweite weniger als 50 m beträgt",
+      "Wenn durch Nebel die Sichtweite 100 m beträgt",
+      "Wenn durch starken Regen die Sicht behindert wird"
+    ],
+    "correctAnswers_de": [
+      "Wenn durch Nebel die Sichtweite weniger als 50 m beträgt"
+    ],
+    "explanation_de": "Die Nebelschlussleuchten Ihres Fahrzeuges dürfen Sie nur verwenden, wenn bei starkem Nebel die Sichtweite unter 50 m liegt. Durch die hohe Blendgefahr können die Leuchten sonst zu einem Sicherheitsrisiko für den nachfolgenden Verkehr werden.",
+    "text_ar": "متى يُسمح لك بتشغيل ضوء الضباب الخلفي؟",
+    "options_ar": [
+      "عندما يكون مدى الرؤية أقل من 50 متراً نتيجة الضباب",
+      "عندما يبلغ مدى الرؤية 100 متر نتيجة الضباب",
+      "عندما يعيق المطر الشديد الرؤية"
+    ],
+    "correctAnswers_ar": [
+      "عندما يكون مدى الرؤية أقل من 50 متراً نتيجة الضباب"
+    ],
+    "explanation_ar": "لا يمكن استخدام مصابيح الضباب الخلفية لسيارتك إلا إذا كان مجال الرؤية أثناء وجود ضباب كثيف أقل من 50 مترًا، فمن خلال مخاطر الحجب العالية التي تسببه الأضواء العالية يمكن أن تصبح المصابيح خطرًا على حركة المرور أمامك."
+  },
+  {
+    "id": "2.2.17-103",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where is it sufficient to use your parking lights while your car is parked on an unlit roadway?",
+    "options": [
+      "In built-up areas",
+      "Outside built-up areas",
+      "On the hard shoulder of autobahns"
+    ],
+    "correctAnswers": [
+      "In built-up areas"
+    ],
+    "explanation": "Cars may only be parked on unlit roads with parking lights switched on within built-up areas. Because within built-up areas, people drive at lower speeds, so that the parked car can be detected in time. Outside built-up areas this is not permitted.",
+    "text_de": "Wo genügen beim Parken eines Pkws auf unbeleuchteten Straßen Parkleuchten?",
+    "options_de": [
+      "Innerhalb geschlossener Ortschaften",
+      "Außerhalb geschlossener Ortschaften",
+      "Auf Seitenstreifen von Autobahnen"
+    ],
+    "correctAnswers_de": [
+      "Innerhalb geschlossener Ortschaften"
+    ],
+    "explanation_de": "Nur innerhalb geschlossener Ortschaften dürfen Pkw auf unbeleuchteten Straßen mit eingeschalteten Parkleuchten parken. Denn innerhalb geschlossener Ortschaften wird mit geringeren Geschwindigkeiten gefahren, sodass der parkende Wagen rechtzeitig erkannt werden kann. Außerhalb geschlossener Ortschaften ist dies nicht gestattet.",
+    "text_ar": "أين تكون أضواء الركن عند ركن السيارة على الشوارع الغير مضاءة كافية؟",
+    "options_ar": [
+      "ضمن المناطق الحضرية",
+      "خارج المناطق الحضرية",
+      "على المسار الجانبي للطريق السريع"
+    ],
+    "correctAnswers_ar": [
+      "ضمن المناطق الحضرية"
+    ],
+    "explanation_ar": "لا يمكن ركن السيارة مع تشغيل أضواء الوقوف إلا داخل المناطق السكنية المغلقة وعلي طرق غير مضاءة، حيث أن داخل هذه المناطق تكون القيادة بسرعات منخفضة وبالتالي يمكن اكتشاف السيارة المتوقفة في الوقت المناسب، أما خارج المناطق السكنية المغلقة فغير مسموح بذلك."
+  },
+  {
+    "id": "2.2.17-104",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When you are driving, how can you tell whether the headlights are switched on full beam?",
+    "options": [
+      "By a blue indicator light",
+      "By a red indicator light",
+      "By a green indicator light"
+    ],
+    "correctAnswers": [
+      "By a blue indicator light"
+    ],
+    "explanation": "Usually there is a blue indicator light in the area of ​​the speedometer which indicates the function of the high beam. If this blue light is turned on, the main beam of your vehicle is switched on as well.",
+    "text_de": "Wie können Sie während der Fahrt erkennen, ob Fernlicht eingeschaltet ist?",
+    "options_de": [
+      "An einer blauen Kontrollleuchte",
+      "An einer roten Kontrollleuchte",
+      "An einer grünen Kontrollleuchte"
+    ],
+    "correctAnswers_de": [
+      "An einer blauen Kontrollleuchte"
+    ],
+    "explanation_de": "In der Regel befindet sich im Bereich des Tachometers eine blaue Kontrolllampe, die die Funktion des Fernlichts anzeigt. Leuchtet diese blaue Lampe, so ist das Fernlicht Ihres Fahrzeugs eingeschaltet.",
+    "text_ar": "كيف يمكنك أن تعرف خلال القيادة فيما إذا كان الضوء العالي مشتعلا؟",
+    "options_ar": [
+      "من خلال ضوء المراقبة الأزرق",
+      "من خلال ضوء المراقبة الأحمر",
+      "من خلال ضوء المراقبة الأخضر"
+    ],
+    "correctAnswers_ar": [
+      "من خلال ضوء المراقبة الأزرق"
+    ],
+    "explanation_ar": "عادًة يوجد مؤشر أزرق في عداد السرعة ويشير إلى عمل أضواء السيارة الأمامية العالية، إذا كان هذا المؤشر الأزرق يضيء، فإن أضواء السيارة الأمامية العالية لسيارتك تعمل."
+  },
+  {
+    "id": "2.2.17-105",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which dangers can arise from a manual light range adjustment being incorrectly set?",
+    "options": [
+      "Oncoming traffic may be dazzled",
+      "Visibility may be too low",
+      "Headlamps may fail"
+    ],
+    "correctAnswers": [
+      "Oncoming traffic may be dazzled",
+      "Visibility may be too low"
+    ],
+    "explanation": "The headlamp beam height control is there to adjust the orientation of the headlamps to the load of the vehicle. If set incorrectly, they are either set too low - the visibility is too low - or too high. If they are set too high, it blinds oncoming traffic. The head lamps themselves are therefore not enough.",
+    "text_de": "Welche Gefahren können durch falsche Betätigung einer manuellen Leuchtweitenregelung entstehen?",
+    "options_de": [
+      "Blendung des Gegenverkehrs",
+      "Zu geringe Sichtweite",
+      "Ausfall der Scheinwerfer"
+    ],
+    "correctAnswers_de": [
+      "Blendung des Gegenverkehrs",
+      "Zu geringe Sichtweite"
+    ],
+    "explanation_de": "Die Leuchtweitenregulierung ist dazu da, die Ausrichtung der Scheinwerfer der Beladung des Fahrzeuges anzupassen. Bei falscher Einstellung sind sie entweder zu niedrig eingestellt – die Sichtweite ist zu gering – oder zu hoch. Eine zu hohe Einstellung blendet den Gegenverkehr. Die Scheinwerfer selbst fallen deswegen nicht aus.",
+    "text_ar": "ما هي الأخطار التي يمكن أن تنجم عن الاستخدام الخاطئ لنظام التحكم في مدى الإضاءة اليدوي؟",
+    "options_ar": [
+      "خطف أبصار السائقين في الاتجاه الآخر",
+      "مدى رؤية قصير جداً",
+      "عُطل الكشافات الضوئية"
+    ],
+    "correctAnswers_ar": [
+      "خطف أبصار السائقين في الاتجاه الآخر",
+      "مدى رؤية قصير جداً"
+    ],
+    "explanation_ar": "يهدف نظام التحكم في مدي الإضاءة الأمامية إلي ضبط توجيه الكشافات وفقًا لحمل السيارة، فإذا تم ضبطها بشكل غير صحيح فهي إما أن تكون منخفضة جدًا - تكون الرؤية ضئيلة جدًا - أو عالية جدًا، والضبط العالي للغاية يعمي السيارات المعاكسة، ومن ثم لا تكون الكشافات الأمامية كافية."
+  },
+  {
+    "id": "2.2.17-107",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Are you allowed to drive only with side lights (parking lights) in darkness?",
+    "options": [
+      "No",
+      "Yes, if you are driving in a queue outside built-up areas",
+      "Yes, if the roadway is sufficiently lit in built-up areas"
+    ],
+    "correctAnswers": [
+      "No"
+    ],
+    "explanation": "With marker lights alone, you are not allowed to ride as a car driver under any circumstances. A synonymous designation for marker light is parking light. The name says it all: Parking light is intended exclusively for stationary, possibly parked cars.",
+    "text_de": "Dürfen Sie bei Dunkelheit nur mit Begrenzungslicht (Standlicht) fahren?",
+    "options_de": [
+      "Nein",
+      "Ja, wenn Sie außerorts in einer Kolonne fahren",
+      "Ja, wenn innerorts die Fahrbahn ausreichend beleuchtet ist"
+    ],
+    "correctAnswers_de": [
+      "Nein"
+    ],
+    "explanation_de": "Mit Begrenzungsleuchten allein dürfen Sie als Kfz-FahrerIn unter keinen Umständen fahren. Eine synonyme Bezeichnung für Begrenzungsleuchten ist Standlicht. Der Name ist Programm: Standlicht ist ausschließlich für das stehende, ggf. parkende Auto vorgesehen.",
+    "text_ar": "هل يمكنك أثناء الظلام استعمال أضواء الربض (أضواء الوقوف)؟",
+    "options_ar": [
+      "لا",
+      "نعم، إذا كنت تسير خارج المدار الحضري في طابور من السيارات",
+      "نعم، إذا كانت الطريق مضاءة بشكل كاف بالمجال الحضري"
+    ],
+    "correctAnswers_ar": [
+      "لا"
+    ],
+    "explanation_ar": "لا يُسمح لك كسائق سيارة بالسير بأضواء التحديد فقط تحت أي ظرف من الظروف. وهناك مرادف لأضواء التحديد وهو أضواء الوقوف، والاسم يشرح نفسه فهو ضوء محدد فقط للسيارات الواقفة أو المركونة إذا لزم الأمر."
+  },
+  {
+    "id": "2.2.17-109",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When must you use dipped headlights also during the day?",
+    "options": [
+      "- by fog or falling snow",
+      "- by rain",
+      "- by a misted windscreen"
+    ],
+    "correctAnswers": [
+      "- by fog or falling snow",
+      "- by rain"
+    ],
+    "explanation": "If visibility is severely limited due to weather conditions - rain, fog, snowfall - you must use the prescribed lighting equipment, usually low beam, even during the daytime driving. This is necessary to be seen better by other road users and to help you see the others better.",
+    "text_de": "Wann müssen Sie auch am Tage mit Abblendlicht fahren?",
+    "options_de": [
+      "- Nebel oder Schneefall",
+      "- Regen",
+      "- beschlagene Windschutzscheibe"
+    ],
+    "correctAnswers_de": [
+      "- Nebel oder Schneefall",
+      "- Regen"
+    ],
+    "explanation_de": "Wenn Sichtverhältnisse witterungsbedingt – durch Regen, Nebel, Schneefall – stark eingeschränkt sind, müssen Sie die vorgeschriebenen Beleuchtungseinrichtungen, in der Regel das Abblendlicht, auch während der Fahrt am Tag benutzen. Dies ist notwendig, um von anderen Verkehrsteilnehmern besser gesehen zu werden, und damit Sie die anderen besser sehen.",
+    "text_ar": "متى يجب عليك استعمال الأضواء الأمامية المنخفضة في النهار؟",
+    "options_ar": [
+      "- الضباب أو التساقطات الثلجية",
+      "- تساقط الأمطار",
+      "- زجاج أمامي مضبب"
+    ],
+    "correctAnswers_ar": [
+      "- الضباب أو التساقطات الثلجية",
+      "- تساقط الأمطار"
+    ],
+    "explanation_ar": "إذا كانت الرؤية محدودة للغاية بسبب الظروف الجوية - المطر أو الضباب أو تساقط الثلوج - فيجب عليك استخدام معدات الإضاءة المنصوص عليها وعادة ما تكون استخدام ضوء السيارة الأمامي المنخفض، وذلك أيضًا أثناء القيادة خلال اليوم. يعد هذا أمرًا ضروريًا ليتم رؤيتك بشكل أفضل من قبل مستخدمي الطرق الآخرين ولمساعدتك على رؤية الآخرين بشكل أفضل."
+  },
+  {
+    "id": "2.2.17-111",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "During twilight or the hours of darkness, when must you have your side lights switched on as a minimum requirement?",
+    "options": [
+      "When the vehicle is parked on the hard shoulder outside built-up areas",
+      "When driving on roads with adequate continuous lighting"
+    ],
+    "correctAnswers": [
+      "When the vehicle is parked on the hard shoulder outside built-up areas"
+    ],
+    "explanation": "At dusk and in the dark always drive with low beam. So, you are clearly visible and you can see well yourself. Vehicles are not allowed to only drive with parking light, because the luminosity of these lights, which are also known as the sidelights, is not sufficient.",
+    "text_de": "In welchen Fällen müssen Sie bei Dämmerung oder Dunkelheit nur die Begrenzungsleuchten (Standlicht) einschalten?",
+    "options_de": [
+      "Wenn das Fahrzeug außerhalb geschlossener Ortschaften auf dem Seitenstreifen geparkt wird",
+      "Beim Fahren auf Straßen mit durchgehender, ausreichender Beleuchtung"
+    ],
+    "correctAnswers_de": [
+      "Wenn das Fahrzeug außerhalb geschlossener Ortschaften auf dem Seitenstreifen geparkt wird"
+    ],
+    "explanation_de": "Fahren Sie bei Dämmerung und Dunkelheit stets mit eingeschaltetem Abblendlicht. So sehen Sie gut und werden gut gesehen. Nur mit Standlicht dürfen Kfz-FahrerInnen niemals fahren, da die Leuchtkraft dieser auch als Begrenzungslicht bezeichneten Leuchten dafür nicht ausreicht.",
+    "text_ar": "ما هي الحالات التي يجب فيها أثناء الظلام أو الغروب أو الفجر تشغيل مصابيح إضاءة التحديد (أضواء الركن) فقط؟",
+    "options_ar": [
+      "عند ركن السيارة على جانب الطريق خارج المدار الحضري",
+      "عند القيادة على الطرقات ذات الإضاءة الكافية والمستمرة"
+    ],
+    "correctAnswers_ar": [
+      "عند ركن السيارة على جانب الطريق خارج المدار الحضري"
+    ],
+    "explanation_ar": "قُد السيارة عند الغسق والظلام مشعلًا دائمًا ضوء السيارة الأمامي المنخفض، لتري جيدًا وتُري جيدًا أيضًا. لا يُسمح أبدًا للسائقين بالقيادة بأضواء الوقوف، لأن قوة إضاءة هذه الأضواء المعروفة أيضًا باسم ضوء التحديد غير كافية."
+  },
+  {
+    "id": "2.2.17-114",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "L",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When do you have to switch on your dipped headlights?",
+    "options": [
+      "During twilight",
+      "When it is dark",
+      "When driving through a tunnel"
+    ],
+    "correctAnswers": [
+      "During twilight",
+      "When it is dark",
+      "When driving through a tunnel"
+    ],
+    "explanation": "In poor visibility you must always turn on the low beam. This is always the case during dusk, in darkness or in weather-related poor visibility conditions such as rain, fog or snow. Even if you drive through a tunnel, you must always turn on the low beam.",
+    "text_de": "Wann müssen Sie Abblendlicht einschalten?",
+    "options_de": [
+      "Während der Dämmerung",
+      "Bei Dunkelheit",
+      "Beim Durchfahren eines Tunnels"
+    ],
+    "correctAnswers_de": [
+      "Während der Dämmerung",
+      "Bei Dunkelheit",
+      "Beim Durchfahren eines Tunnels"
+    ],
+    "explanation_de": "Damit auch du gesehen wirst, nutze das Abblendlicht während der Dämmerung, bei Dunkelheit und auch beim Durchfahren eines Tunnels.",
+    "text_ar": "متى يجب عليكم إشعال الضوء الأمامي المنخفض للسيارة؟",
+    "options_ar": [
+      "خلال وقت الفجر أو الغروب",
+      "عند حلول الظلام",
+      "عند عبور نفق"
+    ],
+    "correctAnswers_ar": [
+      "خلال وقت الفجر أو الغروب",
+      "عند حلول الظلام",
+      "عند عبور نفق"
+    ],
+    "explanation_ar": "في حالة سوء مجال الرؤية يجب عليك تشغيل ضوء السيارة الأمامي المنخفض دائمًا، وهذا يحدث دائمًا أثناء الغسق أو في الظلام أو في ظروف الرؤية السيئة بسبب الطقس مثل المطر أو الضباب أو الثلج، كذلك عندما تمر من نفق يجب عليك دائمًا تشغيل ضوء السيارة الأمامي المنخفض."
+  },
+  {
+    "id": "2.2.17-115",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can be the consequence of wrongly setting the headlamp levelling control?",
+    "options": [
+      "The oncoming traffic may be dazzled by my dipped headlights",
+      "My car's headlamp range may be too short",
+      "The life-cycle of the light bulb for the headlights may be reduced"
+    ],
+    "correctAnswers": [
+      "The oncoming traffic may be dazzled by my dipped headlights",
+      "My car's headlamp range may be too short"
+    ],
+    "explanation": "If the headlights are set too high, you will dazzle oncoming traffic. If the headlights are set too low, they will barely illuminate the road and you will not have sufficient visibility ahead.\nIf the headlights are set incorrectly, the lights may not turn off completely.",
+    "text_de": "Was kann eine falsche Einstellung der manuellen Leuchtweitenregelung zur Folge haben?",
+    "options_de": [
+      "Der Gegenverkehr kann durch mein Abblendlicht geblendet werden",
+      "Die Leuchtweite vor meinem Fahrzeug kann zu gering sein",
+      "Die Lebensdauer des Leuchtmittels für das Abblendlicht kann sich verringern"
+    ],
+    "correctAnswers_de": [
+      "Der Gegenverkehr kann durch mein Abblendlicht geblendet werden",
+      "Die Leuchtweite vor meinem Fahrzeug kann zu gering sein"
+    ],
+    "explanation_de": "Wenn die Scheinwerfer zu hoch eingestellt sind, blendest du den Gegenverkehr. Sind die Frontscheinwerfer zu niedrig eingestellt, dann leuchten sie die Straße kaum aus und du hast keine ausreichende Sicht nach vorne.\nDurch die falsche Einstellung der Scheinwerfer können die Leuchten nicht vollständig ausfallen.",
+    "text_ar": "ما الذي يمكن أن ينتج عن الضبط الخاطيء لنظام التحكم اليدوي في مدى الإضاءة؟",
+    "options_ar": [
+      "يمكن أن يتسبب الضوء المنخفض عندي في إبهار حركة المرور المقابلة",
+      "يمكن أن يكون مدى الإضاءة أمام سيارتي منخفضًا للغاية",
+      "يمكن أن يقل العمر الافتراضي لمصدر الإضاءة المنخفضة"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن يتسبب الضوء المنخفض عندي في إبهار حركة المرور المقابلة",
+      "يمكن أن يكون مدى الإضاءة أمام سيارتي منخفضًا للغاية"
+    ],
+    "explanation_ar": "إذا تم ضبط المصابيح الأمامية على ارتفاع كبير جدًا ، فسوف تبهر حركة المرور القادمة. إذا تم ضبط المصابيح الأمامية على مستوى منخفض جدًا ، فإنها بالكاد تضيء الطريق ولن يكون لديك رؤية كافية أمامك.\nإذا تم ضبط المصابيح الأمامية بشكل غير صحيح ، فقد لا تنطفئ المصابيح بالكامل."
+  },
+  {
+    "id": "2.2.17-116",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the function of your vehicle’s high-beam assist during hours of darkness?",
+    "options": [
+      "- dims the high beam in good time when there is oncoming traffic",
+      "- activates the high beam when the ambient conditions are suitable",
+      "- cleans the headlamp for the high beam"
+    ],
+    "correctAnswers": [
+      "- dims the high beam in good time when there is oncoming traffic",
+      "- activates the high beam when the ambient conditions are suitable"
+    ],
+    "explanation": "The assistant switches the high beam on and off automatically so that other road users are not dazzled.\nThe high beam is only switched on automatically if the road is not sufficiently lit.",
+    "text_de": "Welche Funktion soll der Fernlichtassistent bei Dunkelheit erfüllen?",
+    "options_de": [
+      "- blendet das Fernlicht bei Gegenverkehr rechtzeitig ab",
+      "- aktiviert bei geeigneten Umgebungsbedingungen das Fernlicht",
+      "- reinigt die Scheinwerfer für das Fernlicht"
+    ],
+    "correctAnswers_de": [
+      "- blendet das Fernlicht bei Gegenverkehr rechtzeitig ab",
+      "- aktiviert bei geeigneten Umgebungsbedingungen das Fernlicht"
+    ],
+    "explanation_de": "Der Assistent schaltet das Fernlicht selbsttätig ein und aus, so dass andere Verkehrsteilnehmer nicht geblendet werden.\nAutomatisch wird das Fernlicht nur eingeschaltet, wenn die Straße nicht ausreichend beleuchtet ist.",
+    "text_ar": "ما هي الوظيفة التي يهدف مُساعد الضوء العالي إلى أدائها في الظلام؟",
+    "options_ar": [
+      "- بحجب الضوء العالي لحركة المرور بالجهة المقابلة",
+      "- بتفعيل الضوء العالي عند توافر ظروف محيطة ملائمة",
+      "- بتنظيف كشافات الضوء العالي"
+    ],
+    "correctAnswers_ar": [
+      "- بحجب الضوء العالي لحركة المرور بالجهة المقابلة",
+      "- بتفعيل الضوء العالي عند توافر ظروف محيطة ملائمة"
+    ],
+    "explanation_ar": "يقوم المساعد بتشغيل وخارج الحزمة العالية ، بحيث لا يعمى مستخدمو الطرق الآخرين.\nيتم تشغيل الحزمة العالية تلقائيًا فقط إذا لم يتم إضاءة الطريق بشكل كافٍ."
+  },
+  {
+    "id": "2.2.17-117",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In what situation might your high-beam assist be unable to dim your vehicle’s high beam in good time when encountering oncoming traffic?",
+    "options": [
+      "When driving over a summit",
+      "When driving around a bend in the road",
+      "When dazzled by an oncoming vehicle"
+    ],
+    "correctAnswers": [
+      "When driving over a summit",
+      "When driving around a bend in the road"
+    ],
+    "explanation": "When crossing a crest and driving through a bend, the high beam assist camera may not be able to recognise oncoming traffic in time. Switch off the high beam manually when you notice it so as not to dazzle oncoming traffic and endanger yourself.",
+    "text_de": "In welcher Situation kann der Fernlichtassistent Ihres Kraftfahrzeugs bei Gegenverkehr möglicherweise nicht rechtzeitig abblenden?",
+    "options_de": [
+      "Beim Überqueren einer Kuppe",
+      "Beim Durchfahren einer Kurve",
+      "Bei Blendung durch ein entgegenkommendes Fahrzeug"
+    ],
+    "correctAnswers_de": [
+      "Beim Überqueren einer Kuppe",
+      "Beim Durchfahren einer Kurve"
+    ],
+    "explanation_de": "Beim Überqueren einer Kuppe und beim Durchfahren einer Kurve kann die Kamera des Fernlichtassistenten den Gegenverkehr möglicherweise nicht rechtzeitig erkennen. Schalte das Fernlicht manuell aus, wenn du es bemerkst, um den Gegenverkehr nicht zu blenden und euch zu gefährden.",
+    "text_ar": "في أي موقف من المحتمل ألا يتمكن مُساعد الضوء العالي بمركبتك من حجب الضوء في الوقت المناسب بحركة المرور المقابلة؟",
+    "options_ar": [
+      "عند عبور ربوة",
+      "عند المرور من منحنى",
+      "عند التعرض للإبهار الضوئي من مركبة بالجهة المقابلة لك"
+    ],
+    "correctAnswers_ar": [
+      "عند عبور ربوة",
+      "عند المرور من منحنى"
+    ],
+    "explanation_ar": "عند عبور قمة والقيادة عبر منحنى ، قد لا تكون كاميرا المساعد العالي الحميمة قادرة على التعرف على حركة المرور القادمة في الوقت المناسب. أطفئ الحزمة العالية يدويًا عندما تلاحظ حتى عدم التعمية عن حركة المرور القادمة وتعرضك للخطر."
+  },
+  {
+    "id": "2.2.17-118",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.2.17-118.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-10-01/2.2.17-118.png"
+    ],
+    "videoUrls": [],
+    "text": "The automatic lighting system is activated on your car. What should you anticipate when driving in the lighting conditions shown?",
+    "options": [
+      "The low beam does not turn on automatically",
+      "I will only be seen very late by the road users behind me",
+      "The automatic lighting system will switch on my fog lights"
+    ],
+    "correctAnswers": [
+      "The low beam does not turn on automatically",
+      "I will only be seen very late by the road users behind me"
+    ],
+    "explanation": "The light and visibility conditions are poor due to the low sun and foggy air. However, the automatic light system does not recognise poor light conditions. Switch on the low beam manually so that following road users can see you better.",
+    "text_de": "An Ihrem Pkw ist das automatische Lichtsystem aktiviert. Womit müssen Sie bei den dargestellten Lichtverhältnissen rechnen?",
+    "options_de": [
+      "Das Abblendlicht schaltet sich nicht automatisch ein",
+      "Ich werde von nachfolgenden Verkehrsteilnehmern erst spät gesehen",
+      "Das automatische Lichtsystem schaltet die Nebelscheinwerfer ein"
+    ],
+    "correctAnswers_de": [
+      "Das Abblendlicht schaltet sich nicht automatisch ein",
+      "Ich werde von nachfolgenden Verkehrsteilnehmern erst spät gesehen"
+    ],
+    "explanation_de": "Wegen der tief stehenden Sonne und der nebligen Luft sind die Licht- und Sichtverhältnisse schlecht. Das automatische Lichtsystem erkennt schlechte Lichtverhältnisse allerdings nicht. Schalte das Abblendlicht manuell ein, damit dich nachfolgende Verkehrsteilnehmer besser sehen können.",
+    "text_ar": "يتم تفعيل نظام الإضاءة الأوتوماتيكي في سيارة الركوب الخاصة بك. ما الذي يجب عليك توقعه في ظروف الإضاءة الموضحة؟",
+    "options_ar": [
+      "لا يتم تشغيل ضوء السيارة الأمامي المنخفض تلقائيًا",
+      "لا يشاهدني مستخدمو الطريق الآخرون إلا في وقت متأخر",
+      "يقوم نظام الإضاءة الأوتوماتيكي بشتغيل كشّافات الضباب"
+    ],
+    "correctAnswers_ar": [
+      "لا يتم تشغيل ضوء السيارة الأمامي المنخفض تلقائيًا",
+      "لا يشاهدني مستخدمو الطريق الآخرون إلا في وقت متأخر"
+    ],
+    "explanation_ar": "بسبب انخفاض حرارة الشمس والهواء الضبابي، تكون ظروف الإضاءة والرؤية سيئة. ومع ذلك، فإن نظام الإضاءة الأوتوماتيكي لا يتعرف على ظروف الإضاءة السيئة. قم بتشغيل المصابيح الأمامية ذات الضوء المنخفض يدويًا حتى يتمكن مستخدمو الطريق التاليون من رؤيتك بشكل أفضل."
+  },
+  {
+    "id": "2.2.17-202",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which vehicles must always be marked by their own lights or parking warning plates when parked on the roadway at dusk or in darkness in built-up areas?",
+    "options": [
+      "Trucks and motor caravans with a permissible total mass exceeding 3.5 t",
+      "Trailers",
+      "Cars"
+    ],
+    "correctAnswers": [
+      "Trucks and motor caravans with a permissible total mass exceeding 3.5 t",
+      "Trailers"
+    ],
+    "explanation": "Trucks and recreational vehicles above 3.5 t permissible gross weight and trailers can be parked in town on the road when you're recognizable with a parking warning board or its own light source. Cars do not need this light source.",
+    "text_de": "Welche Fahrzeuge müssen bei Dämmerung oder Dunkelheit immer mit eigener Lichtquelle oder durch Parkwarntafeln kenntlich gemacht werden, wenn sie innerorts auf der Fahrbahn abgestellt werden?",
+    "options_de": [
+      "Lkws und Wohnmobile über 3,5 t zulässiger Gesamtmasse",
+      "Anhänger",
+      "Pkws"
+    ],
+    "correctAnswers_de": [
+      "Lkws und Wohnmobile über 3,5 t zulässiger Gesamtmasse",
+      "Anhänger"
+    ],
+    "explanation_de": "Lkw und Wohnmobile über 3,5 t zulässiger Gesamtmasse und Anhänger können innerorts auf der Fahrbahn abgestellt werden, wenn du mit einer Parkwarntafel oder eigener Lichtquelle erkenntlich bist. Pkw brauchen diese Lichtquelle nicht.",
+    "text_ar": "ماهي المركبات التي يجب أن تشغل أثناء الظلام أو الغروب أو الفجر مصابيحها الخاصة أو لوحات علامات التحذير للتوقف، في حالة توقفها على الطريق داخل المجال الحضري؟",
+    "options_ar": [
+      "الشاحنات والمقطورات السكنية التي يتجاوز الوزن الكلي المسموح لها به 3,5 طن",
+      "المقطورات",
+      "السيارات الشخصية"
+    ],
+    "correctAnswers_ar": [
+      "الشاحنات والمقطورات السكنية التي يتجاوز الوزن الكلي المسموح لها به 3,5 طن",
+      "المقطورات"
+    ],
+    "explanation_ar": "الشاحنات والمركبات الترفيهية أكثر من 3.5 طن الوزن الإجمالي المسموح به والمقطورات يمكن متوقفة في بلدة على الطريق عندما كنت التعرف مع لوحة تحذير وقوف السيارات أو مصدر الضوء الخاص بها. السيارات لا تحتاج هذا مصدر الضوء. - Trucks and recreational vehicles above 3.5 t permissible gross weight and trailers can be parked in town on the road when you're recognizable with a parking warning board or its own light source. Cars do not need this light source. - Lkw und Wohnmobile über 3,5 t zulässiger Gesamtmasse und Anhänger können innerorts auf der Fahrbahn abgestellt werden, wenn du mit einer Parkwarntafel oder eigener Lichtquelle erkenntlich bist. Pkw brauchen diese Lichtquelle nicht."
+  },
+  {
+    "id": "2.2.17-301",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which vehicles must be equipped with amber reflectors on their sides?",
+    "options": [
+      "Tractors which are longer than 6 m including any mounted implements",
+      "Trailers and attached working equipment",
+      "All multiple-track motor vehicles"
+    ],
+    "correctAnswers": [
+      "Tractors which are longer than 6 m including any mounted implements",
+      "Trailers and attached working equipment"
+    ],
+    "explanation": "To make the long side more visible, you should on tractors that run on attachment, which are longer than 6 m, attach a yellow reflector. The same applies for trailers have fixed the attached implements.",
+    "text_de": "Welche Fahrzeuge benötigen an den Fahrzeuglängsseiten gelbe Rückstrahler?",
+    "options_de": [
+      "Zugmaschinen, die mit Anbaugerät länger als 6 m sind",
+      "Anhänger und angehängte Arbeitsgeräte",
+      "Alle mehrspurigen Kraftfahrzeuge"
+    ],
+    "correctAnswers_de": [
+      "Zugmaschinen, die mit Anbaugerät länger als 6 m sind",
+      "Anhänger und angehängte Arbeitsgeräte"
+    ],
+    "explanation_de": "Um die Längsseite besser sichtbar zu machen, solltest du bei Zugmaschinen, die mit Anbaugerät fahren, die länger als 6 m sind, einen gelben Rückstrahler anbringen. Gleiches gilt auch bei Anhängern die angehängte Arbeitsgeräte befestigt haben.",
+    "text_ar": "ما هي المركبات التي تتطلب عاكسات ضوء صفراء طولية على الجانبين؟",
+    "options_ar": [
+      "الجرارات والشاحنات الجرارة التي يتجاوز طولها مع أجزاء البناء المركبة عليها أكثر من 6 أمتار",
+      "المقطورات وآليات العمل الملحقة",
+      "جميع المركبات ذات المسارات المتعددة"
+    ],
+    "correctAnswers_ar": [
+      "الجرارات والشاحنات الجرارة التي يتجاوز طولها مع أجزاء البناء المركبة عليها أكثر من 6 أمتار",
+      "المقطورات وآليات العمل الملحقة"
+    ],
+    "explanation_ar": "لجعل الجانب طويلة أكثر وضوحا، يجب على الجرارات التي تعمل على المرفق، والتي هي أطول من 6 م، إرفاق عاكس الأصفر. وينطبق الشيء نفسه للمقطورات وإصلاح الأدوات المرفقة. - To make the long side more visible, you should on tractors that run on attachment, which are longer than 6 m, attach a yellow reflector. The same applies for trailers have fixed the attached implements. - Um die Längsseite besser sichtbar zu machen, solltest du bei Zugmaschinen, die mit Anbaugerät fahren, die länger als 6 m sind, einen gelben Rückstrahler anbringen. Gleiches gilt auch bei Anhängern die angehängte Arbeitsgeräte befestigt haben."
+  },
+  {
+    "id": "2.2.17-401",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You have finished working in the fields and want to drive home on public roads with your tractor. It is already dusk. What must you do?",
+    "options": [
+      "Switch on the lights even though you can still see well",
+      "Check lights and clean when necessary",
+      "Switch on the work lights too so you can be seen more clearly"
+    ],
+    "correctAnswers": [
+      "Switch on the lights even though you can still see well",
+      "Check lights and clean when necessary"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie haben die Arbeit auf dem Feld beendet und wollen mit Ihrer Zugmaschine über öffentliche Straßen nach Hause fahren. Es ist bereits dämmrig. Was müssen Sie tun?",
+    "options_de": [
+      "Auch wenn Sie noch gut sehen können, Beleuchtung einschalten",
+      "Beleuchtung kontrollieren und ggf. säubern",
+      "Um besser gesehen zu werden, auch Arbeitsscheinwerfer einschalten"
+    ],
+    "correctAnswers_de": [
+      "Auch wenn Sie noch gut sehen können, Beleuchtung einschalten",
+      "Beleuchtung kontrollieren und ggf. säubern"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "انتهيت من العمل في الحقل، وترغب في العودة إلى البيت بالجرار على الطريق العام وقد بدأت الشمس بالغروب. ما الذي يجب القيام به في هذه الحالة؟",
+    "options_ar": [
+      "يجب تشغيل الإضاءة حتى وإن كنت ما تزال ترى جيدا",
+      "مراقبة الإنارة وتنظيفها عند الضرورة",
+      "تشغيل كشافات الضوء الخاصة بالعمل ليصبح من الأسهل رؤيتك"
+    ],
+    "correctAnswers_ar": [
+      "يجب تشغيل الإضاءة حتى وإن كنت ما تزال ترى جيدا",
+      "مراقبة الإنارة وتنظيفها عند الضرورة"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.17-402",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "L",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving with main beam lights on in darkness. When do you have to dip your headlights?",
+    "options": [
+      "When a vehicle is oncoming",
+      "When a vehicle is driving close in front",
+      "If there are pedestrians in front moving in the same direction"
+    ],
+    "correctAnswers": [
+      "When a vehicle is oncoming",
+      "When a vehicle is driving close in front"
+    ],
+    "explanation": "You must not dazzle the oncoming traffic with high beam. So, turn it off immediately if you realize that other vehicles are driving towards you. Pedestrians will not be dazzled by your high beam if they travel in the same direction as you.",
+    "text_de": "Sie fahren bei Dunkelheit mit Fernlicht. Wann müssen Sie abblenden?",
+    "options_de": [
+      "Wenn ein Fahrzeug entgegenkommt",
+      "Wenn ein Fahrzeug mit geringem Abstand vorausfährt",
+      "Wenn Personen in gleicher Richtung vorausgehen"
+    ],
+    "correctAnswers_de": [
+      "Wenn ein Fahrzeug entgegenkommt",
+      "Wenn ein Fahrzeug mit geringem Abstand vorausfährt"
+    ],
+    "explanation_de": "Sie dürfen den Gegenverkehr durch das Fernlicht nicht blenden. Schalten Sie es deshalb sofort aus, wenn Sie erkennen, dass Ihnen andere Fahrzeuge entgegenkommen. Fußgänger werden von Ihrem Fernlicht nicht geblendet, wenn sie in der gleichen Richtung wie Sie unterwegs sind.",
+    "text_ar": "تقود في الظلام مستخدماً الضوء العالي. متى يجب عليك تخفيضه؟",
+    "options_ar": [
+      "عندما تأتي مركبة بالاتجاه المعاكس",
+      "عندما تكون هناك مركبة تسير أمامك على بعد قليل منك",
+      "عندما يسير أشخاص أمامك بنفس اتجاهك"
+    ],
+    "correctAnswers_ar": [
+      "عندما تأتي مركبة بالاتجاه المعاكس",
+      "عندما تكون هناك مركبة تسير أمامك على بعد قليل منك"
+    ],
+    "explanation_ar": "يعد ممنوعًا أن تعمي الرؤية عن حركة المرور القادمة من الاتجاه المعاكس باستخدامك ضوء السيارة العالي، لذلك قم بإيقاف تشغيله فورًا عندما تدرك أن المركبات الأخرى قادمة من الاتجاه المعاكس. لن يتسبب ضوئك العالي في حجب الرؤية عن المشاة إذا كانوا في نفس الاتجاه الذي تسير فيه."
+  },
+  {
+    "id": "2.2.17-403",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "L",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving with main beam lights on in darkness. When do you have to dip your headlights?",
+    "options": [
+      "If I am driving on a road with constant, adequate lighting",
+      "If I am required to wait at a rail crossing and dazzling others",
+      "If there are pedestrians moving in the same direction in front of me"
+    ],
+    "correctAnswers": [
+      "If I am driving on a road with constant, adequate lighting",
+      "If I am required to wait at a rail crossing and dazzling others"
+    ],
+    "explanation": "When driving in the dark with high beam, you need to turn it off when approaching oncoming traffic. You are not allowed to drive with high beam on roads that have sufficient lighting throughout. The head lamps of waiting vehicles should not blind others. That's why you have to dip your lights at railroad crossings. If pedestrians precede in the same direction, they are not dazzled by the high beam.",
+    "text_de": "Sie fahren bei Dunkelheit mit Fernlicht. Wann müssen Sie abblenden?",
+    "options_de": [
+      "Wenn ich eine Straße mit durchgehender, ausreichender Beleuchtung befahre",
+      "Wenn ich vor einem Bahnübergang warten muss und andere blende",
+      "Wenn Fußgänger in gleicher Richtung vorausgehen"
+    ],
+    "correctAnswers_de": [
+      "Wenn ich eine Straße mit durchgehender, ausreichender Beleuchtung befahre",
+      "Wenn ich vor einem Bahnübergang warten muss und andere blende"
+    ],
+    "explanation_de": "Wenn Sie bei Dunkelheit mit Fernlicht fahren, müssen Sie abblenden, wenn sich Ihnen Gegenverkehr nähert. Straßen mit durchgehender ausreichender Beleuchtung dürfen nicht mit Fernlicht befahren werden. Die Scheinwerfer wartender Kraftfahrzeuge dürfen niemand blenden. Darum ist am Bahnübergang abzublenden. Wenn Fußgänger in gleicher Richtung vorausgehen, werden sie durch das Fernlicht nicht geblendet.",
+    "text_ar": "تقود في الظلام مستخدماً الضوء العالي. متى يجب عليك تخفيضه؟",
+    "options_ar": [
+      "عندما أسير على شارع مضاء بشكل كافٍ ومتواصل",
+      "عندما يجب أن أنتظر أمام معبر سكة حديد القطار وقد أبهر أبصار آخرين بهذا الضوء",
+      "عندما يسير أشخاص أمامي بنفس الاتجاه"
+    ],
+    "correctAnswers_ar": [
+      "عندما أسير على شارع مضاء بشكل كافٍ ومتواصل",
+      "عندما يجب أن أنتظر أمام معبر سكة حديد القطار وقد أبهر أبصار آخرين بهذا الضوء"
+    ],
+    "explanation_ar": "عند القيادة في الظلام مستخدمًا ضوء السيارة الأمامي العالي يجب عليك إيقافه عندما تقترب من حركة مرور قادمة من الاتجاه المعاكس. غير مسموح بالقيادة مستخدمًا ضوء السيارة الأمامي العالي في الشوارع ذات إضاءة كافية ومتواصلة علي طول الطريق، كما ينبغي ألا تتسبب كشافات المركبات المنتظرة في عمي الرؤية عن أحد، لذلك يجب أن تُغلق عند معابر السكك الحديدية. أما إذا كانوا المشاة يسيروا في نفس الاتجاه، فلن يتسبب الضوء العالي في عميهم عن الرؤية."
+  },
+  {
+    "id": "2.2.17-404",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why must you also drive with dipped headlight during the day when visibility is impaired by fog, rain or falling snow?",
+    "options": [
+      "So that you will be more easily seen by other road users",
+      "So that you can drive at a higher speed",
+      "So that you can see traffic signs at greater distances"
+    ],
+    "correctAnswers": [
+      "So that you will be more easily seen by other road users"
+    ],
+    "explanation": "If visibility is poor during the day, due to weather conditions such as rain, fog or snow, you as the driver must switch on the low beam. The primary concern here is that your vehicle is better seen by other road users. The traffic signs are not better seen from a greater distance.",
+    "text_de": "Warum müssen Sie auch am Tage mit Abblendlicht fahren, wenn die Sicht durch Nebel, Regen oder Schneefall erheblich behindert ist?",
+    "options_de": [
+      "Um von anderen Verkehrsteilnehmern besser gesehen werden zu können",
+      "Um mit erhöhter Geschwindigkeit fahren zu können",
+      "Um Verkehrszeichen in größerer Entfernung besser sehen zu können"
+    ],
+    "correctAnswers_de": [
+      "Um von anderen Verkehrsteilnehmern besser gesehen werden zu können"
+    ],
+    "explanation_de": "Bei schlechten Sichtverhältnissen am Tag, witterungsbedingt durch Regen, Nebel oder Schnee, müssen Sie als Kfz-FahrerIn das Abblendlicht einschalten. Dabei geht es in erster Linie darum, dass Ihr Fahrzeug von anderen Verkehrsteilnehmern besser gesehen wird. Die Verkehrszeichen werden aus größerer Entfernung dadurch nicht besser gesehen.",
+    "text_ar": "لماذا يجب عليك أن تسير نهاراً أيضاً مستخدماً الضوء المنخفض عندما يعيق الضباب أو هطول المطر أو الثلوج الرؤيةَ؟",
+    "options_ar": [
+      "لكي يراك مستخدمو الطريق الأخرين بوضوح أكبر",
+      "لكي تتابع القيادة بسرعة أكبر",
+      "لكي تستطيع رؤية الإشارات المرورية على بعد أكبر"
+    ],
+    "correctAnswers_ar": [
+      "لكي يراك مستخدمو الطريق الأخرين بوضوح أكبر"
+    ],
+    "explanation_ar": "في ظروف الرؤية السيئة خلال اليوم بسبب الطقس مثل المطر أو الضباب أو الثلج يجب عليك كسائق أن تقوم بتشغيل ضوء السيارة الأمامي المنخفض، ويدور الأمر في المقام الأول حول أن تُري سيارتك من قبل مستخدمي الطرق الآخرين بشكل أفضل. كما أن إشارات المرور لا تُرى بشكل أفضل من مسافة بعيدة."
+  },
+  {
+    "id": "2.2.17-405",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When are you required to drive with dipped headlights or daytime running lights?",
+    "options": [
+      "For every journey",
+      "Only when driving in built-up areas",
+      "Only when visibility is poor"
+    ],
+    "correctAnswers": [
+      "For every journey"
+    ],
+    "explanation": "For your safety and the safety of other people, you should be visible by always having either the dipped headlights or running lights on",
+    "text_de": "Wann müssen Sie tagsüber mit eingeschaltetem Abblendlicht oder Tagfahrleuchten fahren?",
+    "options_de": [
+      "Bei jeder Fahrt",
+      "Nur bei Fahrten innerhalb geschlossener Ortschaften",
+      "Nur bei schlechter Sicht"
+    ],
+    "correctAnswers_de": [
+      "Bei jeder Fahrt"
+    ],
+    "explanation_de": "Für Ihre Sicherheit und die Sicherheit anderer Menschen sollten Sie immer sichtbar sein, indem Sie entweder das Abblendlicht oder das Standlicht eingeschaltet haben.",
+    "text_ar": "متى يجب عليك القيادة نهاراً مستخدماً الضوء المنخفض أو ضوء القيادة النهارية؟",
+    "options_ar": [
+      "كلما قدت",
+      "فقط عند القيادة ضمن المناطق الحضرية",
+      "فقط عند سوء الرؤية"
+    ],
+    "correctAnswers_ar": [
+      "كلما قدت"
+    ],
+    "explanation_ar": "حفاظا على سلامتك وسلامة الآخرين، يجب أن تكون واضحة من خلال وجود دائما إما المصابيح الأمامية انخفض أو تشغيل أضواء على - For your safety and the safety of other people, you should be visible by always having either the dipped headlights or running lights on - Für Ihre Sicherheit und die Sicherheit anderer Menschen sollten Sie immer sichtbar sein, indem Sie entweder das Abblendlicht oder das Standlicht eingeschaltet haben."
+  },
+  {
+    "id": "2.2.17-406",
+    "categoryId": "2.2.17",
+    "part1": false,
+    "licenses": [
+      "C",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When must attachments have additional lighting systems?",
+    "options": [
+      "- blocks the vehicle's lighting system",
+      "- projects more than 40 cm laterally beyond the vehicle's front and rear position lamps",
+      "- projects by more than 1 m beyond the vehicle's retro-reflectors"
+    ],
+    "correctAnswers": [
+      "- blocks the vehicle's lighting system",
+      "- projects more than 40 cm laterally beyond the vehicle's front and rear position lamps",
+      "- projects by more than 1 m beyond the vehicle's retro-reflectors"
+    ],
+    "explanation": "That need to cover the lighting equipment of your vehicle attachments are additionally with illuminated. The same applies to the stand out by more than one meter above the reflectors out. And when the implement laterally by more than 40 cm above the Begenzungs- or tail lights of the vehicle protruding.",
+    "text_de": "Wann müssen Anbaugeräte zusätzliche Beleuchtungseinrichtungen haben?",
+    "options_de": [
+      "- die Beleuchtungseinrichtungen des Fahrzeugs verdeckt",
+      "- seitlich um mehr als 40 cm über die Begrenzungs- oder Schlussleuchten des Fahrzeugs hinausragt",
+      "- nach hinten um mehr als 1 m über die Rückstrahler des Fahrzeugs hinausragt"
+    ],
+    "correctAnswers_de": [
+      "- die Beleuchtungseinrichtungen des Fahrzeugs verdeckt",
+      "- seitlich um mehr als 40 cm über die Begrenzungs- oder Schlussleuchten des Fahrzeugs hinausragt",
+      "- nach hinten um mehr als 1 m über die Rückstrahler des Fahrzeugs hinausragt"
+    ],
+    "explanation_de": "Anbaugeräte, die die Beleuchtungseinrichtungen deines Fahrzeugs verdecken müssen zusätzlich mit beleuchtet werden. Gleiches gilt auch für das heraus ragen um mehr als einen Meter über die Rückstrahler hinaus. Und wenn sich das Anbaugerät seitlich um mehr als 40 cm über die Begenzungs- oder Schlussleuchten des Fahrzeuges hinaus ragt.",
+    "text_ar": "متى يجب أن يكون للملحقات المركّبة على السيارة نظام إضاءة إضافي؟",
+    "options_ar": [
+      "- تغطي الملحقات المركّبة إضاءة السيارة",
+      "- تبرز الملحقات المركّبة لمسافة تزيد عن 40 سم جانبياً من أضواء تحديد القاطرة أو الأضواء الخلفية لها",
+      "- تبرز الملحقات المركّبة إلى الخلف لمسافة تفوق متراً واحداً على عاكسات النور الخلفي"
+    ],
+    "correctAnswers_ar": [
+      "- تغطي الملحقات المركّبة إضاءة السيارة",
+      "- تبرز الملحقات المركّبة لمسافة تزيد عن 40 سم جانبياً من أضواء تحديد القاطرة أو الأضواء الخلفية لها",
+      "- تبرز الملحقات المركّبة إلى الخلف لمسافة تفوق متراً واحداً على عاكسات النور الخلفي"
+    ],
+    "explanation_ar": "التي تحتاج إلى تغطية الإضاءة ومعدات المرفقات سيارتك هي بالإضافة إلى ذلك مع مضيئة. وينطبق الشيء نفسه على الوقوف بها أكثر من متر واحد فوق عاكسات بها. وعندما تنفيذ أفقيا بنسبة تزيد عن 40 سم فوق Begenzungs- أو الذيل الاضواء للسيارة جاحظ. - That need to cover the lighting equipment of your vehicle attachments are additionally with illuminated. The same applies to the stand out by more than one meter above the reflectors out. And when the implement laterally by more than 40 cm above the Begenzungs- or tail lights of the vehicle protruding. - Anbaugeräte, die die Beleuchtungseinrichtungen deines Fahrzeugs verdecken müssen zusätzlich mit beleuchtet werden. Gleiches gilt auch für das heraus ragen um mehr als einen Meter über die Rückstrahler hinaus. Und wenn sich das Anbaugerät seitlich um mehr als 40 cm über die Begenzungs- oder Schlussleuchten des Fahrzeuges hinaus ragt."
+  }
+]

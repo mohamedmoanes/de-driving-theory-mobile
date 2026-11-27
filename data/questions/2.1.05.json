@@ -1,0 +1,740 @@
+[
+  {
+    "id": "2.1.05-001",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You have been driving at high speed for some time. What effects can this have?",
+    "options": [
+      "You lose your feel for speed",
+      "Your powers of concentration diminish",
+      "The feel for the right speed on bends grows"
+    ],
+    "correctAnswers": [
+      "You lose your feel for speed",
+      "Your powers of concentration diminish"
+    ],
+    "explanation": "You quickly get used to high speeds and you kind of enter a state of a rush. Especially at motorway exits, this can have a fatal impact, as your ability to concentrate and your reaction speed quickly decreases. So, look at the speedometer again and again!",
+    "text_de": "Sie fahren schon lange mit höherer Geschwindigkeit. Welche Auswirkungen kann dies haben?",
+    "options_de": [
+      "Das Gefühl für die Geschwindigkeit lässt nach",
+      "Die Konzentrationsfähigkeit nimmt ab",
+      "Das Gefühl für die richtige Kurvengeschwindigkeit wächst"
+    ],
+    "correctAnswers_de": [
+      "Das Gefühl für die Geschwindigkeit lässt nach",
+      "Die Konzentrationsfähigkeit nimmt ab"
+    ],
+    "explanation_de": "Schnell gewöhnen Sie sich an hohe Geschwindigkeiten und befinden sich in Ihrem Pkw in einem regelrechten Rausch. Gerade an Autobahnabfahrten kann sich dies fatal auswirken, da Ihre Konzentrationsfähigkeit und Ihre Reaktionsgeschwindigkeit schnell nachlässt. Also immer mal wieder auf den Tacho schauen!",
+    "text_ar": "أثناء القيادة لمدة طويلة بسرعة كبيرة. ماهي التأثيرات المترتبة عن ذلك؟",
+    "options_ar": [
+      "يتناقص الإحساس بالسرعة",
+      "انخفاض القدرة على التركيز",
+      "يتنامى الإحساس بالسرعة الصحيحة في المنعطفات"
+    ],
+    "correctAnswers_ar": [
+      "يتناقص الإحساس بالسرعة",
+      "انخفاض القدرة على التركيز"
+    ],
+    "explanation_ar": "في حالة تعودك على القيادة بسرعة ووجودك في سيارتك في موقف ابتهاج، قد يؤدي ذلك إلى تأثيرات فتاكة، لأن تركيزك لا ينصب على رد الفعل في السيارة. لذلك انتبه دائما إلى ملاحظة عداد السرعة."
+  },
+  {
+    "id": "2.1.05-002",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can result from driving for a long time at high speed?",
+    "options": [
+      "You lose your feel for speed",
+      "You drive too close to vehicles in front",
+      "Your reactions improve"
+    ],
+    "correctAnswers": [
+      "You lose your feel for speed",
+      "You drive too close to vehicles in front"
+    ],
+    "explanation": "The senses have become accustomed to the fast pace and you start to underestimate certain situations. Therefore, drivers often drive at high speed into sharp turns on the freeway exit ramps. The fast and monotonous driving decreases the ability to concentrate and thus the readiness to react. Often the safety distance is neglected and drivers drive too close to the car in front.",
+    "text_de": "Wozu kann langes Fahren mit höherer Geschwindigkeit führen?",
+    "options_de": [
+      "Das Gefühl für die Geschwindigkeit lässt nach",
+      "Es wird zu dicht aufgefahren",
+      "Die Reaktionsbereitschaft nimmt zu"
+    ],
+    "correctAnswers_de": [
+      "Das Gefühl für die Geschwindigkeit lässt nach",
+      "Es wird zu dicht aufgefahren"
+    ],
+    "explanation_de": "Die Sinne haben sich das schnelle Tempo gewöhnt und es wird unterschätzt. Daher wird in scharfe Kurven an den Autobahnabfahrten oft mit zu hoher Geschwindigkeit eingefahren. Durch das schnelle und monotone Fahren nimmt die Konzentrationsfähigkeit und damit die Reaktionsbereitschaft ab. Häufig wird der Sicherheitsabstand missachtet und zu dicht aufgefahren.",
+    "text_ar": "إلام قد تؤدي القيادة لمسافة طويلة بسرعة عالية؟",
+    "options_ar": [
+      "الشعور بالسرعة يتناقص",
+      "الاقتراب كثيراً من المركبة التي تسير أمامك",
+      "زيادة القدرة على التجاوب"
+    ],
+    "correctAnswers_ar": [
+      "الشعور بالسرعة يتناقص",
+      "الاقتراب كثيراً من المركبة التي تسير أمامك"
+    ],
+    "explanation_ar": "إذا كنت معتادا على التفكير بسرعة وردة الفعل السريعة لا ينصح بالاستسلام لذلك، حتى تتجنب السير خلال المنحنيات الخطرة بسرعة. عند القيادة ببطء وبرتابة يقل تركيزك وردة فعلك. فعادة ما تفقد الانتباه لمسافة الأمان فتلتصق بالسيارة التي أمامك."
+  },
+  {
+    "id": "2.1.05-004",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When is there a danger of underestimating your own speed?",
+    "options": [
+      "When the road is wide and there are no trees, buildings, fences etc. at the edge of the road",
+      "When you have already been driving at high speed for some time",
+      "When the roadside features (trees, houses, fences) are constantly changing"
+    ],
+    "correctAnswers": [
+      "When the road is wide and there are no trees, buildings, fences etc. at the edge of the road",
+      "When you have already been driving at high speed for some time"
+    ],
+    "explanation": "The danger of underestimating one's own driving speed comes into place when you made a long journey driving at high speed, for example on the highway. Even wide, clear roads quickly beguile you to drive at high speed. On the other hand, a changing roadside development has the opposite effect.",
+    "text_de": "Wann besteht die Gefahr, dass die eigene Geschwindigkeit unterschätzt wird?",
+    "options_de": [
+      "Wenn die Straße breit und ohne Randbebauung ist",
+      "Wenn man schon lange mit höherer Geschwindigkeit gefahren ist",
+      "Wenn die Randbebauung der Straße ständig wechselt"
+    ],
+    "correctAnswers_de": [
+      "Wenn die Straße breit und ohne Randbebauung ist",
+      "Wenn man schon lange mit höherer Geschwindigkeit gefahren ist"
+    ],
+    "explanation_de": "Die Gefahr, die eigene Fahrgeschwindigkeit zu unterschätzen, besteht vor allem dann, wenn sie eine lange Fahrtzeit mit hoher Geschwindigkeit hinter sich haben, z. B. auf der Autobahn. Auch breite, übersichtliche Straßen verführen schnell zum Fahren im hohen Tempo. Eine wechselnde Straßen-Randbebauung hat hingegen einen gegensätzlichen Effekt.",
+    "text_ar": "متى ينشأ خطر استخفاف السرعة الحقيقة لسيارتك؟",
+    "options_ar": [
+      "عندما تكون الطريق واسعة ودون أبنية على محيط الشارع",
+      "عندما تسير لفترة طويلة بسرعة شديدة",
+      "عند تغير المباني على طرفي الطريق بشكل مستمر"
+    ],
+    "correctAnswers_ar": [
+      "عندما تكون الطريق واسعة ودون أبنية على محيط الشارع",
+      "عندما تسير لفترة طويلة بسرعة شديدة"
+    ],
+    "explanation_ar": "ينشأ خطر عدم تقدير سرعتك المناسبة عند القيادة بسرعة عالية لمسافة طويلة، على سبيل المثال: على الطريق والشوارع الواسعة التي يمكن ملاحظتها تكون القيادة دائما بسرعة عالية. كما تؤثر الحواف الجانبية المبنية على الطريق تأثيرا عكسيا على ذلك."
+  },
+  {
+    "id": "2.1.05-005",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can lead to your dangerously underestimating your own speed?",
+    "options": [
+      "Driving for a long time at high speed",
+      "Driving on a good, wide road",
+      "Loud engine and tyre noise"
+    ],
+    "correctAnswers": [
+      "Driving for a long time at high speed",
+      "Driving on a good, wide road"
+    ],
+    "explanation": "Wide and clear roads without changing roadside development can lead to dangerous underestimation of one's own speed. But also, longer trips at higher speeds, such as on the highway, can lead to this effect. On the other hand, strong engine and tire noise let the driver perceive the speed more consciously.",
+    "text_de": "Was kann zu einer gefährlichen Unterschätzung der eigenen Geschwindigkeit führen?",
+    "options_de": [
+      "Langes Fahren mit höherer Geschwindigkeit",
+      "Fahren auf einer breiten, gut ausgebauten Straße",
+      "Starkes Motoren- und Reifengeräusch"
+    ],
+    "correctAnswers_de": [
+      "Langes Fahren mit höherer Geschwindigkeit",
+      "Fahren auf einer breiten, gut ausgebauten Straße"
+    ],
+    "explanation_de": "Zu einer gefährlichen Unterschätzung der eigenen Geschwindigkeit können breite und übersichtliche Straßen ohne wechselnde Randbebauung verleiten. Aber auch längere Fahrten mit höherer Geschwindigkeit, wie beispielsweise auf der Autobahn, können zu diesem Effekt führen. Starke Motoren- und Reifengeräusche lassen den/die Kfz-FahrerIn die Geschwindigkeit hingegen bewusster wahrnehmen.",
+    "text_ar": "ما الذي يمكن أن يؤدي إلى استخفاف خطير لسرعة سيارتك؟",
+    "options_ar": [
+      "عند القيادة لمدة طويلة بسرعة كبيرة",
+      "القيادة على طريقة واسعة وعريضة",
+      "ضجيج قوي للمحرك والإطارات"
+    ],
+    "correctAnswers_ar": [
+      "عند القيادة لمدة طويلة بسرعة كبيرة",
+      "القيادة على طريقة واسعة وعريضة"
+    ],
+    "explanation_ar": "قد تؤدي الطرق الواسعة التي يمكن ملاحظتهاوالتي لا تتغير بها الحواف الجانبية إلى خطر سوء تقدير سرعتك. وكذلك الرحلات الطويلة بسرعة عالية، على سبيل المثال على طريق سريع، قد تؤدي إلى ذلك الخطر. أصوات المحرك والإطارات العالية تزيد من إحساس قائد المركبة بسرعته."
+  },
+  {
+    "id": "2.1.05-006",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are approaching a narrow left-hand bend at high speed. Why must you reduce speed already before entering the bend?",
+    "options": [
+      "- otherwise you will be thrown out of the bend to the right",
+      "- you will go into a skid if you do not brake until you are on the bend",
+      "- otherwise you will be thrown out of the bend to the left"
+    ],
+    "correctAnswers": [
+      "- otherwise you will be thrown out of the bend to the right",
+      "- you will go into a skid if you do not brake until you are on the bend"
+    ],
+    "explanation": "For you as the car driver there is a risk of skidding at increased speed. In the worst case, you could be thrown out of the bend and lose control of the vehicle. The centrifugal forces are too high at an increased speed. The tires can then no longer transfer the braking forces. That's why you should break early enough.",
+    "text_de": "Sie nähern sich mit hoher Geschwindigkeit einer engen Linkskurve. Warum müssen Sie bereits vor der Kurve die Geschwindigkeit vermindern?",
+    "options_de": [
+      "- sonst nach rechts aus der Kurve fliegen",
+      "- ins Schleudern geraten, wenn Sie erst in der Kurve bremsen",
+      "- sonst nach links aus der Kurve fliegen"
+    ],
+    "correctAnswers_de": [
+      "- sonst nach rechts aus der Kurve fliegen",
+      "- ins Schleudern geraten, wenn Sie erst in der Kurve bremsen"
+    ],
+    "explanation_de": "Für Sie als der/die Kfz-FahrerIn besteht bei erhöhter Geschwindigkeit die Gefahr des Schleuderns. Im schlimmsten Fall könnten Sie aus der Kurve getragen werden und die Kontrolle über das Fahrzeug verlieren. Die Fliehkräfte sind bei erhöhter Geschwindigkeit zu groß. Die Reifen können dann die Bremskräfte nicht mehr übertragen. Daher sollten Sie frühzeitig anbremsen.",
+    "text_ar": "تقترب بسرعة كبيرة من منعطف ضيق على اليسار. لماذا عليك أن تخفض من سرعتك قبل الوصول إلى المنعطف؟",
+    "options_ar": [
+      "- ستنزلق إلى اليمين خارجا عن المنعطف",
+      "- ستتعرض للانقلاب في حالة الفرملة مباشرة على المنعطف",
+      "- ستنزلق إلى اليسار خارجا عن المنعطف"
+    ],
+    "correctAnswers_ar": [
+      "- ستنزلق إلى اليمين خارجا عن المنعطف",
+      "- ستتعرض للانقلاب في حالة الفرملة مباشرة على المنعطف"
+    ],
+    "explanation_ar": "بالنسبة إليك كقائد مركبة ينشأ خطر الانحراف عند السير بسرعة زائدة. وفي أسوأ الأحوال قد تنجرف خارج حارتك المرورية وتفقد السيطرة على المركبة. حيث إن قوة الطرد المركزية تكون كبيرة للغاية في السرعة العالية. فالإطارات لا تستطيع القيام بالكبح، لذلك يجب عليك الكبح مبكرا."
+  },
+  {
+    "id": "2.1.05-007-B",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-007-B.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-007-B.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you do?",
+    "options": [
+      "Drive slowly because children might run out from between the parked vehicles at any time",
+      "Drive slowly because a door on one of the vehicles could be opened on the roadway side",
+      "Drive at the permitted maximum speed because there is no actual apparent danger"
+    ],
+    "correctAnswers": [
+      "Drive slowly because children might run out from between the parked vehicles at any time",
+      "Drive slowly because a door on one of the vehicles could be opened on the roadway side"
+    ],
+    "explanation": "In this situation, you should stay below the speed limit. Children or other pedestrians could run onto the roadway between parked vehicles. In addition, you should expect that the doors of the parked vehicles could suddenly be opened to the side of the road.",
+    "text_de": "Wie müssen Sie sich verhalten?",
+    "options_de": [
+      "Langsam fahren, weil jederzeit Kinder zwischen den geparkten Fahrzeugen hervorlaufen können",
+      "Langsam fahren, weil an einem der Fahrzeuge eine Tür zur Fahrbahnseite geöffnet werden könnte",
+      "Die allgemein höchstzulässige Geschwindigkeit ausnutzen, weil keine konkrete Gefahr erkennbar ist"
+    ],
+    "correctAnswers_de": [
+      "Langsam fahren, weil jederzeit Kinder zwischen den geparkten Fahrzeugen hervorlaufen können",
+      "Langsam fahren, weil an einem der Fahrzeuge eine Tür zur Fahrbahnseite geöffnet werden könnte"
+    ],
+    "explanation_de": "In dieser Situation sollten Sie unter der allgemein zulässigen Höchstgeschwindigkeit bleiben. Zwischen den parkenden Fahrzeugen am Straßenrand könnten Kinder oder andere Fußgänger auf die Fahrbahn laufen. Außerdem sollten Sie damit rechnen, dass die Türen der parkenden Fahrzeuge plötzlich zur Fahrbahnseite geöffnet werden.",
+    "text_ar": "كيف يجب عليك التصرف؟",
+    "options_ar": [
+      "السير ببطء بسبب احتمال خروج أطفال من بين السيارات المركونة في أي وقت",
+      "السير ببطء بسبب احتمال فتح أحد أبواب السيارات باتجاه الشارع",
+      "الاستفادة بشكل كامل من السرعة القصوى المسموح بها عامة بسبب عدم وجود أي خطر واضح يحول دون ذلك"
+    ],
+    "correctAnswers_ar": [
+      "السير ببطء بسبب احتمال خروج أطفال من بين السيارات المركونة في أي وقت",
+      "السير ببطء بسبب احتمال فتح أحد أبواب السيارات باتجاه الشارع"
+    ],
+    "explanation_ar": "في تلك المواقف يجب عليك الالتزام بحدود السرعة القصوى المقررة. وقد يوجد مشاه أو أطفال بين السيارات المصطفة على جانب الطريق. كما يجب عليك وضع في الحسبان احتمال فتح باب إحدى السيارات المصطفة بشكل مفاجئ."
+  },
+  {
+    "id": "2.1.05-008",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are approaching a sharp left-hand bend at high speed. Why is it necessary to reduce your speed before you have actually reached the bend?",
+    "options": [
+      "- could slide off to the right along the bend",
+      "- could begin to skid",
+      "- could slide off to the left along the bend"
+    ],
+    "correctAnswers": [
+      "- could slide off to the right along the bend",
+      "- could begin to skid"
+    ],
+    "explanation": "Due to your high speed, the centrifugal force may cause your vehicle to skid out of the bend on the right. Therefore, you should reduce your speed before the bend.",
+    "text_de": "Sie nähern sich mit hoher Geschwindigkeit einer engen Linkskurve. Warum müssen Sie die Geschwindigkeit bereits vor der Kurve vermindern?",
+    "options_de": [
+      "- rechts aus der Kurve rutschen kann",
+      "- ins Schleudern geraten kann",
+      "- links aus der Kurve rutschen kann"
+    ],
+    "correctAnswers_de": [
+      "- rechts aus der Kurve rutschen kann",
+      "- ins Schleudern geraten kann"
+    ],
+    "explanation_de": "Aufgrund deiner hohen Geschwindigkeit kannst du wegen der Zentrifugalkraft mit deinem Fahrzeug rechts aus der Kurve rutschen und ins Schleudern geraten. Deswegen solltest du schon vor der Kurve die Geschwindigkeit verringern.",
+    "text_ar": "تقترب بسرعة عالية من منعطف ضيق على اليسار. لماذا يجب عليك خفض السرعة قبل المنعطف؟",
+    "options_ar": [
+      "- أن تنزلق من المنعطف إلى جهة اليمين",
+      "- أن تتعرَّض للإنزلاق",
+      "- أن تنزلق من المنعطف إلى جهة اليسار"
+    ],
+    "correctAnswers_ar": [
+      "- أن تنزلق من المنعطف إلى جهة اليمين",
+      "- أن تتعرَّض للإنزلاق"
+    ],
+    "explanation_ar": "بسبب السرعة العالية الخاصة بك يمكن أن تنزلق الحق في الخروج من منحنى وانزلقت بسبب قوة الطرد المركزي مع سيارتك. لهذا السبب يجب أن يكون قبل أقل من سرعة منحنى."
+  },
+  {
+    "id": "2.1.05-009",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In what situation does a driver frequently underestimate their own speed?",
+    "options": [
+      "On wide, well-finished roads",
+      "After a long journey at high speed",
+      "On narrow roads with uneven road surfaces"
+    ],
+    "correctAnswers": [
+      "On wide, well-finished roads",
+      "After a long journey at high speed"
+    ],
+    "explanation": "When driving constantly at high speed, the ability to concentrate decreases. You get used to the speed. Also, wide roads with little peripheral development make you less aware of how fast you are actually going. The reaction time is prolonged.",
+    "text_de": "In welcher Situation wird die eigene Geschwindigkeit häufig unterschätzt?",
+    "options_de": [
+      "Bei breiten und gut ausgebauten Straßen",
+      "Nach längerer Fahrt mit höherer Geschwindigkeit",
+      "Bei schmalen Straßen mit unebener Fahrbahnoberfläche"
+    ],
+    "correctAnswers_de": [
+      "Bei breiten und gut ausgebauten Straßen",
+      "Nach längerer Fahrt mit höherer Geschwindigkeit"
+    ],
+    "explanation_de": "Bei gleichbleibender Fahrt mit hoher Geschwindigkeit nimmt die Konzentrationsfähigkeit ab. Man gewöhnt sich an die Geschwindigkeit. Auch breite Straßen mit wenig Randbebauung führen dazu, dass man weniger wahr nimmt wie schnell man eigentlich fährt. Die Reaktionsgeschwindigkeit verlängert sich.",
+    "text_ar": "في أي موقف يتم التقليل غالبًا من السرعة الذاتية؟",
+    "options_ar": [
+      "في الطرق الواسعة المطورة جيدًا",
+      "بعد القيادة لفترة أطول بسرعة أكبر",
+      "في الطرق الضيقة ذات الأسطح غير المستوية"
+    ],
+    "correctAnswers_ar": [
+      "في الطرق الواسعة المطورة جيدًا",
+      "بعد القيادة لفترة أطول بسرعة أكبر"
+    ],
+    "explanation_ar": "عند القيادة بسرعة عالية باستمرار ، تقل القدرة على التركيز. تعتاد على السرعة. بالإضافة إلى ذلك ، فإن الطرق العريضة مع القليل من التطوير المحيطي تجعلك أقل وعياً بمدى سرعتك الفعلية. وقت رد الفعل مطول."
+  },
+  {
+    "id": "2.1.05-010",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you anticipate when driving at high speed on the motorway?",
+    "options": [
+      "Other road users underestimating my speed",
+      "Cross winds can negatively affect my stability on the road",
+      "I might not respond to hazards in good enough time"
+    ],
+    "correctAnswers": [
+      "Other road users underestimating my speed",
+      "Cross winds can negatively affect my stability on the road",
+      "I might not respond to hazards in good enough time"
+    ],
+    "explanation": "Other road users may underestimate your speed and suddenly pull out to overtake, for example. You may not be able to brake in time at high speed if a dangerous situation arises. If you see that danger is imminent, reduce your speed accordingly beforehand. \nIn addition, at high speeds, even a slight crosswind can cause your vehicle to veer to the right or left.",
+    "text_de": "Womit sollten Sie rechnen, wenn Sie auf der Autobahn mit sehr hoher Geschwindigkeit fahren?",
+    "options_de": [
+      "Andere Verkehrsteilnehmer unterschätzen meine Geschwindigkeit",
+      "Seitenwind kann meine Fahrstabilität beeinträchtigen",
+      "Ich kann möglicherweise nicht rechtzeitig auf Gefahren reagieren"
+    ],
+    "correctAnswers_de": [
+      "Andere Verkehrsteilnehmer unterschätzen meine Geschwindigkeit",
+      "Seitenwind kann meine Fahrstabilität beeinträchtigen",
+      "Ich kann möglicherweise nicht rechtzeitig auf Gefahren reagieren"
+    ],
+    "explanation_de": "Andere Verkehrsteilnehmer könnten deine Geschwindigkeit unterschätzen und z.B. plötzlich zum Überholen ausscheren. Möglicherweise kannst du bei hoher Geschwindigkeit nicht rechtzeitig abbremsen, wenn eine Gefahrensituation auftritt. Falls du siehst, dass Gefahren drohen, reduziere deine Geschwindigkeit dementsprechend vorher. \nZusätzlich kann dein Fahrzeug bei hohen Geschwindigkeiten schon bei leichtem Seitenwind nach rechts oder links versetzen.",
+    "text_ar": "ما الذي ينبغي عليك أن تتوقعه عند القيادة بسرعة عالية جداً على الطريق السريع؟",
+    "options_ar": [
+      "يستهين مستخدمو الطريق الآخرون من قدر سرعتي",
+      "يمكن للرياح المتقاطعة أن تؤثر على ثبات القيادة لدي",
+      "قد لا أتمكن من الاستجابة للأخطار في الوقت المناسب"
+    ],
+    "correctAnswers_ar": [
+      "يستهين مستخدمو الطريق الآخرون من قدر سرعتي",
+      "يمكن للرياح المتقاطعة أن تؤثر على ثبات القيادة لدي",
+      "قد لا أتمكن من الاستجابة للأخطار في الوقت المناسب"
+    ],
+    "explanation_ar": "يمكن لمستخدمي الطريق الآخرين أن يقللوا من سرعتك، وعلى سبيل المثال، ينسحبون فجأة لتجاوزك. قد لا تتمكن من استخدام المكابح في الوقت المناسب بسرعة عالية في حالة حدوث موقف خطير. إذا رأيت أن الخطر وشيك، قلل من سرعتك وفقًا لذلك. \nبالإضافة إلى ذلك، يمكن لسيارتك التحول إلى اليمين أو اليسار بسرعات عالية حتى في حالة الرياح المعاكسة الخفيفة."
+  },
+  {
+    "id": "2.1.05-101",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is especially important when choosing the speed for driving along tree-lined avenues with narrow roadways?",
+    "options": [
+      "To estimate the lateral distance to the trees and oncoming traffic simultaneously",
+      "It may be necessary to stop within half the visible distance when a wide vehicle is coming from the opposite direction",
+      "Rapidly changing light conditions make it easier to estimate lateral distances"
+    ],
+    "correctAnswers": [
+      "To estimate the lateral distance to the trees and oncoming traffic simultaneously",
+      "It may be necessary to stop within half the visible distance when a wide vehicle is coming from the opposite direction"
+    ],
+    "explanation": "When driving on an avenue with narrow lane width, you must consider the following factors when choosing your speed: Due to the rows of trees on the side, the lighting conditions can change quickly. This makes it difficult for you to estimate the distances to the sides and oncoming traffic. You have to choose your speed so that you can stop halfway on the track, which you can overlook. This is particularly important because wide or tall vehicles often drive in the middle of avenues due to space requirements.",
+    "text_de": "Was ist für die Wahl der Geschwindigkeit beim Befahren von Alleen mit geringer Fahrbahnbreite von besonderer Bedeutung?",
+    "options_de": [
+      "Das gleichzeitige Abschätzen des Seitenabstands zu den Bäumen und zum Gegenverkehr",
+      "Dass bei einem entgegenkommenden breiten Fahrzeug unter Umständen in der halben übersehbaren Strecke angehalten werden muss",
+      "Die schnell wechselnden Lichtverhältnisse erleichtern das Abschätzen der seitlichen Abstände"
+    ],
+    "correctAnswers_de": [
+      "Das gleichzeitige Abschätzen des Seitenabstands zu den Bäumen und zum Gegenverkehr",
+      "Dass bei einem entgegenkommenden breiten Fahrzeug unter Umständen in der halben übersehbaren Strecke angehalten werden muss"
+    ],
+    "explanation_de": "Beim Befahren von Alleen mit geringer Fahrbahnbreite müssen Sie bei der Wahl Ihrer Geschwindigkeit folgende Faktoren beachten: Aufgrund der seitlichen Baumreihen können die Lichtverhältnisse schnell wechseln. Das erschwert Ihnen das Einschätzen der Abstände an den Seiten und zum Gegenverkehr. Sie müssen Ihre Geschwindigkeit so wählen, dass Sie auf der Hälfte der Strecke anhalten können, die Sie übersehen können. Das ist besonders von Bedeutung, da breite oder hohe Fahrzeuge bei Alleen aufgrund des Platzbedarfs oft mittig fahren.",
+    "text_ar": "ما الذي يجب مراعاته بشكل خاص لدى تحديد السرعة عند القيادة على طريق ضيقة بين صفين من الأشجار؟",
+    "options_ar": [
+      "التقدير المتزامن للمسافة الجانبية التي تفصل عن الأشجار والتي تفصل عن حركة المرور المعاكسة",
+      "لزوم التوقف أحياناً في نصف المسافة المرئية عند قدوم سيارة عريضة من الاتجاه المعاكس",
+      "تسهل تقدير المسافات الجانبية بسبب ظروف الرؤية المتغيرة بسرعة"
+    ],
+    "correctAnswers_ar": [
+      "التقدير المتزامن للمسافة الجانبية التي تفصل عن الأشجار والتي تفصل عن حركة المرور المعاكسة",
+      "لزوم التوقف أحياناً في نصف المسافة المرئية عند قدوم سيارة عريضة من الاتجاه المعاكس"
+    ],
+    "explanation_ar": "عند السير في طريق ضيق بين أشجار يجب عليك وضع العوامل التالية في الحسبان عند اختيار سرعتك: يمكنك تغيير الإضاءة بسبب صف الأشجار الموجود على الجانب. لأن ذلك يصعب من مهمة تقدير المسافة بينك وبين الأشجار وبين المركبات المقابلة. يجب عليك أيضا اختيار سرعتك بحيث يمكنك التوقف متى رغبت في ذلك. وهذا مهم جدا لأن المركبات العالية أو العريضة تسير في منتصف الطريق حتى لا تصطدم بالأشجار."
+  },
+  {
+    "id": "2.1.05-102",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-102_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-102_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-102.mp4"
+    ],
+    "text": "Why are you required to slow down now?",
+    "options": [
+      "Because of the animal",
+      "Because of the tractor",
+      "Because of the course of the road"
+    ],
+    "correctAnswers": [
+      "Because of the animal"
+    ],
+    "explanation": "An animal runs on the road from the right. Since there is no vehicle behind you, you should delay, brake and drive to the right. This is the safest way to handle possible scenarios: the tractor could hit the animal and start skidding, the tractor could drive on your lane in an evasive maneuver, you could hit the animal and lose control of your vehicle.",
+    "text_de": "Warum sollten Sie jetzt verzögern?",
+    "options_de": [
+      "Wegen des Tieres",
+      "Wegen des Traktors",
+      "Wegen des Straßenverlaufes"
+    ],
+    "correctAnswers_de": [
+      "Wegen des Tieres"
+    ],
+    "explanation_de": "Von rechts rennt ein Tier auf die Fahrbahn. Da hinter Ihnen kein Fahrzeug fährt, sollten Sie verzögern, bremsen und möglichst rechts fahren. Das ist die sicherste Verhaltensweise für mögliche Szenarien: Der Traktor könnte das Tier anfahren und ins Schleudern kommen, der Traktor gerät bei einem Ausweichmanöver auf Ihren Fahrstreifen, Sie könnten das Tier anfahren und die Kontrolle über Ihr Fahrzeug verlieren.",
+    "text_ar": "لماذا ينبغي أن تبطئ الآن؟",
+    "options_ar": [
+      "بسبب الحيوان",
+      "بسبب الجرار",
+      "بسبب مسار الشارع"
+    ],
+    "correctAnswers_ar": [
+      "بسبب الحيوان"
+    ],
+    "explanation_ar": "في حالة وجود حيوان يجري جهة اليمين داخل الحارة المرورية، يجب عليك تقليل سرعتك والكبح والسير أقصى اليمين قدر الإمكان. ويعتبر ذلك هو أكثر السيناريوهات أمانا: قد يمر الجرار بجانب الحيوان وينحرف، أو ينحرف الجرار داخل حرارتك المرورية أثناء المناورة، يمكنك المرور بجانب الحيوان وفقد السيطرة على سيارتك."
+  },
+  {
+    "id": "2.1.05-103",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where must you anticipate dangerous situations suddenly arising?",
+    "options": [
+      "In forested areas",
+      "After hilltops",
+      "In front of schools"
+    ],
+    "correctAnswers": [
+      "In forested areas",
+      "After hilltops",
+      "In front of schools"
+    ],
+    "explanation": "You must be aware of sudden, dangerous situations when: 1. visibility is severely restricted; 2. Persons or animals could unexpectedly appear on the road. In the case of limited visibility, you may detect obstacles such as broken vehicles on the roadway too late. You have less time to react accordingly. In forest areas you have to expect wild animals crossing suddenly during dusk times; in residential areas you have to expect children playing on the street. Caution is also required in front of schools and at school bus stops.",
+    "text_de": "Wo müssen Sie mit plötzlich auftretenden gefährlichen Situationen rechnen?",
+    "options_de": [
+      "In Waldgebieten",
+      "Hinter Bergkuppen",
+      "Vor Schulen"
+    ],
+    "correctAnswers_de": [
+      "In Waldgebieten",
+      "Hinter Bergkuppen",
+      "Vor Schulen"
+    ],
+    "explanation_de": "Sie müssen mit plötzlich auftretenden, gefährlichen Situationen rechnen, wenn: 1. die Sicht stark eingeschränkt ist; 2. Personen oder Tiere unerwartet auf der Fahrbahn auftauchen könnten. Bei eingeschränkter Sicht könnten Sie Hindernisse wie liegen gebliebene Fahrzeuge auf der Fahrbahn verspätet erkennen. Ihnen bleibt weniger Zeit, um entsprechend zu reagieren. In Waldgebieten müssen Sie während der Dämmerungszeiten mit plötzlichem Wildwechsel rechnen; in Wohngebieten mit spielenden Kindern, die auf die Fahrbahn laufen. Vorsicht ist auch vor Schulen und an Schulbus-Haltestellen geboten.",
+    "text_ar": "أين يجب أن تتوقع حدوث مواقف خطيرة فجأة؟",
+    "options_ar": [
+      "في مناطق الغابات",
+      "خلف هضاب الجبال",
+      "أمام المدارس"
+    ],
+    "correctAnswers_ar": [
+      "في مناطق الغابات",
+      "خلف هضاب الجبال",
+      "أمام المدارس"
+    ],
+    "explanation_ar": "يجب عليك في مواقف الظهور المفاجئ والمواقف الخطرة حساب الآتي: 1- متى تكون الرؤية معاقة، 2- متى يتسلل الأشخاص أو الحيوان داخل الحارة المرورية بشكل غير متوقع. عندما تكون الرؤية معاقة يمكنك إدراك العوائق في الطريق متأخرا، على سبيل المثال المركبات المتوقفة. ويكون أمامك وقت قصير جدا للتصرف. وفي مناطق الغابات يجب عليك وقت الشفق عند وجود تغيير مفاجئ الوضع في الحسبان وجود أطفال يلعبون في الشارع داخل الكتل السكنية. كما يجب الانتباه إلى المدارس ومحطات توقف حافلاتها."
+  },
+  {
+    "id": "2.1.05-104-M",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "D",
+      "D1",
+      "D1E",
+      "DE",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-104-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-104-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-104-M.mp4"
+    ],
+    "text": "Why do you have to lower your speed here?",
+    "options": [
+      "Because of the vehicle overtaking",
+      "Because of the speed limit",
+      "Because of the low volume of traffic"
+    ],
+    "correctAnswers": [
+      "Because of the vehicle overtaking"
+    ],
+    "explanation": "The vehicle overtaking in front of you dangerously carries an accident risk, as it can lead to a collision. In order to prevent participation and also to give the other vehicles space to evade, your own speed must be reduced.",
+    "text_de": "Warum müssen Sie hier Ihre Geschwindigkeit verringern?",
+    "options_de": [
+      "Wegen des überholenden Kraftfahrzeugs",
+      "Wegen der Geschwindigkeitsbeschränkung",
+      "Wegen des geringen Verkehrsaufkommens"
+    ],
+    "correctAnswers_de": [
+      "Wegen des überholenden Kraftfahrzeugs"
+    ],
+    "explanation_de": "Das vor Ihnen gefährlich überholende Fahrzeug birgt ein Unfallrisiko, da es zu einem Zusammenstoß kommen kann. Um eine Beteiligung zu verhindern und auch um den anderen Fahrzeugen Platz zum Ausweichen zu gewähren, muss die eigene Geschwindigkeit reduziert werden.",
+    "text_ar": "لم يجب عليك تخفيض السرعة هنا؟",
+    "options_ar": [
+      "بسبب السيارة التي تقوم بالتجاوز",
+      "بسبب السرعة المحددة",
+      "بسبب حركة المرور الخفيفة"
+    ],
+    "correctAnswers_ar": [
+      "بسبب السيارة التي تقوم بالتجاوز"
+    ],
+    "explanation_ar": "في حالة وقوع السيارة التي تريد التخطي أمامك في خطر نشوء حادث، لأنها قد تصطدم، يجب عليك تقليل سرعتك حتى تتفادى الاشتراك في الحادث وحتى تضمن وجود مكان للسيارات الأخرى لتفادي الحادث."
+  },
+  {
+    "id": "2.1.05-105-M",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "C1",
+      "D",
+      "D1",
+      "D1E",
+      "DE",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-105-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-105-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you anticipate in this situation?",
+    "options": [
+      "Slow-moving vehicle on my side of the road",
+      "Fast oncoming traffic cutting the corner",
+      "Wild animals crossing the road"
+    ],
+    "correctAnswers": [
+      "Slow-moving vehicle on my side of the road",
+      "Fast oncoming traffic cutting the corner",
+      "Wild animals crossing the road"
+    ],
+    "explanation": "With a confusing right turn you have to expect different situations. Especially at dusk times, wild animals can switch sides right after the turn. But it can also happen that oncoming traffic cuts the curve and is recognized very late or that a vehicle is driving at a very low speed right after the curve.",
+    "text_de": "Worauf sollten Sie sich in dieser Situation einstellen?",
+    "options_de": [
+      "Auf ein langsam fahrendes Fahrzeug auf meinem Fahrstreifen",
+      "Auf Gegenverkehr, der die Kurve schneidet",
+      "Auf Wildwechsel"
+    ],
+    "correctAnswers_de": [
+      "Auf ein langsam fahrendes Fahrzeug auf meinem Fahrstreifen",
+      "Auf Gegenverkehr, der die Kurve schneidet",
+      "Auf Wildwechsel"
+    ],
+    "explanation_de": "Da die Sichtweite stark eingeschränkt ist, achte bitte auf den Gegenverkehr, der die Kurve schneidet, auf ein langsam fahrendes Fahrzeug auf deinem Fahrstreifen und auf Wildwechsel.",
+    "text_ar": "ما الذي ينبغي عليك توقعه في هذا الموقف؟",
+    "options_ar": [
+      "وجود سيارة تسير ببطء في حارة السير الخاصة بي",
+      "حركة السير المقابلة التي تقطع المنحنى",
+      "عبور الحيوانات البرية للطريق"
+    ],
+    "correctAnswers_ar": [
+      "وجود سيارة تسير ببطء في حارة السير الخاصة بي",
+      "حركة السير المقابلة التي تقطع المنحنى",
+      "عبور الحيوانات البرية للطريق"
+    ],
+    "explanation_ar": "عند وجود منحنى لليمين غير واضح يجب عليك وضع عدة اعتبارات في الحسبان. قد يوجد حيوان بري يقوم بتغيير اتجاهه بعد المنحنى. قد توجد مركبة مقابلة تقطع الطريق بعد المنحنى أو مركبة تسير أمامك ببطء."
+  },
+  {
+    "id": "2.1.05-106-M",
+    "categoryId": "2.1.05",
+    "part1": false,
+    "licenses": [
+      "AM"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-106-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-106-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.1.05-106-M.mp4"
+    ],
+    "text": "Why do you have to reduce your speed and keep as far to the right as possible here?",
+    "options": [
+      "Because of the [red car]",
+      "Because of the speed limit",
+      "Because of the [blue truck]"
+    ],
+    "correctAnswers": [
+      "Because of the [red car]"
+    ],
+    "explanation": "In this situation, because of the yellow car coming in the opposite direction, you have to reduce your speed and keep as far to the right as possible",
+    "text_de": "Warum müssen Sie hier Ihre Geschwindigkeit verringern und äußerst rechts fahren?",
+    "options_de": [
+      "Wegen des [roten Pkws]",
+      "Wegen der Geschwindigkeitsbeschränkung",
+      "Wegen des [blauen Lkws]"
+    ],
+    "correctAnswers_de": [
+      "Wegen des [roten Pkws]"
+    ],
+    "explanation_de": "In dieser Situation müssen Sie wegen des gelben Autos, das in die entgegengesetzte Richtung fährt, Ihre Geschwindigkeit reduzieren und sich so weit wie möglich rechts halten.",
+    "text_ar": "لماذا يجب عليك هنا تقليل السرعة والقيادة على أقصى اليمين؟",
+    "options_ar": [
+      "بسبب [سيارة الركاب الحمراء]",
+      "بسبب تحديد السرعة",
+      "بسبب [الشاحنة الزرقاء]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب [سيارة الركاب الحمراء]"
+    ],
+    "explanation_ar": "في هذه الحالة، لأن من السيارة الصفراء القادمة من الاتجاه المعاكس، لديك للحد من سرعة الخاص بك والاحتفاظ بقدر إلى اليمين ممكن - In this situation, because of the yellow car coming in the opposite direction, you have to reduce your speed and keep as far to the right as possible - In dieser Situation müssen Sie wegen des gelben Autos, das in die entgegengesetzte Richtung fährt, Ihre Geschwindigkeit reduzieren und sich so weit wie möglich rechts halten."
+  }
+]

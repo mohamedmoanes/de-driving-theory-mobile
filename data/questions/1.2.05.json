@@ -1,0 +1,983 @@
+[
+  {
+    "id": "1.2.05-003",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When driving outside of a built-up area, you want to overtake cyclists or pedestrians. What is the minimum space to the side that you must maintain?",
+    "options": [],
+    "correctAnswers": [
+      "2"
+    ],
+    "explanation": "Outside built-up areas, the minimum distance to be maintained for pedestrians, cyclists and personal transporters is 2 metres.",
+    "text_de": "Sie möchten außerorts Radfahrer oder Fußgänger überholen. Welchen seitlichen Mindestabstand müssen Sie dabei einhalten?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "2"
+    ],
+    "explanation_de": "Außerorts beträgt der einzuhaltende Mindestabstand bei Fußgängern, Radfahrern und Elektrokleinstfahrzeugen 2 Meter.",
+    "text_ar": "ترغب في تجاوز قائد دراجة أو سائر على الأقدام بالطريق السريع. ما هو الحد الأدنى من مسافة التباعد الجانبية الذي يجب عليك الالتزام به؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "2"
+    ],
+    "explanation_ar": "خارج المناطق المبنية ، الحد الأدنى للمسافة التي يجب الحفاظ عليها للمشاة وراكبي الدراجات والناقلات الشخصية هو مترين."
+  },
+  {
+    "id": "1.2.05-004",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Driving within a built-up area, you want to overtake a cyclist. What is the minimum space to the side that you must maintain?",
+    "options": [],
+    "correctAnswers": [
+      "1,5"
+    ],
+    "explanation": "When overtaking, you must keep a sufficient distance to the side so as not to endanger other road users. In built-up areas, the minimum distance for pedestrians, cyclists and personal transporters is 1.5 metres.",
+    "text_de": "Sie möchten innerorts einen Radfahrer überholen. Welchen seitlichen Mindestabstand müssen Sie dabei einhalten?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "1,5"
+    ],
+    "explanation_de": "Beim Überholen musst du genügend Seitenabstand einhalten, um die Verkehrsteilnehmer nicht zu gefährden. Innerorts beträgt der Mindestabstand bei Fußgängern, Radfahrern und Elektrokleinstfahrzeugen 1,5 Meter.",
+    "text_ar": "ترغب في تجاوز قائد دراجة داخل المدن. ما هو الحد الأدنى من مسافة التباعد الجانبية الذي يجب عليك الالتزام به؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "1,5"
+    ],
+    "explanation_ar": "عند التجاوز ، يجب أن تحافظ على مسافة كافية من الجانب حتى لا تعرض مستخدمي الطريق الآخرين للخطر. الحد الأدنى لمسافة المشاة وراكبي الدراجات والناقلات الشخصية في المناطق المبنية 1.5 متر."
+  },
+  {
+    "id": "1.2.05-005",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Driving within a built-up area, you want to overtake an electric scooter. What is the minimum space to the side that you must maintain?",
+    "options": [],
+    "correctAnswers": [
+      "1,5"
+    ],
+    "explanation": "When overtaking, you must keep a sufficient distance to the side so as not to endanger other road users. In built-up areas, the minimum distance for pedestrians, cyclists and personal transporters is 1.5 metres.",
+    "text_de": "Sie möchten innerorts einen Elektroroller überholen. Welchen seitlichen Mindestabstand müssen Sie dabei einhalten?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "1,5"
+    ],
+    "explanation_de": "Beim Überholen musst du genügend Seitenabstand einhalten, um die Verkehrsteilnehmer nicht zu gefährden. Innerorts beträgt der Mindestabstand bei Fußgängern, Radfahrern und Elektrokleinstfahrzeugen 1,5 Meter.",
+    "text_ar": "ترغب في تجاوز سكوتر كهربائي داخل المدن. ما هو الحد الأدنى من مسافة التباعد الجانبية الذي يجب عليك الالتزام به؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "1,5"
+    ],
+    "explanation_ar": "عند التجاوز ، يجب أن تحافظ على مسافة كافية من الجانب حتى لا تعرض مستخدمي الطريق الآخرين للخطر. الحد الأدنى لمسافة المشاة وراكبي الدراجات والناقلات الشخصية في المناطق المبنية 1.5 متر."
+  },
+  {
+    "id": "1.2.05-101",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where is overtaking prohibited?",
+    "options": [
+      "When the traffic situation is not clear",
+      "Where oncoming traffic could be obstructed",
+      "In all one-way streets"
+    ],
+    "correctAnswers": [
+      "When the traffic situation is not clear",
+      "Where oncoming traffic could be obstructed"
+    ],
+    "explanation": "Overtaking is prohibited in the following cases: 1. in the event of an unclear traffic situation; 2. in the event of violation of traffic regulations. In one-way streets, however, there is no general rule of no overtaking. Before you start the overtaking process, look back in the mirror and over your shoulder to make sure you are not hindering or jeopardizing other road users.",
+    "text_de": "Wo ist das Überholen verboten?",
+    "options_de": [
+      "Wo die Verkehrslage unklar ist",
+      "Wo der Gegenverkehr behindert werden könnte",
+      "In allen Einbahnstraßen"
+    ],
+    "correctAnswers_de": [
+      "Wo die Verkehrslage unklar ist",
+      "Wo der Gegenverkehr behindert werden könnte"
+    ],
+    "explanation_de": "Überholen ist in folgenden Fällen verboten: 1. bei unklarer Verkehrslage, 2. bei Verletzung von Verkehrsregeln. In Einbahnstraßen hingegen besteht kein generelles Überholverbot. Bevor Sie den Überholvorgang einleiten, vergewissern Sie sich durch Rückschau in den Spiegel und über die Schulter sowie durch einen Blick auf die Fahrzeuge vor Ihnen, dass Sie andere Verkehrsteilnehmer weder behindern noch gefährden.",
+    "text_ar": "ما هي الحالات التي يمنع فيها التجاوز؟",
+    "options_ar": [
+      "عندما تكون حالة المرور غير واضحة",
+      "في الحالة التي يمكن فيها أن تكون حركة المرور المعاكسة معاقة",
+      "في جميع الشوارع ذات الاتجاه الواحد"
+    ],
+    "correctAnswers_ar": [
+      "عندما تكون حالة المرور غير واضحة",
+      "في الحالة التي يمكن فيها أن تكون حركة المرور المعاكسة معاقة"
+    ],
+    "explanation_ar": "يحظر التجاوز في الحالات التالية: 1. في حالات المرور غير الواضحة ؛ 2. في حالة انتهاك قواعد المرور. في الشوارع ذات الاتجاه الواحد ، لا يوجد حظر عام للتجاوز. قبل البدء في عملية التجاوز ، انظر إلى الخلف من خلال المرآة وانظر إلى المركبات الموجودة أمامك للتأكد من عدم إصابة أو تعريض مستخدمي الطريق الآخرين للخطر."
+  },
+  {
+    "id": "1.2.05-103",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the correct procedure for pulling out to overtake?",
+    "options": [
+      "There is no danger to the traffic behind",
+      "Oncoming traffic is not endangered",
+      "The vehicle in front indicates right"
+    ],
+    "correctAnswers": [
+      "There is no danger to the traffic behind",
+      "Oncoming traffic is not endangered"
+    ],
+    "explanation": "For pulling out when overtaking the following rules apply: You need to convince yourself with a look in the mirror and a glance over the shoulder that your overtaking maneuver will neither jeopardize nor hinder subsequent traffic. Only then you are allowed to indicate and pull out. During the overtaking process you must take care not to hinder oncoming traffic. If the driver in front of you is flashing to the right, you should not be tempted to overtake.",
+    "text_de": "Was ist Voraussetzung für das Ausscheren zum Überholen?",
+    "options_de": [
+      "Dass eine Gefährdung des nachfolgenden Verkehrs ausgeschlossen ist",
+      "Dass der Gegenverkehr nicht gefährdet wird",
+      "Dass der Vorausfahrende rechts blinkt"
+    ],
+    "correctAnswers_de": [
+      "Dass eine Gefährdung des nachfolgenden Verkehrs ausgeschlossen ist",
+      "Dass der Gegenverkehr nicht gefährdet wird"
+    ],
+    "explanation_de": "Für das Ausscheren zum Überholen gilt: Sie müssen sich durch einen Spiegel- und einen Schulterblick davon überzeugen, dass Sie durch Ihr Überholmanöver den nachfolgenden Verkehr weder gefährden noch behindern. Dann erst dürfen Sie blinken und ausscheren. Während des Überholvorganges müssen Sie Sorge tragen, den Gegenverkehr nicht zu behindern. Wenn Ihr Vorausfahrender rechts blinkt, sollte Sie das nicht zum Überholen verleiten.",
+    "text_ar": "ما هو الشرط الذي يجب مراعاته عند الخروج من الصف من أجل التجاوز؟",
+    "options_ar": [
+      "عدم وجود أي خطر يهدد سلامة حركة المرور التالية",
+      "عدم وجود أي خطر يهدد سلامة حركة المرور المعاكسة",
+      "يجب على سائق السيارة التي تسبقك أن يشغل الوامض الأيمن"
+    ],
+    "correctAnswers_ar": [
+      "عدم وجود أي خطر يهدد سلامة حركة المرور التالية",
+      "عدم وجود أي خطر يهدد سلامة حركة المرور المعاكسة"
+    ],
+    "explanation_ar": "عند الانحراف بغرض تخطي السيارة التي أمامك يجب تطبيق التالي: يجب النظر في المرآة والنظر جانبًا بمحاذاة الكتف للتأكد من أن عملية التخطي لن تسبب أي ضرر أو إعاقة بحركة المرور على الطريق. حيث يجب عليك استخدام الوميض أولًا قبل الانحراف. وأثناء عملية التخطي يجب عليك الحرص على عدم إعاقة حركة المرور المعاكسة. وفي حالة قيام سائق السيارة التي أمامك باستخدام إشارة الوميض اليمنى يجب ألا يدفعك ذلك إلى القيام بعملية التخطي.استخدام الوميض أولًا قبل الانحراف. وأثناء عملية التخطي يجب عليك الحرص على عدم إعاقة حركة المرور المعاكسة. وفي حالة قيام سائق السيارة التي أمامك باستخدام إشارة الوميض الأيمن يجب ألا يدفعك ذلك إلى القيام بعملية التخطي."
+  },
+  {
+    "id": "1.2.05-104",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do to end an overtaking manoeuvre?",
+    "options": [
+      "Move over to the right as soon as possible without inconveniencing the vehicle you have overtaken",
+      "Signal your intention to draw in clearly and in good time",
+      "Move over to the right-hand side of the roadway right in front of the vehicle you have overtaken"
+    ],
+    "correctAnswers": [
+      "Move over to the right as soon as possible without inconveniencing the vehicle you have overtaken",
+      "Signal your intention to draw in clearly and in good time"
+    ],
+    "explanation": "As an overtaking driver, you must merge right as soon as possible. However, do not go back into the lane as long as you're still too close to the driver you just overtook, as you may obstruct or even endanger him. Use the turn signal in good time before starting to pull out and merging back into the lane again.",
+    "text_de": "Wie müssen Sie einen Überholvorgang beenden?",
+    "options_de": [
+      "Ohne den Überholten zu behindern, so bald wie möglich wieder nach rechts einordnen",
+      "Das Wiedereinordnen rechtzeitig und deutlich anzeigen",
+      "Dicht vor dem Überholten wieder auf die rechte Fahrbahnseite wechseln"
+    ],
+    "correctAnswers_de": [
+      "Ohne den Überholten zu behindern, so bald wie möglich wieder nach rechts einordnen",
+      "Das Wiedereinordnen rechtzeitig und deutlich anzeigen"
+    ],
+    "explanation_de": "Als Überholender müssen Sie sich so bald wie möglich wieder rechts einordnen. Scheren Sie jedoch nicht zu dicht vor dem Überholten ein, weil Sie ihn damit eventuell behindern oder sogar gefährden würden. Benutzen Sie vor dem Ausscheren und dem Wiedereinordnen rechtzeitig den Blinker.",
+    "text_ar": "كيف يجب عليك إنهاء التجاوز؟",
+    "options_ar": [
+      "أن تأخذ مكانك يمينا مجددا بأسرع وقت ممكن ولكن دون عرقلة السيارة المُتَجَاوَزة",
+      "أن تعلن بشكل واضح وضمن وقت كاف على أنك ستأخذ مكانك يمينا من جديد",
+      "أن تغير سيرك إلى الجهة اليمنى بقرب شديد من السيارة التي تجاوزتها"
+    ],
+    "correctAnswers_ar": [
+      "أن تأخذ مكانك يمينا مجددا بأسرع وقت ممكن ولكن دون عرقلة السيارة المُتَجَاوَزة",
+      "أن تعلن بشكل واضح وضمن وقت كاف على أنك ستأخذ مكانك يمينا من جديد"
+    ],
+    "explanation_ar": "عند قيامك بتخطي السيارة التي أمامك يجب عليك العودة سريعًا قدر الإمكان للاصطفاف يمينًا. ومع ذلك احرص على ترك مسافة بينك وبين السيارة التي قمت بتخطيها، حتى تتفادى احتمالية إعاقتها أو تعريضها للخطر. واستخدم إشارة الوميض في الوقت الصحيح أثناء الانحراف وأثناء العودة للمسار."
+  },
+  {
+    "id": "1.2.05-105",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the regulations governing speed when overtaking?",
+    "options": [
+      "The speed of the overtaking vehicle must be appreciably higher",
+      "The permissible top speed must not be exceeded",
+      "The person being overtaken must not increase his speed"
+    ],
+    "correctAnswers": [
+      "The speed of the overtaking vehicle must be appreciably higher",
+      "The permissible top speed must not be exceeded",
+      "The person being overtaken must not increase his speed"
+    ],
+    "explanation": "You may only overtake a vehicle in front of you if you are significantly (at least 20 km/h) faster. Also, when overtaking: Do not exceed the maximum speed limit. The one who is being overtaken must not increase its initial speed during the maneuver.",
+    "text_de": "Was ist über die Geschwindigkeit beim Überholvorgang vorgeschrieben?",
+    "options_de": [
+      "Die Geschwindigkeit des Überholenden muss wesentlich höher sein",
+      "Die zulässige Höchstgeschwindigkeit darf nicht überschritten werden",
+      "Wer überholt wird, darf seine Geschwindigkeit nicht erhöhen"
+    ],
+    "correctAnswers_de": [
+      "Die Geschwindigkeit des Überholenden muss wesentlich höher sein",
+      "Die zulässige Höchstgeschwindigkeit darf nicht überschritten werden",
+      "Wer überholt wird, darf seine Geschwindigkeit nicht erhöhen"
+    ],
+    "explanation_de": "Sie dürfen nur dann ein vor Ihnen fahrendes Fahrzeug überholen, wenn Sie deutlich (mindestens 20 km/h) schneller sind als dieses. Auch beim Überholen gilt: Überschreiten Sie dabei nicht die zulässige Höchstgeschwindigkeit. Der Überholte darf seine Ausgangsgeschwindigkeit während des Manövers nicht erhöhen.",
+    "text_ar": "ما هو الأمر الواجب فعله أثناء التجاوز فيما يخص السرعة؟",
+    "options_ar": [
+      "أن يسير الشخص الذي يقوم بالتجاوز بسرعة أكبر",
+      "يمنع تجاوز السرعة القصوى المسموح بها",
+      "لا يسمح للشخص المُتَجَاوَز بزيادة سرعته"
+    ],
+    "correctAnswers_ar": [
+      "أن يسير الشخص الذي يقوم بالتجاوز بسرعة أكبر",
+      "يمنع تجاوز السرعة القصوى المسموح بها",
+      "لا يسمح للشخص المُتَجَاوَز بزيادة سرعته"
+    ],
+    "explanation_ar": "يُسمح لك بتخطي السيارة التي أمامك فقط إذا كانت سرعتك تزيد عنها بشكل واضح (20 كم/س على الأقل). واحرص أثناء ذلك على تطبيق الآتي: لا تتخطى السرعة القصوى المقررة، كما يجب ألا تُزيد السيارة المتخطاة من سرعتها أثناء تنفيذ المناورة."
+  },
+  {
+    "id": "1.2.05-106",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do when you are being overtaken?",
+    "options": [
+      "If possible, drive on the far right",
+      "Not increase your speed",
+      "Increase your speed"
+    ],
+    "correctAnswers": [
+      "If possible, drive on the far right",
+      "Not increase your speed"
+    ],
+    "explanation": "Drive as far to the right as possible so as not to jeopardize the oncoming traffic and overtaking vehicle. During the entire overtaking process, you, as the one who is being overtaken, must not increase the speed, as otherwise safe overtaking would not be possible.",
+    "text_de": "Wie müssen Sie sich verhalten, wenn Sie überholt werden?",
+    "options_de": [
+      "Möglichst weit rechts fahren",
+      "Geschwindigkeit nicht erhöhen",
+      "Geschwindigkeit erhöhen"
+    ],
+    "correctAnswers_de": [
+      "Möglichst weit rechts fahren",
+      "Geschwindigkeit nicht erhöhen"
+    ],
+    "explanation_de": "Fahren Sie möglichst weit rechts, um den Gegenverkehr und das überholende Fahrzeug nicht zu gefährden. Während des gesamten Überholvorgangs dürfen Sie als Überholter die Geschwindigkeit nicht erhöhen, da sonst ein gefahrloses Überholen nicht möglich wäre.",
+    "text_ar": "ما الذي يجب القيام به حين يتم تجاوزك؟",
+    "options_ar": [
+      "التزام أقصى اليمين قدر المستطاع",
+      "عدم الزيادة في السرعة",
+      "زيادة السرعة"
+    ],
+    "correctAnswers_ar": [
+      "التزام أقصى اليمين قدر المستطاع",
+      "عدم الزيادة في السرعة"
+    ],
+    "explanation_ar": "اسلك أقصى اليمين قدر الإمكان لتجنب الإضرار بالسيارات المعاكسة والسيارة التي تقوم بتخطيك. وأثناء قيام سيارة أخرى بتخطيك احرص على عدم زيادة سرعتك أثناء عملية التخطي بأكملها، للحفاظ على مرور عملية التخطي بسلام."
+  },
+  {
+    "id": "1.2.05-107",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "On which side must you overtake a tram which is travelling in the middle of the roadway (not a one-way street)?",
+    "options": [
+      "On the right",
+      "On the left",
+      "On the left only if other vehicles are blocking the roadway on the right"
+    ],
+    "correctAnswers": [
+      "On the right"
+    ],
+    "explanation": "Trams must in general be overtaken on the right. If vehicles are parked here, you have to drive behind the tram. If the rails are too far to the right, trams may also be overtaken on the left.",
+    "text_de": "Auf welcher Seite ist eine Straßenbahn zu überholen, die in der Mitte der Fahrbahn fährt (keine Einbahnstraße)?",
+    "options_de": [
+      "Rechts",
+      "Links",
+      "Links nur dann, wenn rechts andere Fahrzeuge die Fahrbahn versperren"
+    ],
+    "correctAnswers_de": [
+      "Rechts"
+    ],
+    "explanation_de": "Straßenbahnen müssen prinzipiell rechts überholt werden. Versperren hier parkende Fahrzeuge die Fahrbahn, müssen Sie hinter der Straßenbahn fahren. Wenn die Schienen sich zu weit rechts befinden, dürfen Straßenbahnen auch links überholt werden.",
+    "text_ar": "من أي جهة يمكن تجاوز الترام الذي يمر من وسط الطريق (الشارع ليس في اتجاه واحد)؟",
+    "options_ar": [
+      "يمينا",
+      "يسارا",
+      "التجاوز عبر جهة اليسار فقط حين تكون جهة اليمين من الطريق مُغلقة من قبل سيارات أخرى"
+    ],
+    "correctAnswers_ar": [
+      "يمينا"
+    ],
+    "explanation_ar": "يجب تخطي الترام من الجهة اليمنى فقط. وفي حالة إعاقة السيارات المصفوفة للمسار يمينًا، ينبغي عليك السير خلف الترام. وإذا كانت قضبان الترام ممتدة من الجهة اليمنى، فإنه يُسمح بتخطي الترام من الجهة اليسرى."
+  },
+  {
+    "id": "1.2.05-108",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When may a tram be overtaken on the left?",
+    "options": [
+      "In one-way streets",
+      "When the rails run too far to the right",
+      "When the roadway (not a one-way street) to the right of the tram is blocked by other vehicles"
+    ],
+    "correctAnswers": [
+      "In one-way streets",
+      "When the rails run too far to the right"
+    ],
+    "explanation": "Rail vehicles such as trams may basically only be overtaken on the right. For once, you can overtake on the left when the rails are too far to the right or when the rail vehicle is traveling in a one-way street. The right-hand traffic obstructing vehicles are not a sufficient reason to overtake rail vehicles on the left.",
+    "text_de": "In welchen Fällen dürfen Sie eine Straßenbahn links überholen?",
+    "options_de": [
+      "In Einbahnstraßen",
+      "Wenn die Schienen zu weit rechts liegen",
+      "Wenn die Fahrbahn (keine Einbahnstraße) rechts neben der Straßenbahn durch andere Fahrzeuge versperrt ist"
+    ],
+    "correctAnswers_de": [
+      "In Einbahnstraßen",
+      "Wenn die Schienen zu weit rechts liegen"
+    ],
+    "explanation_de": "Schienenfahrzeuge wie Straßenbahnen dürfen Sie grundsätzlich nur rechts überholen. Ausnahmsweise können Sie auch links überholen, wenn die Schienen zu weit rechts liegen oder wenn das Schienenfahrzeug in einer Einbahnstraße fährt. Die rechte Fahrbahn versperrende Fahrzeuge sind kein ausreichender Grund, Schienenfahrzeuge links zu überholen.",
+    "text_ar": "ما هي الحالات التي يُسمح لك فيها بتجاوز الترام من جهة اليسار؟",
+    "options_ar": [
+      "على الطرق ذات الاتجاه الواحد",
+      "حين تقع السكك في أقصى اليمين",
+      "حين تكون الجهة اليمنى من الطريق (ليس طريقا ذو اتجاه واحد) بجانب الترام مُغلقة من قبل السيارات الأخرى"
+    ],
+    "correctAnswers_ar": [
+      "على الطرق ذات الاتجاه الواحد",
+      "حين تقع السكك في أقصى اليمين"
+    ],
+    "explanation_ar": "يُسمح لك بتخطي المركبات التي تسير على قضبان فقط من يمينها. وفي حالات خاصة يمكنك التخطي من يسارها إذا كانت القضبان ممتدة يمينًا أو كانت المركبة التي تسير على قضبان في طريق ذو اتجاه واحد. كما أن السيارات التي تعيق الطريق باصطفافها يمينًا لا تعد سببًا كافيًا لتخطي المركبات التي تسير على قضبان من يسارها."
+  },
+  {
+    "id": "1.2.05-109",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which vehicles may be overtaken only by maintaining a specially great lateral distance?",
+    "options": [
+      "Bicycles",
+      "Motorcycles",
+      "Trams"
+    ],
+    "correctAnswers": [
+      "Bicycles",
+      "Motorcycles"
+    ],
+    "explanation": "When overtaking you must always keep sufficient distance to the road users next to you. This must be particularly large with motorcycle and bicycle riders. Single lane vehicles are more unstable and can sway. The lateral minimum distance to two-wheeled vehicles is 1.5 meters.",
+    "text_de": "Welche Fahrzeuge dürfen nur mit besonders großem Seitenabstand überholt werden?",
+    "options_de": [
+      "Fahrräder",
+      "Motorräder",
+      "Straßenbahnen"
+    ],
+    "correctAnswers_de": [
+      "Fahrräder",
+      "Motorräder"
+    ],
+    "explanation_de": "Beim Überholen müssen Sie stets ausreichenden Abstand zu den Verkehrsteilnehmern neben Ihnen halten. Besonders groß muss dieser bei Motorrad- und Fahrradfahrern sein. Einspurige Fahrzeuge haben eine instabilere Lage und können schwanken. Der seitliche Mindestabstand zu Zweiradfahrern beträgt 1,5 Meter.",
+    "text_ar": "ما هي أنواع المركبات التي لا يمكن تجاوزها إلا إذا كانت المسافة الجانيبة كبيرة؟",
+    "options_ar": [
+      "الدراجات الهوائية",
+      "الدراجات النارية",
+      "الترامات"
+    ],
+    "correctAnswers_ar": [
+      "الدراجات الهوائية",
+      "الدراجات النارية"
+    ],
+    "explanation_ar": "أثناء التخطي يجب عليك دائمًا الحرص على ترك مسافة بينك وبين المركبات التي تسير بجانبك على الطريق، وبصفة خاصة مع الدراجات النارية والدراجات الهوائية. حيث أن المركبات التي تسير على خط اتزان واحد غير مستقرة وقد يختل اتزانها. كما أن أقل مسافة جانبية يمكن تركها مع المركبة التي تسير على عجلتين هو 1,5 متر."
+  },
+  {
+    "id": "1.2.05-110",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When must you signal?",
+    "options": [
+      "Before pulling out to overtake or to pass",
+      "Before pulling in again after overtaking",
+      "When proceeding straight ahead as you leave a priority road which bends sharply"
+    ],
+    "correctAnswers": [
+      "Before pulling out to overtake or to pass",
+      "Before pulling in again after overtaking"
+    ],
+    "explanation": "Whenever you want to make a lane change or turn, you need to indicate. This also applies when following a turning priority road, but not when you leave the priority road straight ahead. Even if the direction indicator is set: always make sure that you do not endanger anyone when pulling out or going back into a lane.",
+    "text_de": "In welchen Fällen müssen Sie blinken?",
+    "options_de": [
+      "Vor dem Ausscheren zum Überholen oder zum Vorbeifahren",
+      "Vor dem Wiedereinordnen nach dem Überholen",
+      "Beim Verlassen einer abknickenden Vorfahrtstraße in gerader Richtung"
+    ],
+    "correctAnswers_de": [
+      "Vor dem Ausscheren zum Überholen oder zum Vorbeifahren",
+      "Vor dem Wiedereinordnen nach dem Überholen"
+    ],
+    "explanation_de": "Wann immer Sie einen Spurwechsel vornehmen oder abbiegen wollen, müssen Sie blinken. Das gilt auch beim Folgen einer abknickenden Vorfahrt, nicht jedoch, wenn Sie die Vorfahrtsstraße geradeaus verlassen. Auch mit gesetztem Richtungsanzeiger gilt: Vergewissern Sie sich stets, dass Sie beim Ein- oder Ausscheren niemanden gefährden.",
+    "text_ar": "ما هي الحالات التي يجب عليك فيها تشغيل الوامض الضوئي؟",
+    "options_ar": [
+      "قبل الخروج من الصف بهدف التجاوز أو المرور جانبا",
+      "قبل الدخول في الصف من جديد بعد التجاوز",
+      "عند ترك طريق منحنية ذات أسبقية للسير في اتجاه مستقيم"
+    ],
+    "correctAnswers_ar": [
+      "قبل الخروج من الصف بهدف التجاوز أو المرور جانبا",
+      "قبل الدخول في الصف من جديد بعد التجاوز"
+    ],
+    "explanation_ar": "عند قيامك دائما بتغيير حارتك المرورية أو الانعطاف يجب عليك استخدام إشارات الوميض. ويسري ذلك أيضًا عند تنفيذ أولوية المرور، وليس عند تركك للسير في الطريق ذو الأولوية. وبالإضافة إلى استخدام إشارة تحديد اتجاه الانعطاف يجب تطبيق التالي: تأكد دائمًا من عدم تسببك في حدوث ضرر لأي شخص أثناء الانحراف أو العودة للمسار."
+  },
+  {
+    "id": "1.2.05-115",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where is it forbidden to overtake?",
+    "options": [
+      "At pedestrian crossings",
+      "At points in the road where visibility is poor",
+      "At special bus lanes"
+    ],
+    "correctAnswers": [
+      "At pedestrian crossings",
+      "At points in the road where visibility is poor"
+    ],
+    "explanation": "When overtaking, you must exclude dangerous situations for other road users. It is generally forbidden to overtake on pedestrian crossings and on roads that are difficult to observe. You might see oncoming vehicles too late. You may overtake the bus on the bus lane.",
+    "text_de": "Wo ist das Überholen verboten?",
+    "options_de": [
+      "An Fußgängerüberwegen",
+      "An unübersichtlichen Straßenstellen",
+      "An Bussonderfahrstreifen"
+    ],
+    "correctAnswers_de": [
+      "An Fußgängerüberwegen",
+      "An unübersichtlichen Straßenstellen"
+    ],
+    "explanation_de": "Beim Überholen müssen Sie gefährliche Situationen für andere Verkehrsteilnehmer ausschließen. Grundsätzlich verboten ist das Überholen an Fußgängerüberwegen und auf schwer einsehbaren Straßenverläufen. Sie könnten entgegenkommende Fahrzeuge zu spät sehen. Den auf der Busspur fahrenden Bus dürfen Sie überholen.",
+    "text_ar": "أين يكون التجاوز ممنوعاً؟",
+    "options_ar": [
+      "على معابر المشاة",
+      "على مواقع الطريق الغير واضحة",
+      "على المسارات المخصصة للحافلات"
+    ],
+    "correctAnswers_ar": [
+      "على معابر المشاة",
+      "على مواقع الطريق الغير واضحة"
+    ],
+    "explanation_ar": "ينبغي الحرص على عدم تعريض مستخدمي الطريق الآخرين لمخاطر أثناء التخطي. ويُمنع تمامًا التخطي من مسارات المارة المترجلين والمسارات التي يصعب رؤيتها، بحيث يصعب عليك رؤية المركبات المقابلة مبكرًا. كما يُسمح لك بتخطي الحافلات التي تسير في مساراتها."
+  },
+  {
+    "id": "1.2.05-116",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a slow-moving vehicle on a main road. How can you facilitate faster-moving vehicles in overtaking?",
+    "options": [
+      "- onto the hard shoulder",
+      "- onto the parking area",
+      "- into a lay-by"
+    ],
+    "correctAnswers": [
+      "- onto the hard shoulder",
+      "- onto the parking area",
+      "- into a lay-by"
+    ],
+    "explanation": "To allow faster vehicles to overtake you on a country road, you can dodge on a suitable side stripe, a lay by or in a rest stop. It is also possible to slow down or even stop at a suitable location.",
+    "text_de": "Sie fahren ein langsameres Fahrzeug auf einer Landstraße. Wie können Sie schnelleren Fahrzeugen das Überholen ermöglichen?",
+    "options_de": [
+      "- auf den Seitenstreifen",
+      "- auf den Parkstreifen",
+      "- in eine Haltebucht"
+    ],
+    "correctAnswers_de": [
+      "- auf den Seitenstreifen",
+      "- auf den Parkstreifen",
+      "- in eine Haltebucht"
+    ],
+    "explanation_de": "Um schnelleren Fahrzeugen das Überholen auf einer Landstraße zu ermöglichen, können Sie auf einen geeigneten Seitenstreifen, einen Parkstreifen oder in eine Haltebucht ausweichen. Ebenso ist es möglich, an einer passenden Stelle langsamer zu fahren oder sogar anzuhalten.",
+    "text_ar": "أنت تقود مركبة بطيئة على طريق زراعي. كيف تُمَكِن للمركبات الأسرع منك من تجاوزك؟",
+    "options_ar": [
+      "- إلى المسار الجانبي",
+      "- إلى مسار ركن المركبات",
+      "- إلى منطقة التوقف"
+    ],
+    "correctAnswers_ar": [
+      "- إلى المسار الجانبي",
+      "- إلى مسار ركن المركبات",
+      "- إلى منطقة التوقف"
+    ],
+    "explanation_ar": "بغرض السماح للمركبات الأخرى المسرعة بتخطيك في طريق فرعي ضيق، يمكنك السير على حافة الطريق الممهدة أو خط صف السيارات أو مكان التوقف. وبالإضافة إلى ذلك يمكن السير ببطء في مكان مناسب أو التوقف."
+  },
+  {
+    "id": "1.2.05-117",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When overtaking, what do you have to observe regarding spacing?",
+    "options": [
+      "Maintain an adequate space to the side, particularly between the vehicle and persons",
+      "To maintain an adequate space to the side between the vehicle and other road users",
+      "To maintain a greater side spacing towards multi-lane vehicles than towards single-lane vehicles"
+    ],
+    "correctAnswers": [
+      "Maintain an adequate space to the side, particularly between the vehicle and persons",
+      "To maintain an adequate space to the side between the vehicle and other road users"
+    ],
+    "explanation": "When overtaking, you must ensure that you have sufficient lateral distance to other road users: at least 1 meter to cars, trucks, buses, trams. For pedestrians and cyclists, the minimum distance is 1.5 meters. When we go back into lane you must not cut in on the driver you just overtook. (Check: Is he visible in the rearview mirror?)",
+    "text_de": "Was müssen Sie beim Überholen hinsichtlich des Abstandes beachten?",
+    "options_de": [
+      "Einen ausreichenden Seitenabstand vor allem zu Personen einhalten",
+      "Einen ausreichenden Seitenabstand zu anderen Verkehrsteilnehmern einhalten",
+      "Zu mehrspurigen Fahrzeugen größeren Seitenabstand einhalten als zu einspurigen"
+    ],
+    "correctAnswers_de": [
+      "Einen ausreichenden Seitenabstand vor allem zu Personen einhalten",
+      "Einen ausreichenden Seitenabstand zu anderen Verkehrsteilnehmern einhalten"
+    ],
+    "explanation_de": "Beim Überholen müssen Sie auf ausreichenden Seitenabstand zu anderen Verkehrsteilnehmern achten: mindestens 1 Meter zu Pkws, Lkws, Bussen, Trams. Zu Fußgängern und Zweiradfahrern beträgt der Mindestabstand 1,5 Meter. Beim Wiedereinscheren dürfen Sie den Überholten nicht schneiden. (Prüfen: Ist er im Innenspiegel zu sehen?)",
+    "text_ar": "علام عليك الإنتباه عند التجاوز بخصوص المسافة؟",
+    "options_ar": [
+      "الالتزام بمسافة جانبية كافية تفصلك خاصة عن الأشخاص",
+      "الالتزام بمسافة جانبية كافية تفصل بينك وبين مستخدمي الطريق الآخرين",
+      "الالتزام بمسافة جانبية أكبر بينك وبين المركبات متعددة المسارات مقارنة مع المسافة الجانبية التي يجب أن تفصلك عن المركبات ذات مسار واحد"
+    ],
+    "correctAnswers_ar": [
+      "الالتزام بمسافة جانبية كافية تفصلك خاصة عن الأشخاص",
+      "الالتزام بمسافة جانبية كافية تفصل بينك وبين مستخدمي الطريق الآخرين"
+    ],
+    "explanation_ar": "ينبغي عليك مراعاة ترك مسافة جانبية كافية بينك وبين مستخدمي الطريق الآخرين أثناء التخطي: على الأقل 1 متر مع سيارات الملاكي والشاحنات والحافلات والترام. ومسافة 1,5 متر مع المارة المترجلين والمركبات التي تسير على عجلتين. لا يُسمح لك أثناء العودة للمسار بإعاقة السيارة المتخطاة بحيث يضطر قائدها لتخفيف السرعة. (اختبر: هل يمكن رؤيتها في المرآة الداخلية؟)"
+  },
+  {
+    "id": "1.2.05-119",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you tell if a horse-drawn carriage wants to change direction?",
+    "options": [
+      "The driver extends his arm",
+      "A traffic paddle is displayed",
+      "A flashing indicator"
+    ],
+    "correctAnswers": [
+      "The driver extends his arm",
+      "A traffic paddle is displayed",
+      "A flashing indicator"
+    ],
+    "explanation": "When a horse-drawn carriage wants to change its driving direction, it can be recognized by one of the following signs: The horse-drawn carriage indicates; the coachman beckons with his arm or with a signaling disk.",
+    "text_de": "Woran können Sie erkennen, dass eine Pferdekutsche die Fahrtrichtung ändern möchte?",
+    "options_de": [
+      "Am Ausstrecken des Armes des Kutschers",
+      "An der ausgestellten Winkerkelle",
+      "Am eingeschalteten Blinker"
+    ],
+    "correctAnswers_de": [
+      "Am Ausstrecken des Armes des Kutschers",
+      "An der ausgestellten Winkerkelle",
+      "Am eingeschalteten Blinker"
+    ],
+    "explanation_de": "Dass eine Pferdekutsche die Fahrtrichtung ändern möchte, erkennen Sie an einem der folgenden Zeichen: Die Pferdekutsche setzt einen Blinker; der Kutscher winkt mit seinem Arm oder mit einer Winkerkelle.",
+    "text_ar": "كيف يتبين لك أن عربة تجرها الأحصنة ترغب بتغيير الاتجاه؟",
+    "options_ar": [
+      "عن طريق مد ذراع سائق العربة",
+      "عن طريق مجذاف المرور الممدود",
+      "عن طريق الضوء الوامض المشتعل"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق مد ذراع سائق العربة",
+      "عن طريق مجذاف المرور الممدود",
+      "عن طريق الضوء الوامض المشتعل"
+    ],
+    "explanation_ar": "يمكنك التعرف على تغيير عربة الحنطور لاتجاهها من خلال العلامات التالية: أن تحتوي العربة على إشارة وميض أو أن يشير قائدها بيده أو بعصاه."
+  },
+  {
+    "id": "1.2.05-120",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to overtake a horse-drawn carriage on a rural road. What should you do?",
+    "options": [
+      "- as little noise as possible",
+      "- the most space to the side as possible",
+      "- a high engine speed"
+    ],
+    "correctAnswers": [
+      "- as little noise as possible",
+      "- the most space to the side as possible"
+    ],
+    "explanation": "Drive past the horses at an appropriate speed and with as much distance as possible. The animals may be frightened by sudden and loud noises such as a car horn or high engine speed, and may bolt. Therefore, avoid noise and proximity.",
+    "text_de": "Sie möchten eine Pferdekutsche auf einer Landstraße überholen. Wie verhalten Sie sich?",
+    "options_de": [
+      "- wenig Lärm",
+      "- großem Seitenabstand",
+      "- hoher Motordrehzahl"
+    ],
+    "correctAnswers_de": [
+      "- wenig Lärm",
+      "- großem Seitenabstand"
+    ],
+    "explanation_de": "Fahren Sie mit angepasster Geschwindigkeit und mit möglichst viel Abstand an den Pferden vorbei. Die Tiere erschrecken möglicherweise bei plötzlichen und lauten Geräuschen wie einer Autohupe oder hoher Motordrehzahl und könnten durchgehen. Vermeiden Sie daher Lärm und zu große Nähe.",
+    "text_ar": "أنت ترغب بتجاوز عربة تقودها الأحصنة على طريق ريفي. كيف تتصرف؟",
+    "options_ar": [
+      "- ضجيج منخفض قدر الإمكان",
+      "- مسافة جانبية كبيرة قدر الإمكان",
+      "- سرعة دوران محرك عالية قدر الإمكان"
+    ],
+    "correctAnswers_ar": [
+      "- ضجيج منخفض قدر الإمكان",
+      "- مسافة جانبية كبيرة قدر الإمكان"
+    ],
+    "explanation_ar": "قم بالمرور بجانب عربات الحنطور بسرعة مناسبة وبمسافة بعيدة قدر الإمكان. فالحيوانات قد تصاب بالفزع من الأصوات المفاجئة والمرتفعة مثل الطرق السريعة أو صوت مرور الدراجات البخارية ويمكن أن تغير اتجاهها. لذلك تجنب الضوضاء والاقتراب المبالغ فيه."
+  },
+  {
+    "id": "1.2.05-121",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to overtake a horse-drawn carriage on a rural road. What should you do?",
+    "options": [
+      "I maintain the most space to the side possible",
+      "I pay attention to the driver's hand signals",
+      "I overtake with a high engine speed"
+    ],
+    "correctAnswers": [
+      "I maintain the most space to the side possible",
+      "I pay attention to the driver's hand signals"
+    ],
+    "explanation": "If you want to overtake a horse-drawn carriage on a country road, you must do the following: Avoid unnecessary noise such as honking or driving at high engine speeds so as not to scare the horses. Pay attention to the hand gestures of the coachman, as he can assess the behavior of his horses. Keep a safe distance.",
+    "text_de": "Sie möchten eine Pferdekutsche auf einer Landstraße überholen. Wie verhalten Sie sich?",
+    "options_de": [
+      "Ich halte einen möglichst großen Seitenabstand ein",
+      "Ich achte auf Handzeichen des Kutschers",
+      "Ich überhole mit hoher Motordrehzahl"
+    ],
+    "correctAnswers_de": [
+      "Ich halte einen möglichst großen Seitenabstand ein",
+      "Ich achte auf Handzeichen des Kutschers"
+    ],
+    "explanation_de": "Wenn Sie eine Pferdekutsche auf einer Landstraße überholen möchten, müssen Sie sich folgendermaßen verhalten: Vermeiden Sie unnötigen Lärm wie Hupen oder das Fahren mit hoher Motordrehzahl, um die Pferde nicht zu verschrecken. Achten Sie auf die Handzeichen des Kutschers, da dieser das Verhalten seiner Pferde einschätzen kann. Halten Sie einen ausreichenden Sicherheitsabstand ein.",
+    "text_ar": "ترغب بتجاوز عربة تجرها أحصنة على طريق ريفي. كيف تتصرف؟",
+    "options_ar": [
+      "أحافظ بقدر الإمكان على مسافة جانبية كبيرة",
+      "أراقب إشارات يد سائق العربة",
+      "أتجاوز مع سرعة عالية لدوران المحرك"
+    ],
+    "correctAnswers_ar": [
+      "أحافظ بقدر الإمكان على مسافة جانبية كبيرة",
+      "أراقب إشارات يد سائق العربة"
+    ],
+    "explanation_ar": "عند قيامك بتخطي عربة حنطور في طريق فرعي ضيق، ينبغي عليك القيام بالتالي: تجنب الضوضاء غير الضرورية كاستخدام آلة التنبيه أو إصدار محرك الدراجة البخارية أصواتًا مرتفعة، وذلك لتجنب تعرض الحصان للفزع. احرص على ملاحظة حركات يد قائد العربة لأنها تتحكم في سلوك الحصان. واترك مسافة أمان كافية."
+  },
+  {
+    "id": "1.2.05-122",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a slow-moving vehicle on a rural road. A line of vehicles is forming behind you. What should you do?",
+    "options": [
+      "I allow the vehicles behind me to overtake",
+      "I come to a stop at a suitable place, if this is the only way the vehicles behind me can overtake",
+      "I switch on my hazard lights and drive as far to the right as possible"
+    ],
+    "correctAnswers": [
+      "I allow the vehicles behind me to overtake",
+      "I come to a stop at a suitable place, if this is the only way the vehicles behind me can overtake"
+    ],
+    "explanation": "A long queue behind a slow-moving vehicle leads to dangerous overtaking maneuvers. To make overtaking easier for the vehicles jamming behind you, reduce your speed. If the queue still does not disappear, you may need to stop on a side strip. This does not apply to highways! You must not use the hazard lights.",
+    "text_de": "Sie fahren mit einem langsamen Fahrzeug auf einer Landstraße. Hinter Ihnen hat sich eine Fahrzeugschlange gebildet. Wie verhalten Sie sich?",
+    "options_de": [
+      "Ich ermögliche den nachfolgenden Fahrzeugen das Überholen",
+      "Ich warte an geeigneter Stelle, wenn die Nachfolgenden nur dadurch überholen können",
+      "Ich schalte das Warnblinklicht an und fahre möglichst weit rechts weiter"
+    ],
+    "correctAnswers_de": [
+      "Ich ermögliche den nachfolgenden Fahrzeugen das Überholen",
+      "Ich warte an geeigneter Stelle, wenn die Nachfolgenden nur dadurch überholen können"
+    ],
+    "explanation_de": "Eine lange Schlange hinter einem langsam fahrenden Fahrzeug verleitet zu gefährlichen Überholmanövern. Um den hinter Ihnen sich stauenden Fahrzeugen das Überholen zu ermöglichen, vermindern Sie Ihre Geschwindigkeit. Löst sich die Schlange dadurch immer noch nicht auf, müssen Sie notfalls auf einem Seitenstreifen anhalten. Dies gilt nicht auf Autobahnen! Die Warnblinkanlage dürfen Sie nicht benutzen.",
+    "text_ar": "أنت تقود مركبتك بسرعة بطيئة على طريق ريفي ولقد تشكل طابور مركبات خلفك. كيف تتصرف؟",
+    "options_ar": [
+      "أُمَكِن المركبات ورائي من القيام بالتجاوز",
+      "أنتظر في موقع مناسب إذا لم تستطيع المركبات التجاوز إلا من خلال ذلك",
+      "أشغل ضوء التحذير الوامض وأتابع القيادة يميناً بقدر ما يمكن"
+    ],
+    "correctAnswers_ar": [
+      "أُمَكِن المركبات ورائي من القيام بالتجاوز",
+      "أنتظر في موقع مناسب إذا لم تستطيع المركبات التجاوز إلا من خلال ذلك"
+    ],
+    "explanation_ar": "في حالة وجود طابور طويل خلف مركبة تسير ببطء يؤدي ذلك إلى القيام بمناورات قيادة خطيرة. وبغرض السماح للسيارات التي تسير خلفك بتخطيك قم بتخفيف سرعتك. وفي حالة استمرار بقاء طابور السيارات بعد ذلك، ينبغي عليك التوقف اضطراريًا على حافة الطريق. ولا يسري ذلك في الطرق السريعة! ولا يسمح لك باستخدام مصابيح التحذير."
+  },
+  {
+    "id": "1.2.05-123",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to overtake a horse-drawn carriage on a rural road. What is the right course of action?",
+    "options": [
+      "I look for hand signals from the driver indicating he wants to turn off",
+      "I maintain a sufficient amount of distance when pulling in again",
+      "I maintain the smallest possible side clearance"
+    ],
+    "correctAnswers": [
+      "I look for hand signals from the driver indicating he wants to turn off",
+      "I maintain a sufficient amount of distance when pulling in again"
+    ],
+    "explanation": "When overtaking a carriage, you must pay attention to hand signals from the coachman, who may give you separate instructions. Carriages should always be overtaken at a safe distance so as not to frighten the horse.",
+    "text_de": "Sie möchten eine Pferdekutsche auf einer Landstraße überholen. Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich achte auf Handzeichen zum Abbiegen des Kutschers",
+      "Ich halte einen ausreichenden Abstand beim Wiedereinscheren ein",
+      "Ich halte einen möglichst geringen Seitenabstand ein"
+    ],
+    "correctAnswers_de": [
+      "Ich achte auf Handzeichen zum Abbiegen des Kutschers",
+      "Ich halte einen ausreichenden Abstand beim Wiedereinscheren ein"
+    ],
+    "explanation_de": "Beim Überholen einer Kutsche müssen Sie auf Handzeichen des Kutschers achten, dieser kann Ihnen gesonderte Anweisungen geben. Kutschen sollten immer mit großem Sicherheitsabstand überholt werden um das Pferd nicht zu erschrecken.",
+    "text_ar": "أنت ترغب في تجاوز عربة حنطور بالطريق الزراعي. كيف تتصرف بالشكل الصحيح؟",
+    "options_ar": [
+      "أنتبه إلى إشارة يد سائق عربة الحنطور بخصوص الانعطاف",
+      "أحتفظ بمسافة كافية أثناء معاودة الرجوع للصف",
+      "أحتفظ بمسافة جانبية صغيرة قدر الإمكان"
+    ],
+    "correctAnswers_ar": [
+      "أنتبه إلى إشارة يد سائق عربة الحنطور بخصوص الانعطاف",
+      "أحتفظ بمسافة كافية أثناء معاودة الرجوع للصف"
+    ],
+    "explanation_ar": "عند التجاوز مدرب لديك لدفع الانتباه إلى يد السائق، يمكن أن تعطيك فصل التعليمات. وينبغي دائما أن أصلحت المدربين مع هامش أمان كبير إلى الحصان لا تخيف.\n\nWhen overtaking a coach you have to pay attention to hands of the driver, it can give you separate instructions. Coaches should always be overhauled with a large safety margin to the horse not to frighten.\n\nBeim Überholen einer Kutsche müssen Sie auf Handzeichen des Kutschers achten, dieser kann Ihnen gesonderte Anweisungen geben. Kutschen sollten immer mit großem Sicherheitsabstand überholt werden um das Pferd nicht zu erschrecken."
+  },
+  {
+    "id": "1.2.05-124",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What amount of side clearance must you maintain when overtaking pedestrians and cyclists?",
+    "options": [
+      "- maintain a minimum side clearance of 1.5 m within a built-up area",
+      "- maintain a minimum side clearance of 2.0 m outside of a built-up area",
+      "- maintain a minimum side clearance of 1.0 m within a built-up area"
+    ],
+    "correctAnswers": [
+      "- maintain a minimum side clearance of 1.5 m within a built-up area",
+      "- maintain a minimum side clearance of 2.0 m outside of a built-up area"
+    ],
+    "explanation": "To protect cyclists and pedestrians, you must keep a distance of at least 1.5 metres to the side in built-up areas and at least 2 metres outside built-up areas.",
+    "text_de": "Welchen Seitenabstand müssen Sie beim Überholen von Fußgängern und Radfahrern einhalten?",
+    "options_de": [
+      "- innerorts mindestens 1,5 m Seitenabstand einhalten",
+      "- außerorts mindestens 2,0 m Seitenabstand einhalten",
+      "- innerorts mindestens 1,0 m Seitenabstand einhalten"
+    ],
+    "correctAnswers_de": [
+      "- innerorts mindestens 1,5 m Seitenabstand einhalten",
+      "- außerorts mindestens 2,0 m Seitenabstand einhalten"
+    ],
+    "explanation_de": "Um Radfahrer und Fußgänger zu schützen müssen Sie innerorts einen Seitenabstand von mind. 1,5 Metern und außerorts von mind. 2 Metern einhalten.",
+    "text_ar": "ما هي المسافة الجانبية التي يجب عليك الاحتفاظ بها أثناء تجاوز المترجلين على الأقدام وقائدي الدراجات؟",
+    "options_ar": [
+      "- أحتفظ داخل المدن بمسافة جانبية قدرها 1,5 م على الأقل",
+      "- أحتفظ خارج المدن بمسافة جانبية قدرها 2,0 م على الأقل",
+      "- أحتفظ داخل المدن بمسافة جانبية قدرها 1,0 م على الأقل"
+    ],
+    "correctAnswers_ar": [
+      "- أحتفظ داخل المدن بمسافة جانبية قدرها 1,5 م على الأقل",
+      "- أحتفظ خارج المدن بمسافة جانبية قدرها 2,0 م على الأقل"
+    ],
+    "explanation_ar": "لحماية راكبي الدراجات والمشاة ، يجب أن تحافظ على مسافة 1.5 متر على الأقل للجانب في المناطق المبنية وما لا يقل عن 2 متر خارج المناطق المبنية."
+  },
+  {
+    "id": "1.2.05-125-M",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/1.2.05-125-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/1.2.05-125-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you note when overtaking the cyclists in this situation?",
+    "options": [
+      "The incline causes the cyclists to sway",
+      "I must overtake with at least 1.5 m of side clearance",
+      "I must overtake with at least 1.0 m of side clearance"
+    ],
+    "correctAnswers": [
+      "The incline causes the cyclists to sway",
+      "I must overtake with at least 1.5 m of side clearance"
+    ],
+    "explanation": "When overtaking in built-up areas, you must maintain a distance of at least 1.5 metres to the side of the cyclist. \nDue to the commuting of cyclists, a larger minimum distance is recommended.",
+    "text_de": "Was müssen Sie in dieser Situation beim Überholen der Radfahrer beachten?",
+    "options_de": [
+      "Aufgrund der Steigung pendeln die Radfahrer",
+      "Ich muss mit mindestens 1,5 m Seitenabstand überholen",
+      "Ich muss mit mindestens 1,0 m Seitenabstand überholen"
+    ],
+    "correctAnswers_de": [
+      "Aufgrund der Steigung pendeln die Radfahrer",
+      "Ich muss mit mindestens 1,5 m Seitenabstand überholen"
+    ],
+    "explanation_de": "Du musst beim Überholen innerorts mindestens 1,5 Meter Seitenabstand zum Radfahrer einhalten. \nDurch das Pendeln der Radfahrer ist ein größerer Mindestabstand empfehlenswert.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه في هذا الموقف أثناء تجاوز قائدي الدراجات؟",
+    "options_ar": [
+      "يتأرجح قائدو الدراجات بسبب الصعود",
+      "يجب أن أتجاوز بمسافة جانبية لا تقل عن 1,5 متر",
+      "يجب أن أتجاوز بمسافة جانبية لا تقل عن 1,0 متر"
+    ],
+    "correctAnswers_ar": [
+      "يتأرجح قائدو الدراجات بسبب الصعود",
+      "يجب أن أتجاوز بمسافة جانبية لا تقل عن 1,5 متر"
+    ],
+    "explanation_ar": "عند التجاوز في مناطق مبنية ، يجب الحفاظ على مسافة لا تقل عن 1.5 متر إلى جانب راكب الدراجة. نظرًا لتنقل راكبي الدراجات ، يوصى بمسافة دنيا أكبر."
+  },
+  {
+    "id": "1.2.05-126-M",
+    "categoryId": "1.2.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.05-126-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.05-126-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.05-126-M.mp4"
+    ],
+    "text": "What is the correct course of action in this situation?",
+    "options": [
+      "I remain behind [the cyclist]",
+      "I overtake [the cyclist] with a sufficient amount of side clearance",
+      "I have to allow [the pedestrian] to cross the road"
+    ],
+    "correctAnswers": [
+      "I remain behind [the cyclist]"
+    ],
+    "explanation": "The driving lane line is solid. Therefore, overtaking is forbidden here.",
+    "text_de": "Wie verhalten Sie sich in dieser Situation richtig?",
+    "options_de": [
+      "Ich bleibe hinter [dem Radfahrer]",
+      "Ich überhole [den Radfahrer] mit ausreichendem Seitenabstand",
+      "Ich muss [den Fußgänger] die Fahrbahn überqueren lassen"
+    ],
+    "correctAnswers_de": [
+      "Ich bleibe hinter [dem Radfahrer]"
+    ],
+    "explanation_de": "Die Fahrbahnlinie ist durchgezogen. Daher ist hier das Überholen verboten.",
+    "text_ar": "كيف تتصرف في هذا الموقف بالشكل الصحيح؟",
+    "options_ar": [
+      "أظل خلف [قائد الدراجة]",
+      "أتجاوز [قائد الدراجة] بمسافة جانبية كافية",
+      "يجب أن أترك [المترجل] يعبر طريق السير"
+    ],
+    "correctAnswers_ar": [
+      "أظل خلف [قائد الدراجة]"
+    ],
+    "explanation_ar": "خط الممر متصل. لذلك ، التجاوز محظور هنا."
+  }
+]

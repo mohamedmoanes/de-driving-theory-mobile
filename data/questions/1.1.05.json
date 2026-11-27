@@ -1,0 +1,289 @@
+[
+  {
+    "id": "1.1.05-001",
+    "categoryId": "1.1.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where does driving fast often lead to accidents?",
+    "options": [
+      "At crossroads and junctions",
+      "At pedestrian crossings",
+      "On bends"
+    ],
+    "correctAnswers": [
+      "At crossroads and junctions",
+      "At pedestrian crossings",
+      "On bends"
+    ],
+    "explanation": "Excessive speed is one of the main causes of accidents. The faster you drive, the longer your braking distance and the less time you have to react to other road users. At too high a speed, you can be carried out of the bend by centrifugal force. On slippery and wet roads, you lose traction and control of the car at high speed.",
+    "text_de": "Wo führt schnelles Fahren häufig zu Unfällen?",
+    "options_de": [
+      "An Straßenkreuzungen und -einmündungen",
+      "An Fußgängerüberwegen",
+      "In Kurven"
+    ],
+    "correctAnswers_de": [
+      "An Straßenkreuzungen und -einmündungen",
+      "An Fußgängerüberwegen",
+      "In Kurven"
+    ],
+    "explanation_de": "Zu hohe Geschwindigkeit ist eine der Hauptursachen für Unfälle. Je schneller Sie fahren, desto länger ist Ihr Bremsweg und desto weniger Zeit bleibt Ihnen zum Reagieren auf andere Verkehrsteilnehmer. Bei zu hohem Tempo können Sie durch die Fliehkraft aus der Kurve getragen werden. Auf glatter und nasser Fahrbahn verlieren Sie bei hoher Geschwindigkeit die Bodenhaftung und Kontrolle über den Wagen.",
+    "text_ar": "أين يمكن وقوع الحوادث عادة بسبب السرعة في السياقة؟",
+    "options_ar": [
+      "عند تقاطع الطرق ونهايتها",
+      "عند ممرات الراجلين",
+      "على المنعرجات"
+    ],
+    "correctAnswers_ar": [
+      "عند تقاطع الطرق ونهايتها",
+      "عند ممرات الراجلين",
+      "على المنعرجات"
+    ],
+    "explanation_ar": "تعتبر السرعة الفائقة هي أحد الأسباب الرئيسية للحوادث. فكلما زادت سرعة قيادتك ، زادت المسافة التي تستغرقها لإستخدام الفرامل وقل الزمن الذي تستطيع من خلاله التصرف تجاه مستخدمي الطريق الآخرين .وإذا كانت سرعتك عالية جدا، فقد تتسبب قوة الطرد المركزي في دفع مركبتك إلى الخارج، وفي حالة السرعة العالية على الطرق الزلقة والرطبة تفقد التوازن على الطريق , الشىء الذي يفقدك السيطرة."
+  },
+  {
+    "id": "1.1.05-002",
+    "categoryId": "1.1.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where is fast driving particularly dangerous?",
+    "options": [
+      "At blind corners",
+      "At road narrowings",
+      "At level crossings"
+    ],
+    "correctAnswers": [
+      "At blind corners",
+      "At road narrowings",
+      "At level crossings"
+    ],
+    "explanation": "In blind bends, fast driving is particularly dangerous because suddenly appearing obstacles are seen too late. High speed can also be dangerous at road narrowings, as there is not always enough braking distance available. Also, do not underestimate the risk of skidding due to uneven road surfaces at level crossings.",
+    "text_de": "Wo ist zu schnelles Fahren besonders gefährlich?",
+    "options_de": [
+      "In unübersichtlichen Kurven",
+      "An Fahrbahnverengungen",
+      "An Bahnübergängen"
+    ],
+    "correctAnswers_de": [
+      "In unübersichtlichen Kurven",
+      "An Fahrbahnverengungen",
+      "An Bahnübergängen"
+    ],
+    "explanation_de": "In unübersichtlichen Kurven ist schnelles Fahren besonders gefährlich, weil plötzlich auftretende Hindernisse zu spät gesehen werden. Auch an Fahrbahnverengungen kann hohe Geschwindigkeit gefährlich sein, da nicht immer genug Bremsweg zur Verfügung steht. Unterschätzen Sie außerdem nicht die Schleudergefahr durch unebene Fahrbahn an Bahnübergängen.",
+    "text_ar": "أين تشكل قيادة السيارة بسرعة فائقة خطرا حقيقيا؟",
+    "options_ar": [
+      "في المنعطفات الغير واضحة",
+      "عند تضييق الطريق",
+      "على معابر السكة الحديدية"
+    ],
+    "correctAnswers_ar": [
+      "في المنعطفات الغير واضحة",
+      "عند تضييق الطريق",
+      "على معابر السكة الحديدية"
+    ],
+    "explanation_ar": "تعتبر القيادة السريعة عند المنعطفات الغير واضحةخطيرة خاصة وأنه ثمة عقبات تظهر فجأة لكن بعد فوات الأوان. وكذلك أيضا عند تضييق الطريق , تتمثل خطورة السرعة الفائقة في عدم توافر المسافة الكافية لإستخدام الفرامل. كما يجب ألا نستهين بخطر الانزلاق بسبب الأسطح غير المستوية للطرق عند معابر الطريق."
+  },
+  {
+    "id": "1.1.05-003",
+    "categoryId": "1.1.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How do you take tight bends?",
+    "options": [
+      "Reduce speed before reaching the bend",
+      "Only accelerate again when the road straightens out",
+      "Reduce speed only when you reach the centre of the bend"
+    ],
+    "correctAnswers": [
+      "Reduce speed before reaching the bend",
+      "Only accelerate again when the road straightens out"
+    ],
+    "explanation": "You should reduce your speed before entering a tight bend and only accelerate again when entering the straight, if visibility permits. Be aware that abrupt braking in a bend can cause your vehicle to skid.",
+    "text_de": "Wie durchfahren Sie enge Kurven?",
+    "options_de": [
+      "Vor der Kurve Geschwindigkeit vermindern",
+      "Erst beim Übergang in die Gerade wieder beschleunigen",
+      "Erst im Scheitelpunkt der Kurve Geschwindigkeit vermindern"
+    ],
+    "correctAnswers_de": [
+      "Vor der Kurve Geschwindigkeit vermindern",
+      "Erst beim Übergang in die Gerade wieder beschleunigen"
+    ],
+    "explanation_de": "Bereits vor einer engen Kurve sollten Sie Ihre Geschwindigkeit verringern und erst beim Übergang in die Gerade wieder beschleunigen, wenn das die Sicht erlaubt. Beachten Sie, dass abruptes Bremsen in einer Kurve Ihr Fahrzeug ins Schleudern bringen kann.",
+    "text_ar": "كيف تقود سيارتك عبر المنعطفات الضيقة؟",
+    "options_ar": [
+      "تخفيف السرعة قُبَيل الوصول إلى المنعطف",
+      "عدم الإسراع من جديد إلا بعد الوصول إلى خط السير المستقيم",
+      "عدم تخفيض السرعة إلا بعد الوصول إلى ذروة المنعطف"
+    ],
+    "correctAnswers_ar": [
+      "تخفيف السرعة قُبَيل الوصول إلى المنعطف",
+      "عدم الإسراع من جديد إلا بعد الوصول إلى خط السير المستقيم"
+    ],
+    "explanation_ar": "يجب عليك تقليل سرعتك عند المنعطفات الحادة , ثم تسرع مرة أخرى للسير بشكل مستقيم فقط إذا ما كانت الرؤية واضحة، وإنتبه إلى أن الإستخدام المفاجئللفرامل قد يؤدي بدوره إلى إنزلاق المركبة."
+  },
+  {
+    "id": "1.1.05-103",
+    "categoryId": "1.1.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.05-103_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.05-103_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.05-103.mp4"
+    ],
+    "text": "What must you be aware of?",
+    "options": [
+      "Pedestrians could cross the road",
+      "I may drive past the bus at walking speed",
+      "I may not drive past the bus"
+    ],
+    "correctAnswers": [
+      "Pedestrians could cross the road",
+      "I may drive past the bus at walking speed"
+    ],
+    "explanation": "You may only pass a bus at a bus stop with its hazard lights on at walking speed and with increased attention. Passengers may step out into the road in front of the bus or rush to catch it. They often do not pay attention to the traffic.",
+    "text_de": "Was müssen Sie beachten?",
+    "options_de": [
+      "Personen könnten die Fahrbahn überqueren",
+      "Ich darf am Bus mit Schrittgeschwindigkeit vorbeifahren",
+      "Ich darf am Bus nicht vorbeifahren"
+    ],
+    "correctAnswers_de": [
+      "Personen könnten die Fahrbahn überqueren",
+      "Ich darf am Bus mit Schrittgeschwindigkeit vorbeifahren"
+    ],
+    "explanation_de": "An einem Bus, der mit eingeschaltetem Warnblinklicht an einer Haltestelle steht, dürfen Sie nur in Schrittgeschwindigkeit und mit erhöhter Aufmerksamkeit vorbeifahren. Fahrgäste könnten vor dem Bus auf die Straße treten oder herbeihasten, um ihn noch zu erwischen. Dabei achten sie oft nicht auf den Verkehr.",
+    "text_ar": "ماذا عليك أن تراعي؟",
+    "options_ar": [
+      "أشخاص قد يقطعون الشارع",
+      "أستطيع أن أتجاوز الباص بسرعة المشي",
+      "لا يحق لي أن أتجاوز الباص"
+    ],
+    "correctAnswers_ar": [
+      "أشخاص قد يقطعون الشارع",
+      "أستطيع أن أتجاوز الباص بسرعة المشي"
+    ],
+    "explanation_ar": "في حالة وقوف حافلة في المحطةوجهاز التحذير من المخاطر قيد التشغيل, يسمح لك فقط بالقيادة بسرعة تعادل سرعة المشي وبحرص شديد, لأن الركاب قد ينطلقوا في الشارع نحو الحافلة مندفعين للحاق بها, وحينها لا يراعون غالبا قواعد المرور."
+  },
+  {
+    "id": "1.1.05-105",
+    "categoryId": "1.1.05",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.05-105_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.05-105_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.05-105.mp4"
+    ],
+    "text": "What do you have to be aware of in this situation?",
+    "options": [
+      "I look out for people who could walk onto the road",
+      "I may only pass the bus at walking speed",
+      "I may not drive past the bus"
+    ],
+    "correctAnswers": [
+      "I look out for people who could walk onto the road",
+      "I may only pass the bus at walking speed"
+    ],
+    "explanation": "If a bus stops at a bus stop, you must always approach carefully. You have to stop behind the bus and you are only allowed to go past it at walking pace when you are sure you're not endangering anyone. The set hazard warning lights show: The stop is dangerous. This way, school buses warn from children who are getting off. They could suddenly come out in front of the bus and cross the lane or run to the bus to catch it.",
+    "text_de": "Was müssen Sie in dieser Situation beachten?",
+    "options_de": [
+      "Ich schaue auf Personen, die auf die Fahrbahn treten könnten",
+      "Ich darf am Bus nur mit Schrittgeschwindigkeit vorbeifahren",
+      "Ich darf am Bus nicht vorbeifahren"
+    ],
+    "correctAnswers_de": [
+      "Ich schaue auf Personen, die auf die Fahrbahn treten könnten",
+      "Ich darf am Bus nur mit Schrittgeschwindigkeit vorbeifahren"
+    ],
+    "explanation_de": "Steht ein Bus an einer Haltestelle, müssen Sie sich immer vorsichtig nähern. Sie müssen hinter dem Bus stoppen und dürfen erst in Schrittgeschwindigkeit weiterfahren, wenn Sie sicher niemanden gefährden. Der gesetzte Warnblinker zeigt: Die Haltestelle ist gefährlich. Schulbusse warnen so vor aussteigenden Kindern. Diese könnten plötzlich vor dem Bus hervorkommen und die Fahrbahn überqueren oder zum Bus laufen, um ihn noch zu erwischen.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه في هذه الحالة؟",
+    "options_ar": [
+      "أنظر إلى الأشخاص الذين من الممكن أن يدوسوا الطريق",
+      "يسمح لي أن أمر بجنب الحافلة بسرعة المشي",
+      "لا يسمح لي بالمرور جنب الحافلة"
+    ],
+    "correctAnswers_ar": [
+      "أنظر إلى الأشخاص الذين من الممكن أن يدوسوا الطريق",
+      "يسمح لي أن أمر بجنب الحافلة بسرعة المشي"
+    ],
+    "explanation_ar": "في حالة وقوف حافلة في المحطة, يجب ان تقترب بحرص ,ان تتوقف خلف الحافلة, ويسمح لك فقط بالقيادة بسرعة تعادل سرعة المشي عندما تتأكد من عدم إلحاقك الضرر بشخص ما, يشير مصباح التحذير من المخاطر إلى خطورة المحطة وأن حافلات المدرس تحذر من الأطفال عندما يترجلون من الحافلة فقد ينطلقون فجأة أمام الحافلة لعبور الطريق أو ينطلقون نحوالحافلة للإلحاق بها"
+  },
+  {
+    "id": "1.1.05-107-M",
+    "categoryId": "1.1.05",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.05-107-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.1.05-107-M.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be aware of here?",
+    "options": [
+      "Of vehicles speeding",
+      "That junctions will not be noticed",
+      "That children may run onto the road"
+    ],
+    "correctAnswers": [
+      "Of vehicles speeding",
+      "That junctions will not be noticed",
+      "That children may run onto the road"
+    ],
+    "explanation": "They are crossing a residential area. The road is wide and tempts them to drive fast. But be careful: playing children can suddenly jump onto the road. If you drive too fast, you will not be able to react and brake in time. You may also overlook crossroads or junctions. In residential areas, \"right before left\" often applies: you must give way to vehicles coming from the right.",
+    "text_de": "Womit müssen Sie hier rechnen?",
+    "options_de": [
+      "Dass zu schnell gefahren wird",
+      "Dass Einmündungen übersehen werden",
+      "Dass Kinder auf die Straße laufen"
+    ],
+    "correctAnswers_de": [
+      "Dass zu schnell gefahren wird",
+      "Dass Einmündungen übersehen werden",
+      "Dass Kinder auf die Straße laufen"
+    ],
+    "explanation_de": "Sie durchqueren ein Wohngebiet. Die Straße ist breit und verlockt zum schnellen Fahren. Doch Vorsicht: Spielende Kinder können plötzlich auf die Fahrbahn springen. Fahren Sie zu schnell, können Sie nicht rechtzeitig reagieren und bremsen. Außerdem übersehen Sie möglicherweise Querstraßen oder Einmündungen. In Wohngebieten gilt häufig „rechts vor links“: Sie müssen von rechts kommenden Fahrzeugen Vorfahrt gewähren.",
+    "text_ar": "ما الذي يجب أن تتوقعه هنا؟",
+    "options_ar": [
+      "أن تتم القيادة بسرعة زائدة",
+      "أن من المحتمل ألا يرى المرء الطرق الفرعية",
+      "أن أطفالاً سيركضون على الشارع"
+    ],
+    "correctAnswers_ar": [
+      "أن تتم القيادة بسرعة زائدة",
+      "أن من المحتمل ألا يرى المرء الطرق الفرعية",
+      "أن أطفالاً سيركضون على الشارع"
+    ],
+    "explanation_ar": "في حالة مرورك عبر منطقة سكنية, حيثالطريق واسع ومغري للقيادة السريعة. ولكن إحترس: فالأطفال وهم يلعبون يمكن أن يقفزوا فجأة على الطريق . فإذا كنت تقود بسرعة كبيرة ، فلن تكون قادرًا على التصرف السريع وإستخدام الفرامل في الوقت المناسب. بالإضافة إلى ذلك ، وقد تغفل عن تقاطع الطرق. تمنح الأولوية في المناطق السكنية لإتجاه اليمين على اليسار فيجب عليك إعطاء الأولوية للمركبات القادمة من اليمين."
+  }
+]

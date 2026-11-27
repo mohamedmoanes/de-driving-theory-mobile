@@ -1,0 +1,2484 @@
+[
+  {
+    "id": "2.5.01-001",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can you do to avoid unnecessary noise?",
+    "options": [
+      "Avoid high engine revolutions",
+      "Do not modify intake and exhaust systems",
+      "Remove the fairings"
+    ],
+    "correctAnswers": [
+      "Avoid high engine revolutions",
+      "Do not modify intake and exhaust systems"
+    ],
+    "explanation": "To avoid unnececessary noise, avoid making high revolutions with your engine and do not modify either the intake/exhaust system. Removing fairings do not impact noise.",
+    "text_de": "Was können Sie tun, damit kein unnötiger Lärm entsteht?",
+    "options_de": [
+      "Hohe Motordrehzahlen vermeiden",
+      "Ansaug- und Abgasanlage nicht verändern",
+      "Verkleidung anbauen"
+    ],
+    "correctAnswers_de": [
+      "Hohe Motordrehzahlen vermeiden",
+      "Ansaug- und Abgasanlage nicht verändern"
+    ],
+    "explanation_de": "Um unnötige Geräusche zu vermeiden, vermeiden Sie es, hohe Drehzahlen mit Ihrem Motor zu machen und verändern Sie auch nicht das Einlas-/Auslasssystem. Das Entfernen von Verkleidungen hat keine Auswirkungen auf den Lärm.",
+    "text_ar": "ما الذي يمكنك القيام به لتجنب الضجيج الغير ضروري؟",
+    "options_ar": [
+      "تجنب سرعات المحرك العالية",
+      "عدم تغيير نظام العادم والشفط",
+      "تركيب تلبيسة"
+    ],
+    "correctAnswers_ar": [
+      "تجنب سرعات المحرك العالية",
+      "عدم تغيير نظام العادم والشفط"
+    ],
+    "explanation_ar": "لتجنب الضوضاء unnececessary، تجنب جعل الثورات عالية مع المحرك الخاص بك وعدم تعديل أي كمية / نظام العادم. نفطة إزالة لا تؤثر الضوضاء. - To avoid unnececessary noise, avoid making high revolutions with your engine and do not modify either the intake/exhaust system. Removing fairings do not impact noise. - Um unnötige Geräusche zu vermeiden, vermeiden Sie es, hohe Drehzahlen mit Ihrem Motor zu machen und verändern Sie auch nicht das Einlas-/Auslasssystem. Das Entfernen von Verkleidungen hat keine Auswirkungen auf den Lärm."
+  },
+  {
+    "id": "2.5.01-002",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can you do to avoid noise pollution?",
+    "options": [
+      "Don't drive off with spinning wheels",
+      "Avoid \"power sound\" through loudspeakers",
+      "Push the vehicle on residential premises, if possible"
+    ],
+    "correctAnswers": [
+      "Don't drive off with spinning wheels",
+      "Avoid \"power sound\" through loudspeakers",
+      "Push the vehicle on residential premises, if possible"
+    ],
+    "explanation": "To avoid above normal level of noise called noise pollution, do all of the above.",
+    "text_de": "Was können Sie zur Vermeidung von Lärmbelästigungen tun?",
+    "options_de": [
+      "Kein Anfahren mit durchdrehenden Reifen",
+      "Kein \"Power-Sound\" über Lautsprecher",
+      "Fahrzeug auf Wohngrundstücken möglichst schieben"
+    ],
+    "correctAnswers_de": [
+      "Kein Anfahren mit durchdrehenden Reifen",
+      "Kein \"Power-Sound\" über Lautsprecher",
+      "Fahrzeug auf Wohngrundstücken möglichst schieben"
+    ],
+    "explanation_de": "Um einen über dem normalen Pegel liegenden Lärm, der als Lärmbelästigung bezeichnet wird, zu vermeiden, sollten Sie alle oben genannten Maßnahmen ergreifen.",
+    "text_ar": "ماذا يمكنك أن تفعل لمنع الضجيج الغير ضروري؟",
+    "options_ar": [
+      "عدم الانطلاق بإطارات قيد الدوران الشديد",
+      "عدم استعمال \"صوت قوي\" من خلال مكبرات الصوت",
+      "دفع السيارة على الأراضي السكنية قدر الإمكان"
+    ],
+    "correctAnswers_ar": [
+      "عدم الانطلاق بإطارات قيد الدوران الشديد",
+      "عدم استعمال \"صوت قوي\" من خلال مكبرات الصوت",
+      "دفع السيارة على الأراضي السكنية قدر الإمكان"
+    ],
+    "explanation_ar": "لتجنب فوق المستوى العادي من دعا الضوضاء التلوث الضوضائي، تفعل كل ما سبق. - To avoid above normal level of noise called noise pollution, do all of the above. - Um einen über dem normalen Pegel liegenden Lärm, der als Lärmbelästigung bezeichnet wird, zu vermeiden, sollten Sie alle oben genannten Maßnahmen ergreifen."
+  },
+  {
+    "id": "2.5.01-004",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you save fuel?",
+    "options": [
+      "Change to a higher gear earlier",
+      "Change to a lower gear later",
+      "By driving frequently at high revolutions"
+    ],
+    "correctAnswers": [
+      "Change to a higher gear earlier",
+      "Change to a lower gear later"
+    ],
+    "explanation": "You as a car driver can save fuel when you are traveling with your vehicle at low speeds. You should shift as early as possible into a higher gear and switch back as late as possible to keep the engine speeds low.",
+    "text_de": "Wodurch lässt sich Kraftstoff einsparen?",
+    "options_de": [
+      "Durch frühes Hochschalten",
+      "Durch spätes Zurückschalten",
+      "Durch häufiges Fahren im oberen Drehzahlbereich"
+    ],
+    "correctAnswers_de": [
+      "Durch frühes Hochschalten",
+      "Durch spätes Zurückschalten"
+    ],
+    "explanation_de": "Kraftstoff können Sie als Kfz-FahrerIn sparen, wenn Sie mit Ihrem Fahrzeug mit niedrigen Drehzahlen unterwegs sind. Sie sollten möglichst frühzeitig in einen höheren Gang schalten und möglichst spät zurückschalten, um die Drehzahlen gering zu halten.",
+    "text_ar": "كيف يمكن المحافظة على الوقود؟",
+    "options_ar": [
+      "الإنتقال المبكر لدرجات السرعة الأعلى",
+      "الإنتقال إلى درجات السرعى الأدنى متأخرا",
+      "قيادة متكررة في النطاق المرتفع لسرعة الدوران"
+    ],
+    "correctAnswers_ar": [
+      "الإنتقال المبكر لدرجات السرعة الأعلى",
+      "الإنتقال إلى درجات السرعى الأدنى متأخرا"
+    ],
+    "explanation_ar": "يمكنك توفير الوقود عند قيادة سيارتك بعدد لفات قليل. ويجب عليك الانتقال إلى التعشيقة التالية في وقت مبكر، والتحول إلى تعشيقة أقل متأخرا، بهدف الحفاظ على قلة عدد اللفات."
+  },
+  {
+    "id": "2.5.01-005",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can noise be avoided?",
+    "options": [
+      "If possible, avoid strong acceleration",
+      "By switching off the engine if you have to wait or stop for a longer period",
+      "By driving at high revolutions"
+    ],
+    "correctAnswers": [
+      "If possible, avoid strong acceleration",
+      "By switching off the engine if you have to wait or stop for a longer period"
+    ],
+    "explanation": "Noise is generally generated by the running engine of a car. Driving at high speeds and strong acceleration contributes to increased noise. Stop the engine if you wait or park your vehicle somewhere for a longer amount of time.",
+    "text_de": "Wodurch kann Lärm vermieden werden?",
+    "options_de": [
+      "Starkes Beschleunigen möglichst vermeiden",
+      "Durch Abschalten des Motors bei längerem Warten oder Halten",
+      "Durch Fahren mit hoher Drehzahl"
+    ],
+    "correctAnswers_de": [
+      "Starkes Beschleunigen möglichst vermeiden",
+      "Durch Abschalten des Motors bei längerem Warten oder Halten"
+    ],
+    "explanation_de": "Lärm entsteht ganz allgemein durch den laufenden Motor eines Kfz. Das Fahren mit hohen Drehzahlen und starkes Beschleunigen trägt zu erhöhtem Lärm bei. Stellen Sie den Motor aus, wenn Sie mit Ihrem Fahrzeug irgendwo länger warten oder halten.",
+    "text_ar": "كيف يمكن تجنب الضجيج؟",
+    "options_ar": [
+      "تجنب زيادة السرعة قدر الإمكان",
+      "من خلال إيقاف تشغيل المحرك في حالة طول الانتظار",
+      "بالقيادة بسرعة دوران عالية"
+    ],
+    "correctAnswers_ar": [
+      "تجنب زيادة السرعة قدر الإمكان",
+      "من خلال إيقاف تشغيل المحرك في حالة طول الانتظار"
+    ],
+    "explanation_ar": "تنشأ الضوضاء بشكل عام نتيجة دوران محرك المركبة. كما تساهم القيادة بعدد لفات كبير وتسارع قوي في زيادة الضوضاء. قم بإيقاف المحرك عندما تتوقف بسيارتك أو تنتظر لفترة طويلة."
+  },
+  {
+    "id": "2.5.01-006",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How is avoidable noise caused?",
+    "options": [
+      "By driving with a defective exhaust",
+      "By \"playing\" with the accelerator when standing still",
+      "By sounding your horn when in danger"
+    ],
+    "correctAnswers": [
+      "By driving with a defective exhaust",
+      "By \"playing\" with the accelerator when standing still"
+    ],
+    "explanation": "Avoidable noise can be caused by driving with a defective exhaust system or by \"playing\" with the gas while standing. If a car driver honks because of a dangerous situation, this does not count as avoidable noise, but serves to avert danger.",
+    "text_de": "Wodurch wird vermeidbarer Lärm verursacht?",
+    "options_de": [
+      "Durch Fahren mit defekter Auspuffanlage",
+      "Durch „Spielen“ mit dem Gas im Stand",
+      "Durch Hupen bei Gefahr"
+    ],
+    "correctAnswers_de": [
+      "Durch Fahren mit defekter Auspuffanlage",
+      "Durch „Spielen“ mit dem Gas im Stand"
+    ],
+    "explanation_de": "Vermeidbarer Lärm kann durch das Fahren mit defekter Auspuffanlage oder beim „Spielen“ mit dem Gas im Stand verursacht werden. Hupt ein/eine Kfz-FahrerIn bei Gefahr, zählt dies nicht zum vermeidbaren Lärm, sondern dient der Gefahrenabwehr.",
+    "text_ar": "ما هي أسباب الضجيج التي يمكن تجنبها؟",
+    "options_ar": [
+      "القيادة مع وجود تلف بجهاز العادم",
+      "من خلال \"اللعب\" بدواسة السرعة في أثناء التوقف",
+      "من خلال استعمال المنبه عند وجود خطر"
+    ],
+    "correctAnswers_ar": [
+      "القيادة مع وجود تلف بجهاز العادم",
+      "من خلال \"اللعب\" بدواسة السرعة في أثناء التوقف"
+    ],
+    "explanation_ar": "قد تنشأ الضوضاء التي يمكن تجنبها من خلال القيادة بينما نظام تصريف العادم معطل أو \"اللعب\" بدواسة التسارع بينما المركبة متوقفة. في حالة استخدام قائد المركبة لآلة التنبيه لوجود خطر، لا يعد ذلك ضوضاء يمكن تجنبها، ولكنه بغرض تجنب الخطر."
+  },
+  {
+    "id": "2.5.01-007",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why should you avoid driving off at a rapid pace?",
+    "options": [
+      "Because the noise you cause annoys others",
+      "Because of heavier tyre wear",
+      "Because this is a great strain on the rear brake"
+    ],
+    "correctAnswers": [
+      "Because the noise you cause annoys others",
+      "Because of heavier tyre wear"
+    ],
+    "explanation": "Making a racing start is an additional noise pollution for other road users. You as a car driver damage your vehicle as well as the tires due to high wear and abrasion with a racing start. The environment is additionally burdened. On the other hand, the rear-wheel brake is no longer and not any less loaded when starting.",
+    "text_de": "Warum ist scharfes Anfahren zu vermeiden?",
+    "options_de": [
+      "Weil der entstehende Lärm andere belästigt",
+      "Weil stärkerer Reifenverschleiß entsteht",
+      "Weil dadurch die Hinterradbremse stark belastet wird"
+    ],
+    "correctAnswers_de": [
+      "Weil der entstehende Lärm andere belästigt",
+      "Weil stärkerer Reifenverschleiß entsteht"
+    ],
+    "explanation_de": "Scharfes Anfahren ist eine zusätzliche Lärmbelästigung für andere Verkehrsteilnehmer. Sie als Kfz-FahrerIn schädigen Ihr Fahrzeug mit dem hochtourigen Anfahren, ebenso die Reifen durch hohen Verschleiß und Abrieb. Die Umwelt wird zusätzlich belastet. Die Hinterradbremse wird beim Anfahren hingegen nicht mehr und auch nicht weniger belastet.",
+    "text_ar": "لماذا يجب تجنب الانطلاق الحاد؟",
+    "options_ar": [
+      "نظرا لكون الضجيج المحدث يسبب الإزعاج للآخرين",
+      "بسبب حدوث تآكل أقوى على مستوى الاطارات",
+      "لأن ذلك سيرهق الفرامل الخلفية للعجلات"
+    ],
+    "correctAnswers_ar": [
+      "نظرا لكون الضجيج المحدث يسبب الإزعاج للآخرين",
+      "بسبب حدوث تآكل أقوى على مستوى الاطارات"
+    ],
+    "explanation_ar": "تعتبر القيادة بطريقة حادة حملا ضوضائيا إضافيا لمستخدمي الطريق الآخرين. حيث إنك كقائد مركبة تضر بمركبتك عن طريق القيادة عالية السرعة، وكذلك تضر بالإطارات عن طريق التآكل العالي والاحتكاك، وتضر بالبيئة. ولا يتم التحميل على الفرامل الخلفية أثناء السير."
+  },
+  {
+    "id": "2.5.01-009",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you avoid pollution of the environment and benefit your engine after a cold start?",
+    "options": [
+      "Set off at low revolutions per minute without running the engine until it warms up",
+      "Do not accelerate, let the engine warm up while the vehicle is stationary",
+      "Accelerate several times when stationary so that a favourable operation temperature is quickly reached"
+    ],
+    "correctAnswers": [
+      "Set off at low revolutions per minute without running the engine until it warms up"
+    ],
+    "explanation": "If possible, do not allow your vehicle to warm up while you are stationary as this will damage the engine and the environment. If warming up is done at low engine speeds, you will help to protect both. The engine is only fully resilient after reaching the operating temperature (green area).",
+    "text_de": "Wie können Sie nach einem Kaltstart die Umwelt und den Motor schonen?",
+    "options_de": [
+      "Ohne Warmlaufenlassen des Motors mit niedriger Drehzahl losfahren",
+      "Kein Gas geben, Motor im Stand warmlaufen lassen",
+      "Mehrmals im Stand Gas geben, um rasch die günstige Betriebstemperatur zu erreichen"
+    ],
+    "correctAnswers_de": [
+      "Ohne Warmlaufenlassen des Motors mit niedriger Drehzahl losfahren"
+    ],
+    "explanation_de": "Lassen Sie Ihr Kfz möglichst nicht im Stand warmlaufen, da Sie so Motor und Umwelt schädigen. Wenn das Warmfahren bei niedrigen Drehzahlen erfolgt, tragen Sie zur Schonung von beidem bei. Voll belastbar ist der Motor erst nach Erreichen der Betriebstemperatur (grüner Bereich).",
+    "text_ar": "كيف يمكنك الحفاظ على البيئة وعلى المحرك بعد بدء التشغيل على البارد؟",
+    "options_ar": [
+      "الانطلاق دون تسخين المحرك وبسرعة منخفضة",
+      "عدم الضغط على دواسة السرعة، ترك المحرك يسخن في حالة توقف",
+      "الضغط على دواسة السرعة في حالة التوقف من أجل الوصول إلى حرارة التشغيل المناسبة"
+    ],
+    "correctAnswers_ar": [
+      "الانطلاق دون تسخين المحرك وبسرعة منخفضة"
+    ],
+    "explanation_ar": "لا تترك مركبتك تدور بشكل حر بقدر الإمكان، لأنك بذلك تضر بالمحرك وبالبيئة. عند القيادة بشكل يسخن الموتور مع الدوران البسيط، تساهم بذلك في الحفاظ على كليهما. القدرة الكاملة على التحمل يصل إليها المحرك عند الوصول إلى درجة حرارة التشغيل (المنطقة الخضراء)."
+  },
+  {
+    "id": "2.5.01-010",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/2.5.01-010.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/2.5.01-010.png"
+    ],
+    "videoUrls": [],
+    "text": "Which vehicles are allowed to enter this environmental zone?",
+    "options": [
+      "A car with a red emissions sticker",
+      "A motorcycle",
+      "A car which meets the requirements for a green sticker even if it does not have an emissions sticker"
+    ],
+    "correctAnswers": [
+      "A car with a red emissions sticker",
+      "A motorcycle"
+    ],
+    "explanation": "Motor vehicle drivers are only allowed to drive their vehicles into an environmental zone if the vehicle has a valid sticker visibly attached to it, which at least corresponds to the qualifying plate (red, yellow, green). Motorcycles and vehicles with special rights are excluded from this regulation.",
+    "text_de": "Welche Kraftfahrzeuge dürfen in die abgebildete Umweltzone?",
+    "options_de": [
+      "Ein Pkw mit einer roten Feinstaub-Plakette",
+      "Ein Motorrad",
+      "Ein Pkw, der die Anforderungen an eine grüne Plakette erfüllt, auch wenn keine Feinstaub-Plakette angebracht ist"
+    ],
+    "correctAnswers_de": [
+      "Ein Pkw mit einer roten Feinstaub-Plakette",
+      "Ein Motorrad"
+    ],
+    "explanation_de": "Mit ihren Fahrzeugen dürfen Kfz-FahrerInnen nur dann in eine Umweltzone einfahren, wenn an dem Kfz eine gültige Plakette sichtbar angebracht ist, die dem Zusatzzeichen (Rot, Gelb, Grün) mindestens entspricht. Motorräder und Fahrzeuge mit Sonderrechten sind von dieser Regelung ausgenommen.",
+    "text_ar": "أي المركبات يسمح لها بالدخول إلى المنطقة البيئية المصورة هنا؟",
+    "options_ar": [
+      "سيارات ذات إشارات حمراء للدخان العادم",
+      "الدراجات النارية",
+      "كل سيارة تلبي متطلبات الإشارة الخضراء للدخان العادم حتى وإن لم تكن هذه الإشارة مركبة"
+    ],
+    "correctAnswers_ar": [
+      "سيارات ذات إشارات حمراء للدخان العادم",
+      "الدراجات النارية"
+    ],
+    "explanation_ar": "يُسمح لقائدي المركبات فقط بالسير في منطقة بيئية إذا كانت المركبة مزودة بملصق يمكن رؤيته يوضح ذلك، والذي يطابق العلامة الإضافية (أحمر، أصفر، أخضر). يستثنى من ذلك الدراجات البخارية والمركبات ذات الحقوق الخاصة."
+  },
+  {
+    "id": "2.5.01-011",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is caused by driving with winter tyres during the summer months?",
+    "options": [
+      "- the fuel consumption",
+      "- tyre wear",
+      "- driving stability"
+    ],
+    "correctAnswers": [
+      "- the fuel consumption",
+      "- tyre wear"
+    ],
+    "explanation": "Every car driver should know that winter tires are designed for use in cold and snowy streets. By using them in summer months, the driving stability decreases. Greater rubber abrasion and tire wear lead to increased fuel consumption.",
+    "text_de": "Was hat das Fahren mit Winterreifen in den Sommermonaten zur Folge?",
+    "options_de": [
+      "- der Kraftstoffverbrauch",
+      "- der Reifenverschleiß",
+      "- die Fahrstabilität"
+    ],
+    "correctAnswers_de": [
+      "- der Kraftstoffverbrauch",
+      "- der Reifenverschleiß"
+    ],
+    "explanation_de": "Jede/Jeder Kfz-FahrerIn sollte wissen, dass Winterreifen für die Benutzung bei Kälte und auf verschneiten Straßen ausgelegt sind. Durch die Verwendung in Sommermonaten nimmt die Fahrstabilität ab. Ein stärkerer Gummiabrieb und ein höherer Reifenverschleiß führen zu erhöhtem Kraftstoffverbrauch.",
+    "text_ar": "ما هي نتائج القيادة بعجلات شتوية في أشهر الصيف؟",
+    "options_ar": [
+      "- استهلاك الوقود",
+      "- اهتراء الإطارات",
+      "- في ثبات القيادة"
+    ],
+    "correctAnswers_ar": [
+      "- استهلاك الوقود",
+      "- اهتراء الإطارات"
+    ],
+    "explanation_ar": "يجب على كل قائد مركبة التأكد من تركيب الإطارات الشتوية لاستخدامها في الأجواء الباردة والجليد. وإذا تم استخدامها في أشهر الصيف يخل ذلك بثبات المركبة. فتآكل المطاط بشدة ةتآكل الإطار يؤديان إلى زيادة استهلاك الوقود."
+  },
+  {
+    "id": "2.5.01-012",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.5.01-012.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.5.01-012.png"
+    ],
+    "videoUrls": [],
+    "text": "What motor vehicles may enter an environment zone that has this sign?",
+    "options": [
+      "Motor vehicles with a green particulate emissions sticker",
+      "Motorcycles",
+      "Motor vehicles that meet the requirements for a green particulate emissions sticker, even if no such sticker is attached"
+    ],
+    "correctAnswers": [
+      "Motor vehicles with a green particulate emissions sticker",
+      "Motorcycles"
+    ],
+    "explanation": "The additional sign shows which motor vehicles with which sticker may enter. Motorbikes may enter in any case.",
+    "text_de": "Welche Kraftfahrzeuge dürfen in die so gekennzeichnete Umweltzone einfahren?",
+    "options_de": [
+      "Kraftfahrzeuge mit einer grünen Feinstaub-Plakette",
+      "Krafträder",
+      "Kraftfahrzeuge, die die Anforderungen an eine grüne Feinstaub-Plakette erfüllen, auch wenn keine solche Plakette angebracht ist"
+    ],
+    "correctAnswers_de": [
+      "Kraftfahrzeuge mit einer grünen Feinstaub-Plakette",
+      "Krafträder"
+    ],
+    "explanation_de": "Das Zusatzschild zeigt welche Kraftfahrzeuge mit welcher Plakette hineinfahren dürfen. Krafträder dürfen in jedem Fall einfahren.",
+    "text_ar": "ما هي المركبات التي يُسمح لها بالدخول إلى المنطقة البيئية التي تحمل هذه الإشارة؟",
+    "options_ar": [
+      "المركبات التي تحمل ملصق انبعاثات السيارة الأخضر",
+      "الدراجات النارية",
+      "المركبات التي تلبي متطلبات ملصق انبعاثات السيارة الأخضر، حتى وإن لم يكن مُلصق بها هذا المُلصق"
+    ],
+    "correctAnswers_ar": [
+      "المركبات التي تحمل ملصق انبعاثات السيارة الأخضر",
+      "الدراجات النارية"
+    ],
+    "explanation_ar": "يظهر لوحة التكميلية التي قد تدفع السيارات في الذي البلاك. ويسمح للدراجات النارية للدخول في أي حال.\n\nThe supplementary plate shows which motor vehicles may drive in at which plaque. Motorcycles are allowed to enter in any case.\n\nDas Zusatzschild zeigt welche Kraftfahrzeuge mit welcher Plakette hineinfahren dürfen. Krafträder dürfen in jedem Fall einfahren."
+  },
+  {
+    "id": "2.5.01-013",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to wash your car. Where should you do this in the interests of environmental protection?",
+    "options": [
+      "At a carwash",
+      "In a carpark",
+      "On an open road"
+    ],
+    "correctAnswers": [
+      "At a carwash"
+    ],
+    "explanation": "You should always wash your vehicle in a car wash. There, the wastewater is disposed of by the operators in an environmentally friendly manner. On the other hand, if you wash your vehicle on the road or in a parking lot, the water gets into the ground untreated.",
+    "text_de": "Sie möchten Ihr Fahrzeug waschen. Wo sollten Sie dies im Interesse des Umweltschutzes tun?",
+    "options_de": [
+      "In einer Autowaschanlage",
+      "Auf einem Parkplatz",
+      "Auf einer öffentlichen Straße"
+    ],
+    "correctAnswers_de": [
+      "In einer Autowaschanlage"
+    ],
+    "explanation_de": "Sie sollten Ihr Fahrzeug immer in einer Waschanlage waschen. Dort wird das Schmutzwasser von den Betreibern umweltgerecht entsorgt. Wenn Sie Ihr Fahrzeug dagegen auf der Straße oder auf einem Parkplatz waschen, gelangt das Wasser unbehandelt in den Boden.",
+    "text_ar": "تريد غسل مركبتك. أين يجب عليك القيام بذلك بما يتفق مع الحماية البيئية؟",
+    "options_ar": [
+      "في محطة غسل سيارات",
+      "في موقف للسيارات",
+      "على الشوارع العامة"
+    ],
+    "correctAnswers_ar": [
+      "في محطة غسل سيارات"
+    ],
+    "explanation_ar": "يجب غسل سيارتك فقط في مركز متخصص. فهناك يتم التخلص من المياه الناتجة عن غسيل السيارة بشكل صديق للبيئة. وإذا قمت بغسل سيارتك في الشارع أو في مكان صف السيارة تنسال المياه على الأرض في الشارع."
+  },
+  {
+    "id": "2.5.01-014",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What increases the fuel consumption of your vehicle considerably?",
+    "options": [
+      "- heated seats",
+      "- the air-conditioning",
+      "- the navigation device"
+    ],
+    "correctAnswers": [
+      "- heated seats",
+      "- the air-conditioning"
+    ],
+    "explanation": "Turning on the seat heating or air conditioning of your vehicle consumes a lot of energy and increases the fuel consumption of your car significantly. Navigation devices require relatively little power compared to these devices.",
+    "text_de": "Was erhöht den Kraftstoffverbrauch Ihres Fahrzeugs deutlich?",
+    "options_de": [
+      "- der Sitzheizung",
+      "- der Klimaanlage",
+      "- des Navigationsgerätes"
+    ],
+    "correctAnswers_de": [
+      "- der Sitzheizung",
+      "- der Klimaanlage"
+    ],
+    "explanation_de": "Wenn Sie die Sitzheizung oder die Klimaanlage Ihres Fahrzeugs einschalten, wird viel Energie verbraucht und der Kraftstoffverbrauch Ihres Kfz erhöht sich deutlich. Im Vergleich zu diesen Geräten benötigen Navigationsgeräte relativ wenig Strom.",
+    "text_ar": "ما الذي يزيد من استهلاك مركبتك للوقود بشكل كبير؟",
+    "options_ar": [
+      "- تدفئة المقعد",
+      "- نظام التكييف",
+      "- نظام الملاحة (جهاز التموضع)"
+    ],
+    "correctAnswers_ar": [
+      "- تدفئة المقعد",
+      "- نظام التكييف"
+    ],
+    "explanation_ar": "عند قيامك بتشغيل نظام تدفئة المقاعد أو مكيف الهواء بالمركبة، يتم استهلاك قدر كبير من الطاقة والوقود من سيارتك بشكل واضح. وبالمقارنة بتلك الأجهزة تحتاج أجهزة الملاحة قدرا أقل من الكهرباء."
+  },
+  {
+    "id": "2.5.01-015",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can reduce the fuel consumption of a commercial vehicle?",
+    "options": [
+      "Fitting air cowls to the vehicle",
+      "The farsighted driving style of the driver",
+      "The use of special tyres"
+    ],
+    "correctAnswers": [
+      "Fitting air cowls to the vehicle",
+      "The farsighted driving style of the driver",
+      "The use of special tyres"
+    ],
+    "explanation": "A reduction can cause all three answers. The use of louvers on the vehicle, the driver & predictive operation, even the use of special tires.",
+    "text_de": "Was kann den Kraftstoffverbrauch eines Nutzfahrzeugs verringern?",
+    "options_de": [
+      "Die Verwendung von Luftleiteinrichtungen am Fahrzeug",
+      "Die vorausschauende Fahrweise des Fahrers",
+      "Die Verwendung spezieller Reifen"
+    ],
+    "correctAnswers_de": [
+      "Die Verwendung von Luftleiteinrichtungen am Fahrzeug",
+      "Die vorausschauende Fahrweise des Fahrers",
+      "Die Verwendung spezieller Reifen"
+    ],
+    "explanation_de": "Eine Verringerung können alle 3 Antworten bewirken. Die Verwendung von Luftleiteinrichtungen am Fahrzeug, die vorausschauende Fahrweise des Fahrers & auch die Verwendung spezieller Reifen.",
+    "text_ar": "ما الذي يخفّض من استهلاك سيارة ما للوقود؟",
+    "options_ar": [
+      "استعمال تجهيزات انسياب الهواء في المركبة",
+      "أسلوب واعي في القيادة",
+      "استخدام إطارات خاصة"
+    ],
+    "correctAnswers_ar": [
+      "استعمال تجهيزات انسياب الهواء في المركبة",
+      "أسلوب واعي في القيادة",
+      "استخدام إطارات خاصة"
+    ],
+    "explanation_ar": "تخفيض يمكن أن يسبب كل الأجوبة الثلاثة. استخدام كوات على السيارة، السائق والتنبؤية العملية، حتى استخدام الإطارات الخاصة. - A reduction can cause all three answers. The use of louvers on the vehicle, the driver & predictive operation, even the use of special tires. - Eine Verringerung können alle 3 Antworten bewirken. Die Verwendung von Luftleiteinrichtungen am Fahrzeug, die vorausschauende Fahrweise des Fahrers & auch die Verwendung spezieller Reifen."
+  },
+  {
+    "id": "2.5.01-016",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the effects of driving at high speed in motor vehicles with combustion engines?",
+    "options": [
+      "Fuel consumption increases",
+      "The emission of harmful substances increases",
+      "The noise level is reduced"
+    ],
+    "correctAnswers": [
+      "Fuel consumption increases",
+      "The emission of harmful substances increases"
+    ],
+    "explanation": "Be aware that fast, high-speed driving results in high fuel consumption and high exhaust emissions. This also leads to more noise and to a not lower noise level.",
+    "text_de": "Welche Auswirkungen hat das Fahren mit hoher Geschwindigkeit bei Kraftfahrzeugen mit Verbrennungsmotor?",
+    "options_de": [
+      "Der Kraftstoffverbrauch erhöht sich",
+      "Der Schadstoffausstoß erhöht sich",
+      "Der Lärmpegel verringert sich"
+    ],
+    "correctAnswers_de": [
+      "Der Kraftstoffverbrauch erhöht sich",
+      "Der Schadstoffausstoß erhöht sich"
+    ],
+    "explanation_de": "Seien Sie sich bewusst, dass das schnelle Fahren mit hoher Geschwindigkeit einen hohen Kraftstoffverbrauch und damit auch einen hohen Schadstoffausstoß zur Folge hat. Es kommt hierdurch ebenfalls zu mehr Lärm und nicht zu einem geringeren Lärmpegel.",
+    "text_ar": "ما هي آثار القيادة بسرعة عالية بالمركبات ذات محرك الاحتراق؟",
+    "options_ar": [
+      "يزيد استهلاك الوقود",
+      "يزيد انبعاث المواد الضارة",
+      "يقل مستوى الضجيج"
+    ],
+    "correctAnswers_ar": [
+      "يزيد استهلاك الوقود",
+      "يزيد انبعاث المواد الضارة"
+    ],
+    "explanation_ar": "كن على يقين أن القيادة بسرعة عالية تؤدي إلى زيادة استهلاك الوقود وزيادة الانبعاثات الضارة أيضا. حيث يصل الأمر إلى مزيد من الضوضاء وعدم تقليل مستوى الضجيج."
+  },
+  {
+    "id": "2.5.01-017",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When riding a motorcycle, what can you do to avoid unnecessary noise?",
+    "options": [
+      "By only using permissible exhaust systems",
+      "By driving off at high speed",
+      "By adopting an uneven driving style"
+    ],
+    "correctAnswers": [
+      "By only using permissible exhaust systems"
+    ],
+    "explanation": "Improper exhaust systems lead to higher noise pollution. \nUneven driving, such as frequent braking and then accelerating hard again, leads to unnecessary noise.\nHigh-speed starting leads to unnecessary noise.",
+    "text_de": "Wie können Sie beim Betrieb eines Kraftrads unnötigen Lärm vermeiden?",
+    "options_de": [
+      "Durch die ausschließliche Verwendung von zulässigen Auspuffanlagen",
+      "Durch hochtouriges Anfahren",
+      "Durch ungleichmäßige Fahrweise"
+    ],
+    "correctAnswers_de": [
+      "Durch die ausschließliche Verwendung von zulässigen Auspuffanlagen"
+    ],
+    "explanation_de": "Unzulässige Auspuffanlagen führen zu einer höheren Lärmbelästigung. \nEine ungleichmäßige Fahrweise, wie häufiges Abbremsen und anschließend wieder starkes Beschleunigen, führt zu unnötigem Lärm.\nHochtouriges Anfahren führt zu unnötigem Lärm.",
+    "text_ar": "كيف يمكنك تجنب الضجيج غير الضروري عند استخدام الدراجة النارية؟",
+    "options_ar": [
+      "من خلال الاستخدام الحصري لأنظمة العادم المصرح بها",
+      "من خلال الانطلاق عالي السرعة",
+      "من خلال طريقة القيادة المتباينة"
+    ],
+    "correctAnswers_ar": [
+      "من خلال الاستخدام الحصري لأنظمة العادم المصرح بها"
+    ],
+    "explanation_ar": "أنظمة العادم غير الملائمة تؤدي إلى زيادة التلوث الضوضائي.\nتؤدي القيادة غير المتكافئة ، مثل الكبح المتكرر ثم الإسراع بقوة مرة أخرى ، إلى ضوضاء غير ضرورية.\nبدء التشغيل بسرعة عالية يؤدي إلى ضوضاء غير ضرورية ."
+  },
+  {
+    "id": "2.5.01-018",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why is an environmentally considerate driving style also beneficial for road safety?",
+    "options": [
+      "- driving in a far-sighted manner",
+      "- avoiding high speeds",
+      "- that with alternative fuels it is only possible to drive slowly"
+    ],
+    "correctAnswers": [
+      "- driving in a far-sighted manner",
+      "- avoiding high speeds"
+    ],
+    "explanation": "Alternative fuels can also be used to drive fast. However, you will be driving in an environmentally friendly way if you avoid high speeds, if you drive with foresight and thus avoid, for example, braking hard and starting again.",
+    "text_de": "Warum wirkt sich eine umweltbewusste Fahrweise auch günstig auf die Verkehrssicherheit aus?",
+    "options_de": [
+      "- vorausschauend gefahren wird",
+      "- hohe Geschwindigkeiten vermieden werden",
+      "- mit alternativen Kraftstoffen nur langsam gefahren werden kann"
+    ],
+    "correctAnswers_de": [
+      "- vorausschauend gefahren wird",
+      "- hohe Geschwindigkeiten vermieden werden"
+    ],
+    "explanation_de": "Auch mit alternativen Kraftstoffen kann schnell gefahren werden. Umweltschonend fährst du aber, wenn hohe Geschwindigkeiten verminden werden, wenn du vorausschauend fährst und damit z. B. starkes Abbremsen und erneutes Anfahren vermeidest.",
+    "text_ar": "لماذا تؤثر طريقة القيادة الواعية بيئيًا بشكل جيد أيضًا على سلامة المرور؟",
+    "options_ar": [
+      "- سيتم القيادة ببعد نظر",
+      "- سيتم تجنب السرعات العالية",
+      "- لا يمكن القيادة بأنواع الوقود البديلة إلا بشكل بطيء"
+    ],
+    "correctAnswers_ar": [
+      "- سيتم القيادة ببعد نظر",
+      "- سيتم تجنب السرعات العالية"
+    ],
+    "explanation_ar": "يمكن أيضًا استخدام الوقود البديل للقيادة بسرعة. ومع ذلك ، سوف تقود بطريقة صديقة للبيئة إذا تجنبت السرعات العالية ، وإذا كنت تقود ببصيرة ، وبالتالي تتجنب ، على سبيل المثال ، الكبح بقوة والبدء من جديد."
+  },
+  {
+    "id": "2.5.01-102",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you know about catalytic converters?",
+    "options": [
+      "A catalytic converter can be damaged or destroyed when the car is towed to start",
+      "A catalytic converter can be damaged when the engine starts after many unsuccessful attempts",
+      "Unburned fuel in the catalytic converter cannot cause any damage when the engine starts"
+    ],
+    "correctAnswers": [
+      "A catalytic converter can be damaged or destroyed when the car is towed to start",
+      "A catalytic converter can be damaged when the engine starts after many unsuccessful attempts"
+    ],
+    "explanation": "Vehicles with a catalytic converter should not be towed away. As a result, unburned fuel can flow into the catalytic converter and lead to damage or destruction of the catalyst. If the engine of the vehicle does not start even after several start attempts, the same consequences can occur.",
+    "text_de": "Was müssen Sie über Katalysatoren wissen?",
+    "options_de": [
+      "Beim Anschleppen des Fahrzeugs kann es zur Zerstörung oder Beschädigung des Katalysators kommen",
+      "Beim Anspringen des Motors nach vielen vergeblichen Startversuchen kann der Katalysator beschädigt werden",
+      "Unverbrannter Kraftstoff im Katalysator kann beim Anspringen des Motors keine Schäden verursachen"
+    ],
+    "correctAnswers_de": [
+      "Beim Anschleppen des Fahrzeugs kann es zur Zerstörung oder Beschädigung des Katalysators kommen",
+      "Beim Anspringen des Motors nach vielen vergeblichen Startversuchen kann der Katalysator beschädigt werden"
+    ],
+    "explanation_de": "Fahrzeuge mit Katalysator sollten Sie nicht abschleppen lassen. Hierdurch kann unverbrannter Kraftstoff in den Katalysator fließen und zu Beschädigungen oder Zerstörung des Katalysators führen. Wenn der Motor des Kfz auch nach mehreren Startversuchen nicht anspringt, können die gleichen Folgen eintreten.",
+    "text_ar": "ما الذي يجب أن نعرفه عن أجهزة تنقية العادم؟",
+    "options_ar": [
+      "قد يلحق سحب السيارة أضرارا بجهاز تنقية العادم أو يفسده",
+      "قد يؤدي القيام بعدة محاولات غير مجدية في تشغيل المحرك إلى إضرار بجهاز تنقية العادم",
+      "لا يمكن أن يسبب الوقود غير المحترق في جهاز تنقية العادم أي ضرر عند تشغيل المحرك"
+    ],
+    "correctAnswers_ar": [
+      "قد يلحق سحب السيارة أضرارا بجهاز تنقية العادم أو يفسده",
+      "قد يؤدي القيام بعدة محاولات غير مجدية في تشغيل المحرك إلى إضرار بجهاز تنقية العادم"
+    ],
+    "explanation_ar": "لا تسمح بسحب المركبات التي تحتوي على عوامل حفازة. فقط ينسال الوقود غير المحترق إلى العوامل الحفازة مما يؤدي إلى الإضرار بها أو تدميرها. وحتى عند عدم دوران المحرك بعد عدة محاولات، قد تحدث النتيجة نفسها."
+  },
+  {
+    "id": "2.5.01-103",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Tyre wear is a burden to the environment. What can extend tyre life?",
+    "options": [
+      "Avoiding high speeds",
+      "Observing the tyre pressure indicated in the owner's manual",
+      "Using winter tyres (M+S) in the summer"
+    ],
+    "correctAnswers": [
+      "Avoiding high speeds",
+      "Observing the tyre pressure indicated in the owner's manual"
+    ],
+    "explanation": "The wear of tires is the lowest when the tires are used as intended. Winter tires that are used in summer wear faster due to their material properties (rubber compound). Even with too little air pressure tires wear faster. Starting with high-speed and squealing tires wears tires due to increased abrasion.",
+    "text_de": "Reifenverschleiß belastet die Umwelt. Wodurch kann die Lebensdauer von Reifen verlängert werden?",
+    "options_de": [
+      "Durch Vermeiden hoher Geschwindigkeiten",
+      "Durch Einhalten des Reifendrucks, der in der Betriebsanleitung angegeben ist",
+      "Durch Fahren mit Winterreifen (M+S) im Sommer"
+    ],
+    "correctAnswers_de": [
+      "Durch Vermeiden hoher Geschwindigkeiten",
+      "Durch Einhalten des Reifendrucks, der in der Betriebsanleitung angegeben ist"
+    ],
+    "explanation_de": "Der Verschleiß von Reifen ist am geringsten, wenn die Reifen bestimmungsgemäß verwendet werden. Winterreifen, die im Sommer genutzt werden, verschleißen schneller aufgrund ihrer Materialeigenschaften (Gummimischung). Auch bei zu wenig Luftdruck verschleißen Reifen schneller. Hochtouriges Anfahren mit quietschenden Reifen verschleißt Reifen durch erhöhten Abrieb.",
+    "text_ar": "يؤثر تآكل الإطارات على البيئة. كيف يمكن إطالة عمر الإطارات؟",
+    "options_ar": [
+      "عن طريق تجنب السرعات العالية",
+      "من خلال الالتزام بضغط الهواء في الإطارات كما هو محدد في تعليمات التشغيل",
+      "عن طريق القيادة بالإطارات الشتوية في فصل الصيف (إشارة M+S)"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق تجنب السرعات العالية",
+      "من خلال الالتزام بضغط الهواء في الإطارات كما هو محدد في تعليمات التشغيل"
+    ],
+    "explanation_ar": "يكون تآكل الإطارات أقل ما يمكن إذا تم استخدامها بشكل مطابق للوائح. فالإطارات الشتوية التي يتم استخدامها صيفا تتآكل بشكل أسرع بسبب طبيعة المادة المصنعة منها (الخليط المطاطي). وأيضا عندما يكون ضغط الهواء قليلا جدا يزداد تآكل الإطارات. كما أن السير بقدرة عالية مع زيادة صوت الإطارات يؤدي إلى تآكلها بسبب الاحتكاك."
+  },
+  {
+    "id": "2.5.01-104",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you save fuel when driving a motor vehicle with automatic transmission?",
+    "options": [
+      "By not using the \"kick down\" facility, if possible",
+      "When driving in town traffic, always keep the selector lever in the lowest gear",
+      "By driving in gear \"P\", if possible"
+    ],
+    "correctAnswers": [
+      "By not using the \"kick down\" facility, if possible"
+    ],
+    "explanation": "Avoid the kick-down. The high-speed acceleration gear causes increased fuel consumption. For overtaking or merging on the freeway, however, it can be useful. With P, Parking, a vehicle with automatic transmission cannot be driven. Changing gears early to a higher gear also saves fuel.",
+    "text_de": "Wodurch können Sie Kraftstoff sparen, wenn Sie ein Kraftfahrzeug mit automatischem Getriebe fahren?",
+    "options_de": [
+      "Nach Möglichkeit auf den \"Kick down\" verzichten",
+      "Beim Fahren im Stadtverkehr den Wählhebel immer auf die kleinste Fahrstufe stellen",
+      "Möglichst oft in der Stufe \"P\" fahren"
+    ],
+    "correctAnswers_de": [
+      "Nach Möglichkeit auf den \"Kick down\" verzichten"
+    ],
+    "explanation_de": "Vermeiden Sie den Kick-down. Der hochtourige Beschleunigungsgang verursacht erhöhten Kraftstoffverbrauch. Für einen Überholvorgang oder das Einfädeln auf der Autobahn kann er sinnvoll sein. Mit der Stufe P, Parken, kann ein Fahrzeug mit automatischem Getriebe nicht gefahren werden. Das frühe Schalten in eine höhere Fahrstufe spart ebenfalls Kraftstoff.",
+    "text_ar": "كيف يمكنك تخفيض استهلاك الوقود إذا كنت تقود سيارة مع ناقل حركة أوتوماتيكي؟",
+    "options_ar": [
+      "'تجنب قدر الأمكان استعمال التراجع بواسطة الخانق \"kick down\"'",
+      "ضبط مقبض تغيير السرعة على أقل درجة أثناء القيادة بالمدينة",
+      "'القيادة في أكثر وقت ممكن في الحالة \"P\"'"
+    ],
+    "correctAnswers_ar": [
+      "'تجنب قدر الأمكان استعمال التراجع بواسطة الخانق \"kick down\"'"
+    ],
+    "explanation_ar": "تجنب الضغط على الدواسة لأسفل. كما تسبب عملية التسارع بشكل كبير استهلاك الوقود بقوة. فالتسارع أناء التخطي أو إعادة الاصطفاف في الطريق السريع يكون بلا فائدة. لا يمكن لمركبة ذات ناقل حركة أوتوماتيكي السير بينما التعشيقة P مختارة. فالتغير المبكر للتعشيقة إلى أخرى أعلى يوفر استهلاك الوقود."
+  },
+  {
+    "id": "2.5.01-105",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you keep the burden on the environment low?",
+    "options": [
+      "By forming car pools",
+      "By avoiding peak traffic periods",
+      "By avoiding roads with frequent traffic jams"
+    ],
+    "correctAnswers": [
+      "By forming car pools",
+      "By avoiding peak traffic periods",
+      "By avoiding roads with frequent traffic jams"
+    ],
+    "explanation": "In order to relieve the environment, you should form carpools with others as a car driver. The environment is particularly burdened by the number of moving vehicles. In addition, you should avoid a concentrated accumulation of several vehicles such as traffic jams.",
+    "text_de": "Wodurch können Sie die Umweltbelastung verringern?",
+    "options_de": [
+      "Durch Bilden von Fahrgemeinschaften",
+      "Durch Meiden von Verkehrsspitzen",
+      "Durch Meiden von Straßen mit häufigem Stau"
+    ],
+    "correctAnswers_de": [
+      "Durch Bilden von Fahrgemeinschaften",
+      "Durch Meiden von Verkehrsspitzen",
+      "Durch Meiden von Straßen mit häufigem Stau"
+    ],
+    "explanation_de": "Um die Umwelt zu entlasten, sollten Sie als Kfz-FahrerIn mit anderen zusammen Fahrgemeinschaften bilden. Die Umwelt wird besonders durch die Anzahl der fahrenden Fahrzeuge belastet. Darüber hinaus sollten Sie eine konzentrierte Ansammlung von mehreren Fahrzeugen wie Staus vermeiden.",
+    "text_ar": "كيف يمكنك تقليل الأثر السلبي على البيئة؟",
+    "options_ar": [
+      "عن طريق السفر في مجموعات",
+      "عن طريق تجنب حركة المرور الحادة",
+      "عن طريق تجنب الطرق المزدحمة"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق السفر في مجموعات",
+      "عن طريق تجنب حركة المرور الحادة",
+      "عن طريق تجنب الطرق المزدحمة"
+    ],
+    "explanation_ar": "بغرض الحفاظ على البيئة يجب عليك كقائد مركبة إيجاد رحلات مجمعة. فالبيئة تتأثر بشكل خاص بعدد المركبات التي تسير على الطرق. كما يجب عليك الحرص على الابتعاد عن مناطق تجمع المركبات مثل الزحام."
+  },
+  {
+    "id": "2.5.01-106",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What results in increased fuel consumption of your car?",
+    "options": [
+      "A roof rack or ski rack",
+      "Transporting unnecessary objects",
+      "Excessive tyre pressure"
+    ],
+    "correctAnswers": [
+      "A roof rack or ski rack",
+      "Transporting unnecessary objects"
+    ],
+    "explanation": "Increased fuel consumption can be expected if, for example, you install roof or ski racks or if you load your vehicle with unnecessary objects. Increased tire pressure, on the other hand, does not matter for fuel consumption, even if it should be avoided altogether.",
+    "text_de": "Wodurch erhöht sich der Kraftstoffverbrauch Ihres Pkws?",
+    "options_de": [
+      "Durch Dachgepäckträger oder Skihalter",
+      "Durch Mitführen unnötiger Gegenstände",
+      "Durch zu hohen Reifendruck"
+    ],
+    "correctAnswers_de": [
+      "Durch Dachgepäckträger oder Skihalter",
+      "Durch Mitführen unnötiger Gegenstände"
+    ],
+    "explanation_de": "Mit einem erhöhten Kraftstoffverbrauch ist zu rechnen, wenn Sie zum Beispiel Dachgepäckträger oder Skihalter anbringen oder Ihr Fahrzeug mit unnötigen Gegenständen beladen. Ein erhöhter Reifendruck spielt für den Kraftstoffverbrauch dagegen keine Rolle, auch wenn er grundsätzlich vermieden werden sollte.",
+    "text_ar": "ما الذي يؤدي إلى ارتفاع استهلاك الوقود في سيارتك؟",
+    "options_ar": [
+      "حامل الأمتعة على سطح السيارة أو حامل زلاجات التزلج",
+      "نقل الأشياء غير الضرورية",
+      "ارتفاع زائد لضغط الهواء"
+    ],
+    "correctAnswers_ar": [
+      "حامل الأمتعة على سطح السيارة أو حامل زلاجات التزلج",
+      "نقل الأشياء غير الضرورية"
+    ],
+    "explanation_ar": "كما يؤثر أيضا على استهلاك الوقود تركيب شبكة حمل الأمتعة على سقف المركبة أو حامل أدوات التزلق أو وجود أحمال لا فائدة منها بالسيارة. ولا يؤثر ضغط الهواء بالإطارات على استهلاك الوقود، حتى إذا وجب تجنبه."
+  },
+  {
+    "id": "2.5.01-107",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you save fuel?",
+    "options": [
+      "By observing at least the tyre pressure indicated in the owner's manual",
+      "By removing roof racks or ski racks",
+      "Avoid driving in top gear"
+    ],
+    "correctAnswers": [
+      "By observing at least the tyre pressure indicated in the owner's manual",
+      "By removing roof racks or ski racks"
+    ],
+    "explanation": "Additional load and additional attachments such as roof racks or ski holders increase fuel consumption: when not in use, remove them. You save fuel when driving low-speed: shift up the gear early. Turning off the air conditioning system saves fuel, as does maintaining tire pressure according to the manufacturer's specifications. Because too little tire pressure increases the rolling resistance.",
+    "text_de": "Wie können Sie Kraftstoff sparen?",
+    "options_de": [
+      "Mindestens Reifendruck nach Betriebsanleitung einhalten",
+      "Dachgepäckträger oder Skihalter abnehmen",
+      "Nicht im höchsten Gang fahren"
+    ],
+    "correctAnswers_de": [
+      "Mindestens Reifendruck nach Betriebsanleitung einhalten",
+      "Dachgepäckträger oder Skihalter abnehmen"
+    ],
+    "explanation_de": "Zusätzliche Beladung und zusätzliche Anbauteile wie etwa Dachgepäckträger oder Skihalter erhöhen den Kraftstoffverbrauch: bei Nichtgebrauch daher abmontieren. Sie sparen Kraftstoff mit einer niedertourigen Fahrweise: den Gang früh hochschalten. Die Klimaanlage auszuschalten, spart Kraftstoff, ebenso die Einhaltung des Reifendrucks gemäß der Herstellervorgaben. Denn zu wenig Reifendruck erhöht den Rollwiderstand.",
+    "text_ar": "كيف يمكنك الاقتصاد في الوقود؟",
+    "options_ar": [
+      "الحفاظ على ضغط الهواء على أقل قدر كما هو موصى به في دليل الاستخدام",
+      "إزالة حامل الأمتعة على سطح السيارة أو حامل زلاجات التزلج",
+      "عدم السير بأعلى غيار سرعة"
+    ],
+    "correctAnswers_ar": [
+      "الحفاظ على ضغط الهواء على أقل قدر كما هو موصى به في دليل الاستخدام",
+      "إزالة حامل الأمتعة على سطح السيارة أو حامل زلاجات التزلج"
+    ],
+    "explanation_ar": "يؤدي الحمل الزائد والأجزاء الزائدة كشبكة حمل الأمتعة أو حامل أدوات التزلق إلى زيادة استهلاك الوقود: قم بفك تلك الأجزاء عند عدم استخدامها. كما تقلل استخدام الوقود عند اتباع طريقة القيادة خفيفة السرعة: الانتقال إلى التعشيقة التالية مبكرا. إطفاء مكيف الهواء يؤدي إلى توفير الوقود، وكذلك الحفاظ على ضغط الهواء داخل الإطارات طبقا لتوصيات الجهة الصانعة. لأن قلة ضغط الهواء في الإطارات يزيد من المقاومة."
+  },
+  {
+    "id": "2.5.01-108",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "AM",
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you avoid for reasons of environmental protection?",
+    "options": [
+      "Letting the engine warm up when the vehicle is stationary",
+      "Unnecessary trips",
+      "Loud music with windows opened"
+    ],
+    "correctAnswers": [
+      "Letting the engine warm up when the vehicle is stationary",
+      "Unnecessary trips",
+      "Loud music with windows opened"
+    ],
+    "explanation": "After starting the engine, you as a car driver should start immediately in a low-speed driving style. Warming up the engine while stationary is not permitted. Driving at high speeds, extending gears and switching late, wastes fuel. Unnecessary driving causes avoidable exhaust emissions.",
+    "text_de": "Was ist aus Gründen des Umweltschutzes zu unterlassen?",
+    "options_de": [
+      "Den Motor im Stand warmlaufen lassen",
+      "Unnötiges Umherfahren",
+      "Laute Musik bei geöffneten Fenstern"
+    ],
+    "correctAnswers_de": [
+      "Den Motor im Stand warmlaufen lassen",
+      "Unnötiges Umherfahren",
+      "Laute Musik bei geöffneten Fenstern"
+    ],
+    "explanation_de": "Sie sollten den Motor nicht im Stand warmlaufen lassen, nicht mit hoher Drehzahl fahren und nicht unnötig umherfahren. Wird dem nicht folge geleistet, verschwenden Sie Kraftstoff und belasten die Umwelt unnötigerweise. Fahren Sie direkt niedertourig los und versuchen Sie immer eine umweltschonende Fahrweise zu verfolgen.",
+    "text_ar": "ما الممنوع لأسباب بيئية؟",
+    "options_ar": [
+      "ترك المحرك يعمل للإحماء دون تحريك السيارة",
+      "التجول بالسيارة دون ضرورة",
+      "رفع صوت الموسيقى عندما تكون النوافذ مفتوحة"
+    ],
+    "correctAnswers_ar": [
+      "ترك المحرك يعمل للإحماء دون تحريك السيارة",
+      "التجول بالسيارة دون ضرورة",
+      "رفع صوت الموسيقى عندما تكون النوافذ مفتوحة"
+    ],
+    "explanation_ar": "بعد تشغيل المحرك يجب عليك كقائد مركبة اتباع طريقة قيادة بطيئة. لا تترك المحرك يدور دورانا حرا. كما أن السير على سرعة عالية والتأخر في تغيير التعشيقة والسير حتى آخر حدود التعشيقة، كل ذلك يؤدي إلى استنفاد الوقود. كما أن السير بشكل طواف لا داعي له ينتج عنه مواد ضارة يمكن تجنبها."
+  },
+  {
+    "id": "2.5.01-109",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which conduct shows awareness of the environment?",
+    "options": [
+      "Changing to public transport at collective parking areas (\"P + R\")",
+      "The formation of car pools",
+      "Switching off the engine in a traffic jam"
+    ],
+    "correctAnswers": [
+      "Changing to public transport at collective parking areas (\"P + R\")",
+      "The formation of car pools",
+      "Switching off the engine in a traffic jam"
+    ],
+    "explanation": "Avoid driving around aimlessly. Private transport pollutes the environment. Make carpools as often as you can. If possible, use public transport. If you are stuck in a traffic jam, do not run the engine unnecessarily, turn it off.",
+    "text_de": "Welches Verhalten ist umweltbewusst?",
+    "options_de": [
+      "An Sammelparkplätzen auf öffentliche Verkehrsmittel umsteigen („P + R“)",
+      "Fahrgemeinschaften bilden",
+      "Bei Stau den Motor abstellen"
+    ],
+    "correctAnswers_de": [
+      "An Sammelparkplätzen auf öffentliche Verkehrsmittel umsteigen („P + R“)",
+      "Fahrgemeinschaften bilden",
+      "Bei Stau den Motor abstellen"
+    ],
+    "explanation_de": "Vermeiden Sie unnötiges zielloses Herumfahren. Individualverkehr belastet die Umwelt. Bilden Sie, sooft Sie können, Fahrgemeinschaften. Nutzen Sie nach Möglichkeit auch öffentliche Verkehrsmittel. Wenn Sie im Stau stehen, lassen Sie den Motor nicht unnötig laufen, stellen Sie ihn ab.",
+    "text_ar": "أي التصرفات تدل على وعي بيئي؟",
+    "options_ar": [
+      "التبديل إلى وسائل النقل العام وترك السيارة عند المواقف الجماعية (P+R)",
+      "تشكيل مجموعات نقل مشترك",
+      "إيقاف المحرك في الزحام المروري"
+    ],
+    "correctAnswers_ar": [
+      "التبديل إلى وسائل النقل العام وترك السيارة عند المواقف الجماعية (P+R)",
+      "تشكيل مجموعات نقل مشترك",
+      "إيقاف المحرك في الزحام المروري"
+    ],
+    "explanation_ar": "تجنب القيادة دون هدف. فالقيادة دون وجود مرافقين تضر بالبيئة، فمن الأفضل تشكيل مجموعة رحلة مشتركة قدر الإمكان. واستخدم أيضا وسائل المواصلات العامة قدر الإمكان. وفي حالة وقوفك في زحام قم بإطفاء المحرك بدلا من دورانه بشكل حر."
+  },
+  {
+    "id": "2.5.01-111",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you reduce noise?",
+    "options": [
+      "By driving in 4th or 5th gear in built-up areas",
+      "By driving at high engine revolutions",
+      "By driving at high speed"
+    ],
+    "correctAnswers": [
+      "By driving in 4th or 5th gear in built-up areas"
+    ],
+    "explanation": "Driving in the high-speed range causes more noise than a low-speed driving style. In built-up areas you should drive in the highest possible gear, so that the engine causes the least possible noise. Avoid a high-speed start with squeaky tires.",
+    "text_de": "Wie kann Lärm vermindert werden?",
+    "options_de": [
+      "Durch Fahren im 4. oder 5. Gang in Ortschaften",
+      "Durch Fahren mit hoher Motordrehzahl",
+      "Durch Fahren mit hoher Geschwindigkeit"
+    ],
+    "correctAnswers_de": [
+      "Durch Fahren im 4. oder 5. Gang in Ortschaften"
+    ],
+    "explanation_de": "Das Fahren im hohen Drehzahlbereich verursacht mehr Lärm als eine niedertourige Fahrweise. In geschlossenen Ortschaften sollte Sie in einem möglichst hohen Gang fahren, der Motor verursacht dabei den geringsten Lärm. Vermeiden Sie hochtouriges Anfahren mit quietschenden Reifen.",
+    "text_ar": "كيف يمكن التقليل من حدة الضجيج؟",
+    "options_ar": [
+      "من خلال القيادة في الأماكن السكنية بوضع ناقل الحركة على الدرجة 4 أو 5",
+      "من خلال القيادة بسرعة دوران محرك عالية",
+      "من خلال القيادة بسرعة عالية"
+    ],
+    "correctAnswers_ar": [
+      "من خلال القيادة في الأماكن السكنية بوضع ناقل الحركة على الدرجة 4 أو 5"
+    ],
+    "explanation_ar": "تتسبب القيادة في نطاق عدد لفات عال في ضوضاء أعلى من القيادة البطيئة. وفي حالة اضطرارك داخل الكتل السكنية للسير على سرعة عالية، لا يؤدي ذلك إلى مزيد من الضوضاء. تجنب القيادة السريعة مع إصدار الإطارات لصوت عال."
+  },
+  {
+    "id": "2.5.01-112",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What does \"power sound\" in the car result in?",
+    "options": [
+      "Signals from other traffic - in particular sirens - are not heard",
+      "There is noise pollution for others even when the windows are closed",
+      "Driving errors due to the driver being diverted"
+    ],
+    "correctAnswers": [
+      "Signals from other traffic - in particular sirens - are not heard",
+      "There is noise pollution for others even when the windows are closed",
+      "Driving errors due to the driver being diverted"
+    ],
+    "explanation": "\"Power sound\" in the car causes over-stimulation. This over-stimulation may distract the car driver so that he/she may miss important other signals. Bear in mind that other road users are also bothered by the noise.",
+    "text_de": "Wozu führt \"Power-Sound\" im Auto?",
+    "options_de": [
+      "Signale des übrigen Verkehrs - insbesondere Martinshorn - werden nicht gehört",
+      "Auch bei geschlossenen Scheiben werden andere durch Lärm belästigt",
+      "Zu Fahrfehlern durch Ablenkung"
+    ],
+    "correctAnswers_de": [
+      "Signale des übrigen Verkehrs - insbesondere Martinshorn - werden nicht gehört",
+      "Auch bei geschlossenen Scheiben werden andere durch Lärm belästigt",
+      "Zu Fahrfehlern durch Ablenkung"
+    ],
+    "explanation_de": "„Power-Sound“ im Auto verursacht bei dem/der Kfz-FahrerIn eine Reizüberflutung. Diese Reizüberflutung kann die/den Kfz-FahrerIn ablenken, sodass er/sie wichtige andere Signale eventuell übersieht. Bedenken Sie, dass auch andere Verkehrsteilnehmer durch den Lärm belästigt werden.",
+    "text_ar": "إلام يؤدي الصوت العنيف أو \"Power-Sound\" في السيارة؟",
+    "options_ar": [
+      "قد لا تسمع إشارات ما تبقى من مستخدمي الطريق- خاصة صفارة الإنذار-",
+      "سيتم إزعاج آخرين بالضجيج حتى وإن كانت النوافذ مغلقة",
+      "أخطاء في القيادة نتيجة تشتت الانتباه"
+    ],
+    "correctAnswers_ar": [
+      "قد لا تسمع إشارات ما تبقى من مستخدمي الطريق- خاصة صفارة الإنذار-",
+      "سيتم إزعاج آخرين بالضجيج حتى وإن كانت النوافذ مغلقة",
+      "أخطاء في القيادة نتيجة تشتت الانتباه"
+    ],
+    "explanation_ar": "قد يؤدي نظام \"Power-Sound\" بقائد المركبة إلى زيادة الجاذبية معه، مما قد يصرف انتباه قائد المركبة، لدرجة أنه قد ينشغل عن الانتباه إلى باقي الإشارات على الطريق. انتبه أيضا إلى أن مستخدمي الطريق الآخرين قد ينزعجون من جراء الضوضاء المزعجة."
+  },
+  {
+    "id": "2.5.01-113",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "By which percentage does the fuel consumption (l/100 km) of a middle-class car driving at 160 km/h in general increase compared to driving at the recommended speed of 130 km/h?",
+    "options": [
+      "By up to 35 %",
+      "By up to 5 %",
+      "By up to 10 %"
+    ],
+    "correctAnswers": [
+      "By up to 35 %"
+    ],
+    "explanation": "Compared to driving at the advisory speed limit of 130 km/h, the fuel consumption at a speed of 160 km/h usually increases very much. For example, the consumption of a mid-range car can rise by up to 35%.",
+    "text_de": "Um wie viel Prozent erhöht sich bei Tempo 160 km/h im Allgemeinen der Kraftstoffverbrauch (l/100 km) eines Mittelklasse-Pkw gegenüber der Fahrt mit Richtgeschwindigkeit 130 km/h?",
+    "options_de": [
+      "Um bis zu 35 %",
+      "Um bis zu 5 %",
+      "Um bis zu 10 %"
+    ],
+    "correctAnswers_de": [
+      "Um bis zu 35 %"
+    ],
+    "explanation_de": "Gegenüber einer Fahrt mit Richtgeschwindigkeit bei 130 km/h erhöht sich der Kraftstoffverbrauch bei einem Tempo von 160 km/h in der Regel sehr stark. So kann der Verbrauch eines Mittelklasse-Pkw um bis zu 35 % ansteigen.",
+    "text_ar": "كم نسبة ازدياد استهلاك الوقود بشكل عام (لتر/100 كيلومتر) عند قيادة سيارة متوسطة الطراز بسرعة 160 كيلومتر/ساعة مقارنةً باستهلاك الوقود عند القيادة بالسرعة الموصى بها والبالغة 130 كيلومتر/ساعة؟",
+    "options_ar": [
+      "إلى غاية 35 %",
+      "إلى غاية 5 %",
+      "إلى غاية 10 %"
+    ],
+    "correctAnswers_ar": [
+      "إلى غاية 35 %"
+    ],
+    "explanation_ar": "عند اختراق السرعة الموصى بها والتي تقدر بـ 130 كم/س يتزايد استهلاك الوقود بقوة وبخاصة عند السير على سرعة 160 كم/س. ولذلك تزايد الطلب على سيارات الفئة المتوسطة حتى 35%."
+  },
+  {
+    "id": "2.5.01-116",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When are you allowed to enter an environmental zone?",
+    "options": [
+      "When your vehicle has a corresponding emissions sticker",
+      "When your vehicle enjoys special rights",
+      "When you have a low-emission vehicle"
+    ],
+    "correctAnswers": [
+      "When your vehicle has a corresponding emissions sticker",
+      "When your vehicle enjoys special rights"
+    ],
+    "explanation": "You may only drive into an environmental zone as a car driver if a valid badge is visibly attached to your vehicle that at least corresponds to the qualifying plate (red, yellow, green). Excluded from this rule are exclusively vehicles with special rights, for example historic motor vehicles.",
+    "text_de": "Wann dürfen Sie in eine Umweltzone einfahren?",
+    "options_de": [
+      "Wenn Ihr Pkw mit einer entsprechenden Feinstaub-Plakette gekennzeichnet ist",
+      "Wenn Ihr Pkw Sonderrechte in Anspruch nehmen kann",
+      "Wenn Ihr Pkw schadstoffarm ist"
+    ],
+    "correctAnswers_de": [
+      "Wenn Ihr Pkw mit einer entsprechenden Feinstaub-Plakette gekennzeichnet ist",
+      "Wenn Ihr Pkw Sonderrechte in Anspruch nehmen kann"
+    ],
+    "explanation_de": "In eine Umweltzone dürfen Sie als Kfz-FahrerIn nur einfahren, wenn an Ihrem Fahrzeug eine gültige Plakette sichtbar angebracht ist, die dem Zusatzzeichen (Rot, Gelb, Grün) mindestens entspricht. Von dieser Regelung ausgenommen sind ausschließlich Fahrzeuge mit Sonderrechten, beispielsweise historische Kfz.",
+    "text_ar": "متى يُسمح لك بالدخول إلى المنطقة البيئية؟",
+    "options_ar": [
+      "عندما تكون سيارتك مزودة بلوحة الدخان العادم المناسبة",
+      "عندما تملك لسيارتك حقوق استثنائية",
+      "عندما تتصف سيارتك بمستوى تلوث منخفض"
+    ],
+    "correctAnswers_ar": [
+      "عندما تكون سيارتك مزودة بلوحة الدخان العادم المناسبة",
+      "عندما تملك لسيارتك حقوق استثنائية"
+    ],
+    "explanation_ar": "يمكنك السير في المنطقة البيئية فقط إذا كانت سيارتك مزودة بملصق مرئي يتناسب مع اللافتة الإضافية (أحمر، أصفر، أخضر). ويستنى من تلك القاعدة المركبات ذات الحقوق الخاصة، مثل المركبات التاريخية."
+  },
+  {
+    "id": "2.5.01-117",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where do you have to place the emissions sticker for identifying lowemission vehicles?",
+    "options": [
+      "Clearly visible on the inside of the windscreen",
+      "Clearly visible on the outside of the windscreen",
+      "Clearly visible on the inside of the rear window"
+    ],
+    "correctAnswers": [
+      "Clearly visible on the inside of the windscreen"
+    ],
+    "explanation": "As a car driver, you must ensure that the carbon emission sticker is affixed to the inside of the windshield of your vehicle so that it clearly identifies your low-emission vehicle.",
+    "text_de": "Wo ist die Feinstaub-Plakette zur Kennzeichnung schadstoffarmer Fahrzeuge anzubringen?",
+    "options_de": [
+      "Deutlich sichtbar auf der Innenseite der Windschutzscheibe",
+      "Deutlich sichtbar auf der Außenseite der Windschutzscheibe",
+      "Deutlich sichtbar auf der Innenseite der Heckscheibe"
+    ],
+    "correctAnswers_de": [
+      "Deutlich sichtbar auf der Innenseite der Windschutzscheibe"
+    ],
+    "explanation_de": "Sie als Kfz-FahrerIn müssen dafür sorgen, dass die Feinstaub-Plakette zur Kennzeichnung Ihres schadstoffarmen Fahrzeugs gut sichtbar an der Innenseite der Windschutzscheibe Ihres Fahrzeugs angebracht ist.",
+    "text_ar": "أين يجب تركيب لوحة الدخان العادم للإشارة إلى السيارات ذات مستوى التلوث المنخفض؟",
+    "options_ar": [
+      "بشكل واضح جدا على الجهة الداخلية للزجاج الأمامي",
+      "بشكل واضح جدا على الجهة الخارجية للزجاج الأمامي",
+      "بشكل واضح جدا على الجهة الداخلية للزجاج الخلفي"
+    ],
+    "correctAnswers_ar": [
+      "بشكل واضح جدا على الجهة الداخلية للزجاج الأمامي"
+    ],
+    "explanation_ar": "يجب عليك كقائد مركبة الانتباه إلى وجود ملصق الغبار الناعم لتمييز انخفاض المادة الضارة بشكل واضح في الجزء الداخلي من الزجاج الأمامي."
+  },
+  {
+    "id": "2.5.01-118",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.5.01-118.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.5.01-118.png"
+    ],
+    "videoUrls": [],
+    "text": "If your car has a petrol engine but does not have an emissions sticker, are you allowed to enter an environmental zone which is sign-posted as follows?",
+    "options": [
+      "No, because my car does not have an emissions sticker",
+      "Yes, because I am driving a car with catalytic converter with lambda control",
+      "Yes, because this prohibition only applies to diesel vehicles"
+    ],
+    "correctAnswers": [
+      "No, because my car does not have an emissions sticker"
+    ],
+    "explanation": "Without visibly attached carbon emission sticker, motor vehicle drivers are not allowed to drive into an environmental zone with a gasoline engine. The badge on the vehicle must be valid and correspond at least to the qualifying plate (red, yellow, green).",
+    "text_de": "Dürfen Sie mit Ihrem Pkw mit Ottomotor ohne Feinstaub-Plakette in eine so gekennzeichnete Umweltzone einfahren?",
+    "options_de": [
+      "Nein, weil mein Pkw nicht mit einer Feinstaub-Plakette gekennzeichnet ist",
+      "Ja, weil ich einen Pkw mit geregeltem Katalysator fahre",
+      "Ja, weil nur Dieselfahrzeuge von diesem Verbot betroffen sind"
+    ],
+    "correctAnswers_de": [
+      "Nein, weil mein Pkw nicht mit einer Feinstaub-Plakette gekennzeichnet ist"
+    ],
+    "explanation_de": "Ohne sichtbar angebrachte Feinstaub-Plakette dürfen Kfz-FahrerInnen mit einem Pkw mit Ottomotor nicht in eine Umweltzone einfahren. Die Plakette an dem Fahrzeug muss gültig sein und mindestens dem Zusatzzeichen (Rot, Gelb, Grün) entsprechen.",
+    "text_ar": "هل يحق لك بالسير بسيارتك التي تعمل بمحرك بنزين وليس لها إشارة الدخان العادم إلى داخل منطقة بيئية مشار إليها بهذا الشكل؟",
+    "options_ar": [
+      "لا، لأن سيارتي ليست مزودة بإشارة الدخان العادم",
+      "نعم، لأنني أقود سيارة لها جهاز منظم لتنقية العادم",
+      "نعم، لأن هذا الحظر يشمل فقط مركبات الديزل"
+    ],
+    "correctAnswers_ar": [
+      "لا، لأن سيارتي ليست مزودة بإشارة الدخان العادم"
+    ],
+    "explanation_ar": "غير مسموح للمركبات المزودة بمحرك بنزين بالدخول في المنطقة البيئية دون وجود ملصق الغبار الناعم. ويجب أن يكون هذا الملصق ساريا وعلى الأقل يطابق العلامة الإضافية (أحمر، أصفر، أخضر)."
+  },
+  {
+    "id": "2.5.01-119",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where can you stow your baggage so that you do not increase your fuel consumption unnecessarily?",
+    "options": [
+      "In the boot",
+      "Behind the front seats",
+      "On the roof-rack"
+    ],
+    "correctAnswers": [
+      "In the boot",
+      "Behind the front seats"
+    ],
+    "explanation": "If possible, you should only store the luggage in the trunk of your vehicle. The use of a roof rack to carry luggage results in greatly increased aerodynamic drag, often resulting in a significant increase in fuel consumption.",
+    "text_de": "Wo können Sie Ihr Gepäck unterbringen, um den Kraftstoffverbrauch nicht unnötig zu erhöhen?",
+    "options_de": [
+      "Im Kofferraum",
+      "Hinter den Vordersitzen",
+      "Auf dem Dachgepäckträger"
+    ],
+    "correctAnswers_de": [
+      "Im Kofferraum",
+      "Hinter den Vordersitzen"
+    ],
+    "explanation_de": "Das Gepäck sollten Sie nach Möglichkeit ausschließlich im Kofferraum Ihres Kfz verstauen. Die Benutzung eines Dachgepäckträgers zur Beförderung von Gepäck hat einen stark erhöhten Luftwiderstand zur Folge, was oft zu deutlichem Anstieg des Kraftstoffverbrauchs führt.",
+    "text_ar": "كيف يمكنك وضع أمتعتك بشكل لا يزيد دون داعٍ من استهلاك الوقود؟",
+    "options_ar": [
+      "في حيز الأمتعة الخلفي",
+      "خلف المقاعد الأمامية",
+      "على شبكة الأمتعة العلوية"
+    ],
+    "correctAnswers_ar": [
+      "في حيز الأمتعة الخلفي",
+      "خلف المقاعد الأمامية"
+    ],
+    "explanation_ar": "يجب تخزين الأمتعة في حيز تخزين الأمتعة فقط قدر الإمكان. أما استخدام شبكة حمل الأغراض بهدف حمل الأمتعة فله تأثير قوي على مقاومة الهواء مما يؤدي إلى زيادة استهلاك الوقود."
+  },
+  {
+    "id": "2.5.01-120",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Tyre wear negatively impacts the environment. How can you reduce this impact?",
+    "options": [
+      "By employing an anticipatory driving style",
+      "By regularly checking the tyre inflation pressure in accordance with the manufacturer's guidelines",
+      "By using winter tyres in summer"
+    ],
+    "correctAnswers": [
+      "By employing an anticipatory driving style",
+      "By regularly checking the tyre inflation pressure in accordance with the manufacturer's guidelines"
+    ],
+    "explanation": "To reduce tyre wear (i.e. the wear on the tyres), you can drive with foresight and significantly minimise the load by regularly checking the tyre pressure in accordance with the manufacturer's specifications. Less wear = less load.",
+    "text_de": "Reifenabrieb belastet die Umwelt. Wie können Sie diese Belastung verringern?",
+    "options_de": [
+      "Durch vorausschauendes Fahren",
+      "Durch die regelmäßige Überprüfung des Reifenfülldrucks entsprechend den Herstellervorgaben",
+      "Durch Fahren mit Winterreifen im Sommer"
+    ],
+    "correctAnswers_de": [
+      "Durch vorausschauendes Fahren",
+      "Durch die regelmäßige Überprüfung des Reifenfülldrucks entsprechend den Herstellervorgaben"
+    ],
+    "explanation_de": "Um den Reifenabrieb zu verringern (also die Abnutzung der Reifen) kannst du vorausschauend Fahren und durch regelmäßige Überprüfung des Reifendrucks entsprechend den Herstellervorgaben die Beladung deutlich minimieren. Kleinerer Abrieb = geringere Belastung.",
+    "text_ar": "تآكل الإطارات يضر بالبيئة. كيف يمكنك تقليل هذا الضرر؟",
+    "options_ar": [
+      "من خلال القيادة ذات الرؤية البعيدة",
+      "من خلال الفحص المنتظم لضغط هواء الإطارات وفق شروط المُنتج",
+      "من خلال القيادة بإطارات الشتاء في الصيف"
+    ],
+    "correctAnswers_ar": [
+      "من خلال القيادة ذات الرؤية البعيدة",
+      "من خلال الفحص المنتظم لضغط هواء الإطارات وفق شروط المُنتج"
+    ],
+    "explanation_ar": "(إن ارتداء الإطارات) للحد من تاكل الاطارات يمكنك القيادة بشكل استباقي والتقليل إلى حد كبير من خلال فحص دورى للضغط الهواء في الإطارات وفقا لتعليمات الشركة الصانعة الحمل. أصغر ارتداء = ضغط أقل."
+  },
+  {
+    "id": "2.5.01-121",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can contribute to environmentally-friendly driving?",
+    "options": [
+      "Attending a practical driving training session for a fuel-efficient driving style",
+      "Using vehicles with an electric drive",
+      "Forming car pools"
+    ],
+    "correctAnswers": [
+      "Attending a practical driving training session for a fuel-efficient driving style",
+      "Using vehicles with an electric drive",
+      "Forming car pools"
+    ],
+    "explanation": "If possible, carpool to reduce the number of vehicles on the road. Training can help you to adopt a fuel-efficient driving style. Electric vehicles do not emit any pollutants, so they are particularly environmentally friendly when driving.",
+    "text_de": "Welche Maßnahme kann zum umweltschonenden Fahren beitragen?",
+    "options_de": [
+      "Die Teilnahme an einem fahrpraktischen Training zur kraftstoffsparenden Fahrweise",
+      "Die Nutzung von Fahrzeugen mit Elektroantrieb",
+      "Die Bildung von Fahrgemeinschaften"
+    ],
+    "correctAnswers_de": [
+      "Die Teilnahme an einem fahrpraktischen Training zur kraftstoffsparenden Fahrweise",
+      "Die Nutzung von Fahrzeugen mit Elektroantrieb",
+      "Die Bildung von Fahrgemeinschaften"
+    ],
+    "explanation_de": "Bilden Sie falls möglich Fahrgemeinschaften um die Fahrzeugmenge im Straßenverkehr zu senken. Ein Training kann helfen sich eine kraftstoffsparende Fahrweise anzueignen. Fahrzeuge mit Elektroantrieb stoßen keine Schadstoffe aus, daher sind Sie besonders umweltfreundlich bei der Fahrt.",
+    "text_ar": "ما هو الإجراء الذي يمكن أن يساهم في القيادة المحافظة على البيئة؟",
+    "options_ar": [
+      "المشاركة في تدريب عملي خاص بطريقة القيادة الموفرة للطاقة",
+      "استخدام مركبات ذات مُحرِّك كهربائي",
+      "عمل سفريات جماعية"
+    ],
+    "correctAnswers_ar": [
+      "المشاركة في تدريب عملي خاص بطريقة القيادة الموفرة للطاقة",
+      "استخدام مركبات ذات مُحرِّك كهربائي",
+      "عمل سفريات جماعية"
+    ],
+    "explanation_ar": "تجعل من الممكن للحد من استخدام السيارات إذا لحجم المركبات على الطريق. دورة تدريبية يمكن أن تساعد في الحصول على أسلوب القيادة لتوفير الوقود. السيارات الكهربائية وتنبعث منها أي ملوثات، لذلك هم لا سيما صديقة للبيئة عند القيادة.\n\nMake possible to reduce if carpooling to the volume of vehicles on the road. A training can help to acquire a fuel-saving driving style. Electric vehicles emit no pollutants, so they are particularly environmentally friendly when driving.\n\nBilden Sie falls möglich Fahrgemeinschaften um die Fahrzeugmenge im Straßenverkehr zu senken. Ein Training kann helfen sich eine kraftstoffsparende Fahrweise anzueignen. Fahrzeuge mit Elektroantrieb stoßen keine Schadstoffe aus, daher sind Sie besonders umweltfreundlich bei der Fahrt."
+  },
+  {
+    "id": "2.5.01-122",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you save fuel if you drive a car with an automatic gearbox?",
+    "options": [
+      "Do not press down hard on the accelerator when moving off",
+      "Use the eco mode when driving",
+      "Switch off the engine when driving down a gradient"
+    ],
+    "correctAnswers": [
+      "Do not press down hard on the accelerator when moving off",
+      "Use the eco mode when driving"
+    ],
+    "explanation": "Unnecessary acceleration leads to high fuel consumption. Drive in eco mode if available. The car adapts its acceleration behaviour to reduce fuel consumption.",
+    "text_de": "Wodurch können Sie Kraftstoff sparen, wenn Sie einen Pkw mit Automatikgetriebe fahren?",
+    "options_de": [
+      "Beim Anfahren auf den \"Kick-down\" verzichten",
+      "Beim Fahren den Eco-Modus nutzen",
+      "Beim Befahren eines Gefälles den Motor ausschalten"
+    ],
+    "correctAnswers_de": [
+      "Beim Anfahren auf den \"Kick-down\" verzichten",
+      "Beim Fahren den Eco-Modus nutzen"
+    ],
+    "explanation_de": "Unnötig starkes beschleunigen führt zu hohem Kraftstoffverbrauch. Fahren Sie falls vorhanden im Eco-Modus. Das Auto passt das Beschleunigungsverhalten an um den Kraftstoffverbrauch zu senken.",
+    "text_ar": "كيف يمكنك توفير الوقود عند قيادة سيارة ركوب تعمل بناقل حركة أوتوماتيكي؟",
+    "options_ar": [
+      "التخلي عند التحرك عن الدوس الفجائي والعنيف على دوّاسة الوقود",
+      "استخدام الوضع البيئي (Eco-Modus) خلال القيادة",
+      "فصل المحرك عند العبور من منحدر"
+    ],
+    "correctAnswers_ar": [
+      "التخلي عند التحرك عن الدوس الفجائي والعنيف على دوّاسة الوقود",
+      "استخدام الوضع البيئي (Eco-Modus) خلال القيادة"
+    ],
+    "explanation_ar": "يؤدي التسارع القوي دون داعٍ إلى ارتفاع استهلاك الوقود. إذا كان ذلك متاحًا ، فقم بالقيادة في الوضع الاقتصادي. تكيف السيارة سلوك التسارع لتقليل استهلاك الوقود."
+  },
+  {
+    "id": "2.5.01-123",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What cars that are driven within designated environmental zones must display a particulate matter sticker?",
+    "options": [
+      "- petrol engines",
+      "- diesel engines",
+      "- electric motors"
+    ],
+    "correctAnswers": [
+      "- petrol engines",
+      "- diesel engines",
+      "- electric motors"
+    ],
+    "explanation": "In principle, all cars in a designated environmental zone are subject to the obligation to display a fine dust sticker. Work machines, ambulances, etc. are exempt.",
+    "text_de": "Welche Pkws, die eine ausgewiesene Umweltzone befahren, unterliegen der Kennzeichnungspflicht mit einer Feinstaub-Plakette?",
+    "options_de": [
+      "- Ottomotor",
+      "- Dieselmotor",
+      "- Elektromotor"
+    ],
+    "correctAnswers_de": [
+      "- Ottomotor",
+      "- Dieselmotor",
+      "- Elektromotor"
+    ],
+    "explanation_de": "Grundsätzlich unterliegen alle Pkws in einer ausgewiesenen Umweltzone der Kennzeichnungspflicht mit einer Feinstaub-Plakette. Ausgenommen sind z. B. Arbeitsmaschinen, Krankenwagen, etc.",
+    "text_ar": "ما هي سيارات الركوب التي تسير في منطقة بيئية محددة تخضع لواجب وضع ملصق انبعاثات السيارة؟",
+    "options_ar": [
+      "- محرك بنزين",
+      "- محرك ديزل",
+      "- محرك كهربائي"
+    ],
+    "correctAnswers_ar": [
+      "- محرك بنزين",
+      "- محرك ديزل",
+      "- محرك كهربائي"
+    ],
+    "explanation_ar": "من حيث المبدأ ، تخضع جميع السيارات في منطقة بيئية معينة للالتزام بعرض ملصق غبار ناعم. ماكينات العمل وسيارات الاسعاف وغيرها معفاة."
+  },
+  {
+    "id": "2.5.01-124",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can result from listening to very loud music while driving a car?",
+    "options": [
+      "The driver fails to detect signals from other traffic",
+      "It causes a nuisance to other road users",
+      "The driver’s responsiveness is enhanced"
+    ],
+    "correctAnswers": [
+      "The driver fails to detect signals from other traffic",
+      "It causes a nuisance to other road users"
+    ],
+    "explanation": "Too loud music can cause warning signals and the like of other road users to be overheard. Too loud music can also annoy, disturb and thus endanger other road users.\nThe driver's ability to react deteriorates due to the loud music and the resulting reduced ability to concentrate.",
+    "text_de": "Welche Auswirkung kann das Hören sehr lauter Musik beim Autofahren haben?",
+    "options_de": [
+      "Signale des übrigen Verkehrs werden nicht wahrgenommen",
+      "Andere Verkehrsteilnehmer werden belästigt",
+      "Die Reaktionsfähigkeit des Fahrers verbessert sich"
+    ],
+    "correctAnswers_de": [
+      "Signale des übrigen Verkehrs werden nicht wahrgenommen",
+      "Andere Verkehrsteilnehmer werden belästigt"
+    ],
+    "explanation_de": "Durch zu laute Musik können Warnsignale und Ähnliches anderer Verkehrsteilnehmer überhört werden. Zu laute Musik kann auch die anderen Verkehrsteilnehmer belästigen, stören und dadurch gefährden.\nDie Reaktionsfähigkeit des Fahrers verschlechtert sich durch die laute Musik und die dadurch entstehende geringere Konzentrationsfähigkeit.",
+    "text_ar": "ما هو التأثير المحتمل لسماع موسيقى صاخبة أثناء قيادة السيارة؟",
+    "options_ar": [
+      "لن يتم الانتباه إلى إشارات المركبات الأخرى بالطريق",
+      "يتسبب هذا في إزعاج المشاركين في الطريق",
+      "تتحسن قدرة السائق على رد الفعل"
+    ],
+    "correctAnswers_ar": [
+      "لن يتم الانتباه إلى إشارات المركبات الأخرى بالطريق",
+      "يتسبب هذا في إزعاج المشاركين في الطريق"
+    ],
+    "explanation_ar": "يمكن أن تتسبب الموسيقى الصاخبة جدًا في سماع إشارات تحذير وما شابه ذلك من مستخدمي الطريق الآخرين. كما يمكن للموسيقى الصاخبة جدًا أن تزعج مستخدمي الطريق الآخرين وتزعجهم وبالتالي تعرضهم للخطر.\nتتدهور قدرة السائق على الاستجابة بسبب الموسيقى الصاخبة وما ينتج عن ذلك من انخفاض القدرة على التركيز ."
+  },
+  {
+    "id": "2.5.01-125",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Air resistance affects the fuel consumption of a vehicle. What affects air resistance the most?",
+    "options": [
+      "The speed travelled",
+      "The number of passengers",
+      "The profile depth of the tyres"
+    ],
+    "correctAnswers": [
+      "The speed travelled"
+    ],
+    "explanation": "The faster you drive, the greater the air resistance acting on your vehicle. Doubling your speed results in 4 times the air resistance. \nThe tread depth of the tyres has a major effect on the rolling resistance of the tyres.\nThe number of passengers does not directly affect the air resistance.",
+    "text_de": "Der Luftwiderstand wirkt sich auf den Kraftstoffverbrauch eines Fahrzeugs aus. Was beeinflusst den Luftwiderstand am stärksten?",
+    "options_de": [
+      "Die gefahrene Geschwindigkeit",
+      "Die Anzahl der Mitfahrer",
+      "Die Profiltiefe der Reifen"
+    ],
+    "correctAnswers_de": [
+      "Die gefahrene Geschwindigkeit"
+    ],
+    "explanation_de": "Umso schneller du fährst, umso stärker wird der Luftwiderstand, der auf dein Fahrzeug einwirkt. Eine Verdopplung der Geschwindigkeit führt zu 4-fachem Luftwiderstand. \nDie Profiltiefe der Reifen wirkt sich zum größten Teil auf den Rollwiderstand der Reifen aus.\nDie Anzahl der Mitfahrer wirkt sich nicht direkt auf den Luftwiderstand aus.",
+    "text_ar": "تؤثر مقاومة الهواء على استهلاك وقود المركبة. ما هو أكثر ما يؤثر على مقاومة الهواء؟",
+    "options_ar": [
+      "السرعة التي تقود بها",
+      "عدد المسافرين معك",
+      "عمق الخطوط في إطارات السيارة"
+    ],
+    "correctAnswers_ar": [
+      "السرعة التي تقود بها"
+    ],
+    "explanation_ar": "كلما زادت سرعة قيادتك ، زادت مقاومة الهواء المؤثرة على سيارتك. ومضاعفة سرعتك تؤدي إلى مقاومة الهواء بمقدار 4 أضعاف.\nيؤثر عمق مداس الإطارات بشكل كبير على مقاومة دوران الإطارات.\nعدد الركاب لا يؤثر بشكل مباشر على مقاومة الهواء ."
+  },
+  {
+    "id": "2.5.01-126",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You have to wait because a rail-crossing barrier is lowered. How can you now help protect the environment at this point?",
+    "options": [
+      "By using the automatic start-stop system",
+      "By putting the vehicle in first gear",
+      "By activating the parking brake"
+    ],
+    "correctAnswers": [
+      "By using the automatic start-stop system"
+    ],
+    "explanation": "By using the automatic start-stop system, the vehicle can be switched off while waiting and immediately switched on again with little effort. This minimises the emission of pollutants. Applying the handbrake has no effect on the vehicle's pollutant emissions.",
+    "text_de": "Sie müssen wegen geschlossener Bahnschranken warten. Wie können Sie dabei die Umwelt schonen?",
+    "options_de": [
+      "Durch Nutzung der Start-Stopp-Automatik",
+      "Durch Einlegen des ersten Gangs",
+      "Durch Betätigen der Handbremse"
+    ],
+    "correctAnswers_de": [
+      "Durch Nutzung der Start-Stopp-Automatik"
+    ],
+    "explanation_de": "Durch die Nutzung der Start-Stopp-Automatik kann das Fahrzeug während des Wartens ausgestellt und mit wenig Aufwand sofort wieder angestellt werden. Somit kann der Schadstoffausstoß minimiert werden. Das Betätigen der Handbremse hat keinen Einfluss auf den Schadstoffausstoß des Fahrzeugs.",
+    "text_ar": "يجب عليك الانتظار بسبب مزلقان القطار المُغلق. كيف يمكنك الحفاظ على البيئة هنا؟",
+    "options_ar": [
+      "من خلال استخدام تجهيزة إيقاف التشغيل الأوتوماتيكية",
+      "عبر الانتقال إلى المستوى الأول من السرعة",
+      "من خلال استخدام فرملة اليد"
+    ],
+    "correctAnswers_ar": [
+      "من خلال استخدام تجهيزة إيقاف التشغيل الأوتوماتيكية"
+    ],
+    "explanation_ar": "باستخدام نظام بدء التشغيل التلقائي ، يمكن إيقاف تشغيل السيارة أثناء الانتظار وتشغيلها على الفور مرة أخرى بجهد ضئيل. هذا يقلل من انبعاث الملوثات. تطبيق فرملة اليد ليس له أي تأثير على انبعاثات السيارة الملوثة."
+  },
+  {
+    "id": "2.5.01-127",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What increases the range of an electric vehicle?",
+    "options": [
+      "Using a high energy recovery (recuperation) level",
+      "Reducing the heater temperature",
+      "Short, sharp acceleration"
+    ],
+    "correctAnswers": [
+      "Using a high energy recovery (recuperation) level",
+      "Reducing the heater temperature"
+    ],
+    "explanation": "If you only brake slightly, the electric motor brakes and the kinetic energy is recovered. If you brake harder, you will be mechanically braked and the kinetic energy will not be recovered. Due to a high recuperation level, an electric car behaves like a combustion engine, so you may have to brake less strongly, i.e. mechanically. The heating in the electric car is fed directly from the battery and thus consumes energy that could also be used for driving.",
+    "text_de": "Was erhöht die Reichweite eines Elektrofahrzeugs?",
+    "options_de": [
+      "Nutzung einer hohen Stufe der Energierückgewinnung (Rekuperation)",
+      "Reduzierung der Heiztemperatur",
+      "Kurzes starkes Beschleunigen"
+    ],
+    "correctAnswers_de": [
+      "Nutzung einer hohen Stufe der Energierückgewinnung (Rekuperation)",
+      "Reduzierung der Heiztemperatur"
+    ],
+    "explanation_de": "Bremst du nur leicht, wird per Elektromotor gebremst und die Bewegungsenergie zurückgewonnen. Bremst du stärker, wird mechanisch gebremst und die Bewegungsenergie wird nicht zurückgewonnen. Durch eine hohe Rekuperationsstufe verhält sich ein E-Auto wie ein Verbrenner, dadurch musst du eventuell weniger stark, also mechanisch, bremsen. Die Heizung beim E-Auto wird direkt von der Batterie gespeist und verbraucht somit Energie, die man auch zum Fahren verwenden könnte.",
+    "text_ar": "ما الذي يزيد من مدى سيارة كهربائية؟",
+    "options_ar": [
+      "استخدام درجة عالية من استعادة الطاقة (استرجاع الطاقة)",
+      "تقليل درجة حرارة التسخين",
+      "التسارع الشديد لفترة قصيرة"
+    ],
+    "correctAnswers_ar": [
+      "استخدام درجة عالية من استعادة الطاقة (استرجاع الطاقة)",
+      "تقليل درجة حرارة التسخين"
+    ],
+    "explanation_ar": "إذا قمت بالفرملة بشكل طفيف ، فإن المحرك الكهربائي يفرامل والطاقة الحركية يتم استردادها. إذا قمت بالفرملة بقوة أكبر ، فسيتم فرملة ميكانيكيًا ولن يتم استرداد الطاقة الحركية. نظرًا لمستوى الاسترداد العالي ، تتصرف السيارة الكهربائية مثل محرك الاحتراق ، لذلك قد تضطر إلى الفرامل بقوة أقل ، أي ميكانيكيًا. يتم تغذية التدفئة في السيارة الكهربائية مباشرة من البطارية وبالتالي تستهلك الطاقة التي يمكن استخدامها أيضًا للقيادة."
+  },
+  {
+    "id": "2.5.01-128",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the benefit of recuperation in an electric vehicle?",
+    "options": [
+      "- increases range",
+      "- conserves the service brake system",
+      "- means that energy can be recovered from the braking operation"
+    ],
+    "correctAnswers": [
+      "- increases range",
+      "- conserves the service brake system",
+      "- means that energy can be recovered from the braking operation"
+    ],
+    "explanation": "Recuperation means \"recovery\". Just as electrical energy was converted into kinetic energy, braking converts the kinetic energy back into electrical energy, which is then fed back into the battery. This increases the range of the electric vehicle.",
+    "text_de": "Welchen Vorteil bietet die Rekuperation an einem Elektrofahrzeug?",
+    "options_de": [
+      "- erhöht die Reichweite",
+      "- schont die Betriebsbremsanlage",
+      "- ermöglicht eine Energierückgewinnung aus dem Bremsvorgang"
+    ],
+    "correctAnswers_de": [
+      "- erhöht die Reichweite",
+      "- schont die Betriebsbremsanlage",
+      "- ermöglicht eine Energierückgewinnung aus dem Bremsvorgang"
+    ],
+    "explanation_de": "Rekuperation steht für „Rückgewinnung“ . So wie elektrische Energie in Bewegungsenergie umgewandelt wurde, wird beim Bremsen die Bewegungsenergie wieder in elektrische Energie verwandelt, die dann zurück in den Akku eingespeist wird. Dadurch erhöht sich die Reichweite des Elektrofahrzeugs.",
+    "text_ar": "ما الفائدة التي توفرها خاصية الاسترجاع بالمركبة الكهربائية؟",
+    "options_ar": [
+      "- على زيادة المدى",
+      "- على الحفاظ على فرملة التشغيل",
+      "- على استرجاع الطاقة من عملية الفرملة"
+    ],
+    "correctAnswers_ar": [
+      "- على زيادة المدى",
+      "- على الحفاظ على فرملة التشغيل",
+      "- على استرجاع الطاقة من عملية الفرملة"
+    ],
+    "explanation_ar": "التعافي يعني \"الانتعاش\". تمامًا كما تم تحويل الطاقة الكهربائية إلى طاقة حركية ، فإن الكبح يحول الطاقة الحركية مرة أخرى إلى طاقة كهربائية ، والتي يتم إعادتها بعد ذلك إلى البطارية. هذا يزيد من مدى السيارة الكهربائية."
+  },
+  {
+    "id": "2.5.01-129",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your car is equipped with an automatic start-stop system. What is the environmental protection benefit from using this vehicle system?",
+    "options": [
+      "- fuel consumption",
+      "- noise pollution",
+      "- tyre wear"
+    ],
+    "correctAnswers": [
+      "- fuel consumption",
+      "- noise pollution"
+    ],
+    "explanation": "The automatic start-stop system automatically switches off the engine when you come to a standstill and restarts it as soon as you press one of the pedals. \nBy switching off the engine, for example at traffic lights, the automatic start-stop system can reduce noise pollution and also save up to 15% fuel.",
+    "text_de": "Ihr Pkw ist mit einer Start-Stopp-Automatik ausgerüstet. Welchen Vorteil bietet die Nutzung dieses Fahrzeugsystems für den Umweltschutz?",
+    "options_de": [
+      "- den Kraftstoffverbrauch",
+      "- die Lärmbelastung",
+      "- den Reifenabrieb"
+    ],
+    "correctAnswers_de": [
+      "- den Kraftstoffverbrauch",
+      "- die Lärmbelastung"
+    ],
+    "explanation_de": "Die Start-Stopp-Automatik schaltet selbstständig den Motor ab, wenn du zum Stehen kommst und startet ihn wieder, sobald du eines der Pedale betätigst. \nDurch das Abschalten des Motors, etwa an Ampeln, kann durch die Start-Stopp-Automatik die Lärmbelastung reduziert werden und außerdem kann bis zu 15% Kraftstoff eingespart werden.",
+    "text_ar": "سيارة الركوب الخاصة بك مزودة بتجهيزة أوتوماتية للتشغيل والإيقاف. ما الفائدة التي يقدمها استخدام هذا النظام بالمركبات في حماية البيئة؟",
+    "options_ar": [
+      "- من استهلاك الوقود",
+      "- من التلوث الضوضائي",
+      "- من تآكل الإطارات"
+    ],
+    "correctAnswers_ar": [
+      "- من استهلاك الوقود",
+      "- من التلوث الضوضائي"
+    ],
+    "explanation_ar": "تقوم شركة التشغيل التلقائية التلقائية بتشغيل المحرك بشكل مستقل عندما تأتي للوقوف وتبدأ مرة أخرى بمجرد الضغط على إحدى الدواسات.\nعن طريق إيقاف تشغيل المحرك ، على سبيل المثال في إشارات المرور ، يمكن تقليل تلوث الضوضاء عن طريق النظام الأوتوماتيكي التلقائي للبدء ، ويمكن أيضًا حفظ الوقود الذي يصل إلى 15 ٪."
+  },
+  {
+    "id": "2.5.01-130",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a car with a plug-in hybrid drive system. How can you optimise fuel consumption?",
+    "options": [
+      "I regularly charge the battery using the mains supply",
+      "I use the electric drive through my driving style",
+      "I only use the recuperation to charge the battery"
+    ],
+    "correctAnswers": [
+      "I regularly charge the battery using the mains supply",
+      "I use the electric drive through my driving style"
+    ],
+    "explanation": "By driving proactively - with gentle acceleration and timely braking - you can reduce your vehicle's fuel consumption. The electric motor is often used in this driving style. \nYou can also reduce fuel consumption by regularly charging the battery of your plug-in hybrid on the power grid or minimize it by driving purely electrically.",
+    "text_de": "Sie fahren einen Pkw mit der Antriebsart Plug-in-Hybrid. Wie können Sie den Kraftstoffverbrauch optimieren?",
+    "options_de": [
+      "Ich lade die Batterie regelmäßig am Stromnetz auf",
+      "Ich nutze durch meine Fahrweise den elektrischen Antrieb",
+      "Ich nutze ausschließlich die Rekuperation zum Aufladen der Batterie"
+    ],
+    "correctAnswers_de": [
+      "Ich lade die Batterie regelmäßig am Stromnetz auf",
+      "Ich nutze durch meine Fahrweise den elektrischen Antrieb"
+    ],
+    "explanation_de": "Durch eine vorausschauende Fahrweise – mit sanftem Beschleunigen und rechtzeitigem Abbremsen – kannst du den Kraftstoffverbrauch deines Fahrzeugs reduzieren. Bei dieser Fahrweise kommt häufig der Elektromotor zum Einsatz. \nEbenso reduzierst du durch das regelmäßige Aufladen der Batterie deines Plug-in-Hybrids am Stromnetz, den Kraftstoffverbrauch oder minimierst ihn durch rein elektrisches Fahren.",
+    "text_ar": "أنت تقود سيارة ذات نوع محرك هجين قابل للشحن الخارجي. كيف يمكنك تحسين استهلاك الوقود؟",
+    "options_ar": [
+      "أشحن البطارية بانتظام من شبكة كهربائية",
+      "أستخدم المحرك الكهربائي من خلال أسلوب قيادتي",
+      "أستخدم عملية الاسترداد فقط لشحن البطاريات"
+    ],
+    "correctAnswers_ar": [
+      "أشحن البطارية بانتظام من شبكة كهربائية",
+      "أستخدم المحرك الكهربائي من خلال أسلوب قيادتي"
+    ],
+    "explanation_ar": "من خلال القيادة الاستباقية - مع التسارع اللطيف والفرملة في الوقت المناسب - يمكنك تقليل استهلاك الوقود في سيارتك. غالبًا ما يستخدم المحرك الكهربائي في أسلوب القيادة هذا. \nيمكنك أيضًا تقليل استهلاك الوقود عن طريق شحن بطارية سيارتك الهجينة بشكل منتظم على شبكة الطاقة أو تقليلها من خلال القيادة كهربائيًا بحتًا."
+  },
+  {
+    "id": "2.5.01-202",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you avoid unnecessary noise?",
+    "options": [
+      "By replacing worn sideboard hinges or fastenings",
+      "Through correct stowing or use of chains",
+      "By greatly increasing the tyre pressure of an empty vehicle"
+    ],
+    "correctAnswers": [
+      "By replacing worn sideboard hinges or fastenings",
+      "Through correct stowing or use of chains"
+    ],
+    "explanation": "Unnecessary noise you avoid by properly storing or use of the tension chains and by the renewing of knocked-out tailgate hinges or closures as they can rattle loudly.",
+    "text_de": "Wodurch können Sie unnötigen Lärm vermeiden?",
+    "options_de": [
+      "Durch Erneuern ausgeschlagener Bordwandscharniere oder -verschlüsse",
+      "Durch sachgemäßes Verstauen oder Benutzen der Spannketten",
+      "Durch starkes Erhöhen des Reifendrucks bei leerem Fahrzeug"
+    ],
+    "correctAnswers_de": [
+      "Durch Erneuern ausgeschlagener Bordwandscharniere oder -verschlüsse",
+      "Durch sachgemäßes Verstauen oder Benutzen der Spannketten"
+    ],
+    "explanation_de": "Unnötigen Lärm vermeidest du, durch sachgemäßes Verstauen oder Benutzen der Spannketten und durch das Erneuern ausgeschlagener Bordwandscharniere oder -verschlüsse da diese laut klappern können.",
+    "text_ar": "كيف يمكنك تفادي نشوء الضجيج الغير ضروري؟",
+    "options_ar": [
+      "من خلال تجديد مفاصل جدران هيكل السيارة المهترئة أوالأقفال المهترئة",
+      "من خلال وضع وتخزين سلاسل الشد بالشكل المناسب",
+      "من خلال الزيادة الكبيرة لضغط الهواء في الإطارات عندما تكون السيارة خالية"
+    ],
+    "correctAnswers_ar": [
+      "من خلال تجديد مفاصل جدران هيكل السيارة المهترئة أوالأقفال المهترئة",
+      "من خلال وضع وتخزين سلاسل الشد بالشكل المناسب"
+    ],
+    "explanation_ar": "الضوضاء غير ضرورية على تجنب عن طريق تخزين أو استخدام سلاسل التوتر بشكل صحيح ومن تجديد طرقت الباب الخلفي المغادرة يتوقف أو الإغلاق لأنها يمكن حشرجة الموت بصوت عال. - Unnecessary noise you avoid by properly storing or use of the tension chains and by the renewing of knocked-out tailgate hinges or closures as they can rattle loudly. - Unnötigen Lärm vermeidest du, durch sachgemäßes Verstauen oder Benutzen der Spannketten und durch das Erneuern ausgeschlagener Bordwandscharniere oder -verschlüsse da diese laut klappern können."
+  },
+  {
+    "id": "2.5.01-203",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "L",
+      "T",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can cause noise pollution?",
+    "options": [
+      "Loose chains",
+      "Loose or worn sideboard hinges",
+      "Unsecured load"
+    ],
+    "correctAnswers": [
+      "Loose chains",
+      "Loose or worn sideboard hinges",
+      "Unsecured load"
+    ],
+    "explanation": "3 answers are correct. Loose or worn out tailgate hinges and unsecured load, but also loose tension chains.",
+    "text_de": "Was kann Lärmbelästigungen verursachen?",
+    "options_de": [
+      "Lockere Spannketten",
+      "Lockere oder ausgeschlagene Bordwandscharniere",
+      "Nicht befestigte Ladung"
+    ],
+    "correctAnswers_de": [
+      "Lockere Spannketten",
+      "Lockere oder ausgeschlagene Bordwandscharniere",
+      "Nicht befestigte Ladung"
+    ],
+    "explanation_de": "3 Antworten sind richtig. Lockere oder ausgeschlagene Bordwandscharniere & nicht befestigte Ladung, aber auch lockere Spannketten.",
+    "text_ar": "ما الذي يمكن أن يسبب الإزعاج الضوضائي؟",
+    "options_ar": [
+      "سلاسل شد مخلخلة",
+      "مفاصل جدران هيكل السيارة المخلخلة أو المهترئة",
+      "الحمولة الغير مثبتة"
+    ],
+    "correctAnswers_ar": [
+      "سلاسل شد مخلخلة",
+      "مفاصل جدران هيكل السيارة المخلخلة أو المهترئة",
+      "الحمولة الغير مثبتة"
+    ],
+    "explanation_ar": "3 إجابات صحيحة. فضفاضة أو تهالك الباب الخلفي يتوقف والحمل غير مضمونة، ولكن أيضا سلاسل التوتر فضفاضة. - 3 answers are correct. Loose or worn out tailgate hinges and unsecured load, but also loose tension chains. - 3 Antworten sind richtig. Lockere oder ausgeschlagene Bordwandscharniere & nicht befestigte Ladung, aber auch lockere Spannketten."
+  },
+  {
+    "id": "2.5.01-204",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "T",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you avoid noise in built-up areas, in particular with empty vehicles?",
+    "options": [
+      "By adapting your speed, particularly on a bad road surface",
+      "By driving at high speed in a low gear",
+      "By changing gear frequently with double-clutching"
+    ],
+    "correctAnswers": [
+      "By adapting your speed, particularly on a bad road surface"
+    ],
+    "explanation": "In town you can avoid particularly poor road with your empty vehicle noise by inappropriate speed.",
+    "text_de": "Wodurch können Sie innerorts besonders bei leeren Fahrzeugen Lärm vermindern?",
+    "options_de": [
+      "Durch angepasste Geschwindigkeit besonders auf schlechter Fahrbahn",
+      "Durch Fahren mit hoher Drehzahl in einem niedrigen Gang",
+      "Durch Schalten mit viel Zwischengas"
+    ],
+    "correctAnswers_de": [
+      "Durch angepasste Geschwindigkeit besonders auf schlechter Fahrbahn"
+    ],
+    "explanation_de": "Innerorts kannst du mit deinem leeren Fahrzeug Lärm durch angepasste Geschwindigkeit besonders auf schlechter Fahrbahn vermeiden.",
+    "text_ar": "كيف يمكنك تخفيف الضجيج في المناطق السكنية وخاصة عندما تكون السيارة فارغة؟",
+    "options_ar": [
+      "من خلال ضبط السرعة وخاصة في الطرق السيئة",
+      "من خلال القيادة باستخدام سرعة كبيرة لدوران المحرك مع وضعية منخفضة لناقل الحركة",
+      "من خلال تغيير وضعية ناقل الحركة مع الضغط على دواسة الوقود بقوة بين عمليات التغيير"
+    ],
+    "correctAnswers_ar": [
+      "من خلال ضبط السرعة وخاصة في الطرق السيئة"
+    ],
+    "explanation_ar": "في بلدة يمكنك تجنب رداءة الطرق وخاصة فيما الخاص ضجيج السيارة فارغة من سرعة غير لائقة. - In town you can avoid particularly poor road with your empty vehicle noise by inappropriate speed. - Innerorts kannst du mit deinem leeren Fahrzeug Lärm durch angepasste Geschwindigkeit besonders auf schlechter Fahrbahn vermeiden."
+  },
+  {
+    "id": "2.5.01-205",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.5.01-205.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.5.01-205.png"
+    ],
+    "videoUrls": [],
+    "text": "Which motor vehicles are allowed to use a road with this sign?",
+    "options": [
+      "Any lorry with a corresponding emissions sticker",
+      "Any bus with a corresponding emissions sticker",
+      "Any car"
+    ],
+    "correctAnswers": [
+      "Any lorry with a corresponding emissions sticker",
+      "Any bus with a corresponding emissions sticker"
+    ],
+    "explanation": "This road leads in an environmental zone. All buses with a corresponding emissions sticker and all trucks with a corresponding sticker are allowed to drive here. Not all cars have this plaque, so are \"all car\" wrong.",
+    "text_de": "Welche Kraftfahrzeuge dürfen eine so beschilderte Straße befahren?",
+    "options_de": [
+      "Alle Lkws mit einer entsprechenden Feinstaub-Plakette",
+      "Alle Busse mit einer entsprechenden Feinstaub-Plakette",
+      "Alle Pkws"
+    ],
+    "correctAnswers_de": [
+      "Alle Lkws mit einer entsprechenden Feinstaub-Plakette",
+      "Alle Busse mit einer entsprechenden Feinstaub-Plakette"
+    ],
+    "explanation_de": "Diese Straße führt in eine Umweltzone. Alle Busse mit einer entsprechenden Feinstaub-Plakette und alle Lkw mit einer entsprechenden Plakette dürfen hier fahren. Nicht alle Pkw haben diese Plakette, deswegen sind \"Alle Pkw\" falsch.",
+    "text_ar": "ما المركبات التي يسمح لها بالسير على الشوارع بهذه اللافتات؟",
+    "options_ar": [
+      "كل الشاحنات المزودة بإشارة الدخان العادم المناسبة",
+      "كل الحافلات المزودة بإشارة الدخان العادم المناسبة",
+      "كل السيارات"
+    ],
+    "correctAnswers_ar": [
+      "كل الشاحنات المزودة بإشارة الدخان العادم المناسبة",
+      "كل الحافلات المزودة بإشارة الدخان العادم المناسبة"
+    ],
+    "explanation_ar": "هذا الطريق يؤدي في منطقة البيئية. يسمح لجميع الحافلات مع ملصقا الانبعاثات المقابلة وجميع الشاحنات مع ملصقا المقابلة لدفع هنا. ليس كل السيارات لديها هذه اللوحة، لذلك هي \"كل سيارة\" خاطئة. - This road leads in an environmental zone. All buses with a corresponding emissions sticker and all trucks with a corresponding sticker are allowed to drive here. Not all cars have this plaque, so are \"all car\" wrong. - Diese Straße führt in eine Umweltzone. Alle Busse mit einer entsprechenden Feinstaub-Plakette und alle Lkw mit einer entsprechenden Plakette dürfen hier fahren. Nicht alle Pkw haben diese Plakette, deswegen sind \"Alle Pkw\" falsch."
+  },
+  {
+    "id": "2.5.01-206",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "T",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you avoid creating noise?",
+    "options": [
+      "- filling empty compressed air tanks from a stationary facility, if possible",
+      "- replacing worn-out side latches",
+      "- allowing the engine to idle during longer waiting times"
+    ],
+    "correctAnswers": [
+      "- filling empty compressed air tanks from a stationary facility, if possible",
+      "- replacing worn-out side latches"
+    ],
+    "explanation": "Noise you can prevent this by you as possible befüllst empty compressed air tanks from a stationary plant and if you exchange worn out lift closures.",
+    "text_de": "Wie können Sie Lärm vermindern?",
+    "options_de": [
+      "- leere Druckluftbehälter möglichst aus einer stationären Anlage befülle",
+      "- ausgeschlagene Bordwandverschlüsse austausche",
+      "- den Motor während längerer Wartezeiten laufen lasse"
+    ],
+    "correctAnswers_de": [
+      "- leere Druckluftbehälter möglichst aus einer stationären Anlage befülle",
+      "- ausgeschlagene Bordwandverschlüsse austausche"
+    ],
+    "explanation_de": "Lärm kannst du verhindern, indem du leere Druckluftbehälter möglichst aus einer stationären Anlage befüllst und wenn du ausgeschlagene Bordwandverschlüsse austauschst.",
+    "text_ar": "كيف يمكنك التقليل من الضجيح؟",
+    "options_ar": [
+      "- بملئ خزان ضغط الهواء الفارغ من جهاز ثابت إن أمكن",
+      "- بتبديل الأقفال المهترئة لجدران هيكل المركبة",
+      "- بترك المحرك يعمل خلال الانتظار لمدة طويلة"
+    ],
+    "correctAnswers_ar": [
+      "- بملئ خزان ضغط الهواء الفارغ من جهاز ثابت إن أمكن",
+      "- بتبديل الأقفال المهترئة لجدران هيكل المركبة"
+    ],
+    "explanation_ar": "الضوضاء يمكنك منع هذا من قبلك ممكن befüllst تفريغ صهاريج الهواء المضغوط من محطة ثابتة، وإذا كنت بتبادل البالية إغلاق المصعد. - Noise you can prevent this by you as possible befüllst empty compressed air tanks from a stationary plant and if you exchange worn out lift closures. - Lärm kannst du verhindern, indem du leere Druckluftbehälter möglichst aus einer stationären Anlage befüllst und wenn du ausgeschlagene Bordwandverschlüsse austauschst."
+  },
+  {
+    "id": "2.5.01-207",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When planning your journeys, how can you make them environmentally-friendlier?",
+    "options": [
+      "- combining several destinations into one single trip",
+      "- forming car pools with other vehicle users",
+      "- planning to use public transport instead of my own vehicle"
+    ],
+    "correctAnswers": [
+      "- combining several destinations into one single trip",
+      "- forming car pools with other vehicle users",
+      "- planning to use public transport instead of my own vehicle"
+    ],
+    "explanation": "For the sake of the environment, motorists should refrain from all trips that are not absolutely necessary. Therefore, plan your trips well and make carpools as often as possible to avoid unnecessary trips. Another positive contribution to active environmental protection is the use of public transport.",
+    "text_de": "Wie können Sie bereits bei der Planung Ihrer Fahrten zum Umweltschutz beitragen?",
+    "options_de": [
+      "- mehrere Fahrziele in einer Fahrt zusammenlege",
+      "- Fahrgemeinschaften mit anderen Fahrzeugnutzern bilde",
+      "- plane, öffentliche Verkehrsmittel statt des eigenen Fahrzeugs zu nutzen"
+    ],
+    "correctAnswers_de": [
+      "- mehrere Fahrziele in einer Fahrt zusammenlege",
+      "- Fahrgemeinschaften mit anderen Fahrzeugnutzern bilde",
+      "- plane, öffentliche Verkehrsmittel statt des eigenen Fahrzeugs zu nutzen"
+    ],
+    "explanation_de": "Der Umwelt zuliebe sollten Kfz-FahrerInnen auf alle Fahrten verzichten, die nicht unbedingt notwendig sind. Planen Sie Ihre Fahrten deshalb gut und bilden Sie so oft wie möglich Fahrgemeinschaften, da hierdurch unnötige Fahrten vermieden werden. Ein positiver Beitrag zum aktiven Umweltschutz ist ferner die Nutzung von öffentlichen Verkehrsmitteln.",
+    "text_ar": "كيف يمكنك المساهمة في الحفاظ على البيئة بدءاً من وضع خطة السفر؟",
+    "options_ar": [
+      "- بجمع عدة أهداف في رحلة واحدة",
+      "- بتشكيل جماعة للسفر المشترك",
+      "- بالتخطيط لاستخدام وسائل النقل العامة بدل استخدام مركبتي"
+    ],
+    "correctAnswers_ar": [
+      "- بجمع عدة أهداف في رحلة واحدة",
+      "- بتشكيل جماعة للسفر المشترك",
+      "- بالتخطيط لاستخدام وسائل النقل العامة بدل استخدام مركبتي"
+    ],
+    "explanation_ar": "من أجل الحفاظ على البيئة يجب على قائدي المركبات الاستغناء عن كافة الرحلات غير الضرورية. ولذلك قم بتخطيط رحلاتك بشكل جيد وحاول تشكيل مجموعة مشتركة في الرحلة، بهدف الاستغناء عن الرحلات غير الضرورية. والأمر الأكثر إيجابية للحفاظ على البيئة هو زيادة استخدام المواصلات العامة."
+  },
+  {
+    "id": "2.5.01-208",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How do you drive down a descending gradient safely?",
+    "options": [
+      "- select a gear in which I am not required to brake a great deal",
+      "- drive in neutral",
+      "- switch the ignition off"
+    ],
+    "correctAnswers": [
+      "- select a gear in which I am not required to brake a great deal"
+    ],
+    "explanation": "On a down grade, use the engine brake by shifting down to a lower gear. This relieves the service brakes. Under no circumstances change to idle! Because idling puts the engine brake out of action, thus the service brakes could overheat. In addition, the brake booster cannot work when the ignition is switched off. This considerably lengthens the braking distance.",
+    "text_de": "Wie durchfahren Sie sicher eine Gefällestrecke?",
+    "options_de": [
+      "- in einen Gang, in dem ich wenig bremsen muss",
+      "- in den Leerlauf",
+      "- die Zündung aus"
+    ],
+    "correctAnswers_de": [
+      "- in einen Gang, in dem ich wenig bremsen muss"
+    ],
+    "explanation_de": "Nutzen Sie auf einer Gefällestrecke die Motorbremse durch das Zurückschalten auf einen niedrigeren Gang. Das entlastet die Betriebsbremsen. Schalten Sie unter keinen Umständen in den Leerlauf! Denn Leerlauf setzt die Motorbremse außer Kraft, die Betriebsbremsen könnten überhitzen. Zudem kann der Bremskraftverstärker bei ausgeschalteter Zündung nicht arbeiten. Dies verlängert den Bremsweg erheblich.",
+    "text_ar": "كيف تمر بسلام على طريق منحدر؟",
+    "options_ar": [
+      "- أضع ناقل الحركة في وضعية لا أحتاج فيها إلى الفرملة كثيراً",
+      "- أضع ناقل الحركة في وضعية اللاحمل",
+      "- أطفئ الإشعال"
+    ],
+    "correctAnswers_ar": [
+      "- أضع ناقل الحركة في وضعية لا أحتاج فيها إلى الفرملة كثيراً"
+    ],
+    "explanation_ar": "عند وجودك في طريق منحدر استخدم مكبح المحرك من خلال التعشيق العكسي إلى سرعة أقل، مما يقلل الحمل على مكبح التشغيل. لا تقم بالكبح أبدا أثناء الدوران الحر! لأن الدوران الحر يجعل مكبح المحرك خارج التشغيل، مما يزيد سخونة مكبح التشغيل. كما أن معزز قوة الكبح قد لا يعمل عند إطفاء الإشعال، مما يزيد مسافة الكبح بشكل كبير."
+  },
+  {
+    "id": "2.5.01-209",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What motor vehicles are permitted to enter an environment zone without a fine-particle badge?",
+    "options": [
+      "All two and three-wheeled motor vehicles",
+      "All agricultural and forestry tractors",
+      "All motor vehicles with a catalytic converter"
+    ],
+    "correctAnswers": [
+      "All two and three-wheeled motor vehicles",
+      "All agricultural and forestry tractors"
+    ],
+    "explanation": "All two- and three-wheeled motor vehicles and agricultural and forestry tractors may enter an environmental zone without the carbon emission sticker. They are exempt from the restrictions of the environmental zone. The installation of a catalytic converter does not exempt you as a car driver from the obligation to obtain an environmental badge.",
+    "text_de": "Welche Kraftfahrzeuge dürfen ohne Feinstaub-Plakette in eine Umweltzone einfahren?",
+    "options_de": [
+      "Alle zwei- und dreirädrigen Kraftfahrzeuge",
+      "Alle land- und forstwirtschaftlichen Zugmaschinen",
+      "Alle Kraftfahrzeuge mit Katalysator"
+    ],
+    "correctAnswers_de": [
+      "Alle zwei- und dreirädrigen Kraftfahrzeuge",
+      "Alle land- und forstwirtschaftlichen Zugmaschinen"
+    ],
+    "explanation_de": "In eine Umweltzone dürfen ohne Feinstaub-Plakette alle zwei- und dreirädrigen Kraftfahrzeuge und land- und forstwirtschaftliche Zugmaschinen einfahren. Sie sind von den Beschränkungen der Umweltzone befreit. Der Einbau eines Katalysators befreit Sie als Kfz-HalterIn nicht von der Umweltplaketten-Pflicht.",
+    "text_ar": "ما هي المركبات التي يُسمح بقيادتها في منطقة بيئية دون وجود لوحة الدخان العادم عليها؟",
+    "options_ar": [
+      "جميع المركبات ذات العجلتين أو ثلاث عجلات",
+      "جميع القاطرات الزراعية والحراجية",
+      "جميع المركبات ذات المحول الحفزي"
+    ],
+    "correctAnswers_ar": [
+      "جميع المركبات ذات العجلتين أو ثلاث عجلات",
+      "جميع القاطرات الزراعية والحراجية"
+    ],
+    "explanation_ar": "في المنطقة البيئية يُسمح بسير المركبات التي تسير على عجلتين أو ثلاث دون وجود ملصق الغبار الناعم وأيضا قطارات جر مركبات الزراعة والغابات. أنت الآن خارج قيود المنطقة البيئية. كما أن أجهزة تنقية العادم لا تجعلك خارج نطاق تنفيذ ملصق البيئة."
+  },
+  {
+    "id": "2.5.01-210",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What manufacturer specifications will allow you to know if your motor vehicle is environmentally-friendly?",
+    "options": [
+      "- about the fuel consumption",
+      "- about the efficiency category",
+      "- about the emissions class"
+    ],
+    "correctAnswers": [
+      "- about the fuel consumption",
+      "- about the efficiency category",
+      "- about the emissions class"
+    ],
+    "explanation": "The emission class provides information about the emission of pollutants. The emission classes defined by the standard and/or the law subdivide products that emit exhaust emissions or interference signals. In the automotive sector, moreover, the following applies: The lower the fuel consumption, the higher the efficiency class and thus the environmental friendliness of the vehicle.",
+    "text_de": "An welchen Herstellerangaben können Sie erkennen, ob Ihr Kraftfahrzeug umweltfreundlich ist?",
+    "options_de": [
+      "- zum Kraftstoffverbrauch",
+      "- zur Effizienzklasse",
+      "- zur Emissionsklasse"
+    ],
+    "correctAnswers_de": [
+      "- zum Kraftstoffverbrauch",
+      "- zur Effizienzklasse",
+      "- zur Emissionsklasse"
+    ],
+    "explanation_de": "Die Emissionsklasse gibt Auskunft über den Ausstoß von Schadstoffen. Die per Norm und/oder Gesetz festgelegten Emissionsklassen unterteilen Produkte, die Schadstoffe oder Störsignale emittieren. Im Kfz-Bereich gilt zudem: Je niedriger der Kraftstoffverbrauch ist, desto höher ist die Effizienzklasse und somit die Umweltfreundlichkeit des Fahrzeuges.",
+    "text_ar": "ما هي بيانات المنتج التي يمكنك أن تعرف من خلالها فيما إن كانت مركبتك صديقة للبيئة؟",
+    "options_ar": [
+      "- استهلاك الوقود",
+      "- فئة الفاعلية",
+      "- فئة التلوث (فئة الانبعاث)"
+    ],
+    "correctAnswers_ar": [
+      "- استهلاك الوقود",
+      "- فئة الفاعلية",
+      "- فئة التلوث (فئة الانبعاث)"
+    ],
+    "explanation_ar": "تعطينا فئة الانبعاث مؤشرا عن انبعاث المواد الضارة. فئة الانبعاث المحددة طبقا لمعيار و/أو قانون تقسم المنتجات التي تُصدر مواد ضارة أو إشارات مزعجة. علاوة على ذلك يسري الآتي في المركبات: كلما كان استهلاك الوقود أقل تكون فئة الكفاءة والحفاظ على البيئة بالسيارة أعلى."
+  },
+  {
+    "id": "2.5.01-211",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why are short journeys performed with a cold engine especially damaging to the environment?",
+    "options": [
+      "- more fuel is consumed",
+      "- the level of material wear is higher",
+      "- the vehicle's battery will be over-charged"
+    ],
+    "correctAnswers": [
+      "- more fuel is consumed",
+      "- the level of material wear is higher"
+    ],
+    "explanation": "Short trips with a cold engine usually consume more fuel than driving with a motor in operating temperature. That's why they are particularly harmful to the environment. In addition, the friction is greater in short-distance driving with a cold engine. This leads to a higher material wear.",
+    "text_de": "Warum sind Kurzstreckenfahrten mit kaltem Motor besonders umweltschädlich?",
+    "options_de": [
+      "- mehr Kraftstoff verbraucht wird",
+      "- der Materialverschleiß größer ist",
+      "- die Fahrzeugbatterie überladen wird"
+    ],
+    "correctAnswers_de": [
+      "- mehr Kraftstoff verbraucht wird",
+      "- der Materialverschleiß größer ist"
+    ],
+    "explanation_de": "Kurzstreckenfahrten mit kaltem Motor verbrauchen in der Regel mehr Kraftstoff als Fahrten mit einem Motor auf Betriebstemperatur. Deswegen sind sie besonders umweltschädlich. Zudem ist die Reibung bei Kurzstreckenfahrten mit kaltem Motor größer. Dies führt zu einem höheren Materialverschleiß.",
+    "text_ar": "لماذا تعد القيادة لمسافات قصيرة بمحرك بارد مضرة بالبيئة بشكل خاص؟",
+    "options_ar": [
+      "- تستهلك المزيد من الوقود",
+      "- تزيد من اهتراء المعدات",
+      "- تزيد من شحن البطارية أكثر مما يجب"
+    ],
+    "correctAnswers_ar": [
+      "- تستهلك المزيد من الوقود",
+      "- تزيد من اهتراء المعدات"
+    ],
+    "explanation_ar": "الرحلات القصيرة بينما المحرك بارد تستهلك قدرا أكبر من الوقود عن الرحلات بينما المحرك في درجة حرارة التشغيل. وبذلك تكون ضارة للبيئة. وكذلك يكون الاحتكاك في الرحلات القصيرة بينما المحرك بارد أكبر، مما يؤدي إلى تآكل أعلى للأجزاء."
+  },
+  {
+    "id": "2.5.01-212",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What causes avoidable noise?",
+    "options": [
+      "By sounding the horn as a greeting",
+      "By firmly slamming doors shut",
+      "By driving with a roof-rack"
+    ],
+    "correctAnswers": [
+      "By sounding the horn as a greeting",
+      "By firmly slamming doors shut"
+    ],
+    "explanation": "All noise disturbances arising during normal operation of a vehicle are considered unavoidable. As a car driver, you should avoid any excess noise, for example, honking as a greeting or closing the doors very loudly. A roof rack will not cause you any avoidable noise.",
+    "text_de": "Wodurch entsteht vermeidbarer Lärm?",
+    "options_de": [
+      "Durch Hupen zur Begrüßung",
+      "Durch heftiges Zuschlagen von Türen",
+      "Durch Fahren mit einem Dachgepäckträger"
+    ],
+    "correctAnswers_de": [
+      "Durch Hupen zur Begrüßung",
+      "Durch heftiges Zuschlagen von Türen"
+    ],
+    "explanation_de": "Alle bei normalem Betrieb eines Fahrzeugs entstehenden Lärmbelästigungen gelten als unvermeidbar. Als Kfz-FahrerIn sollten Sie darüber hinausgehenden Lärm, der beispielsweise durch das Hupen zur Begrüßung oder durch das heftige Zuschlagen der Türen erzeugt wird, unbedingt vermeiden. Durch einen Dachgepäckträger verursachen Sie keinen vermeidbaren Lärm.",
+    "text_ar": "كيف ينشأ الضجيج الذي يمكن تفاديه؟",
+    "options_ar": [
+      "من خلال استخدام البوق للتحية",
+      "من خلال إغلاق الأبواب بشدة",
+      "من خلال القيادة بوجود حمالة سقفية للأمتعة"
+    ],
+    "correctAnswers_ar": [
+      "من خلال استخدام البوق للتحية",
+      "من خلال إغلاق الأبواب بشدة"
+    ],
+    "explanation_ar": "كافة أنواع الضوضاء العادية التي تنشأ في المركبة لا يمكن تجنبها. وكقائد مركبة يجب عليك تجنب أنواع الضوضاء الأخرى مثل استخدام آلة التنبيه للتحية أو قفل الأبواب بعنف. أما حامل الأمتعة المثبت بالسقف فلا يصدر عنه ضوضاء لا يمكن تجنبها."
+  },
+  {
+    "id": "2.5.01-213",
+    "categoryId": "2.5.01",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D",
+      "C1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How does the eco-roll mode in commercial vehicles contribute to the reduction of fuel consumption?",
+    "options": [
+      "- vehicle's kinetic energy is utilised to its maximum",
+      "- engine braking effect is increased",
+      "- vehicle's roll phase is reduced"
+    ],
+    "correctAnswers": [
+      "- vehicle's kinetic energy is utilised to its maximum"
+    ],
+    "explanation": "Because the kinetic energy of the vehicle is maximally utilized in eco-roll mode is the right answer. This has to do with the automatic neutral position of the transmission. The rolling phase will not be shortened and the engine braking effect is not increased.",
+    "text_de": "Warum trägt der Eco-Roll-Modus bei Nutzfahrzeugen zur Reduzierung des Kraftstoffverbrauchs bei?",
+    "options_de": [
+      "- Bewegungsenergie des Fahrzeugs maximal ausgenutzt wird",
+      "- Motorbremswirkung erhöht wird",
+      "- Rollphase des Fahrzeugs verkürzt wird"
+    ],
+    "correctAnswers_de": [
+      "- Bewegungsenergie des Fahrzeugs maximal ausgenutzt wird"
+    ],
+    "explanation_de": "Weil im Eco-Roll-Modus die Bewegungsenergie des Fahrzeuges maximal ausgenutzt wird, ist die richtige Antwort. Dies hat mit der automatischen Neutralstellung des Getriebes zu tun. Die Rollphase wird nicht verkürzt und die Motorbremswirkung wird auch nicht erhöht.",
+    "text_ar": "لماذا يساهم وضع Eco-Roll في تخفيض استهلاك الوقود مع المركبات التجارية؟",
+    "options_ar": [
+      "- طاقة حركة السيارة مستهلكة بالحد الأقصى",
+      "- تأثير فرملة المحرك مرتفعة",
+      "- مرحلة دوران السيارة تقل"
+    ],
+    "correctAnswers_ar": [
+      "- طاقة حركة السيارة مستهلكة بالحد الأقصى"
+    ],
+    "explanation_ar": "لأن الاستفادة من الطاقة الحركية للسيارة الحد الأقصى في وضع التوفير لفة هو الجواب الصحيح. هذا له علاقة مع موقف محايد التلقائي للنقل. لن يتم تقصير المرحلة المتداول ولا يتم زيادة محرك الكبح تأثير. - Because the kinetic energy of the vehicle is maximally utilized in eco-roll mode is the right answer. This has to do with the automatic neutral position of the transmission. The rolling phase will not be shortened and the engine braking effect is not increased. - Weil im Eco-Roll-Modus die Bewegungsenergie des Fahrzeuges maximal ausgenutzt wird, ist die richtige Antwort. Dies hat mit der automatischen Neutralstellung des Getriebes zu tun. Die Rollphase wird nicht verkürzt und die Motorbremswirkung wird auch nicht erhöht."
+  }
+]

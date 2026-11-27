@@ -1,0 +1,1993 @@
+[
+  {
+    "id": "1.5.01-001",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you remember in the interests of environmental protection?",
+    "options": [
+      "To avoid running the engine unnecessarily when you are stationary",
+      "To avoid driving back and forth unnecessarily",
+      "To drive with high revolutions per minute too often"
+    ],
+    "correctAnswers": [
+      "To avoid running the engine unnecessarily when you are stationary",
+      "To avoid driving back and forth unnecessarily"
+    ],
+    "explanation": "In the interests of environmental protection, you as a car driver must pay attention to the following: 1. Avoid driving unnecessarily; 2. Operate the engine evenly at medium speed; 3. Shut off the engine during extended periods of idling - after about a minute. In general, running the engine at idle will result in faster engine wear and wastes energy. You should therefore warm the engine in medium speed range and possibly stay in this area. High engine speeds lead to increased fuel consumption and therefore pollute the environment.",
+    "text_de": "Worauf müssen Sie im Interesse der Umweltschonung achten?",
+    "options_de": [
+      "Längeres Laufenlassen des Motors im Stand vermeiden",
+      "Unnützes Hin- und Herfahren vermeiden",
+      "Häufig mit hoher Drehzahl fahren"
+    ],
+    "correctAnswers_de": [
+      "Längeres Laufenlassen des Motors im Stand vermeiden",
+      "Unnützes Hin- und Herfahren vermeiden"
+    ],
+    "explanation_de": "Im Interesse der Umweltschonung müssen Sie als Kfz-FahrerIn auf Folgendes achten: 1. Vermeiden Sie unnütze Fahrten; 2. Betreiben Sie den Motor gleichmäßig mit mittlerer Drehzahl; 3. Stellen Sie den Motor bei längerem Leerlauf - ab etwa einer Minute - ab. Generell gilt: Den Motor im Leerlauf warm laufen zu lassen, führt zu rascherem Verschleiß des Motors und vergeudet Energie. Sie sollten den Motor daher im mittleren Drehzahlbereich warm fahren und möglichst auch in diesem Bereich bleiben. Hohe Motordrehzahlen führen zu erhöhtem Kraftstoffverbrauch und belasten daher die Umwelt.",
+    "text_ar": "ما هي الأمور التي يجب عليك الانتباه إليها فيما يخص الحفاظ على البيئة؟",
+    "options_ar": [
+      "تجنب ترك المحرك مشغل لفترات طويلة",
+      "عدم الاكثار من استعمال السيارة دون داع لذلك",
+      "قيادة السيارة بسرعة دوران عالية للمحرك"
+    ],
+    "correctAnswers_ar": [
+      "تجنب ترك المحرك مشغل لفترات طويلة",
+      "عدم الاكثار من استعمال السيارة دون داع لذلك"
+    ],
+    "explanation_ar": "يرجى مراعاة التالي من أجل حماية البيئة: 1- تجنب القيام برحلات بلا جدوى، 2- قم بتشغيل المحرك بعدد لفات معتدل، 3- قم بإيقاف المحرك في حالة التوقف لفترة طويلة، أطول من دقيقة. وبشكل عام يسري الآتي: عند تشغيل المحرك لفترة طويلة دون التحرك بالمركبة، يؤدي ذلك إلى سرعة استنزاف المحرك واستهلاك الطاقة. يجب عليك بعد ذلك تشغيل المحرك في عدد لفات متوسط والحفاظ على ذلك بقدر الإمكان. فدوران المحرك بسرعة عالية يؤدي إلى استنزاف الوقود والإضرار بالبيئة."
+  },
+  {
+    "id": "1.5.01-003",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must be regularly serviced to prevent high fuel consumption and excessive pollutant emission?",
+    "options": [
+      "Engine air filter",
+      "Carburettor or fuel-injection system",
+      "Ignition system"
+    ],
+    "correctAnswers": [
+      "Engine air filter",
+      "Carburettor or fuel-injection system",
+      "Ignition system"
+    ],
+    "explanation": "The fuel consumption of a vehicle should be as low as possible. As a car driver, you should therefore regularly check and maintain all the components of your vehicle that are important for fuel consumption. These are, for example, the ignition and injection system and the engine air filter and the carburetor.",
+    "text_de": "Was muss regelmäßig gewartet werden, um zu hohen Kraftstoffverbrauch und übermäßigen Schadstoffausstoß zu vermeiden?",
+    "options_de": [
+      "Motor-Luftfilter",
+      "Vergaser oder Einspritzanlage",
+      "Zündanlage"
+    ],
+    "correctAnswers_de": [
+      "Motor-Luftfilter",
+      "Vergaser oder Einspritzanlage",
+      "Zündanlage"
+    ],
+    "explanation_de": "Der Kraftstoffverbrauch eines Fahrzeugs sollte so gering wie möglich sein. Als Kfz-FahrerIn sollten Sie deshalb alle Bauteile Ihres Kfz regelmäßig überprüfen und warten lassen, die für den Kraftstoffverbrauch von Bedeutung sind. Dies sind beispielsweise die Zünd- und Einspritzanlage sowie der Motor-Luftfilter und der Vergaser.",
+    "text_ar": "ما الذي يجب صيانته بشكل منتظم لتجنب الاستهلاك العالي للوقود وانبعاث الغازات الضارة؟",
+    "options_ar": [
+      "توفير مُرَشِّح هواء للمحرك",
+      "مُفَحِّم السيارة (الكاربوراتور) أو نظام حقن الوقود",
+      "منظومة الاشتعال"
+    ],
+    "correctAnswers_ar": [
+      "توفير مُرَشِّح هواء للمحرك",
+      "مُفَحِّم السيارة (الكاربوراتور) أو نظام حقن الوقود",
+      "منظومة الاشتعال"
+    ],
+    "explanation_ar": "يجب تقليل استهلاك الوقود بالمركبة بقدر الإمكان. لذلك يجب عليك كقائد للمركبة الحرص على فحص أجزاء المركبة التي تلعب دورًا مهما في استهلاك الوقود وكذلك صيانتها. وتلك الأجزاء على سبيل المثال هي نظام الإشعال ونظام الحقن ومرشح الهواء بالمحرك والمُكربن."
+  },
+  {
+    "id": "1.5.01-004",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What happens as a result of tyre pressures being well below the recommended levels?",
+    "options": [
+      "Fuel consumption increases",
+      "Tyre wear increases",
+      "Pollutant emission decreases"
+    ],
+    "correctAnswers": [
+      "Fuel consumption increases",
+      "Tyre wear increases"
+    ],
+    "explanation": "Too low air pressure in the tire as well leads to increased fuel consumption. The effort required to keep the tire running is significantly higher than when the tire pressure has been set correctly. This leads to higher wear on the tire, increased fuel consumption and harms the environment.",
+    "text_de": "Wie wirkt sich eine wesentliche Unterschreitung des empfohlenen Reifendrucks aus?",
+    "options_de": [
+      "Der Kraftstoffverbrauch nimmt zu",
+      "Der Reifenabrieb nimmt zu",
+      "Der Schadstoffausstoß nimmt ab"
+    ],
+    "correctAnswers_de": [
+      "Der Kraftstoffverbrauch nimmt zu",
+      "Der Reifenabrieb nimmt zu"
+    ],
+    "explanation_de": "Ein zu niedriger Luftdruck im Reifen führt zu stark steigendem Kraftstoffverbrauch. Der Kraftaufwand, der nötig ist, um den Reifen am Laufen zu halten, ist erheblich höher als bei korrekt eingestelltem Reifendruck. Dies führt zu höherem Verschleiß am Reifen sowie erhöhtem Kraftstoffverbrauch und schadet der Umwelt.",
+    "text_ar": "ماذا ينتج عن الانخفاض المهم لمستوى ضغط الإطارات الموصى به؟",
+    "options_ar": [
+      "يرتفع معدل استهلاك الوقود",
+      "يرتفع مستوى تآكل الإطارات",
+      "ينخفض مستوى انبعاث المواد الضارة"
+    ],
+    "correctAnswers_ar": [
+      "يرتفع معدل استهلاك الوقود",
+      "يرتفع مستوى تآكل الإطارات"
+    ],
+    "explanation_ar": "يؤدي انخفاض ضغط الهواء في الإطارات إلى زيادة استهلاك الوقود. فالجهد اللازم للحفاظ على دوران الإطارات يفوق بكثير الجهد الصحيح المحدد للإطارات. فذلك يؤدي إلى تآكل الإطارات بشكل سريع وزيادة استهلاك الوقود والإضرار بالبيئة."
+  },
+  {
+    "id": "1.5.01-005",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When should you switch off the engine to save fuel and reduce pollution?",
+    "options": [
+      "When you have to wait in a traffic jam for a long time",
+      "When you have to wait at level crossings or building sites",
+      "When you stop at a \"STOP\" sign"
+    ],
+    "correctAnswers": [
+      "When you have to wait in a traffic jam for a long time",
+      "When you have to wait at level crossings or building sites"
+    ],
+    "explanation": "In order to avoid unnecessary consumption of gasoline, the engine should be switched off in certain situations. These include, for example, moments in traffic jams or in front of level crossings. Although there is an increased consumption during starting, it is compensated again starting from a downtime of one minute. You should not turn off the engine at a stop sign.",
+    "text_de": "Wann sollten Sie den Motor abstellen, um Kraftstoff zu sparen und die Umweltbelastung zu vermindern?",
+    "options_de": [
+      "Wenn Sie in einem Verkehrsstau länger warten müssen",
+      "Wenn Sie vor Bahnübergängen oder Baustellen warten müssen",
+      "Wenn Sie bei einem „STOP“-Schild anhalten"
+    ],
+    "correctAnswers_de": [
+      "Wenn Sie in einem Verkehrsstau länger warten müssen",
+      "Wenn Sie vor Bahnübergängen oder Baustellen warten müssen"
+    ],
+    "explanation_de": "Um einen unnötigen Benzinverbrauch zu vermeiden, ist der Motor in gewissen Situationen abzustellen. Dazu gehören beispielsweise die Momente in Staus oder vor Bahnübergängen. Zwar ist ein erhöhter Verbrauch beim Anlassen gegeben, welcher jedoch ab einer Stillstandzeit von einer Minute wieder ausgeglichen ist. Ein Abstellen des Motors bei einem Stoppschild sollten Sie hingegen nicht machen.",
+    "text_ar": "متى يجب عليك إيقاف المحرك من أجل توفير الوقود وتجنب تلويث البيئة؟",
+    "options_ar": [
+      "عند طول مدة الانتظار خلال ازدحام مروري",
+      "عندما يجب عليك الانتظار أمام المزلقانات أو أمام مواقع العمل",
+      "عندما تتوقف أمام لافتة \"STOP\" (\"قف\")"
+    ],
+    "correctAnswers_ar": [
+      "عند طول مدة الانتظار خلال ازدحام مروري",
+      "عندما يجب عليك الانتظار أمام المزلقانات أو أمام مواقع العمل"
+    ],
+    "explanation_ar": "لتجنب استنزاف البنزين بلا داعٍ، يجب إيقاف المحرك في المواقف التي يمكن فيها القيام بذلك. على سبيل المثال لحظات الازدحام أو أمام المزلقانات. وعلى الرغم أن استمرار تشغيل المحرك يؤدي إلى استنزاف الوقود والذي تتم معادلته من خلال فترة توقف تزيد عن دقيقة، إلا أنه يجب تجنب إيقاف المحرك أمام علامة التوقف."
+  },
+  {
+    "id": "1.5.01-006",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your vehicle loses oil. How much drinking water can be polluted by a single drop of oil?",
+    "options": [
+      "600 litres",
+      "50 litres",
+      "1 litre"
+    ],
+    "correctAnswers": [
+      "600 litres"
+    ],
+    "explanation": "You should urgently avoid oil loss. Because even a single drop of oil can contaminate up to 600 liters of water and make it unfit for consumption.",
+    "text_de": "Ihr Kraftfahrzeug verliert etwas Öl. Wie viel Trinkwasser kann bereits durch einen Tropfen Öl ungenießbar werden?",
+    "options_de": [
+      "600 Liter",
+      "50 Liter",
+      "1 Liter"
+    ],
+    "correctAnswers_de": [
+      "600 Liter"
+    ],
+    "explanation_de": "Einen Ölverlust am Kraftfahrzeug sollten Sie dringend vermeiden. Denn bereits ein einziger Tropfen Öl kann bis zu 600 Liter Wasser verunreinigen und ungenießbar machen.",
+    "text_ar": "تسرب بعض الزيت من سيارتك. كم يبلغ مقدار المياه الصالحة للشرب التي قد ثلوثها قطرة واحدة من الزيت؟",
+    "options_ar": [
+      "600 لتر",
+      "50 لتر",
+      "لتر واحد"
+    ],
+    "correctAnswers_ar": [
+      "600 لتر"
+    ],
+    "explanation_ar": "يجب تجنب استنزاف الزيت بالسيارة. لأن نقطة الزيت الواحدة يمكنها إفساد حتى 600 لتر ماء وجعله غير صالح للاستخدام."
+  },
+  {
+    "id": "1.5.01-007",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you remember when refuelling?",
+    "options": [
+      "Do not breath in any fuel fumes",
+      "Do not refuel when the tank is full and the nozzle has switched off",
+      "Fill up to the brim if possible"
+    ],
+    "correctAnswers": [
+      "Do not breath in any fuel fumes",
+      "Do not refuel when the tank is full and the nozzle has switched off"
+    ],
+    "explanation": "Inhaling fuel vapors is harmful to your health. Therefore, make sure that the dispenser is being used correctly and pay attention to any defects when refueling. When the tank is full, the automatic system should be switched off. This prevents the overflow of gasoline or diesel. In addition, some air must remain in the tank for the fuel to expand.",
+    "text_de": "Was soll man beim Tanken beachten?",
+    "options_de": [
+      "Keine Kraftstoffdämpfe einatmen",
+      "Nicht nachtanken, wenn der Tank voll ist und die Zapfpistole abgeschaltet hat",
+      "Möglichst randvoll tanken"
+    ],
+    "correctAnswers_de": [
+      "Keine Kraftstoffdämpfe einatmen",
+      "Nicht nachtanken, wenn der Tank voll ist und die Zapfpistole abgeschaltet hat"
+    ],
+    "explanation_de": "Das Einatmen von Kraftstoffdämpfen ist gesundheitsschädlich. Achten Sie daher beim Tanken auf einen korrekten Gebrauch der Zapfsäule und achten Sie auf etwaige Mängel. Wenn der Tank voll ist, sollte die Automatik abgeschaltet werden. Das verhindert das Überlaufen von Benzin oder Diesel. Außerdem muss etwas Luft im Tank verbleiben, damit der Kraftstoff sich ausdehnen kann.",
+    "text_ar": "ما الذي يجب الانتباه إليه عند تعبئة الوقود؟",
+    "options_ar": [
+      "عدم استنشاق دخان الوقود",
+      "عدم التزود بالوقود إذا كان الخزان ممتلئا ومسدس التزود بالوقود غير مشغل",
+      "ملء خزان الوقود عن آخره"
+    ],
+    "correctAnswers_ar": [
+      "عدم استنشاق دخان الوقود",
+      "عدم التزود بالوقود إذا كان الخزان ممتلئا ومسدس التزود بالوقود غير مشغل"
+    ],
+    "explanation_ar": "عند استنشاق بخار الوقود يؤدي ذلك إلى حدوث إصابات جسدية. انتبه عند ملء الخزان بالوقود إلى الاستخدام الصحيح لمضخة الوقود وانتبه إلى وجود عيوب محتملة. عندما يكون الخزان ممتلئا، يجب إيقاف ناقل الحركة الأوتوماتيكي. لأن ذلك يمنع طفح البنزين والديزل، علاوة على ذلك يجب وجود بعض الهواء داخل الخزان حتى يسمح بتمدد العادم."
+  },
+  {
+    "id": "1.5.01-008",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The engine and exhaust system of a vehicle have been \"souped up\". What could be the effects?",
+    "options": [
+      "Increased noise pollution",
+      "Increased pollutant emission",
+      "Considerable reduction in fuel consumption"
+    ],
+    "correctAnswers": [
+      "Increased noise pollution",
+      "Increased pollutant emission"
+    ],
+    "explanation": "A souped-up engine and muffler provide increased noise pollution. In addition, the vehicle consumes more fuel. On top of that, exhaust emissions are increased and pollute the environment. In the worst case, the driver can expect a withdrawal of the operating license.",
+    "text_de": "An einem Fahrzeug sind Motor und Schalldämpfer \"frisiert\". Welche Folgen kann das haben?",
+    "options_de": [
+      "Die Lärmbelästigung nimmt zu",
+      "Der Schadstoffausstoß wird größer",
+      "Der Kraftstoffverbrauch sinkt erheblich"
+    ],
+    "correctAnswers_de": [
+      "Die Lärmbelästigung nimmt zu",
+      "Der Schadstoffausstoß wird größer"
+    ],
+    "explanation_de": "Ein frisierter Motor und Schalldämpfer sorgen für eine erhöhte Lärmbelästigung. Außerdem verbraucht das Fahrzeug mehr Kraftstoff. Zudem wird der Schadstoffausstoß erhöht und belastet die Umwelt. Im schlimmsten Fall kann der/die Kfz-FahrerIn mit einem Entzug der Betriebserlaubnis rechnen.",
+    "text_ar": "في سيارة ما تم \"تحرير\" المحرك وكاتم الصوت. ما هي التبعات التي يمكن أن تنتج عن هذا الأمر؟",
+    "options_ar": [
+      "يرتفع مستوى التلوث الصوتي",
+      "يرتفع مستوى انبعاث المواد الضارة",
+      "ينخفض مستوى استهلاك الوقود بشكل كبير"
+    ],
+    "correctAnswers_ar": [
+      "يرتفع مستوى التلوث الصوتي",
+      "يرتفع مستوى انبعاث المواد الضارة"
+    ],
+    "explanation_ar": "يؤدي التناغم بين المحرك وكاتم الصوت إلى تقليل انبعاث الضوضاء. علاوة على ذلك تستهلك المركبة مزيدا من الوقود، ويزداد انبعاث المواد الضارة مما يضر بالبيئة. وفي أسوأ الظروف يُحاسب قائد المركبة على ذلك من خلال سحب رخصة القيادة الخاصة به."
+  },
+  {
+    "id": "1.5.01-009",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you reduce the noise made by a car?",
+    "options": [
+      "By driving at a low engine speed",
+      "By using all-terrain tyres",
+      "By removing the air filter"
+    ],
+    "correctAnswers": [
+      "By driving at a low engine speed"
+    ],
+    "explanation": "In the low-speed speed range, the engine runs quieter than in high-revving areas. Deep-tread tires and driving without air filters also cause noise pollution. A driving style predominantly in the low-speed range saves fuel, is environmentally friendly and quiet. The minimum speeds must, however, be met, otherwise the engine runs twitchy, is cogging and sputtering. The lower the speed at which the engine is still running without cogging, the lower the noise.",
+    "text_de": "Wie kann man den Lärm verringern, der durch ein Fahrzeug verursacht wird?",
+    "options_de": [
+      "Durch Fahren im niedertourigen Drehzahlbereich",
+      "Durch Verwenden von Reifen mit grobstolligem Profil",
+      "Durch Entfernen des Luftfilters"
+    ],
+    "correctAnswers_de": [
+      "Durch Fahren im niedertourigen Drehzahlbereich"
+    ],
+    "explanation_de": "Im niedertourigen Drehzahlbereich läuft der Motor leiser als in hochtourigen Bereichen. Grobstollige Bereifung und das Fahren ohne Luftfilter sind ebenfalls Lärmverursacher. Eine Fahrweise überwiegend im niedertourigen Bereich spart Kraftstoff, ist umweltschonend und am leisesten. Die Mindestrehzahlen müssen jedoch eingehalten werden, denn sonst läuft der Motor unruhig, ruckelt und stottert. Je niedriger die Drehzahl ist, bei der der Motor noch rund läuft, ohne zu Ruckeln, desto geringer ist die Lärmverursachung.",
+    "text_ar": "كيف يمكن تقليل الضوضاء الذي تسببه المركبة؟",
+    "options_ar": [
+      "من خلال القيادة بسرعة دوران منخفضة",
+      "من خلال استخدام إطارات ذات نقش خشن",
+      "من خلال إزالة مرشَح الهواء"
+    ],
+    "correctAnswers_ar": [
+      "من خلال القيادة بسرعة دوران منخفضة"
+    ],
+    "explanation_ar": "يدور المحرك في السرعة المنخفضة بعدد لفات أقل من دورانه في السرعة المرتفعة. تتسبب الإطارات الخشنة و القيادة دون مرشح هواء في انبعاث الضوضاء. وتُعد طريقة القيادة في نطاق سرعة منخفضة من عوامل توفير الوقود والحفاظ على البيئة وأكثر فعالية. يجب الحفاظ على أقل عدد لفات للمحرك لأن عدم القيام بذلك يؤدي إلى اهتزاز المحرك عند تشغيله. وكلما قل عدد اللفات عند دوران المحرك دون اهتزازه، تقل الضوضاء المنبعة."
+  },
+  {
+    "id": "1.5.01-010",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where can used oil, lubricants and car batteries be taken to be disposed of properly?",
+    "options": [
+      "To recycling centres",
+      "To car workshops",
+      "In the household waste"
+    ],
+    "correctAnswers": [
+      "To recycling centres",
+      "To car workshops"
+    ],
+    "explanation": "Waste oils, lubricants and vehicle batteries can be disposed of properly in the recycling center or via the car repair shop. Never should these substances be disposed of with household waste. It is special waste.",
+    "text_de": "Wo können Altöle, Schmierstoffe und Fahrzeugbatterien einer fachgerechten Entsorgung zugeführt werden?",
+    "options_de": [
+      "Auf Wertstoffhöfen",
+      "In Kfz-Werkstätten",
+      "Im Hausmüll"
+    ],
+    "correctAnswers_de": [
+      "Auf Wertstoffhöfen",
+      "In Kfz-Werkstätten"
+    ],
+    "explanation_de": "Altöle, Schmierstoffe und Fahrzeugbatterien können im Wertstoffhof oder über die Kfz-Werkstatt fachgerecht entsorgt werden. Niemals dürfen diese Stoffe über den Hausmüll entsorgt werden. Es handelt sich um Sondermüll.",
+    "text_ar": "أين يمكن التخلص من نفايات الزيوت ومواد التشحيم وبطاريات المركبة بطريقة صحيحية؟",
+    "options_ar": [
+      "في مراكز إعادة التدوير",
+      "في ورشات تصليح المركبات",
+      "في النفايات المنزلية"
+    ],
+    "correctAnswers_ar": [
+      "في مراكز إعادة التدوير",
+      "في ورشات تصليح المركبات"
+    ],
+    "explanation_ar": "يجب التخلص من الزيت القديم ومواد التزليق وبطارية السيارة في مركز إعادة ا لتدوير أو في مركز صيانة متخصص. ولا يجب التخلص من تلك المواد مع القمامة المنزلية، ولكن مع النفايات الخاصة."
+  },
+  {
+    "id": "1.5.01-011",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you drive fuel-efficiently when travelling at a constant speed?",
+    "options": [
+      "By using cruise control",
+      "By driving at a low engine speed",
+      "By driving at a high engine speed"
+    ],
+    "correctAnswers": [
+      "By using cruise control",
+      "By driving at a low engine speed"
+    ],
+    "explanation": "At constant speed, you can save fuel with the following measures: 1. by driving evenly in the low speed range; 2. by using the cruise control. The low speed range is just above the minimum speed that the engine needs for its optimal performance. If you drive below that, the engine is cogging; if you drive over it the fuel consumption increases in the high-speed range due to the engine performance. With steady driving in the low-speed speed range, the engine runs smoothly and with low fuel consumption. Cruise control allows a uniform driving style and relieves the / the car driver.",
+    "text_de": "Wie kann man bei gleichbleibender Geschwindigkeit kraftstoffsparend fahren?",
+    "options_de": [
+      "Durch Benutzung einer Geschwindigkeitsregelanlage",
+      "Durch Fahren im niedertourigen Drehzahlbereich",
+      "Durch Fahren im hochtourigen Drehzahlbereich"
+    ],
+    "correctAnswers_de": [
+      "Durch Benutzung einer Geschwindigkeitsregelanlage",
+      "Durch Fahren im niedertourigen Drehzahlbereich"
+    ],
+    "explanation_de": "Bei gleichbleibender Geschwindigkeit fahren Sie durch folgende Maßnahmen kraftstoffsparend: 1. durch gleichmäßiges Fahren im niedertourigen Drehzahlbereich; 2. durch Verwendung des Tempomats. Der niedertourige Drehzahlbereich befindet sich knapp oberhalb der Mindestdrehzahl, die der Motor für seine optimale Leistung benötigt. Fahren Sie darunter, ruckelt der Motor; fahren Sie darüber, erhöht sich im hohen Drehzahlbereich mit der Motorleistung der Kraftstoffverbrauch. Bei gleichmäßigem Fahren im niedertourigen Drehzahlbereich läuft der Motor rund und mit niedrigem Kraftstoffverbrauch. Der Tempomat, eine Geschwindigkeitsregelanlage, ermöglicht eine gleichmäßige Fahrweise und entlastet den/die Kfz-FahrerIn.",
+    "text_ar": "كيف يمكن توفير الوقود مع الحفاظ على نفس السرعة أثناء القيادة؟",
+    "options_ar": [
+      "عن طريق استخدام جهاز تنظيم السرعة",
+      "من خلال القيادة بسرعة دوران منخفضة",
+      "من خلال القيادة بسرعة دوران عالية"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق استخدام جهاز تنظيم السرعة",
+      "من خلال القيادة بسرعة دوران منخفضة"
+    ],
+    "explanation_ar": "يمكنك الحفاظ على الوقود عن طريق القيادة بسرعة ثابتة من خلال الإجراءات التالية: 1- من خلال القيادة المعتدلة بعدد لفات منخفض، 2- من خلال استخدام مثبت السرعة. يوجد نطاق عدد لفات السرعة المنخفضة تقريبا أعلى من أقل عدد اللفات اللازم لأداء المحرك بالشكل الأفضل. فعند القيادة أقل من ذلك يهتز المحرك، وعند القيادة أعلى من ذلك يزداد استهلاك الوقود في نطاق عدد اللفات مع أداء المحرك. عند القيادة المعتدلة في نطاق عدد لفات السرعة المنخفضة يدور المحرك حول ذلك ويقل استهلاك الوقود. يقوم مبت السرعة، نظام تثبيت السرعة، بتمكين القيادة المعتدلة ومساعدة قائد المركبة."
+  },
+  {
+    "id": "1.5.01-012",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "At which engine speed range will fuel consumption be lower?",
+    "options": [
+      "At low engine speed",
+      "At high engine speed"
+    ],
+    "correctAnswers": [
+      "At low engine speed"
+    ],
+    "explanation": "An engine consumes the least fuel in the speed range just above the minimum speed. This is the so-called low-speed speed range. When driving in the low-speed range, the speed should always be above the idle speed. An engine below the minimum speed runs twitchy, is cogging, sputtering or turns off. As a rule of thumb, the lower the speed at which the engine runs without cogging, the more fuel can be saved.",
+    "text_de": "In welchem Drehzahlbereich hat der Motor den geringeren Kraftstoffverbrauch?",
+    "options_de": [
+      "Im niedertourigen Drehzahlbereich",
+      "Im hochtourigen Drehzahlbereich"
+    ],
+    "correctAnswers_de": [
+      "Im niedertourigen Drehzahlbereich"
+    ],
+    "explanation_de": "Ein Motor verbraucht am wenigsten Kraftstoff im Drehzahlbereich knapp oberhalb der Mindestdrehzahl. Das ist der sogenannte niedertourige Drehzahlbereich. Beim Fahren im niedertourigen Bereich sollte die Drehzahl immer über der Leerlaufdrehzahl liegen. Ein Motor unterhalb der Mindestdrehzahl läuft unruhig, ruckelt, stottert oder geht aus. Als Faustregel gilt: Je niedriger die Drehzahl ist, bei der der Motor noch ohne zu ruckeln läuft, desto mehr Kraftstoff kann gespart werden.",
+    "text_ar": "في أي مجال لسرعة الدوران يستهلك المحرك أقل كمية من الوقود؟",
+    "options_ar": [
+      "في مجال سرعة الدوران المنخفضة",
+      "في مجال سرعة دوران العالية"
+    ],
+    "correctAnswers_ar": [
+      "في مجال سرعة الدوران المنخفضة"
+    ],
+    "explanation_ar": "يستهلك المحرك الوقود على الأقل عند الدوران فوق مستوى عدد اللفات المنخفض. وهو ما يسمى نطاق الدوران في السرعة المنخفضة. عند القيادة في نطاق السرعة المنخفضة يجب أن يكون عدد اللفات دائما أكثر من عدد اللفات الحر. أما المحرك أسفل عدد اللفات المنخفض يدور بشكل غير ثابت، ويهتز أو ينطلق. وبشكل عام: كلما قل عدد اللفات الذي يدور فيه المحرك دون أن يهتز، زادت كمية الوقود التي يمكن توفيرها."
+  },
+  {
+    "id": "1.5.01-013",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You have to wait because of a closed rail-crossing barrier. How can you now help protect the environment and save fuel?",
+    "options": [
+      "By switching off the engine",
+      "By switching off the automatic start-stop",
+      "By letting the engine idle"
+    ],
+    "correctAnswers": [
+      "By switching off the engine"
+    ],
+    "explanation": "When waiting in front of closed gates it is recommended to switch off the engine. On the one hand you save fuel and thus money, on the other hand, a switched-off engine is environmentally friendly. A pure gearshift to idle is not recommended, as even at idle the engine does not turn off and continues to use fuel.",
+    "text_de": "Sie müssen wegen geschlossener Bahnschranken warten. Wodurch können Sie nun die Umwelt schonen und Kraftstoff sparen?",
+    "options_de": [
+      "Durch Abstellen des Motors",
+      "Durch Ausschalten der Start-Stopp-Automatik",
+      "Durch Schalten in den Leerlauf"
+    ],
+    "correctAnswers_de": [
+      "Durch Abstellen des Motors"
+    ],
+    "explanation_de": "Beim Warten vor geschlossenen Bahnschranken wird empfohlen, den Motor abzuschalten. Einerseits sparen Sie so Kraftstoff und somit auch Geld, andererseits ist ein abgeschalteter Motor umweltschonend. Ein reines Schalten in den Leerlauf ist nicht zum empfehlen, da auch im Leerlauf der Motor nicht ausgeht und weiterhin Kraftstoff verbraucht wird.",
+    "text_ar": "يجب عليك أن تنتظر بسبب إغلاق حاجز السكك الحديدية. كيف تستطيع الآن أن تحمي البيئة وتوفر الوقود؟",
+    "options_ar": [
+      "من خلال إطفاء المحرك",
+      "'من خلال إيقاف نظام التشغيل التلقائي ل \"تشغيل - إيقاف\"'",
+      "التحول إلى حالة اللاحمل"
+    ],
+    "correctAnswers_ar": [
+      "من خلال إطفاء المحرك"
+    ],
+    "explanation_ar": "​عند الانتظار أمام حاجز مزلقان القطار المغلق يُنصح بإيقاف المحرك. فمن ناحية يقلل ذلكمن استهلاك الوقود والأموال المستنزفة فيه، ومن ناحية يؤدي ذلك إلى الحفاظ على البيئة. ولا ينصح بإبقاء المحرك مشغل في وضع الدوران الحر، لأن المحرك في هذا الوضع يظل مشغلا مما يستنزف الوقود.‏"
+  },
+  {
+    "id": "1.5.01-014",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What measures help protect the environment?",
+    "options": [
+      "- low-resistance tyres",
+      "- low viscosity engine oil",
+      "- air-conditioning systems"
+    ],
+    "correctAnswers": [
+      "- low-resistance tyres",
+      "- low viscosity engine oil"
+    ],
+    "explanation": "Turning the air conditioning off saves fuel as well. Low rolling resistance tires are designed for lower rolling resistance and can save fuel. Low-friction oils are synthetic oils with improved flow behavior, the so-called viscosity. This lubricates the engine faster and better and reduces friction. This also leads to a noticeable saving of fuel. Only oils approved by the engine/vehicle manufacturer should be used to prevent engine damage.",
+    "text_de": "Welche Maßnahmen tragen zur Umweltschonung bei?",
+    "options_de": [
+      "- Leichtlaufreifen",
+      "- Leichtlaufölen",
+      "- Klimaanlagen"
+    ],
+    "correctAnswers_de": [
+      "- Leichtlaufreifen",
+      "- Leichtlaufölen"
+    ],
+    "explanation_de": "Die Klimaanlage ausgeschaltet lassen spart Kraftstoff. Leichtlaufreifen sind für einen geringeren Rollwiderstand konstruiert und können Kraftstoff sparen. Leichtlauföle sind Synthetik-Öle mit verbessertem Fließverhalten, der sogenannten Viskosität. Dadurch wird der Motor schneller und besser durchölt und die Reibungsminderung verbessert. Auch das führt zu einer spürbaren Einsparung von Kraftstoff. Es sollten nur die Öle verwendet werden, die vom Motoren-/Fahrzeughersteller für den jeweiligen Motor zugelassen sind, um Motorschäden zu vermeiden.",
+    "text_ar": "ما هي الإجراءات التي تساهم في حماية البيئة؟",
+    "options_ar": [
+      "- إطارات ذات مقاومة تدحرج منخفضة",
+      "- زيوت محرك فعالة ذات لزوجة خفيفة",
+      "- أجهزة تكييف الهواء"
+    ],
+    "correctAnswers_ar": [
+      "- إطارات ذات مقاومة تدحرج منخفضة",
+      "- زيوت محرك فعالة ذات لزوجة خفيفة"
+    ],
+    "explanation_ar": "يؤدي إطفاء مكيف الهواء إلى الحفاظ على استهلاك الوقود. كما تم تصميم الإطارات ذات المقاومة المنخفضة لتقليل مقاومة التدحرج، مما يحافظ على استهلاك الوقود. وتعد زيوت الدوران الحر زيوتصناعية بدرجة سيولة محسنة، والتي تسمى باللزوجة. وبذلك يتخلل الزيت داخل المحرك بشكل أسرع وأفضل مما يحسن الاحتكاك بين مكونات المحرك. يجب استخدام أنواع الزيوت التي تنصح بها الجهة الصانعة للمحرك/المركبة للمحرك المعني، وذلك لتجنب حدوث أضرار بالمحرك."
+  },
+  {
+    "id": "1.5.01-015",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you do to protect the environment?",
+    "options": [
+      "- a lot of smoke is coming from the exhaust, I should arrange for the motor vehicle to be checked",
+      "- waiting for prolonged periods, I should switch off the engine",
+      "- driving, I should use the upper engine speed range"
+    ],
+    "correctAnswers": [
+      "- a lot of smoke is coming from the exhaust, I should arrange for the motor vehicle to be checked",
+      "- waiting for prolonged periods, I should switch off the engine"
+    ],
+    "explanation": "You should avoid driving at high speeds. If the vehicle develops smoke, have it checked and repaired in a workshop.",
+    "text_de": "Was sollten Sie tun, um die Umwelt zu schonen?",
+    "options_de": [
+      "- bei starkem Rauch aus der Auspuffanlage das Kraftfahrzeug überprüfen lassen",
+      "- bei längerem Warten den Motor abstellen",
+      "- beim Fahren möglichst den oberen Drehzahlbereich ausnutzen"
+    ],
+    "correctAnswers_de": [
+      "- bei starkem Rauch aus der Auspuffanlage das Kraftfahrzeug überprüfen lassen",
+      "- bei längerem Warten den Motor abstellen"
+    ],
+    "explanation_de": "Sie sollten das Fahren mit hohen Drehzahlen vermeiden. Wenn das Kraftfahrzeug Rauch entwickelt, sollten Sie das in einer Werkstatt überprüfen und beheben lassen.",
+    "text_ar": "ماذا ينبغي عليك فعله من أجل الحفاظ على البيئة؟",
+    "options_ar": [
+      "- أن أفحص المركبة عند خروج دخان شديد من نظام العادم",
+      "- أن أوقف المحرك عند التوقف لفترة طويلة",
+      "- أن أستخدم قدر الإمكان نطاق السرعة الأعلى عند القيادة"
+    ],
+    "correctAnswers_ar": [
+      "- أن أفحص المركبة عند خروج دخان شديد من نظام العادم",
+      "- أن أوقف المحرك عند التوقف لفترة طويلة"
+    ],
+    "explanation_ar": "يجب تجنب القيادة بينما عدد لفات المحرك عالية. وفي حالة خروج دخان من السيارة، يجب فحصها في مركز صيانة متخصص لمعالجة ذلك."
+  },
+  {
+    "id": "1.5.01-016",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can regular vehicle maintenance help achieve?",
+    "options": [
+      "Keeping fuel consumption low",
+      "Keeping emission levels low",
+      "Ensuring road safety"
+    ],
+    "correctAnswers": [
+      "Keeping fuel consumption low",
+      "Keeping emission levels low",
+      "Ensuring road safety"
+    ],
+    "explanation": "Regular vehicle maintenance helps to ensure road safety, low fuel consumption and low emissions.",
+    "text_de": "Wozu kann eine regelmäßige Fahrzeugwartung beitragen?",
+    "options_de": [
+      "Den Kraftstoffverbrauch gering zu halten",
+      "Die Emissionswerte gering zu halten",
+      "Die Verkehrssicherheit zu gewährleisten"
+    ],
+    "correctAnswers_de": [
+      "Den Kraftstoffverbrauch gering zu halten",
+      "Die Emissionswerte gering zu halten",
+      "Die Verkehrssicherheit zu gewährleisten"
+    ],
+    "explanation_de": "Die regelmäßige Fahrzeugwartung trägt zur gewährleistung der Verkehrssicherheit, zu geringem Kraftstoffverbrauch und zu niedrigen Emissionswerten bei.",
+    "text_ar": "ما الذي يمكن أن تساهم فيه صيانة المركبة بشكل منتظم؟",
+    "options_ar": [
+      "الحفاظ على استهلاك الوقود بشكل متدنٍ",
+      "الحفاظ على نسب عوادم متدنية",
+      "ضمان سلامة المرور"
+    ],
+    "correctAnswers_ar": [
+      "الحفاظ على استهلاك الوقود بشكل متدنٍ",
+      "الحفاظ على نسب عوادم متدنية",
+      "ضمان سلامة المرور"
+    ],
+    "explanation_ar": "تساعد الصيانة الدورية للمركبة على ضمان السلامة على الطريق ، وانخفاض استهلاك الوقود ، وانخفاض الانبعاثات."
+  },
+  {
+    "id": "1.5.01-017",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In which situations should you switch off the engine to save fuel and reduce environmental pollution?",
+    "options": [
+      "- it is foreseeable that I will have to wait longer in a traffic jam",
+      "- I have to wait at a gated level crossing",
+      "- I have to stop at a “Stop” sign"
+    ],
+    "correctAnswers": [
+      "- it is foreseeable that I will have to wait longer in a traffic jam",
+      "- I have to wait at a gated level crossing"
+    ],
+    "explanation": "You should turn off the engine before a gated railway crossing or if you are in a traffic jam, as you cannot accurately estimate the length of the waiting time. This way you can reduce your environmental impact and save fuel at the same time.",
+    "text_de": "In welcher Situation sollten Sie den Motor abstellen, um Kraftstoff zu sparen und die Umweltbelastung zu verringern?",
+    "options_de": [
+      "- im Stau absehbar länger warten muss",
+      "- an einem beschrankten Bahnübergang warten muss",
+      "- an einem „Stop“-Schild anhalten muss"
+    ],
+    "correctAnswers_de": [
+      "- im Stau absehbar länger warten muss",
+      "- an einem beschrankten Bahnübergang warten muss"
+    ],
+    "explanation_de": "Vor einem beschrankten Bahnübergang oder wenn du dich in einem Verkehrsstau befindet, solltest du den Motor abstellen, da du die Länge der Wartezeit nicht genau abschätzen kannst. So kannst du die Umweltbelastung reduzieren und gleichzeitig Kraftstoff sparen.",
+    "text_ar": "في أي موقف ينبغي عليك إيقاف تشغيل المحرك، لتوفير الوقود، وتقليل التلوث البيئي؟",
+    "options_ar": [
+      "- اضطر إلى الانتظار لفترة أطول في ازدحام مروري",
+      "- اضطر إلى الانتظار عند خط سكة حديد ضيق",
+      "- يجب أن أتوقف عند علامة \"قف\""
+    ],
+    "correctAnswers_ar": [
+      "- اضطر إلى الانتظار لفترة أطول في ازدحام مروري",
+      "- اضطر إلى الانتظار عند خط سكة حديد ضيق"
+    ],
+    "explanation_ar": "يجب عليك إيقاف تشغيل المحرك قبل عبور بوابات السكك الحديدية أو إذا كنت في ازدحام مروري، حيث لا يمكنك تقدير طول وقت الانتظار بدقة. بهذه الطريقة يمكنك تقليل التأثير البيئي وتوفير الوقود في نفس الوقت."
+  },
+  {
+    "id": "1.5.01-102",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can cause unnecessary noise pollution when driving?",
+    "options": [
+      "Unnecessarily fast acceleration",
+      "A defective exhaust",
+      "Driving at low revolutions per minute"
+    ],
+    "correctAnswers": [
+      "Unnecessarily fast acceleration",
+      "A defective exhaust"
+    ],
+    "explanation": "If you drive at high speed or your muffler is defective, the noise level is increased. Low-speed driving also reduces fuel consumption. A defective muffler should be repaired in a workshop.",
+    "text_de": "Wodurch kann beim Fahren eine vermeidbare Lärmbelästigung entstehen?",
+    "options_de": [
+      "Durch unnötig starkes Beschleunigen",
+      "Durch schadhafte Schalldämpfer",
+      "Durch Fahren mit niedriger Drehzahl"
+    ],
+    "correctAnswers_de": [
+      "Durch unnötig starkes Beschleunigen",
+      "Durch schadhafte Schalldämpfer"
+    ],
+    "explanation_de": "Wenn Sie mit hoher Drehzahl fahren oder Ihr Schalldämpfer defekt ist, dann ist die Lärmbelästigung erhöht. Das Fahren mit niedriger Drehzahl reduziert zudem den Kraftstoffverbrauch. Der defekte Schalldämpfer sollte in einer Werkstatt repariert werden.",
+    "text_ar": "ما الذي يمكن أن يتسبب في الإزعاج بسبب الضوضاء رغم إمكانية تجنبه؟",
+    "options_ar": [
+      "عن طريق الإفراط بالسرعة دون وجود ضرورة تستدعي ذلك",
+      "عن طريق كاتم الصوت المعطل",
+      "عن طريق التقليل من سرعة دوران المحرك أثناء القيادة"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق الإفراط بالسرعة دون وجود ضرورة تستدعي ذلك",
+      "عن طريق كاتم الصوت المعطل"
+    ],
+    "explanation_ar": "في حالة قيادتك بسرعة مرتفعة أو وجود عطل بكاتم الصوت، يزداد التلوث الضوضائي. كما أن القيادة مع تقليل عدد لفات المحرك تقلل من استهلاك الوقود. ويجب إصلاح كاتم الصوت المتعطل في مركز صيانة متخصص."
+  },
+  {
+    "id": "1.5.01-103",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How should you change gears in order to drive with particular consideration to the environment and fuel saving?",
+    "options": [
+      "Change to a higher gear as early as possible",
+      "Change to a lower gear as late as possible",
+      "Change gears only when reaching the upper revolution limit"
+    ],
+    "correctAnswers": [
+      "Change to a higher gear as early as possible",
+      "Change to a lower gear as late as possible"
+    ],
+    "explanation": "Changing gears environmentally friendly means to upshift early and shift down late. Do not drive the gears into the upper speeds, because this leads to the highest fuel consumption. You should start in first gear and then switch directly to second gear if possible. However, in some traffic situations, such as on the highway acceleration lane or while overtaking, it is necessary to drive with high speed. Of course you should do this in such a situation.",
+    "text_de": "Wie soll man schalten, um besonders umweltbewusst und sparsam zu fahren?",
+    "options_de": [
+      "So früh wie möglich hochschalten",
+      "So spät wie möglich zurückschalten",
+      "Gänge bis in den oberen Drehzahlbereich ausfahren und dann schalten"
+    ],
+    "correctAnswers_de": [
+      "So früh wie möglich hochschalten",
+      "So spät wie möglich zurückschalten"
+    ],
+    "explanation_de": "Umweltschonendes Schalten ist früh hoch- und spät zurückschalten. Fahren Sie die Gänge nicht in den oberen Drehzahlen aus, denn dabei ist der Kraftstoffverbrauch am höchsten. Anfahren sollten Sie im ersten Gang und dann möglichst direkt in den zweiten Gang schalten. In manchen Verkehrssituationen, wie auf dem Beschleunigungsstreifen der Autobahn oder beim Überholvorgang, ist es jedoch erforderlich, die Gänge auszufahren. Dann sollten Sie dies auch tun.",
+    "text_ar": "كيف يجب استعمال درجات السرعة في السيارة لتوفير الوقود والحفاظ على البيئة أثناء القيادة بشكل واضح؟",
+    "options_ar": [
+      "التحويل إلى درجة عالية للسرعة بأسرع ما يمكن",
+      "تقليل السرعة في آخر وقت ممكن",
+      "توصيل درجات السرعة إلى أقصى نطاق ثم التشغيل"
+    ],
+    "correctAnswers_ar": [
+      "التحويل إلى درجة عالية للسرعة بأسرع ما يمكن",
+      "تقليل السرعة في آخر وقت ممكن"
+    ],
+    "explanation_ar": "يعد الانتقال إلى تعشيقة أقل سواء بشكل مبكر أو متأخر تصرفًا صديقًا للبيئة. لا تقم ببدء التحرك بعدد لفات عالٍ، لأن ذلك يؤدي إلى استنزاف الوقود. حيث يجب بدء السير بالتعشيقة الأولى ثم الانتقال إلى الثانية.في بعض المواقف تضطر إلى زيادة سرعة السير في التعشيقة الواحدة، وذلك على سبيل المثال في حارة التسارع بالطرق السريعة أو عند تخطي السيارة التي أمامك."
+  },
+  {
+    "id": "1.5.01-104",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is important to avoid pollution and to save energy when driving?",
+    "options": [
+      "Check the fuel consumption regularly",
+      "Have the engine tuning checked regularly",
+      "Wash the engine regularly, at least four times a year"
+    ],
+    "correctAnswers": [
+      "Check the fuel consumption regularly",
+      "Have the engine tuning checked regularly"
+    ],
+    "explanation": "Low fuel consumption defines environmentally friendly and energy-saving driving. This requires the regular examination of consumption values ​​in order to optimize engine timing and to detect errors in good time.",
+    "text_de": "Was ist für umweltschonendes und energiesparendes Fahren wichtig?",
+    "options_de": [
+      "Kraftstoffverbrauch regelmäßig kontrollieren",
+      "Regelmäßig Motoreinstellung überprüfen lassen",
+      "Regelmäßige Motorwäsche, mindestens viermal im Jahr"
+    ],
+    "correctAnswers_de": [
+      "Kraftstoffverbrauch regelmäßig kontrollieren",
+      "Regelmäßig Motoreinstellung überprüfen lassen"
+    ],
+    "explanation_de": "Ein geringer Kraftstoffverbrauch definiert umweltschonendes und energiesparendes Fahren. Dazu ist die regelmäßige Überprüfung der Verbrauchswerte erforderlich, um die Motoreinstellungen zu optimieren und Fehler rechtzeitig zu erkennen.",
+    "text_ar": "ما الشيء الي يعتبر مهما لتحقيق قيادة محافظة على البيئة وموفرة للطاقة؟",
+    "options_ar": [
+      "مراقبة استهلاك الوقود بانتظام",
+      "التحقق بشكل منتظم من سلامة عمل المحرك",
+      "غسل المحرك بانتظام، على الأقل 4 مرات في السنة"
+    ],
+    "correctAnswers_ar": [
+      "مراقبة استهلاك الوقود بانتظام",
+      "التحقق بشكل منتظم من سلامة عمل المحرك"
+    ],
+    "explanation_ar": "يعد تقليل استهلاك الوقود هو العامل المحدد للقيادة الصديقة للبيئة والموفرة للطاقة. ولذ​لك يلزم القيام بالفحص الدوري لقيم الاستهلاك بهدف تحسين أداء المحرك واكتشاف الأعطال في الوقت الصحيح."
+  },
+  {
+    "id": "1.5.01-106",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How is fuel wasted and the environment polluted?",
+    "options": [
+      "By driving in a hectic manner",
+      "By \"playing with the accelerator\" while waiting at traffic lights",
+      "Using a high gear driving downhill"
+    ],
+    "correctAnswers": [
+      "By driving in a hectic manner",
+      "By \"playing with the accelerator\" while waiting at traffic lights"
+    ],
+    "explanation": "If you drive hectically, switching constantly between braking and accelerating and \"playing with the gas\", your vehicle consumes too much unnecessary fuel. Especially when accelerating a lot of energy is needed. When driving downhill in high gear, vehicle drivers burden the brakes unnecessarily. However, this does not result in increased fuel consumption.",
+    "text_de": "Wodurch wird Kraftstoff verschwendet und die Umwelt belastet?",
+    "options_de": [
+      "Durch hektische Fahrweise",
+      "Wenn beim Warten vor Ampeln \"mit dem Gas gespielt\" wird",
+      "Wenn bergab im großen Gang gefahren wird"
+    ],
+    "correctAnswers_de": [
+      "Durch hektische Fahrweise",
+      "Wenn beim Warten vor Ampeln \"mit dem Gas gespielt\" wird"
+    ],
+    "explanation_de": "Wenn Sie hektisch fahren, also ständig zwischen Bremsen und Beschleunigen wechseln und „mit dem Gas spielen“, verbraucht Ihr Fahrzeug unnötig viel Kraftstoff. Besonders beim starken Beschleunigen wird viel Energie benötigt. Beim Fahren bergab im hohen Gang belasten Kfz-FahrerInnen die Bremsen unnötig stark. Zu einem erhöhten Kraftstoffverbrauch kommt es hierdurch jedoch nicht.",
+    "text_ar": "كيف يتم تبذير الوقود وتلويث البيئة؟",
+    "options_ar": [
+      "عن طريق قيادة السيارة بطريقة مرتبكة",
+      "عن طريق \"اللعب بدواسة الوقود\" أثناء انتظار إشارات المرور الضوئية",
+      "عند قيادة السيارة نزولا بأعلى درجات السرعة"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق قيادة السيارة بطريقة مرتبكة",
+      "عن طريق \"اللعب بدواسة الوقود\" أثناء انتظار إشارات المرور الضوئية"
+    ],
+    "explanation_ar": "في حالة قيامك بالقيادة بشكل مشوش بين الكبح والتسارع و\"اللعب بدواسة التسارع\"، يؤدي ذلك إلى استهلاك الوقود بسيارتك بلا داعٍ. وبشكل خاص يتطلب التسارع بشكل مبالغ فيه زيادة استهلاك الوقود. عند القيادة في منحدر بينما تعشيقة عالية مختارة يضطر قائد المركبة إلى زيادة الضغط على المكابح، مما يؤدي إلى تقليل استهلاك الوقود."
+  },
+  {
+    "id": "1.5.01-108",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What indicates excessive petrol consumption due to high wear or wrong tuning of the engine?",
+    "options": [
+      "A lot of dark exhaust smoke",
+      "Condensation water from the exhaust"
+    ],
+    "correctAnswers": [
+      "A lot of dark exhaust smoke"
+    ],
+    "explanation": "Dark smoke indicates increased fuel consumption. It may be causally related to a fault of the engine control. You should definitely visit a workshop. Condensation, which drips from the exhaust, or white water vapor in cold weather, however, are normal.",
+    "text_de": "Was weist auf überhöhten Kraftstoffverbrauch wegen starkem Verschleiß oder falscher Einstellung des Motors hin?",
+    "options_de": [
+      "Starker, dunkler Auspuffqualm",
+      "Kondenswasser, das aus dem Auspuff kommt"
+    ],
+    "correctAnswers_de": [
+      "Starker, dunkler Auspuffqualm"
+    ],
+    "explanation_de": "Auf erhöhtem Kraftstoffverbrauch weist das dunkle Qualmen eines Auspuffes hin. Es kann ursächlich mit einem Defekt der Motorsteuerung zusammenhängen. Sie sollten auf jeden Fall eine Werkstatt aufsuchen. Kondenswasser, welches aus dem Auspuff tropft, oder weißer Wasserdampf bei kalter Witterung sind hingegen normal.",
+    "text_ar": "ما الذي يشير إلى الاستهلاك المفرط للوقود بسبب الاحتكاك القوي في المحرك أو التشغيل غير الصحيح له؟",
+    "options_ar": [
+      "دخان العادم الأسود والقوي",
+      "الماء المتكثف المتسرب من العادم"
+    ],
+    "correctAnswers_ar": [
+      "دخان العادم الأسود والقوي"
+    ],
+    "explanation_ar": "تقوم أنبوب تصريف العادم بتصريف فائض استهلاك الوقود على شكل دخان أسود اللون. وقد يرتبط ذلك بوجود عطل بمتحكم المحرك، وعلى أية حال يجب التوجه إلى مركز صيانة متخصص. ويعد الماء الناتج عن تبخر العادم أو الدخان الأبيض في وقت الطقس البارد أمرًا طبيعيًا."
+  },
+  {
+    "id": "1.5.01-109",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What kind of driving results in high fuel consumption?",
+    "options": [
+      "Fast starts and unnecessary acceleration",
+      "Revving up all gears",
+      "Driving at high speed"
+    ],
+    "correctAnswers": [
+      "Fast starts and unnecessary acceleration",
+      "Revving up all gears",
+      "Driving at high speed"
+    ],
+    "explanation": "High speeds require more power due to the increased air resistance. As a result, the fuel consumption increases. If the driver drives rapidly or accelerates unnecessarily, this driving style also leads to an increased consumption. The same applies if gears are driven at full speed.",
+    "text_de": "Welche Fahrweise führt zu hohem Kraftstoffverbrauch?",
+    "options_de": [
+      "Rasantes Anfahren und unnötiges Beschleunigen",
+      "Volles Ausfahren aller Gänge",
+      "Fahren mit hoher Geschwindigkeit"
+    ],
+    "correctAnswers_de": [
+      "Rasantes Anfahren und unnötiges Beschleunigen",
+      "Volles Ausfahren aller Gänge",
+      "Fahren mit hoher Geschwindigkeit"
+    ],
+    "explanation_de": "Hohe Geschwindigkeiten erfordern durch den erhöhten Luftwiderstand mehr Leistung. In der Folge steigt der Kraftstoffverbrauch. Fährt der/die Kfz-FahrerIn rasant an oder beschleunigt häufig unnötig, führt auch diese Fahrweise zu einem gesteigerten Verbrauch. Gleiches gilt, wenn die Gänge voll ausgefahren werden.",
+    "text_ar": "ماهي طريقة القيادة التي تؤدي إلى استهلاك عال للوقود؟",
+    "options_ar": [
+      "قيادة السيارة بسرعة والاستعجال دون ضرورة لذلك",
+      "الانطلاق بالاستعمال الكامل لجميع درجات السرعة",
+      "القيادة بسرعة مفرطة"
+    ],
+    "correctAnswers_ar": [
+      "قيادة السيارة بسرعة والاستعجال دون ضرورة لذلك",
+      "الانطلاق بالاستعمال الكامل لجميع درجات السرعة",
+      "القيادة بسرعة مفرطة"
+    ],
+    "explanation_ar": "تتطلب القيادة بسرعة عالية في وجود مقاومة هواء مرتفعة جهدًا زائدًا، مما يؤدي إلى زيادة استهلاك الوقود. وكذلك عندقيام قائد المركبة ببدء السير بسرعة عالية أو التسارع بشكل لا داعي له، يؤدي هذا السلوك في القيادة إلى زيادة استهلاك الوقود، وكذلك أيضا عند زيادة الضغط على التعشيقة أثناء السير."
+  },
+  {
+    "id": "1.5.01-110",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How do you drive with consideration to the environment?",
+    "options": [
+      "Decelerate in good time and use the momentum of the car when the next traffic light is on red",
+      "Avoid unnecessary acceleration and unnecessary braking",
+      "Always accelerate to the maximum when the traffic light changes to green"
+    ],
+    "correctAnswers": [
+      "Decelerate in good time and use the momentum of the car when the next traffic light is on red",
+      "Avoid unnecessary acceleration and unnecessary braking"
+    ],
+    "explanation": "Avoid constant acceleration and braking. Accelerating consumes unnecessary fuel and can be avoided, for example, in front of red lights by laying off the gas pedal. Maximum acceleration leads to high pollutant emissions and high noise as well as environmental pollution.",
+    "text_de": "Wie fahren Sie umweltbewusst?",
+    "options_de": [
+      "Rechtzeitig Gas wegnehmen und Schwung ausnutzen, wenn die nächste Ampel „Rot“ zeigt",
+      "Unnötiges Beschleunigen und unnötiges Abbremsen vermeiden",
+      "Bei „Grün“ immer voll beschleunigen"
+    ],
+    "correctAnswers_de": [
+      "Rechtzeitig Gas wegnehmen und Schwung ausnutzen, wenn die nächste Ampel „Rot“ zeigt",
+      "Unnötiges Beschleunigen und unnötiges Abbremsen vermeiden"
+    ],
+    "explanation_de": "Vermeiden Sie ständiges Beschleunigen und Bremsen. Das Beschleunigen verbraucht unnötig viel Kraftstoff und kann beispielsweise vor roten Ampeln vermieden werden, indem man rechtzeitig Gas wegnimmt. Maximale Beschleunigung führt zu einem hohen Schadstoffausstoß und einer hohen Lärmbelästigung sowie Umweltbelastung.",
+    "text_ar": "كيف يمكنك المحافظة على البيئة أثناء القيادة؟",
+    "options_ar": [
+      "التوقف عن الضغط على دواسة الوقود في الوقت المناسب واستغلال حركة السيارة عندما تشير الإشارة الضوئية إلى اللون الأحمر",
+      "تجنب الإسراع والفرملة دون ضرورة تدعو لذلك",
+      "الاسراع بشكل أقصى عندما تكون إشارة المرور \"خضراء\""
+    ],
+    "correctAnswers_ar": [
+      "التوقف عن الضغط على دواسة الوقود في الوقت المناسب واستغلال حركة السيارة عندما تشير الإشارة الضوئية إلى اللون الأحمر",
+      "تجنب الإسراع والفرملة دون ضرورة تدعو لذلك"
+    ],
+    "explanation_ar": "تجنب الضغط على التسارع والمكبح باستمرار. فالتسارع يؤدي إلى استنزاف الوقود بلا داعٍ ويمكن تجنبه أمام الإشارات المرورية عن طريق تخفيف الضغط على التسارع في الوقت الصحيح. والتسارع بشكل مبالغ فيه يؤدي إلى انبعاث المواد الضارة وزيادة الضوضاء والإضرار بالبيئة."
+  },
+  {
+    "id": "1.5.01-112",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you cover more kilometres on less fuel?",
+    "options": [
+      "Accelerate in such a way that the highest possible gear is quickly reached",
+      "Think ahead when driving in order to avoid unnecessary acceleration and braking",
+      "By pushing all gears to the highest possible revolutions"
+    ],
+    "correctAnswers": [
+      "Accelerate in such a way that the highest possible gear is quickly reached",
+      "Think ahead when driving in order to avoid unnecessary acceleration and braking"
+    ],
+    "explanation": "The least fuel is consumed in the low-speed range. Timely upshifting avoids high-speed, fuel-intensive driving. Anticipatory driving saves fuel, as you can lay off the gas pedal early and let the vehicle roll out with its existing momentum.",
+    "text_de": "Wie lassen sich mit weniger Kraftstoff mehr Kilometer fahren?",
+    "options_de": [
+      "So beschleunigen, dass rasch der höchstmögliche Gang erreicht wird",
+      "Vorausschauend fahren, um häufiges Beschleunigen und Bremsen zu vermeiden",
+      "Alle Gänge voll ausfahren"
+    ],
+    "correctAnswers_de": [
+      "So beschleunigen, dass rasch der höchstmögliche Gang erreicht wird",
+      "Vorausschauend fahren, um häufiges Beschleunigen und Bremsen zu vermeiden"
+    ],
+    "explanation_de": "Am wenigsten Kraftstoff verbraucht man im niedertourigen Bereich. Durch rechtzeitiges Hochschalten lässt sich verbrauchsintensives Fahren mit hohen Drehzahlen vermeiden. Vorausschauendes Fahren spart Kraftstoff, da man frühzeitig vom Gas gehen und das Fahrzeug mit dem bestehenden Schwung ausrollen lassen kann.",
+    "text_ar": "كيف تسير كيلومترات أطول مع استهلاك وقود أقل؟",
+    "options_ar": [
+      "الإسراع لأن تصل إلى درجة السرعة القصوى",
+      "القيادة الحذرة لتجنب الإسراع المتكرر أو الفرملة",
+      "استعمال كل درجات السرعة"
+    ],
+    "correctAnswers_ar": [
+      "الإسراع لأن تصل إلى درجة السرعة القصوى",
+      "القيادة الحذرة لتجنب الإسراع المتكرر أو الفرملة"
+    ],
+    "explanation_ar": "يتم استهلاك القليل من الوقود عند السير بسرعة منخفضة. فمن خلال الانتقال إلى سرعة عالية في الوقت الصحيح يتم تجنب استهلاك الوقود أثناء دوران المحرك بعدد لفات عالٍ. كما أن القيادة برؤية مسبقة تحافظ على الوقود، لأن السائق يخفف الضغط عن التسارع في الوقت الصحيح وتندفع المركبة بسرعتها الطبيعية​."
+  },
+  {
+    "id": "1.5.01-114",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can help save fuel and reduce pollution?",
+    "options": [
+      "Paying attention to the fuel consumption of a motor vehicle when buying it",
+      "Contributing to a constant flow of traffic by thinking ahead and driving correspondingly",
+      "Using public transport, a bicycle or walking, wherever possible"
+    ],
+    "correctAnswers": [
+      "Paying attention to the fuel consumption of a motor vehicle when buying it",
+      "Contributing to a constant flow of traffic by thinking ahead and driving correspondingly",
+      "Using public transport, a bicycle or walking, wherever possible"
+    ],
+    "explanation": "Before buying a car, the driver can check which model consumes little fuel. In addition, economical driving also contributes to savings.",
+    "text_de": "Was kann dazu beitragen, Kraftstoff zu sparen und die Umweltbelastung zu verringern?",
+    "options_de": [
+      "Schon beim Kauf eines Kraftfahrzeugs auf den Kraftstoffverbrauch achten",
+      "Durch vorausschauende Fahrweise zu einem gleichmäßigen Verkehrsfluss beitragen",
+      "Nach Möglichkeit öffentliche Verkehrsmittel benutzen, mit dem Fahrrad fahren oder zu Fuß gehen"
+    ],
+    "correctAnswers_de": [
+      "Schon beim Kauf eines Kraftfahrzeugs auf den Kraftstoffverbrauch achten",
+      "Durch vorausschauende Fahrweise zu einem gleichmäßigen Verkehrsfluss beitragen",
+      "Nach Möglichkeit öffentliche Verkehrsmittel benutzen, mit dem Fahrrad fahren oder zu Fuß gehen"
+    ],
+    "explanation_de": "Der/die Kfz-FahrerIn kann schon vor dem Kauf eines Pkw überprüfen, welches Modell wenig Kraftstoff verbraucht. Zudem trägt eine sparsame Fahrweise ebenso zu Einsparungen bei.",
+    "text_ar": "ما الذي يمكن أن يساهم في توفير الوقود وتقليل التلوث البيئي؟",
+    "options_ar": [
+      "الانتباه إلى معدل استهلاك الوقود عند شرائك لسيارة ما",
+      "المساهمة في انسيابية المرور عن طريق القيادة الحذرة",
+      "استعمال وسائل النقل العمومي إذا كان ممكنا واستعمال الدراجة الهوائية أو المشي"
+    ],
+    "correctAnswers_ar": [
+      "الانتباه إلى معدل استهلاك الوقود عند شرائك لسيارة ما",
+      "المساهمة في انسيابية المرور عن طريق القيادة الحذرة",
+      "استعمال وسائل النقل العمومي إذا كان ممكنا واستعمال الدراجة الهوائية أو المشي"
+    ],
+    "explanation_ar": "عند القيام بشراء سيارة ملاكي يجب التأكد من الموديل ال`ي يستهلك وقودًا أقل. كما يساهم أسلوب القيادة أيضا في توفير استهلاك الوقود."
+  },
+  {
+    "id": "1.5.01-115",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can you do to help protect the environment?",
+    "options": [
+      "- driving short distances",
+      "- driving at flat-out speed",
+      "- driving in crowded city centres"
+    ],
+    "correctAnswers": [
+      "- driving short distances",
+      "- driving at flat-out speed",
+      "- driving in crowded city centres"
+    ],
+    "explanation": "The best way to protect the environment is to drive less. All journeys that are not absolutely necessary should be avoided. Certain driving styles consume extra fuel: Short-distance driving, especially when the engine is still cold, stop-and-go traffic, for example in crowded inner cities and searching for a parking space. On top of that, in areas with heavy traffic, the risk of smog from the exhaust emissions of vehicles increases. Driving at full throttle will not only cause noise, but your fuel consumption will increase disproportionately. However, once you are only 20% below the maximum speed, you reduce your fuel consumption by about 40%. Carpooling is also good for the environment.",
+    "text_de": "Was können Sie tun, um die Umwelt zu schonen?",
+    "options_de": [
+      "- Kurzstreckenfahrten",
+      "- Fahrten mit Vollgas",
+      "- Fahrten in überfüllte Innenstädte"
+    ],
+    "correctAnswers_de": [
+      "- Kurzstreckenfahrten",
+      "- Fahrten mit Vollgas",
+      "- Fahrten in überfüllte Innenstädte"
+    ],
+    "explanation_de": "Die beste Methode, die Umwelt zu schonen, ist, weniger zu fahren. Alle Fahrten, die nicht notwendig sind, sollten Sie besser vermeiden. Bestimmte Fahrweisen verbrauchen besonders viel Kraftstoff: Kurzstreckenfahrten, vor allem, wenn der Motor noch kalt ist, Stop-and-go-Verkehr z. B. in überfüllten Innenstädten und die Parkplatzsuche. Hinzukommt, dass in Gegenden mit viel Verkehr die Smog-Gefahr durch jedes Schadstoffe ausstoßende Fahrzeug steigt. Wenn Sie mit Vollgas fahren, verursachen Sie nicht nur Lärm, sondern Ihr Kraftstoffverbrauch erhöht sich unverhältnismäßig stark. Sobald Sie aber nur 20% unter der Höchstgeschwindigkeit bleiben, vermindern Sie Ihren Kraftstoffverbrauch um etwa 40%. Auch mit Fahrgemeinschaften tun Sie Gutes für die Umwelt.",
+    "text_ar": "ماذا تستطيع أن تفعل لكي تحمي البيئة؟",
+    "options_ar": [
+      "- القيادة لمسافات قصيرة",
+      "- القيادة بأقصى سرعة (ذروة الصمام الخانق)",
+      "- القيادة في وسط المدن المزدحمة"
+    ],
+    "correctAnswers_ar": [
+      "- القيادة لمسافات قصيرة",
+      "- القيادة بأقصى سرعة (ذروة الصمام الخانق)",
+      "- القيادة في وسط المدن المزدحمة"
+    ],
+    "explanation_ar": "تعد أفضل طريقة للحفاظ على البيئة هي تقليل ركبو السيارات، حيث يُفضل التخلي عن استخدام السيارة إذا أمكن. كما تتطلي بعض أساليب القيادة مزيدًا من استهلاك الوقود كالرحلات القصيرة، وبخاصة عندما يكون المحرك باردًا، وفي الطرق المزدحمة التي تتطلب تكرار التوقف مثل مناطق الكتل السكانية المزدحمة داخل المدن وعند البحث عن مكان لصف السيارة، لدرجة أن المناطقالمزدحمة يزداد فيها خطر وجود دخان بسبب انبعاث المواد الضارة من المركبات. عند قيادتك مع زيادة الضغط على التسارع يتسبب ذلك في وجود ضوضاء وك`لك زيادة استهلاك الوقود بشكل جنوني. فعند قيادتك بسرعة تنخفض 20% عن سرعة التعشيقة، فإنك بذلك تتجنب استنزاف الوقود بنسبة 40%. ويُفضل قيامك بالحفاظ على البيئةأيضا عند استخدام نظام الرحلات الجماعية."
+  },
+  {
+    "id": "1.5.01-116",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you achieve efficient fuel consumption and low pollutant emissions?",
+    "options": [
+      "By having the proper tyre pressure",
+      "By maintaining an even driving style at low engine speeds",
+      "By using the total capacity of every gear"
+    ],
+    "correctAnswers": [
+      "By having the proper tyre pressure",
+      "By maintaining an even driving style at low engine speeds"
+    ],
+    "explanation": "Before you drive off, you should make sure that the correct tire pressure is set. All important information about this topic can be found in the operating instructions of your vehicle. If the tire internal pressure is too high or too low, there will be an increase in pollutant emissions. Even unbalanced driving can lead to high fuel consumption. Therefore, instead of accelerating to the upper rotational speed limit and only change gears then, you should shift up in the lower or middle rotational speed limit range. This means you consume less fuel and at the same time reduce the exhaust emissions of your car.",
+    "text_de": "Wodurch erreichen Sie einen günstigen Kraftstoffverbrauch und geringen Schadstoffausstoß?",
+    "options_de": [
+      "Durch richtigen Reifendruck",
+      "Durch eine ausgeglichene Fahrweise in niedrigen Drehzahlbereichen",
+      "Durch volles Ausfahren aller Gänge"
+    ],
+    "correctAnswers_de": [
+      "Durch richtigen Reifendruck",
+      "Durch eine ausgeglichene Fahrweise in niedrigen Drehzahlbereichen"
+    ],
+    "explanation_de": "Bevor Sie losfahren, sollten Sie darauf achten, dass der richtige Reifendruck eingestellt ist. Alle wichtigen Informationen hierzu finden Sie in der Betriebsanleitung Ihres Fahrzeugs. Ist der Reifeninnendruck zu hoch oder zu niedrig, kommt es zu einem erhöhten Schadstoffausstoß. Auch eine unausgeglichene Fahrweise kann zu einem hohen Kraftstoffverbrauch führen. Deshalb sollten Sie vermeiden, die Gänge \"voll auszufahren\": Statt bis an die obere Drehzahlgrenze zu beschleunigen und erst dann zu schalten, sollten Sie bereits im unteren oder mittleren Drehzahlbereich hochschalten. So verbrauchen Sie weniger Sprit und verringern gleichzeitig den Schadstoffausstoß Ihres Pkw.",
+    "text_ar": "كيف تحقق استهلاك منخفض للوقود وانبعاث ضئيل للمواد الضارة؟",
+    "options_ar": [
+      "من خلال ضغط هواء صحيح للإطارات",
+      "من خلال أسلوب قيادة متزن وسرعة دوران منخفضة",
+      "من خلال القيادة بالسرعة القصوى في جميع مستويات السرعة"
+    ],
+    "correctAnswers_ar": [
+      "من خلال ضغط هواء صحيح للإطارات",
+      "من خلال أسلوب قيادة متزن وسرعة دوران منخفضة"
+    ],
+    "explanation_ar": "قبل بدء السير تأكد من سلامة ضغط الهواء داخل الإطارات. تجد كل المعلومات اللازمة لذلك في دليل الاستخدام المرفق مع سيارتك. وإذا كان ضغط الهواء في الإطارات مرتفعا أو منخفضا يزداد انبعاث المواد الضارة. كما تؤدي القيادة بشكل غير معتدل إلى زيادة استهلاك الوقود. ولذلك يجب تجنب زيادة الضغط على التعشيقة، حيث يُفضل النقل على التعشيقة التالية قبل الوصول إلى حد سرعة التعشيقة السابقة. وبذ​لك تقلل استهلاك الوقود وك`لك المواد الضارة المنبعثة من السيارة."
+  },
+  {
+    "id": "1.5.01-117",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Other road users draw your attention to the persistent thick smoke coming from your exhaust. What do you have to do?",
+    "options": [
+      "Have the vehicle promptly checked",
+      "Change down gears early",
+      "Change up gears early"
+    ],
+    "correctAnswers": [
+      "Have the vehicle promptly checked"
+    ],
+    "explanation": "You should visit a workshop that checks the damage. Because the strong smoke is a sign that the engine or the fuel system has a defect. In addition, the escaping gases are harmful to the environment and the smoke can obstruct the view of other road users.",
+    "text_de": "Andere Verkehrsteilnehmer machen Sie auf anhaltend starkes Qualmen Ihres Auspuffs aufmerksam. Was müssen Sie tun?",
+    "options_de": [
+      "Das Fahrzeug umgehend überprüfen lassen",
+      "Frühzeitig zurückschalten",
+      "Frühzeitig hochschalten"
+    ],
+    "correctAnswers_de": [
+      "Das Fahrzeug umgehend überprüfen lassen"
+    ],
+    "explanation_de": "Sie sollten eine Werkstatt aufsuchen, welche den Schaden überprüft. Denn das starke Qualmen ist ein Zeichen dafür, dass der Motor beziehungsweise die Kraftstoffanlage einen Defekt hat. Zudem sind die austretenden Gase umweltschädlich und der Qualm kann die Sicht der anderen Verkehrsteilnehmer behindern.",
+    "text_ar": "يلفت مستخدمو الطريق الآخرون انتباهك إلى انبعاث دخان قوي بشكل مستمر من عادم مركبتك. ما الذي يجب عليك فعله؟",
+    "options_ar": [
+      "إجراء فحص للمركبة فوراً",
+      "إعادة ناقل السرعة إلى درجة أكثر انخفاضاً بشكل مبكر",
+      "وضع ناقل السرعة إلى درجة أكثر علوا بشكل مبكر"
+    ],
+    "correctAnswers_ar": [
+      "إجراء فحص للمركبة فوراً"
+    ],
+    "explanation_ar": "يجب التوجه إلى مركز صيانة متخصص في فحص الأعطال، لأن انبعاث الدخان بكثافة يعد مؤشرا على وجود خلل بالمحرك أو بنظام حرق الوقود. علاوة على أن العادم المنبعث يضر بالبيئة وقد يسبب الدخان انعدام الرؤية لمستخدمي الطريق الآخرين."
+  },
+  {
+    "id": "1.5.01-118",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why is it beneficial to use low viscosity engine oil?",
+    "options": [
+      "- generate less friction in the engine",
+      "- reduce fuel consumption",
+      "- can be disposed of as household waste"
+    ],
+    "correctAnswers": [
+      "- generate less friction in the engine",
+      "- reduce fuel consumption"
+    ],
+    "explanation": "Low-friction oils are characterized by a better flow behavior. These are synthetic oils that reduce friction in the engine through their improved viscosity and optimize oiling. This saves fuel. When using low-friction oils, attention must be paid to the approval of the manufacturer of the engine or vehicle.",
+    "text_de": "Warum ist die Nutzung von Leichtlaufölen vorteilhaft?",
+    "options_de": [
+      "- weniger Reibung im Motor erzeugen",
+      "- den Kraftstoffverbrauch verringern",
+      "- im Hausmüll entsorgt werden können"
+    ],
+    "correctAnswers_de": [
+      "- weniger Reibung im Motor erzeugen",
+      "- den Kraftstoffverbrauch verringern"
+    ],
+    "explanation_de": "Leichtlauföle zeichnen sich durch ein besseres Fließverhalten aus. Es handelt sich dabei um synthetische Öle, die durch ihre verbesserte Viskosität die Reibung im Motor mindern und die Ölung optimieren. Dadurch wird Kraftstoff gespart. Bei der Verwendung der Leichtlauföle ist auf die Freigabe durch den Hersteller des Motors bzw. Fahrzeugs zu achten.",
+    "text_ar": "لماذا يكون استخدام زيوت المحرك ذات اللزوجة المنخفضة مفيداً؟",
+    "options_ar": [
+      "- تسبب إحتكاكا أقل في المحرك",
+      "- تقلل استهلاك الوقود",
+      "- يمكن التخلص منها في النفايات المنزلية"
+    ],
+    "correctAnswers_ar": [
+      "- تسبب إحتكاكا أقل في المحرك",
+      "- تقلل استهلاك الوقود"
+    ],
+    "explanation_ar": "تتميز زيوت تقليل الاحتكاك بقدرتها على التسرب داخل المكونات. ونعني بذلك الزيوت الصناعية التي تتسبب لزوجتها المحسنة في تقليل احتكاك مكونات المحرك وتحسين التزليق. وبذ​لك يتم تخفيف استهلاك الوقود. ويُنصح باتباع إرشادات الجهة الصانعة للمحرك أو المركبة في هذا الصدد."
+  },
+  {
+    "id": "1.5.01-119",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you do after starting the vehicle?",
+    "options": [
+      "- drive off as promptly as possible",
+      "- drive at low engine speeds where possible",
+      "- if possible, allow the engine of the stationary vehicle to warm up"
+    ],
+    "correctAnswers": [
+      "- drive off as promptly as possible",
+      "- drive at low engine speeds where possible"
+    ],
+    "explanation": "After starting the car, you should drive off directly in the low-speed range. Warming up the engine while standing is prohibited and wastes fuel. In the low-speed range, the engine can be warmed up gently. Driving at high-revving directly is not good for the engine. Generally, the engine consumes more fuel at high speed. At too low speeds, the engine is cogging and sputtering. The consumption of an engine is the lowest just above the minimum speed.",
+    "text_de": "Was sollten Sie nach dem Starten des Fahrzeuges tun?",
+    "options_de": [
+      "- unverzüglich losfahren",
+      "- im niedertourigen Drehzahlbereich fahren",
+      "- den Motor im Stand warmlaufen lassen"
+    ],
+    "correctAnswers_de": [
+      "- unverzüglich losfahren",
+      "- im niedertourigen Drehzahlbereich fahren"
+    ],
+    "explanation_de": "Nach dem Starten des Pkw sollten Sie direkt im niedertourigen Drehzahlbereich losfahren. Den Motor im Stand warmlaufen zu lassen, ist verboten und verschwendet Kraftstoff. Im niedertourigen Drehzahlbereich kann der Motor schonend warm gefahren werden. Direkt hochtourig zu fahren, ist nicht gut für den Motor. Generell verbraucht der Motor hochtourig mehr Benzin. Bei zu niedrigen Drehzahlen ruckelt und stottert der Motor. Der Verbrauch eines Motors ist im Drehzahlbereich knapp oberhalb der Mindestdrehzahl am geringsten.",
+    "text_ar": "ماذا ينبغي أن تفعل بعد تشغيل المركبة؟",
+    "options_ar": [
+      "- بدء القيادة فوراً",
+      "- القيادة بسرعة دوران منخفضة",
+      "- احماء المحرك أثناء الوقوف"
+    ],
+    "correctAnswers_ar": [
+      "- بدء القيادة فوراً",
+      "- القيادة بسرعة دوران منخفضة"
+    ],
+    "explanation_ar": "عند بدء قيادة المركبة يجب السير بينما سرعة دوران المحرك منخفضة. ويُمنع ترك المحرك دائر لأن ذلك يستنز​ف الوقود. في نطاق عدد لفات السرعة المنخفضة قد يتم تدوير المحرك بشكل صديق للبيئة. ولا يُنصح ببدء السير على سرعة عالية لأن ذلك يضر بالبيئة. وبشكل عام يستهلك المحرك وقود أكثر عند السير بسرعة عالية. في حالة عدد اللفات المنخفض للغاية يهتز المحرك. ويقل استنزاف المحرك عند تشغيله بسرعة دوران تفوق بقليل سرعة الدوران المنخفضة."
+  },
+  {
+    "id": "1.5.01-120",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you save fuel?",
+    "options": [
+      "- removing any non-essential roof boxes etc",
+      "- driving in a foresighted manner",
+      "- driving with winter tyres the whole year round"
+    ],
+    "correctAnswers": [
+      "- removing any non-essential roof boxes etc",
+      "- driving in a foresighted manner"
+    ],
+    "explanation": "You can save fuel by: 1. driving smoothly and anticipatory while avoiding high engine speeds; 2. remove unused roof structures, as they increase fuel consumption with air resistance; 3. swap winter tires for summer tires in the warm season. Driving smoothly means avoiding unnecessary acceleration and deceleration. For example, by slowly rolling toward a red light, you can use the rest of the momentum to drive on if it is already green when you reach the traffic light. Only having to give gas, saves fuel compared to starting from standing completely still.",
+    "text_de": "Wie können Sie Kraftstoff sparen?",
+    "options_de": [
+      "- entbehrliche Dachaufbauten entferne",
+      "- vorausschauend fahre",
+      "- ganzjährig mit Winterreifen fahre"
+    ],
+    "correctAnswers_de": [
+      "- entbehrliche Dachaufbauten entferne",
+      "- vorausschauend fahre"
+    ],
+    "explanation_de": "Sie können Kraftstoff sparen, indem Sie: 1. gleichmäßig und vorausschauend fahren und dabei hohe Drehzahlen vermeiden; 2. nicht verwendete Dachaufbauten entfernen, da diese mit dem Luftwiderstand den Kraftstoffverbrauch erhöhen; 3. in der warmen Jahreszeit Winter- gegen Sommerreifen tauschen. Gleichmäßiges Fahren bedeutet, unnötiges Beschleunigen und Abbremsen zu vermeiden. Indem Sie beispielsweise langsam auf eine rote Ampel zurollen, nutzen Sie den Restschwung, falls diese bereits Grün anzeigt, wenn Sie sie erreichen. Lediglich Gas geben zu müssen, spart im Vergleich zum Anfahren aus dem Stand Kraftstoff.",
+    "text_ar": "كيف تستطيع توفير الوقود؟",
+    "options_ar": [
+      "- إزالة التركيبات غير الضرورية من السقف",
+      "- القيادة بأسلوب واعي",
+      "- القيادة طوال العام بإطارات شتوية"
+    ],
+    "correctAnswers_ar": [
+      "- إزالة التركيبات غير الضرورية من السقف",
+      "- القيادة بأسلوب واعي"
+    ],
+    "explanation_ar": "يمكنك الحفاظ على الوقود عن طريق 1- القيادة بشكل معتدل وبرؤية مسبقة وبذلك تتجنب عدد اللفات المرتفع، 2- إزالة تجهيزات السقف غير المستخدمة لأنها تزيد استهلاك الوقود بمقاومتها للهواء، 3- استبدال الإطارات الصيفية بدلا من الشتوية في أوقات الطقس الدافئ. ونعني بالقيادة المعتدلة، تجنب التسارع والكبح بلا داعٍ. وبغرض الوصول إلى نقطة التوقف في إشارة المرور بشكل بطئ، قم باستخدام السير الحر، وعندما تتحول الإشارة إلى خضراء قم بالتسارع، مما يوفر استهلاك الوقود بدلا من التسارع من نقطة السكون​."
+  },
+  {
+    "id": "1.5.01-121",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you minimise tyre wear?",
+    "options": [
+      "I refrain as much as possible from rapid acceleration",
+      "I regularly check the tyre inflation pressure",
+      "I use winter tyres all year round"
+    ],
+    "correctAnswers": [
+      "I refrain as much as possible from rapid acceleration",
+      "I regularly check the tyre inflation pressure"
+    ],
+    "explanation": "Driving with winter tires in non-winter weather leads to increased tire wear. Strong acceleration is associated with increased abrasion. The tire pressure recommended by the vehicle manufacturer must be observed. Too little tire pressure increases the tire wear considerably. If the air pressure is too low, the tire will deform more with each rotation than with correct tire pressure. Thereby the fabric layers of the tires rub against each other. Heat can be generated that irreparably damages the tire.",
+    "text_de": "Wie können Sie den Reifenverschleiß gering halten?",
+    "options_de": [
+      "Ich verzichte möglichst auf starkes Beschleunigen",
+      "Ich kontrolliere regelmäßig den Reifenfülldruck",
+      "Ich verwende ganzjährig Winterreifen"
+    ],
+    "correctAnswers_de": [
+      "Ich verzichte möglichst auf starkes Beschleunigen",
+      "Ich kontrolliere regelmäßig den Reifenfülldruck"
+    ],
+    "explanation_de": "Das Fahren mit Winterreifen bei nicht winterlicher Witterung führt zu erhöhtem Reifenverschleiß. Starkes Beschleunigen ist mit erhöhtem Abrieb verbunden. Der vom Fahrzeughersteller empfohlene Reifenfülldruck ist einzuhalten. Ein zu geringer Reifendruck erhöht den Reifenverschleiß erheblich. Bei zu wenig Luftdruck wird bei jeder Umdrehung der Reifen stärker verformt als bei korrektem Reifendruck. Dabei reiben (walken) die Gewebeschichten der Reifen aneinander. Es kann Wärme entstehen, die den Reifen irreparabel schädigt.",
+    "text_ar": "كيف تحد من تآكل الإطارات؟",
+    "options_ar": [
+      "أتخلى عن التسريع الشديد بقدر الإمكان",
+      "أفحص ضغط هواء الإطارات بإنتظام",
+      "أقود طوال العام بإطارات شتوية"
+    ],
+    "correctAnswers_ar": [
+      "أتخلى عن التسريع الشديد بقدر الإمكان",
+      "أفحص ضغط هواء الإطارات بإنتظام"
+    ],
+    "explanation_ar": "عند استخدام الإطارات الشتوية في طقس غير شتوي يؤدي ذلك إلى تآكل الإطارات. كما أن التسارع القوي يتسبب في تزايد الاحتكاك. ويجب الالتزام بضغط الهواء داخل الإطارات الذي أوصت به الجهة الصانعة، فانخفاض ضغط الهواء داخل الإطار يؤدي إلى زيادة تآكل الإطار، وعند زيادة انخفاض ضغط الهواء في الإطار يحدث تشوه بالإطار بشكل يفوق حالة التزويد بضغط الهواء الصحيح. حينها تتآكل أنسجة الإطار واحدًا تلو الآخر، وقد تنتج سخونة تتسبب في أضرار بالإطار لا يمكن تجنبها."
+  },
+  {
+    "id": "1.5.01-122",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What vehicles are generally exempt from the ban on road traffic in \"environmental zones\"?",
+    "options": [
+      "Agricultural and forestry tractors",
+      "Ambulances on duty",
+      "All motor vehicles belonging to the environmental zone inhabitants"
+    ],
+    "correctAnswers": [
+      "Agricultural and forestry tractors",
+      "Ambulances on duty"
+    ],
+    "explanation": "A traffic ban for \"environmental zones\" does not apply to ambulances that are on duty. Also not affected are tractors from agriculture and forestry.",
+    "text_de": "Welche Kraftfahrzeuge sind vom Verkehrsverbot für „Umweltzonen“ grundsätzlich ausgenommen?",
+    "options_de": [
+      "Land- und forstwirtschaftliche Zugmaschinen",
+      "Krankenwagen im Einsatz",
+      "Alle Kraftfahrzeuge der Umweltzonenbewohner"
+    ],
+    "correctAnswers_de": [
+      "Land- und forstwirtschaftliche Zugmaschinen",
+      "Krankenwagen im Einsatz"
+    ],
+    "explanation_de": "Ein Verkehrsverbot für \"Umweltzonen\" gilt grundsätzlich nicht für Krankenwagen, die sich im Einsatz befinden. Ebenso davon nicht betroffen sind Zugmaschinen aus der Land- und Forstwirtschaft.",
+    "text_ar": "ماهي المركبات المستثناة أساسيا من حظر المرور في \"مناطق الانبعاثات المنخفضة\" (المنطقة البيئية)؟",
+    "options_ar": [
+      "الجرارات الزراعية والغابوية",
+      "سيارات إسعاف أثناء الخدمة",
+      "جميع سيارات سكان مناطق الانبعاثات المنخفضة"
+    ],
+    "correctAnswers_ar": [
+      "الجرارات الزراعية والغابوية",
+      "سيارات إسعاف أثناء الخدمة"
+    ],
+    "explanation_ar": "لا يسري حظرالمرور في المناطق البيئية على سيارات الإسعاف، التي تتوجه لأداء مهمتها. ويستثنى من ذلك وحدات الجر التابعة لوحدة إدارة الغابات والزراعة."
+  },
+  {
+    "id": "1.5.01-123",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When is it sensible to switch off a combustion engine?",
+    "options": [
+      "During lengthy waits at rail crossings",
+      "When loading and unloading the vehicle",
+      "When stopping at intersections with a stop sign"
+    ],
+    "correctAnswers": [
+      "During lengthy waits at rail crossings",
+      "When loading and unloading the vehicle"
+    ],
+    "explanation": "Longer waiting times before a closed level crossing as well as loading and unloading a vehicle justify turning of an internal combustion engine. This saves fuel and reduces noise. The waiting time at a stop sign is usually short and you can usually drive on quickly after letting cross traffic pass. Therefore, in this situation, the internal-combustion engine is not turned off.",
+    "text_de": "Wann ist es sinnvoll, einen Verbrennungsmotor abzustellen?",
+    "options_de": [
+      "Bei längerem Warten an Bahnübergängen",
+      "Beim Be- und Entladen des Fahrzeugs",
+      "Beim Halten an Kreuzungen mit Stoppschild"
+    ],
+    "correctAnswers_de": [
+      "Bei längerem Warten an Bahnübergängen",
+      "Beim Be- und Entladen des Fahrzeugs"
+    ],
+    "explanation_de": "Die längeren Wartezeiten vor einem geschlossenen Bahnübergang und beim Be- und Entladen des Fahrzeugs rechtfertigen das Abstellen eines Verbrennungsmotors. Dies spart Kraftstoff und verringert Lärmentwicklung. Die Wartezeit bei einem Stoppschild ist in der Regel kurz und ein Weiterfahren nach Vorbeilassen des Querverkehrs bald möglich. Deshalb wird in dieser Situation der Verbrennungsmotor nicht abgestellt.",
+    "text_ar": "متى يكون من الأفضل إيقاف تشغيل المحرك؟",
+    "options_ar": [
+      "عند التوقف الطويل على معابر سكك الحديد",
+      "عند شحن أو تفريغ المركبة",
+      "عند التوقف على تقاطعات ذات إشارة قف"
+    ],
+    "correctAnswers_ar": [
+      "عند التوقف الطويل على معابر سكك الحديد",
+      "عند شحن أو تفريغ المركبة"
+    ],
+    "explanation_ar": "يتطلب التوقف الطويل أمام المزلقانات المغلقة وعند تحميل المركبة وإفراغ حملها إطفاء المحرك. لأن ذلك يقلل استهلاك الوقود ويخفض الضوضاءز يعد التوقف أمام علامة التوقف توقفا مؤقتا لحين مرور عابري الطريق ثم يتم استئناف السير، ول`لك لا يتم إطفاء المحرك في هذا الموقف."
+  },
+  {
+    "id": "1.5.01-124",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving through city traffic in rush hour. What are the effects of stop-and-go driving?",
+    "options": [
+      "- consumes more fuel",
+      "- creates more exhaust gases",
+      "- creates more nuisances for others"
+    ],
+    "correctAnswers": [
+      "- consumes more fuel",
+      "- creates more exhaust gases",
+      "- creates more nuisances for others"
+    ],
+    "explanation": "The fuel consumption in stop-and-go traffic is greater, because drivers have to brake and accelerate more often. This leads to more exhaust fumes and other road users may be disturbed.",
+    "text_de": "Sie fahren zur Hauptverkehrszeit im Stadtverkehr. Welche Auswirkung hat das Fahren im Stop-and-go-Verkehr?",
+    "options_de": [
+      "- verbraucht mehr Kraftstoff",
+      "- verursacht mehr Abgase",
+      "- verursacht mehr Belästigungen für andere"
+    ],
+    "correctAnswers_de": [
+      "- verbraucht mehr Kraftstoff",
+      "- verursacht mehr Abgase",
+      "- verursacht mehr Belästigungen für andere"
+    ],
+    "explanation_de": "Der Kraftstoffverbrauch im Stop-and-go-Verkehr ist größer, da öfter gebremst und beschleunigt werden muss. Dies führt dazu, dass mehr Abgase verursacht und andere Verkehrsteilnehmer womöglich eher belästigt werden.",
+    "text_ar": "تقود وقت الذروة داخل المدينة. ما هو تأثير القيادة بنظام توقف وواصل السير (Stop-and-go)؟",
+    "options_ar": [
+      "- تستهلك وقوداً أكثر",
+      "- تسبب عوادم أكثر",
+      "- تسبب إزعاجاً أكثر للآخرين"
+    ],
+    "correctAnswers_ar": [
+      "- تستهلك وقوداً أكثر",
+      "- تسبب عوادم أكثر",
+      "- تسبب إزعاجاً أكثر للآخرين"
+    ],
+    "explanation_ar": "يتم استهلاك الوقود بقدر أكبر في مواقف السير والتوقف المتكرر نظرًا لتكرار الضغط على الكبح والتسارع مما يسبب زيادة العادم وإزعاج مستخدمي الطريق الآخرين."
+  },
+  {
+    "id": "1.5.01-125",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is a pre-condition for environmentally-friendly and energy-saving driving?",
+    "options": [
+      "Checking the tyre inflation pressure regularly",
+      "Performing vehicle maintenance regularly",
+      "Washing the engine regularly"
+    ],
+    "correctAnswers": [
+      "Checking the tyre inflation pressure regularly",
+      "Performing vehicle maintenance regularly"
+    ],
+    "explanation": "Tyre pressure has a major impact on fuel consumption as it affects rolling resistance. Regular vehicle maintenance contributes to low fuel consumption and emissions.",
+    "text_de": "Was ist eine Voraussetzung für umweltschonendes und energiesparendes Fahren?",
+    "options_de": [
+      "Regelmäßige Kontrolle des Reifenfülldrucks",
+      "Regelmäßige Fahrzeugwartung",
+      "Regelmäßige Motorwäsche"
+    ],
+    "correctAnswers_de": [
+      "Regelmäßige Kontrolle des Reifenfülldrucks",
+      "Regelmäßige Fahrzeugwartung"
+    ],
+    "explanation_de": "Der Reifendruck hat große Auswirkung auf den Kraftstoffverbrauch, da dieser den Rollwiderstand beeinflusst. Die regelmäßige Fahrzeugwartung trägt zur zu geringem Kraftstoffverbrauch und zu niedrigen Emissionswerten bei.",
+    "text_ar": "ما هو أحد شروط القيادة المحافِظة على البيئة والموفِّرة للطاقة؟",
+    "options_ar": [
+      "فحص ضغط الإطارات بشكل منتظم",
+      "صيانة المركبة بشكل منتظم",
+      "غسل المحرك بشكل منتظم"
+    ],
+    "correctAnswers_ar": [
+      "فحص ضغط الإطارات بشكل منتظم",
+      "صيانة المركبة بشكل منتظم"
+    ],
+    "explanation_ar": "يؤثر ضغط الإطارات بشكل كبير على استهلاك الوقود لأنه يؤثر على مقاومة الدوران. تساهم الصيانة الدورية للمركبة في تقليل استهلاك الوقود وانبعاثات منخفضة."
+  },
+  {
+    "id": "1.5.01-126",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox. What style of driving results in higher fuel consumption within a built-up area?",
+    "options": [
+      "Accelerating heavily",
+      "Driving at high engine speed",
+      "Driving in a high gear"
+    ],
+    "correctAnswers": [
+      "Accelerating heavily",
+      "Driving at high engine speed"
+    ],
+    "explanation": "When accelerating hard, you consume more fuel than when accelerating normally. The higher the speed, the more fuel is consumed.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe. Welche Fahrweise führt innerorts zu einem hohen Kraftstoffverbrauch?",
+    "options_de": [
+      "Starkes Beschleunigen",
+      "Fahren mit hoher Motordrehzahl",
+      "Fahren in hohem Gang"
+    ],
+    "correctAnswers_de": [
+      "Starkes Beschleunigen",
+      "Fahren mit hoher Motordrehzahl"
+    ],
+    "explanation_de": "Beim starken Beschleunigen verbrauchen Sie mehr Kraftstoff als beim normalen Beschleunigen. Je höher die Drehzahl desto mehr Kraftstoff wird verbraucht.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي. ما هي طريقة القيادة التي تؤدي داخل المدن إلى ارتفاع استهلاك الوقود؟",
+    "options_ar": [
+      "التسارع الشديد",
+      "القيادة بسرعة دوران عالية للمحرك",
+      "القيادة بناقل سرعة عالٍ"
+    ],
+    "correctAnswers_ar": [
+      "التسارع الشديد",
+      "القيادة بسرعة دوران عالية للمحرك"
+    ],
+    "explanation_ar": "إنك تستهلك وقودًا أكثر عندما تتسارع بقوة أكبر مما تستهلكه عندما تتسارع بشكل طبيعي. كلما زادت السرعة ، زاد استهلاك الوقود."
+  },
+  {
+    "id": "1.5.01-127",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox. How can you reduce the fuel consumption of your vehicle?",
+    "options": [
+      "By switching early up to the next gear",
+      "By employing an anticipatory driving style, to avoid frequent changes of speed",
+      "By driving at a high engine speed"
+    ],
+    "correctAnswers": [
+      "By switching early up to the next gear",
+      "By employing an anticipatory driving style, to avoid frequent changes of speed"
+    ],
+    "explanation": "The higher the engine speed, the more fuel is consumed. If you ride with foresight, you can avoid unnecessary acceleration and braking.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe. Wodurch können Sie den Kraftstoffverbrauch Ihres Fahrzeugs reduzieren?",
+    "options_de": [
+      "Durch frühes Schalten in nächsthöhere Gänge",
+      "Durch vorausschauendes Fahren, um häufige Geschwindigkeitswechsel zu vermeiden",
+      "Durch Fahren mit hoher Motordrehzahl"
+    ],
+    "correctAnswers_de": [
+      "Durch frühes Schalten in nächsthöhere Gänge",
+      "Durch vorausschauendes Fahren, um häufige Geschwindigkeitswechsel zu vermeiden"
+    ],
+    "explanation_de": "Je höher die Drehzahl desto mehr Kraftstoff wird verbraucht. Bei vorausschauender Fahrweise können Sie unnötiges Beschleunigen und Bremsen vermeiden.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي. كيف يمكنك تقليل استهلاك الوقود في مركبتك؟",
+    "options_ar": [
+      "عن طريق الانتقال المبكر إلى السرعة التالية الأعلى",
+      "عن طريق القيادة ذات الرؤية البعيدة لتجنب تغيير السرعة بشكل متكرر",
+      "عن طريق القيادة بسرعة دوران عالية للمحرك"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق الانتقال المبكر إلى السرعة التالية الأعلى",
+      "عن طريق القيادة ذات الرؤية البعيدة لتجنب تغيير السرعة بشكل متكرر"
+    ],
+    "explanation_ar": "كلما زادت سرعة المحرك ، زاد استهلاك الوقود. إذا ركبت ببصيرة ، يمكنك تجنب التسارع والفرملة غير الضروريين."
+  },
+  {
+    "id": "1.5.01-128",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you reduce the noise generated by your motor vehicle?",
+    "options": [
+      "By driving at a low engine speed",
+      "By using tyres that have a low rolling noise",
+      "By removing the air filter insert"
+    ],
+    "correctAnswers": [
+      "By driving at a low engine speed",
+      "By using tyres that have a low rolling noise"
+    ],
+    "explanation": "The higher the engine speed, the louder the engine will be. Tyres have differences in quality. When buying tyres, pay attention to the rolling noise.",
+    "text_de": "Wie können Sie den Lärm verringern, der durch Ihr Kraftfahrzeug verursacht wird?",
+    "options_de": [
+      "Durch das Fahren mit niedriger Motordrehzahl",
+      "Durch die Verwendung von Reifen mit geringem Rollgeräusch",
+      "Durch das Entfernen des Luftfiltereinsatzes"
+    ],
+    "correctAnswers_de": [
+      "Durch das Fahren mit niedriger Motordrehzahl",
+      "Durch die Verwendung von Reifen mit geringem Rollgeräusch"
+    ],
+    "explanation_de": "Je höher die Drehzahl des Motors, desto lauter wird der Motor. Reifen haben Qualitätsunterschiede. Achten Sie beim Kauf von Reifen auf das Rollgeräusch.",
+    "text_ar": "كيف يمكنك تقليل الضجيج الذي تسببه مركبتك؟",
+    "options_ar": [
+      "عن طريق القيادة بسرعة دوران مُحرِّك منخفضة",
+      "عن طريق استخدام إطارات ذات ضجيج منخفض",
+      "عن طريق إزالة فلتر الهواء"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق القيادة بسرعة دوران مُحرِّك منخفضة",
+      "عن طريق استخدام إطارات ذات ضجيج منخفض"
+    ],
+    "explanation_ar": "كلما زادت سرعة المحرك ، كان صوت المحرك أعلى. الإطارات لها اختلافات في الجودة. عند شراء الإطارات ، انتبه إلى ضوضاء الدوران."
+  },
+  {
+    "id": "1.5.01-129",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you do to help protect the environment?",
+    "options": [
+      "- have the motor vehicle inspected if the exhaust is emitting an excessive amount of smoke",
+      "- switch off the engine if waiting for longer periods",
+      "- avoid unnecessary driving back and forth"
+    ],
+    "correctAnswers": [
+      "- have the motor vehicle inspected if the exhaust is emitting an excessive amount of smoke",
+      "- switch off the engine if waiting for longer periods",
+      "- avoid unnecessary driving back and forth"
+    ],
+    "explanation": "The engine also burns fuel when stationary, you should switch off the engine if you stop for a longer period of time. If there are atypical signs, such as smoke, you should have your vehicle checked.",
+    "text_de": "Was sollten Sie tun, um die Umwelt zu schonen?",
+    "options_de": [
+      "- bei übermäßiger Rauchentwicklung aus der Auspuffanlage das Kraftfahrzeug überprüfen lassen",
+      "- bei längerem Warten den Motor abstellen",
+      "- auf unnützes Hin- und Herfahren verzichten"
+    ],
+    "correctAnswers_de": [
+      "- bei übermäßiger Rauchentwicklung aus der Auspuffanlage das Kraftfahrzeug überprüfen lassen",
+      "- bei längerem Warten den Motor abstellen",
+      "- auf unnützes Hin- und Herfahren verzichten"
+    ],
+    "explanation_de": "Auch beim stehen verbrennt der Motor Kraftstoff, bei längeren Stopps sollten Sie den Motor abstellen. Kommt es zu untypischen Anzeichen, wie z.B. Rauchentwicklung sollten Sie Ihr Fahrzeug überprüfen lassen.",
+    "text_ar": "ماذا ينبغي عليك فعله من أجل الحفاظ على البيئة؟",
+    "options_ar": [
+      "- أن أفحص المركبة عند خروج انبعاث الدخان بشكل مفرط من نظام العادم",
+      "- أن أوقف المحرك عند التوقف لفترة طويلة",
+      "- أن أتخلى عن السفر غير المفيد ذهابًا وعودة"
+    ],
+    "correctAnswers_ar": [
+      "- أن أفحص المركبة عند خروج انبعاث الدخان بشكل مفرط من نظام العادم",
+      "- أن أوقف المحرك عند التوقف لفترة طويلة",
+      "- أن أتخلى عن السفر غير المفيد ذهابًا وعودة"
+    ],
+    "explanation_ar": "يحرق المحرك أيضًا الوقود عندما يكون ثابتًا ، يجب عليك إيقاف تشغيل المحرك إذا توقفت لفترة أطول من الوقت. إذا كانت هناك علامات غير نمطية ، مثل الدخان ، فيجب عليك فحص سيارتك."
+  },
+  {
+    "id": "1.5.01-130",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox. When driving, what can cause avoidable noise pollution?",
+    "options": [
+      "Heavily accelerating unnecessarily",
+      "Defective silencer",
+      "Driving fast in low gears"
+    ],
+    "correctAnswers": [
+      "Heavily accelerating unnecessarily",
+      "Defective silencer",
+      "Driving fast in low gears"
+    ],
+    "explanation": "The higher the engine speed, the louder the engine. Tuned exhaust systems are usually louder than the standard exhaust system. You will consume more fuel when accelerating hard than when accelerating normally.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe. Wodurch kann beim Fahren eine vermeidbare Lärmbelästigung entstehen?",
+    "options_de": [
+      "Durch unnötig starkes Beschleunigen",
+      "Durch schadhafte Schalldämpfer",
+      "Durch schnelles Fahren in niedrigen Gängen"
+    ],
+    "correctAnswers_de": [
+      "Durch unnötig starkes Beschleunigen",
+      "Durch schadhafte Schalldämpfer",
+      "Durch schnelles Fahren in niedrigen Gängen"
+    ],
+    "explanation_de": "Je höher die Drehzahl des Motors, desto lauter wird der Motor. Getunte Abgasanlagen sind meist lauter als die Serienauspuffanlage. Beim starken Beschleunigen verbrauchen Sie mehr Kraftstoff als beim normalen Beschleunigen.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي. كيف يمكن حدوث تلوث ضوضائي يمكن تجنبه أثناء القيادة؟",
+    "options_ar": [
+      "عن طريق التسارع الشديد غير الضروري",
+      "عن طريق كاتم الصوت المتعطِّل",
+      "عن طريق القيادة السريعة بمستويات منخفضة لناقل الحركة"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق التسارع الشديد غير الضروري",
+      "عن طريق كاتم الصوت المتعطِّل",
+      "عن طريق القيادة السريعة بمستويات منخفضة لناقل الحركة"
+    ],
+    "explanation_ar": "كلما زادت سرعة المحرك ، كان صوت المحرك أعلى. عادة ما تكون أنظمة العادم المضبوطة أعلى من نظام العادم القياسي. إنك تستهلك وقودًا أكثر عندما تتسارع بقوة أكبر مما تستهلكه عندما تتسارع بشكل طبيعي."
+  },
+  {
+    "id": "1.5.01-131",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox on a level carriageway. How should you change gears so as to drive in a particularly environmentally conscious and economical way?",
+    "options": [
+      "Changing up gears as early as possible",
+      "Changing down again as late as possible",
+      "Drive until the upper engine speed range is reached in one gear, before changing up"
+    ],
+    "correctAnswers": [
+      "Changing up gears as early as possible",
+      "Changing down again as late as possible"
+    ],
+    "explanation": "When accelerating, always try to keep the engine speed as low as possible. When coasting, shift gears as late as possible to take advantage of the engine braking effect and use the brakes as little as possible.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe auf ebener Fahrbahn. Wie sollten Sie schalten, um besonders umweltbewusst und sparsam zu fahren?",
+    "options_de": [
+      "So früh wie möglich hochschalten",
+      "So spät wie möglich zurückschalten",
+      "Gänge bis in den oberen Drehzahlbereich ausfahren und dann schalten"
+    ],
+    "correctAnswers_de": [
+      "So früh wie möglich hochschalten",
+      "So spät wie möglich zurückschalten"
+    ],
+    "explanation_de": "Versuchen Sie beim beschleunigen die Drehzahl immer so gering wie möglich zu halten. Beim ausrollen sollten Sie so spät wie möglich schalten um die Motorbremswirkung auszunutzen und die Bremsen so wenig wie möglich auszunutzen.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي في طريق سير مستوٍ. كيف ينبغي عليك التحويل من أجل القيادة بطريقة موفرة ومحافظة على البيئة بشكل خاص؟",
+    "options_ar": [
+      "التحويل للسرعة الأعلى بشكل مبكر قدر الإمكان",
+      "العودة إلى مستوى السرعة الأدنى لناقل الحركة بشكل متأخر قدر الإمكان",
+      "القيادة حتَّى الوصول لأكبر سرعة دوران للمحرك في مستويات ناقل الحركة ومن ثمَّ التحويل للمستوى الأعلى"
+    ],
+    "correctAnswers_ar": [
+      "التحويل للسرعة الأعلى بشكل مبكر قدر الإمكان",
+      "العودة إلى مستوى السرعة الأدنى لناقل الحركة بشكل متأخر قدر الإمكان"
+    ],
+    "explanation_ar": "إذا كنت تكرار تسريع سرعة للحفاظ دائما عند أدنى مستوى ممكن. وينبغي عند طرح في وقت متأخر من الممكن التحول إلى محرك الكبح تأثير لاستغلال والاستفادة من الفرامل أقل قدر ممكن.\n\nIf you're repeat accelerate the speed to always keep as low as possible. When you should roll out as late as possible switch to the engine braking effect to exploit and take advantage of the brakes as little as possible.\n\nVersuchen Sie beim beschleunigen die Drehzahl immer so gering wie möglich zu halten. Beim ausrollen sollten Sie so spät wie möglich schalten um die Motorbremswirkung auszunutzen und die Bremsen so wenig wie möglich auszunutzen."
+  },
+  {
+    "id": "1.5.01-132",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox. What type of behaviour pollutes the environment?",
+    "options": [
+      "An uneven driving style",
+      "Frequently pressing the accelerator while waiting at traffic lights",
+      "Driving downhill in a high gear"
+    ],
+    "correctAnswers": [
+      "An uneven driving style",
+      "Frequently pressing the accelerator while waiting at traffic lights"
+    ],
+    "explanation": "Constant speed consumes less fuel than constant deceleration and acceleration. Unnecessary acceleration at red lights burns fuel unnecessarily.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe. Welches Verhalten belastet die Umwelt?",
+    "options_de": [
+      "Eine ungleichmäßige Fahrweise",
+      "Ein häufiges Gasgeben beim Warten an der Ampel",
+      "Ein Fahren bergab in hohem Gang"
+    ],
+    "correctAnswers_de": [
+      "Eine ungleichmäßige Fahrweise",
+      "Ein häufiges Gasgeben beim Warten an der Ampel"
+    ],
+    "explanation_de": "Bei konstanter Geschwindigkeit wird weniger verbraucht als beim ständigen verzögern und beschleunigen. Unnötiges Gas geben an der roten Ampel verbrennt unnötig Kraftstoff.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي. ما هو السلوك الذي يضر بالبيئة؟",
+    "options_ar": [
+      "طريقة القيادة المتباينة",
+      "الضغط المتكرر على دواسة الوقود أثناء الانتظار على إشارة المرور الضوئية",
+      "القيادة بمستوى ناقل حركة مُرتفع عند التَّحرك نزولاً"
+    ],
+    "correctAnswers_ar": [
+      "طريقة القيادة المتباينة",
+      "الضغط المتكرر على دواسة الوقود أثناء الانتظار على إشارة المرور الضوئية"
+    ],
+    "explanation_ar": "عند السرعة الثابتة ، يتم استهلاك أقل مما يتم استهلاكه مع التباطؤ والتسارع المستمر. التسريع غير الضروري عند الضوء الأحمر يحرق الوقود دون داع."
+  },
+  {
+    "id": "1.5.01-133",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox. How can you achieve efficient fuel consumption?",
+    "options": [
+      "By having the proper tyre inflation pressure",
+      "By adopting an even driving style with low engine speeds",
+      "When accelerating, changing the gears upwards as late as possible"
+    ],
+    "correctAnswers": [
+      "By having the proper tyre inflation pressure",
+      "By adopting an even driving style with low engine speeds"
+    ],
+    "explanation": "At constant speed, less is consumed than when constantly decelerating and accelerating. Tyre pressure has a major impact on fuel consumption as it affects rolling resistance.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe. Wodurch erreichen Sie einen sparsamen Kraftstoffverbrauch?",
+    "options_de": [
+      "Durch den richtigen Reifenfülldruck",
+      "Durch eine gleichmäßige Fahrweise mit niedriger Motordrehzahl",
+      "Durch ein spätes Hochschalten beim Beschleunigen"
+    ],
+    "correctAnswers_de": [
+      "Durch den richtigen Reifenfülldruck",
+      "Durch eine gleichmäßige Fahrweise mit niedriger Motordrehzahl"
+    ],
+    "explanation_de": "Bei konstanter Geschwindigkeit wird weniger verbraucht als beim ständigen verzögern und beschleunigen. Der Reifendruck hat große Auswirkungen auf den Kraftstoffverbrauch, da dieser den Rollwiderstand beeinflusst.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي. كيف يمكنك الوصول إلى استهلاك موفر للوقود؟",
+    "options_ar": [
+      "عن طريق الضغط المناسب للإطارات",
+      "عن طريق القيادة المنتظمة بسرعة دوران منخفضة للمحرك",
+      "عن طريق الانتقال متأخرًا إلى مستوى السرعة الأعلى في ناقل الحركة عند التسارع"
+    ],
+    "correctAnswers_ar": [
+      "عن طريق الضغط المناسب للإطارات",
+      "عن طريق القيادة المنتظمة بسرعة دوران منخفضة للمحرك"
+    ],
+    "explanation_ar": "بسرعة ثابتة وأقل استهلاك مما كانت عليه في تأخير ثابت والسرعة. ضغط الهواء في الإطارات له تأثير كبير على استهلاك الوقود، وهذا يؤثر على المقاومة المتداول.\n\nAt a constant speed is less consumed than in the constant delay and speed. The tire pressure has a major impact on fuel consumption, as this influences the rolling resistance.\n\nBei konstanter Geschwindigkeit wird weniger verbraucht als beim ständigen verzögern und beschleunigen. Der Reifendruck hat große Auswirkungen auf den Kraftstoffverbrauch, da dieser den Rollwiderstand beeinflusst."
+  },
+  {
+    "id": "1.5.01-134",
+    "categoryId": "1.5.01",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you consider after starting your vehicle?",
+    "options": [
+      "- drive off as promptly as possible",
+      "- drive at low engine speeds",
+      "- if possible, allow the engine of the stationary vehicle to warm up"
+    ],
+    "correctAnswers": [
+      "- drive off as promptly as possible",
+      "- drive at low engine speeds"
+    ],
+    "explanation": "Unnecessary standing with the engine running unnecessarily pollutes the environment. Start the engine only when you want to drive off. The lower the engine speed, the less fuel is burnt.",
+    "text_de": "Worauf sollten Sie nach dem Starten Ihres Fahrzeugs achten?",
+    "options_de": [
+      "- unverzüglich losfahren",
+      "- mit niedriger Motordrehzahl fahren",
+      "- den Motor im Stand warmlaufen lassen"
+    ],
+    "correctAnswers_de": [
+      "- unverzüglich losfahren",
+      "- mit niedriger Motordrehzahl fahren"
+    ],
+    "explanation_de": "Unnötiges stehen bei laufendem Motor belastet unnötig die Umwelt. Starten Sie den Motor nur wenn Sie auch losfahren möchten. Je niedriger die Motordrehzahl desto weniger Kraftstoff wird verbrannt.",
+    "text_ar": "ما الذي ينبغي عليك الانتباه إليه بعد بدء تشغيل مركبتك؟",
+    "options_ar": [
+      "- أنطلق بشكل عاجل",
+      "- أقود بسرعة دوران منخفضة للمحرك",
+      "- أترك المحرك يسخن أثناء توقف السيارة"
+    ],
+    "correctAnswers_ar": [
+      "- أنطلق بشكل عاجل",
+      "- أقود بسرعة دوران منخفضة للمحرك"
+    ],
+    "explanation_ar": "يؤدي الوقوف غير الضروري مع تشغيل المحرك إلى تلويث البيئة دون داع. ابدأ تشغيل المحرك فقط عندما تريد القيادة. كلما انخفضت سرعة المحرك ، قل الوقود الذي يتم حرقه."
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "id": "2.1.04-001",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "While driving at night on a country road you see pedestrians on your side. What do you do if you are dazzled by an oncoming vehicle?",
+    "options": [
+      "Reduce speed and, if necessary, stop",
+      "Switch to high beam and proceed without reducing speed",
+      "Accelerate in order to get out of the area of dazzle as quickly as possible"
+    ],
+    "correctAnswers": [
+      "Reduce speed and, if necessary, stop"
+    ],
+    "explanation": "If an oncoming vehicle dazzles you, be sure to reduce the speed so you can stop at any time in a potentially dangerous situation. If pedestrians are on or near the lane, you may even need to stop in such cases. Increasing your speed is not allowed.",
+    "text_de": "Sie erkennen nachts auf einer Landstraße Fußgänger auf Ihrer Seite. Wie verhalten Sie sich, wenn Sie durch ein entgegenkommendes Fahrzeug geblendet werden?",
+    "options_de": [
+      "Geschwindigkeit vermindern und notfalls anhalten",
+      "Aufblenden und mit unverminderter Geschwindigkeit weiterfahren",
+      "Beschleunigen, um möglichst schnell aus dem Bereich der Blendung herauszukommen"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit vermindern und notfalls anhalten"
+    ],
+    "explanation_de": "Wenn ein entgegenkommendes Fahrzeug Sie blendet, verringern Sie auf jeden Fall so die Geschwindigkeit, dass Sie in einer möglichen Gefahrensituation jederzeit anhalten können. Befinden sich Fußgänger auf oder nahe der Fahrbahn, müssen Sie in solchen Fällen vielleicht sogar anhalten. Eine Erhöhung der Geschwindigkeit ist nicht erlaubt.",
+    "text_ar": "ترى راجلين يمشون في جهتك على الطريق الزراعي. كيف تتصرف إذا كانت سيارة قادمة من الاتجاه المعاكس تعميك بضوئها؟",
+    "options_ar": [
+      "تخفيف السرعة والتوقف في حالة الضرورة",
+      "تشغيل الوامض ومتابعة السير دون تقليل السرعة",
+      "الإسراع و الخروج من مجال الإضاءة العالية بأسرع ما يمكن"
+    ],
+    "correctAnswers_ar": [
+      "تخفيف السرعة والتوقف في حالة الضرورة"
+    ],
+    "explanation_ar": "عندما تقوم مركبة مقابلة بإعاقة رؤيتك، قم بتخفيف سرعتك حتى يمكنك التوقف في أية لحظة عند وجود خطر. عند وجود مشاه على الطريق أو بالقرب منه يجب عليك التوقف وغير مسموح بزيادة سرعتك."
+  },
+  {
+    "id": "2.1.04-002",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do if wild animals suddenly appear in the full beam of your headlights?",
+    "options": [
+      "Immediately dip your headlights",
+      "Sound the horn and brake",
+      "Proceed on full beam"
+    ],
+    "correctAnswers": [
+      "Immediately dip your headlights",
+      "Sound the horn and brake"
+    ],
+    "explanation": "Hold the steering wheel tightly and brake. Dip the high beam, because it dazzles the game and therefore remains on the road. Honk to scare it away. Avoid trying to dodge at high speed. These maneuvers often end at a tree or in oncoming traffic. That's why the following rules apply when there's game on the road: slow down, dip the lights and honk to scare off the game.",
+    "text_de": "Wie müssen Sie sich verhalten, wenn im Fernlicht plötzlich Wild auftaucht?",
+    "options_de": [
+      "Sofort abblenden",
+      "Hupen und bremsen",
+      "Mit Fernlicht unverändert weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Sofort abblenden",
+      "Hupen und bremsen"
+    ],
+    "explanation_de": "Halten Sie das Lenkrad fest und bremsen Sie. Blenden Sie das Fernlicht ab, es blendet das Wild und es bleibt so auf der Fahrbahn stehen. Hupen Sie, um das Wild zu verscheuchen. Unterlassen Sie bei hoher Geschwindigkeit Ausweichversuche. Sie enden oft am Baum oder im Gegenverkehr. Deshalb gilt bei Wild auf der Fahrbahn: abbremsen, abblenden und dann hupen, um das Wild zu verscheuchen.",
+    "text_ar": "كيف تتصرف عندما يظهر أمامك حيوان في مجال الأضواء الأمامية العالية؟",
+    "options_ar": [
+      "التغيير إلى الأضواء الأمامية المنخفضة فورا",
+      "تشغيل منبه السيارة والفرملة",
+      "متابعة السير دون تغيير الإضاءة"
+    ],
+    "correctAnswers_ar": [
+      "التغيير إلى الأضواء الأمامية المنخفضة فورا",
+      "تشغيل منبه السيارة والفرملة"
+    ],
+    "explanation_ar": "قم بالتمسك بعجلة القيادة جيدا وقم بالكبح. قم بتشغيل الأنوار الأمامية العالية عند وجود حيوان بري. استخدم آلة التنبيه لتخويف الحيوان. وفي حالة سيرك بسرعة تخلى عن فكرة تفاديه، حتى تتجنب الاصطدام بشجرة أو سيارة مقابلة. لذلك عند وجود حيوان على الطريق يجب الآتي: قم بالكبح، واستخدام الأضواء وآلة التنبيه لتخويف الحيوان."
+  },
+  {
+    "id": "2.1.04-005",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.1.04-005.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/2.1.04-005.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to be aware of in this situation?",
+    "options": [
+      "- I have to drive with particular care",
+      "- I may be poorly visible to other road users",
+      "- I am more easily able to judge distances"
+    ],
+    "correctAnswers": [
+      "- I have to drive with particular care",
+      "- I may be poorly visible to other road users"
+    ],
+    "explanation": "Due to the large number of trees and the constant change between light and shade, you have to drive particularly attentively, as it is much more difficult to recognise other road users.",
+    "text_de": "Was müssen Sie in dieser Situation beachten?",
+    "options_de": [
+      "- muss ich mit besonderer Aufmerksamkeit fahren",
+      "- kann ich für andere Verkehrsteilnehmer schlecht erkennbar sein",
+      "- kann ich Entfernungen leichter einschätzen"
+    ],
+    "correctAnswers_de": [
+      "- muss ich mit besonderer Aufmerksamkeit fahren",
+      "- kann ich für andere Verkehrsteilnehmer schlecht erkennbar sein"
+    ],
+    "explanation_de": "Aufgrund der hohen Anzahl an Bäumen und dem ständigen Wechsel zwischen Licht und Schatten musst du besonders Aufmerksam fahren, du kannst andere Verkehrsteilnehmer deutlich schwerer Erkennen.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه في هذا الموقف؟",
+    "options_ar": [
+      "- يجب علي القيادة بتركيز شديد",
+      "- لا يمكن لمستخدمي الطريق الآخرين التعرف علي إلا بصعوبة",
+      "- يمكنني تقدير المسافات بشكل أسهل"
+    ],
+    "correctAnswers_ar": [
+      "- يجب علي القيادة بتركيز شديد",
+      "- لا يمكن لمستخدمي الطريق الآخرين التعرف علي إلا بصعوبة"
+    ],
+    "explanation_ar": "نظرًا للعدد الكبير من الأشجار والتغير المستمر بين الضوء والظل ، يجب عليك القيادة بعناية خاصة ، يمكنك رؤية مستخدمي الطرق الآخرين أكثر صعوبة."
+  },
+  {
+    "id": "2.1.04-101",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In the dark, an oncoming vehicle fails to dip its headlights. What can you do so that you can still see to a certain extent?",
+    "options": [
+      "Avoid looking at the headlights of the approaching vehicle and direct your gaze towards the right-hand edge of the roadway",
+      "Also switch on full beam",
+      "Lower the sun visor"
+    ],
+    "correctAnswers": [
+      "Avoid looking at the headlights of the approaching vehicle and direct your gaze towards the right-hand edge of the roadway"
+    ],
+    "explanation": "If you are dazzled by the light from an oncoming vehicle, look to the right side of the road if possible. This reduces the dazzling effect and you can still stay the lane. It's prohibited to dazzle back by switching on the high beam. Folding down the sun shade is not an appropriate action as it will impair your vision too much.",
+    "text_de": "Bei Dunkelheit blendet ein entgegenkommendes Fahrzeug nicht ab. Was können Sie tun, um noch einigermaßen sehen zu können?",
+    "options_de": [
+      "Nicht in die aufgeblendeten Scheinwerfer, sondern zum rechten Fahrbahnrand schauen",
+      "Auch Fernlicht einschalten",
+      "Sonnenblende herunterklappen"
+    ],
+    "correctAnswers_de": [
+      "Nicht in die aufgeblendeten Scheinwerfer, sondern zum rechten Fahrbahnrand schauen"
+    ],
+    "explanation_de": "Werden Sie durch das Licht von einem entgegenkommenden Fahrzeug geblendet, schauen Sie wenn möglich auf den rechten Fahrbahnrand. So wird die Blendwirkung geringer und Sie können dennoch die Spur halten. Das Gegenblenden durch Einschalten des Fernlichtes ist verboten. Das Herabklappen der Sonnenblende ist keine geeignete Maßnahme, da Ihre Sicht zu stark beeinträchtigt wird.",
+    "text_ar": "في الظلام قامت سيارة قادمة من الاتجاه المعاكس بعدم تخفيض الإضاءة، ماذا يمكنك أن تفعل لكي ترى الطريق؟",
+    "options_ar": [
+      "عدم النظر إلى الجهة الموجه فيها الكشاف، بل إلى جانب الطريق الأيمن",
+      "تشغيل الأضواء الأمامية العالية كذلك",
+      "تنزيل الحاجب من أشعة الشمس"
+    ],
+    "correctAnswers_ar": [
+      "عدم النظر إلى الجهة الموجه فيها الكشاف، بل إلى جانب الطريق الأيمن"
+    ],
+    "explanation_ar": "في حالة إعاقة رؤيتك بسبب مركبة مقابلة، قم بالالتزام بحارتك اليمنى، وبذلك يقل تأثير الضوء. وغير مسموح بمواجهة الضوء العالي بمثله، كما أن استخدام مانع ضوء الشمس لا يعد تصرفا سليما لأنه يعيق نظرك بشدة."
+  },
+  {
+    "id": "2.1.04-102",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "B",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving on a country road in darkness and rain and encounter oncoming vehicles with dipped headlights. What must you remember?",
+    "options": [
+      "You can be dazzled by reflections on the wet road",
+      "Your wet windscreen can result in your being dazzled",
+      "You can avoid possible dazzle by switching on full beam"
+    ],
+    "correctAnswers": [
+      "You can be dazzled by reflections on the wet road",
+      "Your wet windscreen can result in your being dazzled"
+    ],
+    "explanation": "You must not turn on the high beam in this situation, as this can strongly dazzle oncoming traffic. Especially on wet roads, the reflection of the light is greatly increased. Further interferences include drops of water and streaks on the windscreen, which scatter the light and cloud the view.",
+    "text_de": "Bei Dunkelheit und Regen kommen Ihnen auf einer Landstraße Fahrzeuge mit Abblendlicht entgegen. Was müssen Sie berücksichtigen?",
+    "options_de": [
+      "Durch Spiegelung auf der nassen Fahrbahn können Sie geblendet werden",
+      "Durch Schlieren auf der Windschutzscheibe verschlechtert sich die Sicht",
+      "Durch Einschalten von Fernlicht können Sie eine Blendung vermeiden"
+    ],
+    "correctAnswers_de": [
+      "Durch Spiegelung auf der nassen Fahrbahn können Sie geblendet werden",
+      "Durch Schlieren auf der Windschutzscheibe verschlechtert sich die Sicht"
+    ],
+    "explanation_de": "Sie dürfen in dieser Situation kein Fernlicht einschalten, da dies den Gegenverkehr stark blenden kann. Gerade bei nasser Fahrbahn ist die Reflexion des Lichts nochmals stark erhöht. Weitere Behinderungen sind Wassertropfen und Schlieren auf der Windschutzscheibe, die das Licht streuen und die Sicht damit eintrüben.",
+    "text_ar": "أثناء السياقة ليلا في جو ممطر، تقابلك سيارة في الاتجاه المعاكس على طريق زراعي وهي تشغل الأضواء الأمامية المنخفضة. ماذا يجب عليك مراعاته؟",
+    "options_ar": [
+      "يمكن أن يشكل انعكاس الضوء على الطريق المبلل انعدام في الرؤية",
+      "يتسبب الانعكاس على الواقي من الريح بتدهور الرؤية",
+      "يمكن تجنب المشكل البصري عن طريق تشغيل الأضواء الأمامية العالية"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن يشكل انعكاس الضوء على الطريق المبلل انعدام في الرؤية",
+      "يتسبب الانعكاس على الواقي من الريح بتدهور الرؤية"
+    ],
+    "explanation_ar": "غير مسموح بتشغيل الأضواء العالية الأمامية في هذاالموقف لأنه قد يؤدي إلى إعاقة رؤية المركبات المقابلة. عند وجود ماء على الطريق يكون انعكاس الضوء أكبر. كما أن وجود قطرات الماء على الزجاج الأمامي يعد عائقا لأن الضوء ينكسر مما يعيق الرؤية."
+  },
+  {
+    "id": "2.1.04-103",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What risks could arise if you drive with your main beam lights on?",
+    "options": [
+      "Oncoming road users will be dazzled",
+      "Wild animals on the road will be dazzled and will remain stationary in the light beam",
+      "Stationary vehicles on my side of the road will not be detected until it is too late"
+    ],
+    "correctAnswers": [
+      "Oncoming road users will be dazzled",
+      "Wild animals on the road will be dazzled and will remain stationary in the light beam"
+    ],
+    "explanation": "With high beam on, you can dazzle drivers in front of you and oncoming traffic, which may result in recognizing pedestrians and cyclists not at all or way too late. Game that is crossing the road can also be dazzled, which may lead to the animals remaining in the cone of light. With high beam you can recognize vehicles that broke down better.",
+    "text_de": "Welche Gefahren können entstehen, wenn Sie mit eingeschaltetem Fernlicht fahren?",
+    "options_de": [
+      "Entgegenkommende werden geblendet",
+      "Wild auf der Fahrbahn wird geblendet und bleibt im Lichtkegel stehen",
+      "Liegen gebliebene Fahrzeuge auf meiner Fahrbahnseite werden zu spät erkannt"
+    ],
+    "correctAnswers_de": [
+      "Entgegenkommende werden geblendet",
+      "Wild auf der Fahrbahn wird geblendet und bleibt im Lichtkegel stehen"
+    ],
+    "explanation_de": "Mit Ihrem eingeschalteten Fernlicht können Sie vorausfahrende und entgegenkommende Kfz-FahrerInnen blenden, wodurch diese FußgängerInnen und RadfahrerInnen möglicherweise nicht oder zu spät erkennen. Die Fahrbahn querendes Wild kann ebenfalls geblendet werden, wodurch das Tier eventuell im Lichtkegel stehen bleibt. Sie selbst erkennen durch das Fernlicht liegen gebliebene Fahrzeuge eher.",
+    "text_ar": "ماهي المخاطر التي يمكن أن تحصل عندما تقود مركبتك والضوء العالي البعيد المدى مشتعل؟",
+    "options_ar": [
+      "إبهار بصر سائقي المركبات القادمة من الجهة المقابلة",
+      "يتم إبهار بصر الحيوان البري و يبقى واقفاً على الطريق ضمن المخروط الضوئي",
+      "يتم التعرف على المركبات المتوققة على مسار طريقي بوقت متأخر"
+    ],
+    "correctAnswers_ar": [
+      "إبهار بصر سائقي المركبات القادمة من الجهة المقابلة",
+      "يتم إبهار بصر الحيوان البري و يبقى واقفاً على الطريق ضمن المخروط الضوئي"
+    ],
+    "explanation_ar": "يمكنك أن تسبب عمى للمركبات المقابلة عن طريق تشغيلك للإضاءة الأمامية العالية، وهو ما لا يستطيع المشاه وراكبي الدراجات إدراكه أو يدركونه متأخرا. كما يمكن أن يتم إعاقة رؤية الحيوان البري الذي يعبر الطريق. أما أنت نفسك فتدرك السيارت الأخرى مبكرا بسبب الإضاءة الأمامية العالية."
+  },
+  {
+    "id": "2.1.04-104",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "T",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Driving at night-time on a rural road, you see persons on your side of the road. What do you do if you are dazzled by an oncoming vehicle?",
+    "options": [
+      "- look towards the right-hand side of the road",
+      "- stop if necessary",
+      "- turn on my main beam lights"
+    ],
+    "correctAnswers": [
+      "- look towards the right-hand side of the road",
+      "- stop if necessary"
+    ],
+    "explanation": "If you detect people on the side of the road at night as a car driver, you should slow down. Regular eye-contact with the roadside is ideal to avoid an accident. If you are also blinded, you can move to the right and stop.",
+    "text_de": "Sie erkennen nachts auf einer Landstraße Personen auf Ihrer Fahrbahnseite. Wie verhalten Sie sich, wenn Sie durch ein entgegenkommendes Fahrzeug geblendet werden?",
+    "options_de": [
+      "- schaue zum rechten Fahrbahnrand",
+      "- halte nötigenfalls an",
+      "- schalte Fernlicht ein"
+    ],
+    "correctAnswers_de": [
+      "- schaue zum rechten Fahrbahnrand",
+      "- halte nötigenfalls an"
+    ],
+    "explanation_de": "Wenn Sie als der/die Kfz-FahrerIn nachts Personen auf der Fahrbahnseite erkennen, drosseln Sie Ihre Geschwindigkeit. Regelmäßiger Blickkontakt zum Fahrbahnrand ist ideal, um einen Unfall zu vermeiden. Sollten Sie zusätzlich geblendet werden, können Sie rechts ranfahren und anhalten.",
+    "text_ar": "على طريق ريفي ترى ليلاً أشخاصا يسيرون على مسار سيرك. كيف تتصرف إذا تم إبهار بصرك بسبب مركبة قادمة من الجهة المقابلة لك؟",
+    "options_ar": [
+      "- أنظر إلى حافة الطريق اليمنى",
+      "- أتوقف إذا لزم الأمر",
+      "- أشعل الضوء العالي بعيد المدى"
+    ],
+    "correctAnswers_ar": [
+      "- أنظر إلى حافة الطريق اليمنى",
+      "- أتوقف إذا لزم الأمر"
+    ],
+    "explanation_ar": "عند ملاحظتك كقائد مركبة وجود مشاه على الطريق ليلا، قم بتخفيف سرعتك. ولتجنب الحوادث ينبغي وجود تواصل بصري. وفي حالة إعاقة رؤيتك يجب الاصطفاف يمينا والانتظار."
+  },
+  {
+    "id": "2.1.04-105",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving on an avenue, with a narrow carriageway. What must you be aware of?",
+    "options": [
+      "I may only drive at a speed that allows me to stop within half of my range of vision",
+      "Conflicts can arise with the oncoming traffic",
+      "I have to anticipate unevenness at the edge of the carriageway caused by tree roots"
+    ],
+    "correctAnswers": [
+      "I may only drive at a speed that allows me to stop within half of my range of vision",
+      "Conflicts can arise with the oncoming traffic",
+      "I have to anticipate unevenness at the edge of the carriageway caused by tree roots"
+    ],
+    "explanation": "On narrow avenues you are only allowed to drive at a speed that allows you to stop within half the visibility if oncoming traffic approaches. There may be conflicts with oncoming traffic. You may have to slow down, brake and drive to the right or reverse until the road gets wider to allow oncoming traffic drive past you. The roadside of avenues can be particularly uneven because tree roots lift the pavement.",
+    "text_de": "Sie befahren eine Allee mit schmaler Fahrbahn. Was müssen Sie beachten?",
+    "options_de": [
+      "Ich darf nur so schnell fahren, dass ich innerhalb der halben Sichtweite anhalten kann",
+      "Es kann zu Konflikten mit dem Gegenverkehr kommen",
+      "Ich muss mit Unebenheiten am Fahrbahnrand durch Baumwurzeln rechnen"
+    ],
+    "correctAnswers_de": [
+      "Ich darf nur so schnell fahren, dass ich innerhalb der halben Sichtweite anhalten kann",
+      "Es kann zu Konflikten mit dem Gegenverkehr kommen",
+      "Ich muss mit Unebenheiten am Fahrbahnrand durch Baumwurzeln rechnen"
+    ],
+    "explanation_de": "Sie dürfen auf Alleen mit schmaler Fahrbahn nur so schnell fahren, dass Sie innerhalb der halben Sichtweite anhalten können, falls Gegenverkehr kommt. Es kann zu Konflikten mit dem Gegenverkehr kommen. Gegebenenfalls müssen Sie verzögern und abbremsen und nach rechts ausweichen oder rückwärts fahren, bis die Straße breiter wird, um den Gegenverkehr passieren zu lassen. Insbesondere der Fahrbahnrand von Alleen kann uneben sein, weil Baumwurzeln den Fahrbahnrand anheben.",
+    "text_ar": "ماذا عليك مراعاته عندما تسير على طريق ضيق بين صفين من الأشجار؟",
+    "options_ar": [
+      "يجب أن تسمح لي السرعة التي أسير بها بالتوقف كليا ضمن نصف مجال الرؤية",
+      "قد تحدث خلافات مع حركة المرور المعاكسة",
+      "بسبب جذور الأشجار يجب أن أضع تعرجات على طرفي الطريق في الحسبان"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تسمح لي السرعة التي أسير بها بالتوقف كليا ضمن نصف مجال الرؤية",
+      "قد تحدث خلافات مع حركة المرور المعاكسة",
+      "بسبب جذور الأشجار يجب أن أضع تعرجات على طرفي الطريق في الحسبان"
+    ],
+    "explanation_ar": "يجب عليك عند السير في طريق بين أشجار الحفاظ على سرعة تمكنك من التوقف عند رؤية مركبة مقابلة. وقد يصل الأمر إلى صراع مع المركبة الأخرى. إذا لزم الأمر التزم أقصى اليمين وقم بالكبح والرجوع للوراء حتى تصنع ممر واسع يمكن للمركبة الأخرى المرور خلاله. وبصفة حاصة قد يكون الطريق بين الأشجار غير مستو لأن جذور الأشجار تعيق الطريق."
+  },
+  {
+    "id": "2.1.04-106",
+    "categoryId": "2.1.04",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "CE",
+      "D",
+      "D1",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What increases the risk of an accident?",
+    "options": [
+      "- with the sun low in the sky out front",
+      "- with a misted up windscreen",
+      "- with iced over side windows"
+    ],
+    "correctAnswers": [
+      "- with the sun low in the sky out front",
+      "- with a misted up windscreen",
+      "- with iced over side windows"
+    ],
+    "explanation": "The risk of accidents is significantly increased if your windscreen and side windows are steamed up or iced over, as you can only see the traffic to a limited extent. Clear all windows before you set off.\nYou could also be dazzled if you drive towards the low sun. This could make you notice other road users later and increase the risk of an accident. Be extra focussed, wear sunglasses or roll down your sun visor.",
+    "text_de": "Was erhöht die Unfallgefahr?",
+    "options_de": [
+      "- bei tief stehender Sonne von vorn",
+      "- mit einer beschlagenen Frontscheibe",
+      "- mit vereisten Seitenscheiben"
+    ],
+    "correctAnswers_de": [
+      "- bei tief stehender Sonne von vorn",
+      "- mit einer beschlagenen Frontscheibe",
+      "- mit vereisten Seitenscheiben"
+    ],
+    "explanation_de": "Die Unfallgefahr wird deutlich erhöht, wenn deine Front- und Seitenscheiben beschlagen oder vereist sind, denn du kannst den Verkehr nur eingeschränkt beobachten. Befreie alle Scheiben bevor du losfährst.\nEbenso könntest du geblendet werden, wenn du auf die tief stehende Sonne zufährst. So könntest du andere Verkehrsteilnehmer später wahrnehmen und die Unfallgefahr erhöht sich. Sei besonders konzentriert, setze eine Sonnenbrille auf oder klappe deine Sonnenblende runter.",
+    "text_ar": "ما الذي يزيد من خطر وقوع حادث؟",
+    "options_ar": [
+      "- عندما تكون الشمس تقترب من الغروب أمامك",
+      "- عندما يكون الزجاج الأمامي متكثف بالضباب",
+      "- عند تجمد الزجاج الجانبي"
+    ],
+    "correctAnswers_ar": [
+      "- عندما تكون الشمس تقترب من الغروب أمامك",
+      "- عندما يكون الزجاج الأمامي متكثف بالضباب",
+      "- عند تجمد الزجاج الجانبي"
+    ],
+    "explanation_ar": "يتم زيادة خطر الحوادث بشكل كبير عندما يتم تركيب النوافذ الأمامية والجانبية الخاصة بك ، لأنه يمكنك فقط مراقبة حركة المرور إلى حد محدود. حرر جميع الشرائح قبل أن تذهب.\nيمكن أن تعمى أيضًا إذا وقعت على أشعة الشمس العميقة. لذلك يمكنك إدراك مستخدمي الطرق الآخرين في وقت لاحق ويزيد خطر الحوادث. كن مركّزًا بشكل خاص ، قم بإعداد نظارة شمسية أو قم بطي بقناء الشمس."
+  }
+]

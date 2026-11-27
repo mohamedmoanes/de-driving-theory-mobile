@@ -1,0 +1,722 @@
+[
+  {
+    "id": "2.7.10-001",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must be constantly operative on a motorized bicycle?",
+    "options": [
+      "Lights for permanent dipped headlights",
+      "Rear light",
+      "Rear reflector"
+    ],
+    "correctAnswers": [
+      "Lights for permanent dipped headlights",
+      "Rear light",
+      "Rear reflector"
+    ],
+    "explanation": "All three are required to be visible on the road and ensure your safety",
+    "text_de": "Was muss an einem Mofa ständig betriebsbereit sein?",
+    "options_de": [
+      "Scheinwerfer für Dauerabblendlicht",
+      "Schlussleuchte",
+      "Rückstrahler"
+    ],
+    "correctAnswers_de": [
+      "Scheinwerfer für Dauerabblendlicht",
+      "Schlussleuchte",
+      "Rückstrahler"
+    ],
+    "explanation_de": "Alle drei müssen auf der Straße sichtbar sein und Ihre Sicherheit garantieren.",
+    "text_ar": "ما هي أجزاء الدراجة بمحرك التي عليها أن تكون دائما جاهزة للتشغيل؟",
+    "options_ar": [
+      "كشاف ضوء الدراجة الأمامي (المنخفض) الدائم",
+      "الضوء الخلفي",
+      "عاكس النور الخلفي"
+    ],
+    "correctAnswers_ar": [
+      "كشاف ضوء الدراجة الأمامي (المنخفض) الدائم",
+      "الضوء الخلفي",
+      "عاكس النور الخلفي"
+    ],
+    "explanation_ar": "يطلب من جميع ثلاثة لتكون واضحة على الطريق، وضمان سلامتك - All three are required to be visible on the road and ensure your safety - Alle drei müssen auf der Straße sichtbar sein und Ihre Sicherheit garantieren."
+  },
+  {
+    "id": "2.7.10-003",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A bus has 32 passenger seats. How many first-aid kits must be on-board?",
+    "options": [
+      "2 first-aid kits",
+      "1 first-aid kit",
+      "3 first-aid kits"
+    ],
+    "correctAnswers": [
+      "2 first-aid kits"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Ein Bus hat 32 Fahrgastplätze. Wie viele Verbandkästen müssen mindestens vorhanden sein?",
+    "options_de": [
+      "2 Verbandkästen",
+      "1 Verbandkasten",
+      "3 Verbandkästen"
+    ],
+    "correctAnswers_de": [
+      "2 Verbandkästen"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "عندما تكون حمولة الحافلة 32 شخص. كم صندوق إسعافات أوليّة يجب أن تكون في الحافلة؟",
+    "options_ar": [
+      "صندوقين إسعافات أوليّة",
+      "صندوق واحد إسعافات أوليّة",
+      "فقط 3 صناديق إسعافات أوليّة"
+    ],
+    "correctAnswers_ar": [
+      "صندوقين إسعافات أوليّة"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-101",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A car is fitted with winter tyres (M+S). A sticker reading \"Mit M+S 160\" is attached to the dashboard. What does it mean?",
+    "options": [
+      "You must not drive faster than 160 km/h",
+      "The sticker does not apply when the roadway is dry",
+      "The sticker does not apply when the roadway is wet due to falling rain"
+    ],
+    "correctAnswers": [
+      "You must not drive faster than 160 km/h"
+    ],
+    "explanation": "When driving with these tires they must not exceed the speed indicated on the sticker, the tires are not approved for higher speeds. If you drive faster, the tires could overheat and get damaged.",
+    "text_de": "Ein Pkw ist mit Winterreifen (M+S) ausgerüstet. Am Armaturenbrett ist ein Aufkleber \"Mit M+S 160\" angebracht. Was bedeutet das?",
+    "options_de": [
+      "Man darf höchstens 160 km/h fahren",
+      "Der Aufkleber gilt nicht bei trockener Fahrbahn",
+      "Der Aufkleber gilt nicht bei regennasser Fahrbahn"
+    ],
+    "correctAnswers_de": [
+      "Man darf höchstens 160 km/h fahren"
+    ],
+    "explanation_de": "Sie dürfen bei Fahrten mit diesen Reifen die auf dem Aufkleber angegebene Geschwindigkeit nicht überschreiten, die Reifen sind für höhere Geschwindigkeiten nicht zugelassen. Wenn Sie schneller fahren, könnten die Reifen überhitzen und dadurch beschädigt werden.",
+    "text_ar": "هناك سيارة مزودة بإطارات شتوية (M+S) والملصق التالي مثبت على لوحة القيادة \"Mit M+S 160\". ماذا يعني؟",
+    "options_ar": [
+      "يُسمح للمرء القيادة بسرعة 160 كيلومتر/ساعة كحد أقصى",
+      "الملصق لا يسري على الطرق الجافة",
+      "الملصق لا يسري على الطرق المبتلّة بالمطر"
+    ],
+    "correctAnswers_ar": [
+      "يُسمح للمرء القيادة بسرعة 160 كيلومتر/ساعة كحد أقصى"
+    ],
+    "explanation_ar": "عند القيادة باستخدام هذه الإطارات ، يجب ألا تتجاوز السرعة المحددة على الملصق ، حيث لا يتم اعتماد الإطارات لسرعات عالية. إذا كنت تقود بسرعة أكبر ، فقد ترتفع درجة حرارة الإطارات وتتلف."
+  },
+  {
+    "id": "2.7.10-102",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you remember when fitting winter tyres (M+S)?",
+    "options": [
+      "The air pressure should be slightly higher than with summer tyres (approx. 0.2 bar)",
+      "Driving characteristics can be different on dry roadways",
+      "The air pressure should be lower than with summer tyres"
+    ],
+    "correctAnswers": [
+      "The air pressure should be slightly higher than with summer tyres (approx. 0.2 bar)",
+      "Driving characteristics can be different on dry roadways"
+    ],
+    "explanation": "The optimal air pressure for winter tires may be different when there is no snow and the road is dry. It's recommended to increase the air pressure by approx. 0.2 bar compared to summer tires.",
+    "text_de": "Was ist nach der Umrüstung auf Winterreifen (M+S) zu beachten?",
+    "options_de": [
+      "Der Luftdruck soll etwas höher als bei Sommerreifen sein (ca. 0,2 bar)",
+      "Auf trockener Fahrbahn können die Fahreigenschaften anders sein",
+      "Der Luftdruck soll niedriger als bei Sommerreifen sein"
+    ],
+    "correctAnswers_de": [
+      "Der Luftdruck soll etwas höher als bei Sommerreifen sein (ca. 0,2 bar)",
+      "Auf trockener Fahrbahn können die Fahreigenschaften anders sein"
+    ],
+    "explanation_de": "Der optimale Luftdruck für Winterreifen kann ein anderer sein, wenn kein Schnee liegt und die Fahrbahn trocken ist. Es gilt die Empfehlung, den Luftdruck dann um ca. 0,2 bar im Vergleich zu den Sommerreifen zu erhöhen.",
+    "text_ar": "علام يجب الانتباه عند تركيب إطارات شتوية (M+S)؟",
+    "options_ar": [
+      "يجب أن يكون ضغط الهواء أعلى قليلاً من الضغط المستخدم في الإطارات الصيفية (تقريباً 0,2 بار)",
+      "قد تتغير طبيعة القيادة على الطرق الجافة",
+      "ضغط الهواء يجب أن يكون أقل من ضغط الهواء في الإطارات الصيفية"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن يكون ضغط الهواء أعلى قليلاً من الضغط المستخدم في الإطارات الصيفية (تقريباً 0,2 بار)",
+      "قد تتغير طبيعة القيادة على الطرق الجافة"
+    ],
+    "explanation_ar": "قد يكون ضغط الهواء الأمثل للإطارات الشتوية مختلفًا عندما ينعدم الثلج ويجف الطريق. لذا ينصح هنابزيادة ضغط الهواء بحوالي 0.2 بار مقارنةً بالإطارات الصيفية."
+  },
+  {
+    "id": "2.7.10-103",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a regular service bus. Where is the number of permissible seats and standing places indicated?",
+    "options": [
+      "In the registration certificate part I (Motor Vehicle Registration)",
+      "At a clearly visible place inside the bus",
+      "On the type plate"
+    ],
+    "correctAnswers": [
+      "In the registration certificate part I (Motor Vehicle Registration)",
+      "At a clearly visible place inside the bus"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie fahren einen Bus im Linienverkehr. Wo ist die Zahl der zugelassenen Sitz- und Stehplätze angegeben?",
+    "options_de": [
+      "In der Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+      "An einer gut sichtbaren Stelle im Bus",
+      "Auf dem Typenschild"
+    ],
+    "correctAnswers_de": [
+      "In der Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+      "An einer gut sichtbaren Stelle im Bus"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "في حال كنتم تقودون حافلة ضمن خطوط النقل العام. أين يُمكنكم العثور على عدد أماكن الوقوف والجلوس المسموح بها؟",
+    "options_ar": [
+      "في وثيقة الترخيص الجزء 1 (شهادة تسجيل السيارة)",
+      "في مكان واضح في الحافلة",
+      "على لوحة النّوع"
+    ],
+    "correctAnswers_ar": [
+      "في وثيقة الترخيص الجزء 1 (شهادة تسجيل السيارة)",
+      "في مكان واضح في الحافلة"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-203",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which equipment must be carried on a bus in unfavourable road and weather conditions?",
+    "options": [
+      "Snow chains, spade and hoe",
+      "Tow-rope or tow-bar",
+      "Portable cable winch"
+    ],
+    "correctAnswers": [
+      "Snow chains, spade and hoe",
+      "Tow-rope or tow-bar"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche Ausrüstungsgegenstände sind in einem Bus bei ungünstigen Straßen- und Witterungsverhältnissen mitzuführen?",
+    "options_de": [
+      "Schneeketten, Spaten und Hacke",
+      "Abschleppseil oder -stange",
+      "Tragbare Seilwinde"
+    ],
+    "correctAnswers_de": [
+      "Schneeketten, Spaten und Hacke",
+      "Abschleppseil oder -stange"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي معدات التجهيز التي يجب اصطحابها في الباص عندما تكون ظروف الطقس وحالة الشوارع سيئة؟",
+    "options_ar": [
+      "سلاسل الثلج والمجراف والفأس",
+      "حبل الجر أو قضيب السحب",
+      "آلة رافعة قابلة للحمل"
+    ],
+    "correctAnswers_ar": [
+      "سلاسل الثلج والمجراف والفأس",
+      "حبل الجر أو قضيب السحب"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-204",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your bus has a permissible total mass of 4 t. What must you carry?",
+    "options": [
+      "A powerful torch",
+      "Warning triangle and warning lamp",
+      "50 litres of reserve fuel in cans"
+    ],
+    "correctAnswers": [
+      "A powerful torch",
+      "Warning triangle and warning lamp"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Ihr Bus hat eine zulässige Gesamtmasse von 4 t. Was müssen Sie mitführen?",
+    "options_de": [
+      "Eine leistungsfähige Taschenlampe",
+      "Ein Warndreieck und eine Warnleuchte",
+      "50 Liter Reservekraftstoff in Kanistern"
+    ],
+    "correctAnswers_de": [
+      "Eine leistungsfähige Taschenlampe",
+      "Ein Warndreieck und eine Warnleuchte"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "يبلغ الوزن الإجمالي المسموح به لحافلتك 4 أطنان. ما الذي عليك اصصحابه؟",
+    "options_ar": [
+      "مصباح يدوي ذات قدرة عمل عالية",
+      "مثلث التحذير ووحدة إنارة تحذيرية",
+      "50 لترا من وقود إحتياطي في غالونات"
+    ],
+    "correctAnswers_ar": [
+      "مصباح يدوي ذات قدرة عمل عالية",
+      "مثلث التحذير ووحدة إنارة تحذيرية"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-206",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are the requirements to be met by fire extinguishers to be carried on buses?",
+    "options": [
+      "Authorisation for fire classes A, B, C",
+      "At least 6 kg filling material (extinguishing material)",
+      "4 kg filling material (extinguishing material)"
+    ],
+    "correctAnswers": [
+      "Authorisation for fire classes A, B, C",
+      "At least 6 kg filling material (extinguishing material)"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Welche Anforderungen müssen Feuerlöscher erfüllen, die in Bussen mitzuführen sind?",
+    "options_de": [
+      "Zulassung für Brandklassen A, B, C",
+      "Mindestens 6 kg Füllmasse (Löschmittel)",
+      "4 kg Füllmasse (Löschmittel)"
+    ],
+    "correctAnswers_de": [
+      "Zulassung für Brandklassen A, B, C",
+      "Mindestens 6 kg Füllmasse (Löschmittel)"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي المتطلبات التي يجيب على طفايات الحريق المصحوبة في الحافلات تحقيقها؟",
+    "options_ar": [
+      "الرخصة A, B, C لتصنيفات الحريق",
+      "يجب أن يبلغ وزن مادة التعبئة (مادة إخماد الحريق) على الأقل 6 كغ",
+      "يجب أن يبلغ وزن مادة التعبئة (مادة إخماد الحريق) 4 كغ"
+    ],
+    "correctAnswers_ar": [
+      "الرخصة A, B, C لتصنيفات الحريق",
+      "يجب أن يبلغ وزن مادة التعبئة (مادة إخماد الحريق) على الأقل 6 كغ"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-207",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "At which intervals must fire extinguishers be checked for usability?",
+    "options": [
+      "Every 12 months",
+      "Every 18 months",
+      "Every 24 months"
+    ],
+    "correctAnswers": [
+      "Every 12 months"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "In welchen Zeitabständen müssen Feuerlöscher auf Gebrauchsfähigkeit geprüft werden?",
+    "options_de": [
+      "Alle 12 Monate",
+      "Alle 18 Monate",
+      "Alle 24 Monate"
+    ],
+    "correctAnswers_de": [
+      "Alle 12 Monate"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "كم تبلغ الفترات الزمنية التي يجب فيها فحص صلاحية استخدام طفايات الحريق؟",
+    "options_ar": [
+      "كل 12 شهرا",
+      "كل 18 شهرا",
+      "كل 24 شهرا"
+    ],
+    "correctAnswers_ar": [
+      "كل 12 شهرا"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-210",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must be clearly marked in buses?",
+    "options": [
+      "The location of the first-aid kits",
+      "Seats for severely disabled persons in regular traffic",
+      "Location of the on-board tools"
+    ],
+    "correctAnswers": [
+      "The location of the first-aid kits",
+      "Seats for severely disabled persons in regular traffic"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Was muss in Bussen deutlich gekennzeichnet sein?",
+    "options_de": [
+      "Die Unterbringung der Verbandkästen",
+      "Die Sitzplätze für Schwerbehinderte im Linienverkehr",
+      "Die Unterbringung des Bordwerkzeugs"
+    ],
+    "correctAnswers_de": [
+      "Die Unterbringung der Verbandkästen",
+      "Die Sitzplätze für Schwerbehinderte im Linienverkehr"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما الذي يجب الإشارة إليه بوضوح في الحافلات؟",
+    "options_ar": [
+      "مكان وجود صناديق الإسعاف",
+      "أماكن جلوس ذوي الإحتياجات الخاصة في خطوط النقل العام",
+      "مكان وضع صندوق الأدوات"
+    ],
+    "correctAnswers_ar": [
+      "مكان وجود صناديق الإسعاف",
+      "أماكن جلوس ذوي الإحتياجات الخاصة في خطوط النقل العام"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-211",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you check at the emergency exits before setting off?",
+    "options": [
+      "Whether they have the devices necessary for opening",
+      "Whether they are covered by luggage or other objects",
+      "Whether they are lit as required"
+    ],
+    "correctAnswers": [
+      "Whether they have the devices necessary for opening",
+      "Whether they are covered by luggage or other objects"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Was müssen Sie vor Fahrtbeginn an den Notausstiegen überprüfen?",
+    "options_de": [
+      "Ob die zum Öffnen erforderlichen Einrichtungen vorhanden sind",
+      "Ob sie nicht durch Gepäck oder andere Gegenstände zugestellt sind",
+      "Ob sie vorschriftsmäßig beleuchtet sind"
+    ],
+    "correctAnswers_de": [
+      "Ob die zum Öffnen erforderlichen Einrichtungen vorhanden sind",
+      "Ob sie nicht durch Gepäck oder andere Gegenstände zugestellt sind"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما الذي عليك فحصه بخصوص مخارج الطوارئ قبل الإنطلاق في السير؟",
+    "options_ar": [
+      "وجود التجهيزات اللازمة للفتح",
+      "أن لا تكون مسدودة بسبب الحقائب أو أشياء أخرى",
+      "أن تكون مضاءة طبقا للقوانين"
+    ],
+    "correctAnswers_ar": [
+      "وجود التجهيزات اللازمة للفتح",
+      "أن لا تكون مسدودة بسبب الحقائب أو أشياء أخرى"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-212",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A bus has 15 passenger seats. What is the minimum number of standard first-aid kits required?",
+    "options": [
+      "1 first-aid kit",
+      "No first-aid kit is required up to a number of 16 passenger seats"
+    ],
+    "correctAnswers": [
+      "1 first-aid kit"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Ein Bus hat 15 Fahrgastplätze. Wie viel normgerechte Verbandkästen müssen mindestens vorhanden sein?",
+    "options_de": [
+      "1 Verbandkasten",
+      "Bis 16 Fahrgastplätze ist kein Verbandkasten erforderlich"
+    ],
+    "correctAnswers_de": [
+      "1 Verbandkasten"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "يحتوي الباص على 15 مقعد للركاب. كم صندوق إسعاف مطابق للمواصفات القياسية يجب أن يكون متوفرا على الأقل؟",
+    "options_ar": [
+      "صندوق واحد",
+      "لا حاجة لصناديق إسعاف إلى غاية 16 مقعد للركاب"
+    ],
+    "correctAnswers_ar": [
+      "صندوق واحد"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-213",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the minimum number of operative fire extinguishers which must be carried on a bus (single deck)?",
+    "options": [
+      "A total of 1 fire extinguisher",
+      "From 12 passenger seats onwards, 2 fire extinguishers"
+    ],
+    "correctAnswers": [
+      "A total of 1 fire extinguisher"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie viele betriebsfertige Feuerlöscher müssen in einem Bus (Eindecker) mindestens mitgeführt werden?",
+    "options_de": [
+      "Insgesamt 1 Feuerlöscher",
+      "Ab 12 Fahrgastplätzen 2 Feuerlöscher"
+    ],
+    "correctAnswers_de": [
+      "Insgesamt 1 Feuerlöscher"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "كم عدد طفايات الحريق الجاهزة للاستخدام التي يجب أن تتوفر في الحافلة (طابق واحد) على الأقل؟",
+    "options_ar": [
+      "طفاية واحدة إجمالا",
+      "طفايتان إبتداءً من 12 مقعد ركاب"
+    ],
+    "correctAnswers_ar": [
+      "طفاية واحدة إجمالا"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-214",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the location of the required fire extinguishers on a double-decker bus?",
+    "options": [
+      "Near the driver’s seat",
+      "Another one on the upper passenger deck",
+      "Another one downstairs before the rear staircase"
+    ],
+    "correctAnswers": [
+      "Near the driver’s seat",
+      "Another one on the upper passenger deck"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wo müssen sich vorgeschriebene Feuerlöscher in einem Doppeldeckbus befinden?",
+    "options_de": [
+      "In der Nähe des Fahrersitzes",
+      "Ein weiterer auf der oberen Fahrgastebene",
+      "Ein weiterer unten vor dem hinteren Treppenaufgang"
+    ],
+    "correctAnswers_de": [
+      "In der Nähe des Fahrersitzes",
+      "Ein weiterer auf der oberen Fahrgastebene"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "أين يجب أن تتواجد طفايات الحريق المنصوص عليها في حافلة ثنائية الطوابق؟",
+    "options_ar": [
+      "بالقرب من مقعد السائق",
+      "طفاية أخرى في الطابق العلوي",
+      "طفاية أخرى في الطابق السفلي أمام الدرج الخلفي"
+    ],
+    "correctAnswers_ar": [
+      "بالقرب من مقعد السائق",
+      "طفاية أخرى في الطابق العلوي"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-215",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where can you find the details of the inspection period of a fire extinguisher carried in the vehicle?",
+    "options": [
+      "On the inspection tag of the fire extinguisher",
+      "On the maintenance log of the fire extinguisher",
+      "On the adhesive seal in the registration certificate Part I"
+    ],
+    "correctAnswers": [
+      "On the inspection tag of the fire extinguisher",
+      "On the maintenance log of the fire extinguisher"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wo können Sie die Angabe zur Prüffrist eines im Fahrzeug mitgeführten Feuerlöschers finden?",
+    "options_de": [
+      "Auf der Prüfplakette am Feuerlöscher",
+      "Auf dem Instandhaltungsnachweis des Feuerlöschers",
+      "Auf dem Klebesiegel in der Zulassungsbescheinigung Teil I"
+    ],
+    "correctAnswers_de": [
+      "Auf der Prüfplakette am Feuerlöscher",
+      "Auf dem Instandhaltungsnachweis des Feuerlöschers"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "أين يمكنك العثور على البيان الخاص بموعد فحص طفاية الحريق الموجودة بالمركبة؟",
+    "options_ar": [
+      "على ملصق الفحص الموجود على طفاية الحريق",
+      "في بيان الصيانة لطفاية الحريق",
+      "على الختم المُلصق في رخصة السير الجزء I"
+    ],
+    "correctAnswers_ar": [
+      "على ملصق الفحص الموجود على طفاية الحريق",
+      "في بيان الصيانة لطفاية الحريق"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.7.10-216",
+    "categoryId": "2.7.10",
+    "part1": false,
+    "licenses": [
+      "D"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a double-decker bus. Where should a fire extinguisher be located?",
+    "options": [
+      "In the immediate vicinity of the driver’s seat",
+      "On the upper deck",
+      "In the luggage compartment"
+    ],
+    "correctAnswers": [
+      "In the immediate vicinity of the driver’s seat",
+      "On the upper deck"
+    ],
+    "explanation": "According to Section 35g of the Road Traffic Licensing Regulations (StVZO), double-decker buses must carry at least two operational fire extinguishers with a filling mass of 6 kg each. A fire extinguisher should be placed in the immediate vicinity of the driver's seat to provide the driver with quick access in an emergency. The second fire extinguisher must be located on the upper passenger level so that rapid action can be taken there in the event of a fire. This arrangement ensures that both the driver and passengers on both levels of the bus can act quickly in the event of a fire to increase the safety of all occupants.",
+    "text_de": "Sie fahren einen Doppeldeckerbus. Wo muss sich ein Feuerlöscher befinden?",
+    "options_de": [
+      "In unmittelbarer Nähe des Fahrersitzes",
+      "Auf der oberen Fahrgastebene",
+      "Im Gepäckraum"
+    ],
+    "correctAnswers_de": [
+      "In unmittelbarer Nähe des Fahrersitzes",
+      "Auf der oberen Fahrgastebene"
+    ],
+    "explanation_de": "Gemäß § 35g der Straßenverkehrs-Zulassungs-Ordnung (StVZO) müssen in Doppeldeckerbussen mindestens zwei betriebsbereite Feuerlöscher mit einer Füllmasse von jeweils 6 kg mitgeführt werden. Ein Feuerlöscher ist in unmittelbarer Nähe des Fahrersitzes zu platzieren, um dem Fahrer im Notfall schnellen Zugriff zu ermöglichen. Der zweite Feuerlöscher muss auf der oberen Fahrgastebene untergebracht sein, damit auch dort im Brandfall rasch eingegriffen werden kann. Diese Anordnung gewährleistet, dass sowohl der Fahrer als auch die Fahrgäste in beiden Ebenen des Busses bei einem Brand schnell handeln können, um die Sicherheit aller Insassen zu erhöhen.",
+    "text_ar": "أنت تقود حافلة ذات طابقين. أين يجب أن توجد مطفأة الحريق؟",
+    "options_ar": [
+      "بالقرب من مقعد السائق مباشرةً",
+      "على مستوى الركاب العلوي",
+      "في مقصورة الأمتعة"
+    ],
+    "correctAnswers_ar": [
+      "بالقرب من مقعد السائق مباشرةً",
+      "على مستوى الركاب العلوي"
+    ],
+    "explanation_ar": "وفقًا للمادة 35g من لوائح ترخيص حركة المرور على الطرق (StVZO)، يجب أن تحمل الحافلات ذات الطابقين طفائيتي حريق عاملتين على الأقل يبلغ وزن كل منهما 6 كجم. يجب وضع طفاية حريق في المنطقة المجاورة مباشرة لمقعد السائق لتسهيل وصول السائق بسرعة في حالات الطوارئ. يجب أن تكون طفاية الحريق الثانية موجودة في الطابق العلوي للركاب حتى يمكن اتخاذ الإجراءات السريعة هناك في حالة نشوب حريق. ويضمن هذا الترتيب أن يتمكن كل من السائق والركاب على كلا المستويين من الحافلة من التصرف بسرعة في حالة نشوب حريق لزيادة سلامة جميع الركاب."
+  }
+]

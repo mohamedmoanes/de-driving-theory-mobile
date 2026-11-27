@@ -1,0 +1,43 @@
+[
+  {
+    "id": "2.2.26-102",
+    "categoryId": "2.2.26",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You come to a stop unexpectedly on a pedestrian crossing. What do you do?",
+    "options": [
+      "Move slightly forward or backward in order to clear the crossing as quickly as possible",
+      "Move half onto the footpath in order to clear the crossing",
+      "Reverse under no circumstances, even though the roadway is clear behind you"
+    ],
+    "correctAnswers": [
+      "Move slightly forward or backward in order to clear the crossing as quickly as possible"
+    ],
+    "explanation": "To avoid danger for pedestrians, pedestrian crossings must be kept clear. Therefore, you need to clear the crossing as soon as possible. Drive forwards or backwards as far as the traffic conditions allow. Pay attention to other road users. Do not drive on the sidewalk. This is intended exclusively for pedestrians.",
+    "text_de": "Sie kommen unerwartet auf einem Fußgängerüberweg zum Stehen. Wie verhalten Sie sich?",
+    "options_de": [
+      "Etwas vorwärts- oder rückwärtsfahren, um den Überweg so weit wie möglich frei zu machen",
+      "Halbseitig auf den Gehweg fahren, um damit den Überweg frei zu machen",
+      "Keinesfalls rückwärtsfahren, auch wenn hinten frei ist"
+    ],
+    "correctAnswers_de": [
+      "Etwas vorwärts- oder rückwärtsfahren, um den Überweg so weit wie möglich frei zu machen"
+    ],
+    "explanation_de": "Um Gefahrenlagen für Fußgänger zu vermeiden, müssen Fußgängerüberwege freigehalten werden. Daher müssen Sie den Überweg so schnell wie möglich wieder freimachen. Fahren Sie vorsichtig vorwärts oder rückwärts, soweit es die Verkehrslage erlaubt. Achten Sie dabei auf andere Verkehrsteilnehmer. Fahren Sie jedoch nicht auf den Gehweg. Dieser ist ausschließlich für Fußgänger gedacht.",
+    "text_ar": "تتوقف بشكل غير متوقع على ممر المشاة. كيف تتصرف؟",
+    "options_ar": [
+      "أسير قليلا إلى الأمام أو إلى الخلف لأفسح قدر الإمكان مجالاً لعبور المشاة",
+      "أسير جزئيا على طريق المشاة لأفسح المجال على الممر",
+      "عدم القيادة إلى الوراء في أي حال من الأحوال حتى وإن كان المجال خلفي خالياً"
+    ],
+    "correctAnswers_ar": [
+      "أسير قليلا إلى الأمام أو إلى الخلف لأفسح قدر الإمكان مجالاً لعبور المشاة"
+    ],
+    "explanation_ar": "لتجنب الخطر علي المشاة يجب أن تكون ممرات المشاة خالية، لذلك يجب عليك إخلاء الممر بسرعة بقدر الإمكان. قُد بحذر للأمام وللخلف بقدر ما تسمح الحالة المرورية، انتبه لمستخدمي الطريق الآخرين ولا تقود علي الرصيف، فهو مخصص فقط للمشاة."
+  }
+]

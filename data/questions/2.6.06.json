@@ -1,0 +1,1295 @@
+[
+  {
+    "id": "2.6.06-101",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "CE",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When operating a vehicle, what must you observe regarding the vehicle height?",
+    "options": [
+      "- ascertain the actual height of the vehicle",
+      "- ascertain the actual height of the load protruding beyond the external bodywork of the vehicle",
+      "- observe the restraints applicable to the actual height"
+    ],
+    "correctAnswers": [
+      "- ascertain the actual height of the vehicle",
+      "- ascertain the actual height of the load protruding beyond the external bodywork of the vehicle",
+      "- observe the restraints applicable to the actual height"
+    ],
+    "explanation": "Before starting your journey, you should find out about the actual height of the vehicle, find out about the actual height of the load that protrudes beyond the outline of the vehicle and observe the prohibitions on the actual height (underpasses / bridges)",
+    "text_de": "Was müssen Sie beim Betrieb von Fahrzeugen hinsichtlich der Fahrzeughöhe beachten?",
+    "options_de": [
+      "- mich über die tatsächliche Höhe des Fahrzeugs informieren",
+      "- mich über die tatsächliche Höhe der Ladung informieren, die über den Fahrzeugumriss hinausragt",
+      "- die Verbote zur tatsächlichen Höhe beachten"
+    ],
+    "correctAnswers_de": [
+      "- mich über die tatsächliche Höhe des Fahrzeugs informieren",
+      "- mich über die tatsächliche Höhe der Ladung informieren, die über den Fahrzeugumriss hinausragt",
+      "- die Verbote zur tatsächlichen Höhe beachten"
+    ],
+    "explanation_de": "Vor Fahrtantritt solltest du dich über die tatsächliche Höhe des Fahrzeugs informieren, dich über die tatsächliche Höhe der Ladung informieren, die über den Fahrzeugumriss hinausragt und die Verbote zur tatsächlichen Höhe beachten (Sichtwort Unterführungen/Brücken)",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند تشغيل المركبات فيما يتعلق بارتفاع المركبة؟",
+    "options_ar": [
+      "- أستعلم عن الارتفاع الفعلي للمركبة",
+      "- أستعلم عن الارتفاع الفعلي للحمولة التي تبرز عن إطار المركبة",
+      "- أنتبه إلى الحظر المفروض على الارتفاع الفعلي"
+    ],
+    "correctAnswers_ar": [
+      "- أستعلم عن الارتفاع الفعلي للمركبة",
+      "- أستعلم عن الارتفاع الفعلي للحمولة التي تبرز عن إطار المركبة",
+      "- أنتبه إلى الحظر المفروض على الارتفاع الفعلي"
+    ],
+    "explanation_ar": "قبل ركوب، يجب عليك الخروج عن الارتفاع الفعلي للمركبة لإعلام، أبلغكم عن المبلغ الفعلي من البضائع التي تتجاوز محيط المركبات والحظر على المذكرة كمية الفعلية (كلمة رئيسية الأنفاق / الجسور)"
+  },
+  {
+    "id": "2.6.06-102",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the permissible payload?",
+    "options": [
+      "The maximum permissible load",
+      "The difference between the permissible gross mass and unladen mass",
+      "The permissible gross mass"
+    ],
+    "correctAnswers": [
+      "The maximum permissible load",
+      "The difference between the permissible gross mass and unladen mass"
+    ],
+    "explanation": "The permissible payload - i.e. the weight you can load - is unfortunately not to be found in the vehicle registration certificate. However, it can be found out by two other information: the empty weight and the permissible overall mass.",
+    "text_de": "Was bezeichnet man als zulässige Nutzlast?",
+    "options_de": [
+      "Die maximal zulässige Zuladung",
+      "Die Differenz aus zulässiger Gesamtmasse und Leermasse",
+      "Die zulässige Gesamtmasse"
+    ],
+    "correctAnswers_de": [
+      "Die maximal zulässige Zuladung",
+      "Die Differenz aus zulässiger Gesamtmasse und Leermasse"
+    ],
+    "explanation_de": "Die zulässige Nutzlast - also das Gewicht, das du beladen darfst - ist leider nicht im Fahrzeugschein zu finden. Sie lässt sich aber durch zwei andere Angaben herausfinden: Das Leergewicht und die zulässige Gesamtmasse.",
+    "text_ar": "ما المقصود بالحمولة الإضافية المسموح بها؟",
+    "options_ar": [
+      "الحد الأقصى المسموح به من الحمولة",
+      "الفرق الناتج عن الكتلة الإجمالية المسموح بها والوزن الفارغ",
+      "الكتلة الإجمالية المسموح بها"
+    ],
+    "correctAnswers_ar": [
+      "الحد الأقصى المسموح به من الحمولة",
+      "الفرق الناتج عن الكتلة الإجمالية المسموح بها والوزن الفارغ"
+    ],
+    "explanation_ar": "لا يمكن العثور على الحمولة النافعة المسموح بها - أي الوزن الذي يمكنك تحميله - للأسف في شهادة تسجيل السيارة. ومع ذلك ، يمكن اكتشاف معلومات أخرى: الوزن الفارغ والكتلة الإجمالية المسموح بها."
+  },
+  {
+    "id": "2.6.06-103",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum permitted length of a car and trailer vehicle combination, without a protruding load?",
+    "options": [],
+    "correctAnswers": [
+      "18"
+    ],
+    "explanation": "Without a load, your car can be up to 18.00 m long.",
+    "text_de": "Wie lang darf eine Fahrzeugkombination bestehend aus Pkw und Anhänger ohne überstehende Ladung höchstens sein?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "18"
+    ],
+    "explanation_de": "Ohne Ladung darf dein Pkw mit Anhänger bis zu 18,00 m lang sein.",
+    "text_ar": "ما هو الحد الأقصى المسموح به لطول مجموعة تتكون من سيارة ومقطورة بدون حمولة زائدة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "18"
+    ],
+    "explanation_ar": "بدون حمولة ، يمكن أن يصل طول سيارتك إلى 18.00 متر."
+  },
+  {
+    "id": "2.6.06-104",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "CE",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What applies to the operation of vehicles with regard to the height of the vehicle, including the height of the load?",
+    "options": [
+      "- check the vehicle height in Part I of the registration certificate",
+      "- determine the actual height of loads that extend above the top of the vehicle",
+      "- comply with the legally permissible maximum height of 4.5 metres"
+    ],
+    "correctAnswers": [
+      "- check the vehicle height in Part I of the registration certificate",
+      "- determine the actual height of loads that extend above the top of the vehicle"
+    ],
+    "explanation": "You must find out about your exact vehicle height in the registration restriction part 1, the so-called vehicle registration document. In this way, you prevent dangerous situations on road sections with limited height and violations of the permissible overall height. \nIf the load extends beyond the outline of the vehicle, you will need to determine the actual height of your vehicle with the load in question. This way you can ensure that the permitted total height is not exceeded.",
+    "text_de": "Was gilt beim Betrieb von Fahrzeugen hinsichtlich der Fahrzeughöhe einschließlich der Höhe der Ladung?",
+    "options_de": [
+      "- mich in der Zulassungsbescheinigung Teil I über die Fahrzeughöhe informieren",
+      "- bei nach oben über den Fahrzeugumriss hinausragender Ladung die tatsächliche Höhe ermitteln",
+      "- die gesetzlich zulässige Höhe von maximal 4,5 m einhalten"
+    ],
+    "correctAnswers_de": [
+      "- mich in der Zulassungsbescheinigung Teil I über die Fahrzeughöhe informieren",
+      "- bei nach oben über den Fahrzeugumriss hinausragender Ladung die tatsächliche Höhe ermitteln"
+    ],
+    "explanation_de": "Du musst dich in der Zulassungsbeschränkung Teil 1, dem sogenannten Fahrzeugschein, über deine genaue Fahrzeughöhe informieren. So verhinderst du zum einen Gefahrensituationen auf Straßenabschnitten mit begrenzter Höhe und zum anderen Verstöße gegen die zulässige Gesamthöhe. \nFalls die Ladung über den Fahrzeugumriss hinausragt, musst du die tatsächliche Höhe deines Fahrzeugs mit jeweiliger Ladung ermitteln. So stellst du sicher, dass die zulässige Gesamthöhe nicht überschritten wird.",
+    "text_ar": "ما الذي ينطبق عند تشغيل السيارات من حيث ارتفاع السيارة بما في ذلك ارتفاع الحمولة؟",
+    "options_ar": [
+      "- أتعرف على ارتفاع السيارة من شهادة التسجيل الجزء I",
+      "- أحدد الارتفاع الفعلي للحمولة البارزة فوق هيكل السيارة",
+      "- ألتزم بالارتفاع المسموح به قانونًا والبالغ 4.5 م كحد أقصى"
+    ],
+    "correctAnswers_ar": [
+      "- أتعرف على ارتفاع السيارة من شهادة التسجيل الجزء I",
+      "- أحدد الارتفاع الفعلي للحمولة البارزة فوق هيكل السيارة"
+    ],
+    "explanation_ar": "يجب عليك معرفة الارتفاع الدقيق لمركبتك في الجزء الأول من قيود التسجيل، وهو ما يسمى بوثيقة تسجيل المركبة. وبهذه الطريقة، يمكنك منع المواقف الخطرة على أجزاء الطريق ذات الارتفاع المحدود وانتهاكات الارتفاع الإجمالي المسموح به. \nإذا تجاوزت الحمولة حدود السيارة، فستحتاج إلى تحديد الارتفاع الفعلي لسيارتك مع الحمولة المعنية. بهذه الطريقة يمكنك التأكد من عدم تجاوز الارتفاع الإجمالي المسموح به."
+  },
+  {
+    "id": "2.6.06-201",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "C1",
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum length allowed for a combination of vehicles comprising a motor vehicle and a trailer including load?",
+    "options": [
+      "20.75 m",
+      "18 m",
+      "20 m"
+    ],
+    "correctAnswers": [
+      "20.75 m"
+    ],
+    "explanation": "A train consisting of a motor vehicle and a trailer, including the charge may be a maximum of 20.75 m.",
+    "text_de": "Wie lang darf ein Zug, bestehend aus einem Kraftfahrzeug und einem Anhänger, einschließlich der Ladung höchstens sein?",
+    "options_de": [
+      "20,75 m",
+      "18 m",
+      "20 m"
+    ],
+    "correctAnswers_de": [
+      "20,75 m"
+    ],
+    "explanation_de": "Ein Zug bestehend aus einem Kraftfahrzeug und einem Anhänger, darf einschließlich der Ladung höchstens 20,75 m sein.",
+    "text_ar": "كم هو الطول الأقصى المسموح به لقاطرة ومقطورة واحدة مع حمولتهما؟",
+    "options_ar": [
+      "20,75 متر",
+      "18 متر",
+      "20 متر"
+    ],
+    "correctAnswers_ar": [
+      "20,75 متر"
+    ],
+    "explanation_ar": "قطار تتكون من سيارة ومقطورة، بما في ذلك رسوم قد تكون بحد أقصى 20.75 م. - A train consisting of a motor vehicle and a trailer, including the charge may be a maximum of 20.75 m. - Ein Zug bestehend aus einem Kraftfahrzeug und einem Anhänger, darf einschließlich der Ladung höchstens 20,75 m sein."
+  },
+  {
+    "id": "2.6.06-202",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D",
+      "C1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When does the speed limiter have to be tested?",
+    "options": [
+      "After any change of the effective circumference tyre size",
+      "After any change of the fuel supply device",
+      "After any change of the exhaust system"
+    ],
+    "correctAnswers": [
+      "After any change of the effective circumference tyre size",
+      "After any change of the fuel supply device"
+    ],
+    "explanation": "The test of the overspeed is & prescribed fuel supply means after each change of after each change of the effective tire circumference.",
+    "text_de": "Wann ist die Prüfung des Geschwindigkeitsbegrenzers vorgeschrieben?",
+    "options_de": [
+      "Nach jeder Änderung des wirksamen Reifenumfangs",
+      "Nach jeder Änderung der Kraftstoff-Zuführungseinrichtung",
+      "Nach jeder Änderung der Auspuffanlage"
+    ],
+    "correctAnswers_de": [
+      "Nach jeder Änderung des wirksamen Reifenumfangs",
+      "Nach jeder Änderung der Kraftstoff-Zuführungseinrichtung"
+    ],
+    "explanation_de": "Die Prüfung des Geschwindigkeitsbegrenzers ist nach jeder Änderung der Kraftstoff-Zuführungseinrichtung vorgeschrieben & auch nach jeder Änderung des wirksamen Reifenumfangs.",
+    "text_ar": "متى يجب فحص محدد السرعة؟",
+    "options_ar": [
+      "بعد كل تغيير للمحيط الفعال للإطارات",
+      "بعد كل تغيير لنظام توريد الوقود",
+      "بعد كل تغيير لنظام العادم"
+    ],
+    "correctAnswers_ar": [
+      "بعد كل تغيير للمحيط الفعال للإطارات",
+      "بعد كل تغيير لنظام توريد الوقود"
+    ],
+    "explanation_ar": "اختبار من السرعة الزائدة هو وسيلة محددة إمدادات الوقود بعد كل تغيير بعد كل تغيير للمحيط الاطارات فعالة. - The test of the overspeed is & prescribed fuel supply means after each change of after each change of the effective tire circumference. - Die Prüfung des Geschwindigkeitsbegrenzers ist nach jeder Änderung der Kraftstoff-Zuführungseinrichtung vorgeschrieben & auch nach jeder Änderung des wirksamen Reifenumfangs."
+  },
+  {
+    "id": "2.6.06-203",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "D",
+      "C1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Who is allowed to issue a certificate on the testing of a speed limiter?",
+    "options": [
+      "The vehicle manufacturer officially recognised to do so",
+      "A workshop authorized to do so by an authority",
+      "All garage workshops for commercial vehicles"
+    ],
+    "correctAnswers": [
+      "The vehicle manufacturer officially recognised to do so",
+      "A workshop authorized to do so by an authority"
+    ],
+    "explanation": "A certificate of testing a speed limiter shall not issue the authorized by an authority for this workshop and this officially recognized vehicle manufacturers.",
+    "text_de": "Wer darf eine Bescheinigung über die Prüfung eines Geschwindigkeitsbegrenzers ausstellen?",
+    "options_de": [
+      "Der hierzu amtlich anerkannte Fahrzeughersteller",
+      "Die von einer Behörde hierzu ermächtigte Werkstatt",
+      "Alle Nutzfahrzeugwerkstätten"
+    ],
+    "correctAnswers_de": [
+      "Der hierzu amtlich anerkannte Fahrzeughersteller",
+      "Die von einer Behörde hierzu ermächtigte Werkstatt"
+    ],
+    "explanation_de": "Eine Bescheinigung über die Prüfung eines Geschwindigkeitsbegrenzers darf die von einer Behörde hierzu ermächtigte Werkstatt ausstellen und der hierzu amtlich anerkannte Fahrzeughersteller.",
+    "text_ar": "من يحق له إصدار وثيقة فحص محدد السرعة؟",
+    "options_ar": [
+      "صانع السيارات المخول رسمياً للقيام بذلك",
+      "الورشة المخولة للقيام بذلك من جهة رسمية",
+      "جميع ورشات المركبات التجارية"
+    ],
+    "correctAnswers_ar": [
+      "صانع السيارات المخول رسمياً للقيام بذلك",
+      "الورشة المخولة للقيام بذلك من جهة رسمية"
+    ],
+    "explanation_ar": "شهادة اختبار محدد السرعة لا يجوز إصدار أذن من قبل السلطة لهذه الورشة وهذه الشركات المصنعة للسيارات المعترف بها رسميا. - A certificate of testing a speed limiter shall not issue the authorized by an authority for this workshop and this officially recognized vehicle manufacturers. - Eine Bescheinigung über die Prüfung eines Geschwindigkeitsbegrenzers darf die von einer Behörde hierzu ermächtigte Werkstatt ausstellen und der hierzu amtlich anerkannte Fahrzeughersteller."
+  },
+  {
+    "id": "2.6.06-204",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "D",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You only have a Class B and D driving licence and want to pull a trailer behind your bus. What is the maximum permissible mass that the trailer is not allowed to exceed?",
+    "options": [
+      "750 kg",
+      "850 kg",
+      "1,000 kg"
+    ],
+    "correctAnswers": [
+      "750 kg"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie besitzen nur die Fahrerlaubnis der Klassen B und D und wollen hinter Ihrem Bus einen Anhänger mitführen. Welche zulässige Gesamtmasse des Anhängers darf nicht überschritten werden?",
+    "options_de": [
+      "750 kg",
+      "850 kg",
+      "1.000 kg"
+    ],
+    "correctAnswers_de": [
+      "750 kg"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "تمتلك رخصة قيادة فقط من الفئة B وD وتريد سحب مقطورة خلف حافلتك. ما هو الحد الأقصى للوزن الكلي للمقطورة المسموح به؟",
+    "options_ar": [
+      "750 كيلوغرام",
+      "850 كيلوغرام",
+      "1000 كيلوغرام"
+    ],
+    "correctAnswers_ar": [
+      "750 كيلوغرام"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-205",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you reckon with when all passengers carry luggage in a fully occupied coach?",
+    "options": [
+      "There is a danger of exceeding the permissible total mass",
+      "There is a danger of exceeding the permissible total axle weights",
+      "It is always guaranteed that the permissible total mass is not exceeded"
+    ],
+    "correctAnswers": [
+      "There is a danger of exceeding the permissible total mass",
+      "There is a danger of exceeding the permissible total axle weights"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Womit müssen Sie rechnen, wenn in einem vollbesetzten Reisebus alle Fahrgäste Gepäck mitführen?",
+    "options_de": [
+      "Es besteht die Gefahr, dass die zulässige Gesamtmasse überschritten ist",
+      "Es besteht die Gefahr, dass die zulässigen Achslasten überschritten sind",
+      "Es ist immer gewährleistet, dass die zulässige Gesamtmasse nicht überschritten werden kann"
+    ],
+    "correctAnswers_de": [
+      "Es besteht die Gefahr, dass die zulässige Gesamtmasse überschritten ist",
+      "Es besteht die Gefahr, dass die zulässigen Achslasten überschritten sind"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما الذي يجب أن تتوقعه عندما يصحب جميع ركاب حافلة ممتلئة أمتعةً معهم؟",
+    "options_ar": [
+      "خطر تجاوز الوزن الكلي المرخّص",
+      "خطر تجاوز حِمل المحاور المرخّص",
+      "إن عدم تخطي الوزن الكلي المرخّص مضمون دائماً"
+    ],
+    "correctAnswers_ar": [
+      "خطر تجاوز الوزن الكلي المرخّص",
+      "خطر تجاوز حِمل المحاور المرخّص"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-207",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you consider when driving your bus through narrow passageways?",
+    "options": [
+      "The outside rear-view mirrors project past the vehicle width given in the vehicle documents",
+      "The body may sway where the roadway is uneven",
+      "The outside rear-view mirrors are already taken into account in the stated vehicle width"
+    ],
+    "correctAnswers": [
+      "The outside rear-view mirrors project past the vehicle width given in the vehicle documents",
+      "The body may sway where the roadway is uneven"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Was müssen Sie mit Ihrem Bus beim Durchfahren von engen Durchfahrten beachten?",
+    "options_de": [
+      "Dass die Außenspiegel über die in den Fahrzeugpapieren angegebene Fahrzeugbreite herausragen",
+      "Mögliche Aufbauschwankungen bei unebener Fahrbahn",
+      "Dass die Außenspiegel bereits in der angegebenen Fahrzeugbreite berücksichtigt sind"
+    ],
+    "correctAnswers_de": [
+      "Dass die Außenspiegel über die in den Fahrzeugpapieren angegebene Fahrzeugbreite herausragen",
+      "Mögliche Aufbauschwankungen bei unebener Fahrbahn"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "علام يجب الانتباه إليه عندما تريد المرور بحافلتك من خلال معبر ضيق؟",
+    "options_ar": [
+      "أن المرايا الخارجية بارزة خارج عرض الحافلة المذكور في أوراق المركبة",
+      "تأرجحات محتملة في بنية المركبة عندما يكون الطريق غير مستويا",
+      "أن المرايا الخارجية محسوبةٌ ضمن عرض الحافلة المذكور في أوراق المركبة"
+    ],
+    "correctAnswers_ar": [
+      "أن المرايا الخارجية بارزة خارج عرض الحافلة المذكور في أوراق المركبة",
+      "تأرجحات محتملة في بنية المركبة عندما يكون الطريق غير مستويا"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-208",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "D1",
+      "D1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You only have a Class B and D1 driving licence. Your bus has the following data: - empty mass 5,000 kg - permissible total mass 7,500 kg - permissible towed load 2,000 kg What is the permissible total mass of a trailer you are pulling?",
+    "options": [
+      "750 kg",
+      "1,500 kg",
+      "2,000 kg"
+    ],
+    "correctAnswers": [
+      "750 kg"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie besitzen nur die Fahrerlaubnis der Klassen B und D1. Ihr Bus hat folgende Daten: - Leermasse 5.000 kg - zulässige Gesamtmasse 7.500 kg - zulässige Anhängelast 2.000 kg Welche zulässige Gesamtmasse darf ein mitgeführter Anhänger höchstens haben?",
+    "options_de": [
+      "750 kg",
+      "1.500 kg",
+      "2.000 kg"
+    ],
+    "correctAnswers_de": [
+      "750 kg"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "تمتلك رخصة قيادة فقط من الفئة B وD1. بيانات حافلتك كما يلي: الوزن الفارغ 5000 كيلوغرام - الوزن الكلي المرخّص 7500 كيلوغرام - قدرة السحب المرخّصة 2000 كيلوغرام. ما هو الحد الأقصى للوزن الكلي المسموح به للمقطورة المسحوبة؟",
+    "options_ar": [
+      "750 كيلوغرام",
+      "1500 كيلوغرام",
+      "2000 كيلوغرام"
+    ],
+    "correctAnswers_ar": [
+      "750 كيلوغرام"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-211",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you be aware of when driving your lorry through narrow passageways?",
+    "options": [
+      "The exterior rear-view mirrors are wider than the vehicle width indicated in the vehicle’s documents",
+      "The vehicle body sways on uneven surfaces",
+      "The exterior rear-view mirrors are taken into account in the vehicle width indicated"
+    ],
+    "correctAnswers": [
+      "The exterior rear-view mirrors are wider than the vehicle width indicated in the vehicle’s documents",
+      "The vehicle body sways on uneven surfaces"
+    ],
+    "explanation": "You should make sure that the exterior mirrors protrude above the specified in the vehicle documents vehicle width with narrow passages (which may differ from the information in the papers) and the vehicle bodies with uneven road surfaces vary.",
+    "text_de": "Was müssen Sie mit Ihrem Lkw beim Durchfahren von engen Durchfahrten beachten?",
+    "options_de": [
+      "Dass die Außenspiegel über die in den Fahrzeugpapieren angegebene Fahrzeugbreite herausragen",
+      "Dass Fahrzeugaufbauten bei unebener Fahrbahn schwanken",
+      "Dass die Außenspiegel in der angegebenen Fahrzeugbreite berücksichtigt sind"
+    ],
+    "correctAnswers_de": [
+      "Dass die Außenspiegel über die in den Fahrzeugpapieren angegebene Fahrzeugbreite herausragen",
+      "Dass Fahrzeugaufbauten bei unebener Fahrbahn schwanken"
+    ],
+    "explanation_de": "Du solltest bei engen Durchfahrten darauf achten, dass die Außenspiegel über die in den Fahrzeugpapieren angegebene Fahrzeugbreite herausragen (kann von den Angaben in den Papieren abweichen) und das Fahrzeugaufbauten bei unebener Fahrbahn schwanken.",
+    "text_ar": "إلام يجب الانتباه عندما تريد المرور بشاحنتك من خلال معبر ضيق؟",
+    "options_ar": [
+      "إلى أن المرايا الخارجية تبرز خارج عرض الشاحنة المذكور في أوراق المركبة",
+      "إلى تأرجح بنية المركبة عند السير على طريق غير مستوية",
+      "إلى أن المرايا الخارجية محسوبة ضمن عرض الشاحنة المذكور في أوراق المركبة"
+    ],
+    "correctAnswers_ar": [
+      "إلى أن المرايا الخارجية تبرز خارج عرض الشاحنة المذكور في أوراق المركبة",
+      "إلى تأرجح بنية المركبة عند السير على طريق غير مستوية"
+    ],
+    "explanation_ar": "يجب عليك التأكد من أن المرايا الخارجية تبرز فوق المحددة في عرض وثائق السيارة السيارة مع الممرات الضيقة (والتي قد تختلف عن المعلومات في الصحف) وتختلف الهيئات السيارة مع أسطح الطرق غير المستوية. - You should make sure that the exterior mirrors protrude above the specified in the vehicle documents vehicle width with narrow passages (which may differ from the information in the papers) and the vehicle bodies with uneven road surfaces vary. - Du solltest bei engen Durchfahrten darauf achten, dass die Außenspiegel über die in den Fahrzeugpapieren angegebene Fahrzeugbreite herausragen (kann von den Angaben in den Papieren abweichen) und das Fahrzeugaufbauten bei unebener Fahrbahn schwanken."
+  },
+  {
+    "id": "2.6.06-213",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-213.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-213.png"
+    ],
+    "videoUrls": [],
+    "text": "When are you allowed to remain on the left-hand lane in this situation?",
+    "options": [
+      "- including the load actually has a maximum width of 2 m",
+      "- is 2 m wide according to the registration certificate part I (Motor Vehicle Registration)"
+    ],
+    "correctAnswers": [
+      "- including the load actually has a maximum width of 2 m"
+    ],
+    "explanation": "The traffic sign indicates how wide your vehicle may be, including the outside mirror and the maximum load. Make sure that the exterior mirrors are included in the dimensions in your car documents.",
+    "text_de": "Wann dürfen Sie in dieser Situation weiter auf dem linken Fahrstreifen verbleiben?",
+    "options_de": [
+      "- einschließlich Ladung tatsächlich maximal 2 m breit ist",
+      "- gemäß Zulassungsbescheinigung Teil I (Fahrzeugschein) 2 m breit ist"
+    ],
+    "correctAnswers_de": [
+      "- einschließlich Ladung tatsächlich maximal 2 m breit ist"
+    ],
+    "explanation_de": "Das Verkehrszeichen gibt an, wie breit Ihr Fahrzeug einschließlich Außenspiegel und Ladung maximal sein darf. Achten Sie darauf, ob die Außenspiegel bei den Maßen in Ihren Fahrzeugpapieren mit eingerechnet wurden.",
+    "text_ar": "متى يُسمح لكم في هذا الموقف العودة والبقاء على المسار الأيسر؟",
+    "options_ar": [
+      "- بما في ذلك الحمولة عرضها 2 متر على الأكثر",
+      "- حسب وثيقة الترخيص الجزء 1 (شهادة تسجيل السيارة) عرضها 2 متراً"
+    ],
+    "correctAnswers_ar": [
+      "- بما في ذلك الحمولة عرضها 2 متر على الأكثر"
+    ],
+    "explanation_ar": "تشير اللافتة المرورية العرض المسموح به للسيارة بما فيها المرايا الخارجية وكذلك أقصى حمولة. انتبه عند ذلك إلى ما إذا كانت المرايا الخارجية قد تم احتسابها في الأوراق الرسمية للمركبة."
+  },
+  {
+    "id": "2.6.06-215",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What vehicle documents contain information about the dimensions of your bus?",
+    "options": [
+      "The registration certificate Part I (Motor Vehicle Registration)",
+      "The inspection log book",
+      "The registration certificate Part II (Motor Vehicle Title)"
+    ],
+    "correctAnswers": [
+      "The registration certificate Part I (Motor Vehicle Registration)"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "In welchen Fahrzeugdokumenten finden Sie Angaben über die Abmessungen Ihres Busses?",
+    "options_de": [
+      "In der Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+      "Im Prüfbuch",
+      "In der Zulassungsbescheinigung Teil II (Fahrzeugbrief)"
+    ],
+    "correctAnswers_de": [
+      "In der Zulassungsbescheinigung Teil I (Fahrzeugschein)"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هي وثائق المركبة التي تحمل المعلومات حول مقاسات حافلتك؟",
+    "options_ar": [
+      "القسم الأول من إثبات الترخيص (شهادة تسجيل المركبة)",
+      "دفتر الفحص",
+      "القسم الثاني من إثبات الترخيص (وثيقة ملكية المركبة)"
+    ],
+    "correctAnswers_ar": [
+      "القسم الأول من إثبات الترخيص (شهادة تسجيل المركبة)"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-216",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-216.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-216.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to be aware of in this situation?",
+    "options": [
+      "In 200 m the width of the left-hand lane is going to narrow",
+      "Including its exterior mirrors, my vehicle is wider than the width specified in the vehicle documents",
+      "The left-hand lane is going to narrow for a distance of 200 m"
+    ],
+    "correctAnswers": [
+      "In 200 m the width of the left-hand lane is going to narrow",
+      "Including its exterior mirrors, my vehicle is wider than the width specified in the vehicle documents"
+    ],
+    "explanation": "The upper traffic sign indicates that the roadway is narrowing to the width indicated on the traffic sign. The additional sign informs that the lane narrowing begins in about 200 meters. Exterior mirrors are to be added to the width specified in the vehicle documents. Inclinations on uneven roads may also require more width. Take these factors into consideration when you drive here.",
+    "text_de": "Was müssen Sie in dieser Situation beachten?",
+    "options_de": [
+      "Nach 200 m verringert sich die Breite des linken Fahrstreifens",
+      "Mein Fahrzeug ist mit Außenspiegeln breiter als in den Fahrzeugpapieren angegeben",
+      "Auf einer Länge von 200 m verringert sich die Breite des linken Fahrstreifens"
+    ],
+    "correctAnswers_de": [
+      "Nach 200 m verringert sich die Breite des linken Fahrstreifens",
+      "Mein Fahrzeug ist mit Außenspiegeln breiter als in den Fahrzeugpapieren angegeben"
+    ],
+    "explanation_de": "Das obere Verkehrszeichen zeigt an, dass sich die Fahrbahn auf die im Verkehrszeichen angegebene Breite verringert. Das Zusatzzeichen informiert darüber, dass die Fahrbahnverengung erst in ca. 200 Meter beginnt. Außenspiegel sind zu dem in den Fahrzeugpapieren angegebenen Maß in der Breite hinzuzurechnen. Neigungen bei unebener Fahrbahn können zudem mehr Breite erfordern. Berücksichtigen Sie diese Faktoren bei der weiteren Durchfahrt.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه في هذا الموقف؟",
+    "options_ar": [
+      "بعد 200 متر يقل عرض حارة السير اليسرى",
+      "سيارتي تكون أعرض بالمرايات الخارجية عما هو مذكور في أوراق السيارة",
+      "لمسافة قدرها 200 متر يقل عرض حارة السير اليسرى"
+    ],
+    "correctAnswers_ar": [
+      "بعد 200 متر يقل عرض حارة السير اليسرى",
+      "سيارتي تكون أعرض بالمرايات الخارجية عما هو مذكور في أوراق السيارة"
+    ],
+    "explanation_ar": "تشير اللافتة المرورية العلوية إلى ضيق الحارة المرورية أمام المركبات المحددة باللافتة. كما توضح اللوحة المرورية أن ضيق الحارة المرورية يبدأ على بعد حوالي 200 متر. انتبه إلى أن المرايا الخارجية قد تم احتسابها في أوراق السيارة ضمن عرض السيارة. كما أن التأرجح بسبب الطريق غير الممهد قد يؤدي إلى زيادة عرض السيارة. انتبه لتلك العوامل عند القيادة."
+  },
+  {
+    "id": "2.6.06-301",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum permissible length of a combination of a truck and one trailer if a load does not project backward?",
+    "options": [
+      "18.75 m",
+      "18.00 m",
+      "20.00 m"
+    ],
+    "correctAnswers": [
+      "18.75 m"
+    ],
+    "explanation": "A train consisting of a truck and a trailer, without protruding the charge may be 18.75 m long at most.",
+    "text_de": "Wie lang darf ein Zug, bestehend aus einem Lkw und einem Anhänger, ohne dass Ladung hinausragt, höchstens sein?",
+    "options_de": [
+      "18,75 m",
+      "18,00 m",
+      "20,00 m"
+    ],
+    "correctAnswers_de": [
+      "18,75 m"
+    ],
+    "explanation_de": "Ein Zug bestehend aus einem Lkw und einem Anhänger, ohne dass die Ladung hinausragt, darf höchstens 18,75 m lang sein.",
+    "text_ar": "كم هو الطول الأقصى المسموح لقاطرة ومقطورة واحدة دون أن تكون حمولتهما بارزة؟",
+    "options_ar": [
+      "18,75 متر",
+      "18 متر",
+      "20 متر"
+    ],
+    "correctAnswers_ar": [
+      "18,75 متر"
+    ],
+    "explanation_ar": "قطار تتكون من شاحنة ومقطورة، دون جاحظ هذا الاتهام قد يكون 18.75 مترا على الأكثر. - A train consisting of a truck and a trailer, without protruding the charge may be 18.75 m long at most. - Ein Zug bestehend aus einem Lkw und einem Anhänger, ohne dass die Ladung hinausragt, darf höchstens 18,75 m lang sein."
+  },
+  {
+    "id": "2.6.06-302",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum permissible total mass of an articulated motor vehicle (two-axle truck tractor, three-axle semitrailer, not combined traffic)?",
+    "options": [
+      "40 t",
+      "38 t",
+      "44 t"
+    ],
+    "correctAnswers": [
+      "40 t"
+    ],
+    "explanation": "The maximum authorized mass in an articulated vehicle shall not exceed 40 t be difficult.",
+    "text_de": "Welche zulässige Gesamtmasse darf ein Sattelkraftfahrzeug (zweiachsige Zugmaschine, dreiachsiger Sattelanhänger, kein kombinierter Verkehr) höchstens haben?",
+    "options_de": [
+      "40 t",
+      "38 t",
+      "44 t"
+    ],
+    "correctAnswers_de": [
+      "40 t"
+    ],
+    "explanation_de": "Die zulässige Gesamtmasse bei einem Sattelkraftfahrzeug darf höchstens 40 t schwer sein.",
+    "text_ar": "ما هو الحد الأقصى للوزن الكلي المرخّص به لمقطورة جرار (قاطرة ثنائية المحور، نصف مقطورة ثلاثية المحاور، غير مشحونة بأكثر من نمط شحن)؟",
+    "options_ar": [
+      "40 طن",
+      "38 طن",
+      "44 طن"
+    ],
+    "correctAnswers_ar": [
+      "40 طن"
+    ],
+    "explanation_ar": "يجب كتلة أقصى أذن في سيارة مفصلية لا يتجاوز 40 ر يكون صعبا. - The maximum authorized mass in an articulated vehicle shall not exceed 40 t be difficult. - Die zulässige Gesamtmasse bei einem Sattelkraftfahrzeug darf höchstens 40 t schwer sein."
+  },
+  {
+    "id": "2.6.06-303",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum permissible total mass of an articulated motor vehicle (three-axle truck tractor, three-axle semitrailer) in combined traffic with 40 feet ISO containers?",
+    "options": [
+      "44 t",
+      "40 t",
+      "38 t"
+    ],
+    "correctAnswers": [
+      "44 t"
+    ],
+    "explanation": "The permitted total weight with an articulated vehicle which in 3 axes of the tractor and the trailer axles 3 has, at most 44 t may predominate.",
+    "text_de": "Welche zulässige Gesamtmasse darf ein Sattelkraftfahrzeug (dreiachsige Zugmaschine, dreiachsiger Sattelanhänger) im kombinierten Verkehr mit 40-Fuß-ISO-Containern höchstens haben?",
+    "options_de": [
+      "44 t",
+      "40 t",
+      "38 t"
+    ],
+    "correctAnswers_de": [
+      "44 t"
+    ],
+    "explanation_de": "Die zulässige Gesamtmasse bei einem Sattelkraftfahrzeug welcher 3 Achsen in der Zugmaschine und auch 3 Achsen im Anhänger hat, darf höchstens 44 t wiegen.",
+    "text_ar": "ما هو الحد الأقصى للوزن الكلي المرخّص غير مشحونة بأكثر من نمط شحن (قاطرة ثلاثية المحور، نصف مقطورة ثلاثية المحاور) مشحونة بأكثر من نمط شحن تحمل حاويات شحن إيزو قياسها 40 قدم؟",
+    "options_ar": [
+      "44 طن",
+      "40 طن",
+      "38 طن"
+    ],
+    "correctAnswers_ar": [
+      "44 طن"
+    ],
+    "explanation_ar": "ويسمح الوزن الكلي مع وسيلة مفصلية الذي في 3 محاور للجرار ومقطورة المحاور 3 وعلى الأكثر 44 ر قد تسود. - The permitted total weight with an articulated vehicle which in 3 axes of the tractor and the trailer axles 3 has, at most 44 t may predominate. - Die zulässige Gesamtmasse bei einem Sattelkraftfahrzeug welcher 3 Achsen in der Zugmaschine und auch 3 Achsen im Anhänger hat, darf höchstens 44 t wiegen."
+  },
+  {
+    "id": "2.6.06-304",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What total mass must a truck with trailer (two-axle truck, three-axle trailer, not combined traffic) not exceed?",
+    "options": [
+      "40 t",
+      "38 t",
+      "44 t"
+    ],
+    "correctAnswers": [
+      "40 t"
+    ],
+    "explanation": "The total mass in a train (two-axle truck, three-axle trailer, no combined transport) must not exceed 40 weigh t.",
+    "text_de": "Welche Gesamtmasse darf ein Zug (zweiachsiger Lkw, dreiachsiger Anhänger, kein kombinierter Verkehr) nicht überschreiten?",
+    "options_de": [
+      "40 t",
+      "38 t",
+      "44 t"
+    ],
+    "correctAnswers_de": [
+      "40 t"
+    ],
+    "explanation_de": "Die Gesamtmasse bei einem Zug (zweiachsiger Lkw, dreiachsiger Anhänger, kein kombinierter Verkehr) darf höchstens 40 t wiegen.",
+    "text_ar": "ما هو الحد الأقصى للوزن الكلي المرخّص لقاطرة تجر وراءها مقطورات (شاحنة ثنائية المحور، مقطورة ثلاثية المحاور، غير مشحونة بأكثر من نمط شحن)؟",
+    "options_ar": [
+      "40 طن",
+      "38 طن",
+      "44 طن"
+    ],
+    "correctAnswers_ar": [
+      "40 طن"
+    ],
+    "explanation_ar": "الكتلة الكلية في القطار (شاحنة المحور اثنين، ثلاثة مقطورة المحور، والنقل لا جنبا إلى جنب) يجب ألا يتجاوز 40 تزن طن. - The total mass in a train (two-axle truck, three-axle trailer, no combined transport) must not exceed 40 weigh t. - Die Gesamtmasse bei einem Zug (zweiachsiger Lkw, dreiachsiger Anhänger, kein kombinierter Verkehr) darf höchstens 40 t wiegen."
+  },
+  {
+    "id": "2.6.06-305",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you check by calculation whether the combination of an articulated motor vehicle (semitrailer load = vertical load) exceeds the permissible total mass of the combination of vehicles?",
+    "options": [
+      "Permissible total mass of the truck tractor plus permissible total mass of the semitrailer minus vertical load",
+      "Permissible total mass of the truck tractor plus permissible total mass of the semitrailer",
+      "Permissible total mass of the truck tractor plus useful load of the semitrailer"
+    ],
+    "correctAnswers": [
+      "Permissible total mass of the truck tractor plus permissible total mass of the semitrailer minus vertical load"
+    ],
+    "explanation": "You can mathematically that the maximum mass of the tractor plus determine the maximum authorized mass of the trailer and the result expected minus the Aufliegelast. So you can check whether the maximum permissible laden mass of the train is exceeded.",
+    "text_de": "Wie können Sie rechnerisch überprüfen, ob durch die Zusammenstellung eines Sattelkraftfahrzeugs (Sattellast = Aufliegelast) die höchstzulässige Gesamtmasse des Zuges überschritten wird?",
+    "options_de": [
+      "Zulässige Gesamtmasse der Zugmaschine plus zulässige Gesamtmasse des Sattelanhängers minus Aufliegelast",
+      "Zulässige Gesamtmasse der Zugmaschine plus zulässige Gesamtmasse des Sattelanhängers",
+      "Zulässige Gesamtmasse der Zugmaschine plus Nutzlast des Sattelanhängers"
+    ],
+    "correctAnswers_de": [
+      "Zulässige Gesamtmasse der Zugmaschine plus zulässige Gesamtmasse des Sattelanhängers minus Aufliegelast"
+    ],
+    "explanation_de": "Du kannst rechnerisch die zulässige Gesamtmasse der Zugmaschine plus die zulässige Gesamtmasse des Sattelanhängers ermitteln und das Ergebnis minus die Aufliegelast rechnen. So kannst du prüfen, ob die höchstzulässige Gesamtmasse des Zuges überschritten wird.",
+    "text_ar": "كيف يمكنك التحقق حسابياً من أن تركيب مقطورة جرار (الحِمل على السرج = الحِمل العمودي على الساند) يتجاوز الوزن الكلي الأقصى المرخّص؟",
+    "options_ar": [
+      "وزن القاطرة الكلي المرخّص إضافةً إلى وزن المقطورة الكلي المرخّص ناقصاً الحِمل العمودي على الساند",
+      "وزن القاطرة الكلي المرخّص إضافةً إلى وزن المقطورة الكلي المرخّص",
+      "وزن القاطرة الكلي المرخّص إضافةً إلى وزن الإستفادة (وزن الحمولة) للمقطورة"
+    ],
+    "correctAnswers_ar": [
+      "وزن القاطرة الكلي المرخّص إضافةً إلى وزن المقطورة الكلي المرخّص ناقصاً الحِمل العمودي على الساند"
+    ],
+    "explanation_ar": "يمكنك رياضيا أن أقصى كتلة الجرار بالإضافة إلى تحديد الحد الأقصى المرخص كتلة مقطورة والنتيجة المتوقعة ناقص Aufliegelast. حتى تتمكن من التحقق ما إذا تم تجاوز الحد الأقصى للكتلة محملة المسموح بها القطار. - You can mathematically that the maximum mass of the tractor plus determine the maximum authorized mass of the trailer and the result expected minus the Aufliegelast. So you can check whether the maximum permissible laden mass of the train is exceeded. - Du kannst rechnerisch die zulässige Gesamtmasse der Zugmaschine plus die zulässige Gesamtmasse des Sattelanhängers ermitteln und das Ergebnis minus die Aufliegelast rechnen. So kannst du prüfen, ob die höchstzulässige Gesamtmasse des Zuges überschritten wird."
+  },
+  {
+    "id": "2.6.06-306",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are combining a semitrailer motor vehicle with 5 axles (not combined traffic). The following vehicle data are known to you:\nPermissible total mass (Truck tractor) = 25 t\nPermissible total mass (Semitrailer) = 34 t\nSemitrailer load/Vertical load (Truck tractor) = 16 t\nSemitrailer load/Vertical load (Semitrailer) = 16 t",
+    "options": [
+      "- is allowed if you carry at least 3 t less than the useful load",
+      "- is allowed also if the semitrailer is fully loaded with 34 t",
+      "- is under no circumstances allowed"
+    ],
+    "correctAnswers": [
+      "- is allowed if you carry at least 3 t less than the useful load"
+    ],
+    "explanation": "The operation of this combination is permitted if you t at least three renounce payload, because the total load is 43 tonnes. (34 + t 25 t - 16 t = 43 t).",
+    "text_de": "Sie stellen ein Sattelkraftfahrzeug mit 5 Achsen zusammen (kein kombinierter Verkehr). Folgende Fahrzeugdaten sind Ihnen bekannt:\nzulässige Gesamtmasse (Zugmaschine) = 25 t\nzulässige Gesamtmasse (Sattelanhänger) = 34 t\nSattel-/Aufliegelast (Zugmaschine) = 16 t\nSattel-/Aufliegelast (Sattelanhänger) = 16 t",
+    "options_de": [
+      "- zulässig, wenn Sie auf mindestens 3 t Nutzlast verzichten",
+      "- zulässig, auch wenn der Sattelanhänger mit 34 t voll ausgelastet ist",
+      "- in keinem Fall zulässig"
+    ],
+    "correctAnswers_de": [
+      "- zulässig, wenn Sie auf mindestens 3 t Nutzlast verzichten"
+    ],
+    "explanation_de": "Der Betrieb dieser Kombi ist zulässig, wenn du auf mindestens 3 t Nutzlast verzichtest, denn die Gesamtlast beträgt 43 t. (34 t + 25 t - 16 t = 43 t.)",
+    "text_ar": "إنك تقوم بتركيب مقطورة جرار ذات خمس محاور (غير مشحونة بأكثر من نمط شحن واحد). وتعرف المعلومات التالية عن المركبة:\nالوزن الكلي المرخّص (القاطرة) = 25 طن\nالوزن الكلي المرخّص (المقطورة المسنودة) = 34 طن\nالحِمل على السرج/الحِمل العمودي على الساند (القاطرة) = 16 طن\nالحِمل على السرج/الحِمل العمودي على الساند (المقطورة المسنودة) = 16 طن",
+    "options_ar": [
+      "- مسموح، عند التخلي عن 3 طن من وزن الإستفادة (وزن الحمولة)",
+      "- مسموح، حتى وإن كانت المقطورة محمّلةً إلى أقص حد ب- 34 طن",
+      "- غير مسموح بتاتاً"
+    ],
+    "correctAnswers_ar": [
+      "- مسموح، عند التخلي عن 3 طن من وزن الإستفادة (وزن الحمولة)"
+    ],
+    "explanation_ar": "يسمح تشغيل هذا المزيج إذا ر ثلاثة على الأقل حمولة نبذ، لأن الحمل الكلي هو 43 طن. (34 + ر 25 ر - 16 ر = 43 ر). - The operation of this combination is permitted if you t at least three renounce payload, because the total load is 43 tonnes. (34 + t 25 t - 16 t = 43 t). - Der Betrieb dieser Kombi ist zulässig, wenn du auf mindestens 3 t Nutzlast verzichtest, denn die Gesamtlast beträgt 43 t. (34 t + 25 t - 16 t = 43 t.)"
+  },
+  {
+    "id": "2.6.06-307",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "CE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the maximum length allowed for a combination of vehicles comprising a lorry and two-axle trailer including load?",
+    "options": [],
+    "correctAnswers": [
+      "20,75"
+    ],
+    "explanation": "Your train consisting of a truck and two-axle, and its load may be more than 20,75 meters long.",
+    "text_de": "Wie lang darf ein Zug, bestehend aus einem Lkw und Zweiachsanhänger, samt Ladung höchstens sein?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "20,75"
+    ],
+    "explanation_de": "Dein Zug, bestehend aus einem Lkw und Zweiachsanhänger, samt Ladung darf höchstens 20,75 m lang sein.",
+    "text_ar": "ما هو الطول الأقصى لشاحنة ومقطورة ثنائية المحاور بحمولتهما؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "20,75"
+    ],
+    "explanation_ar": "القطار الخاص بك تتكون من شاحنة والمحور الثاني، وحمولتها قد يكون أكثر من 20،75 مترا. - Your train consisting of a truck and two-axle, and its load may be more than 20,75 meters long. - Dein Zug, bestehend aus einem Lkw und Zweiachsanhänger, samt Ladung darf höchstens 20,75 m lang sein."
+  },
+  {
+    "id": "2.6.06-308",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "CE",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How do you determine the maximum authorised combination mass of a vehicle combination consisting of a towing vehicle with rigid drawbar trailer?",
+    "options": [
+      "- maximum authorised mass of the trailer less the vertical load of the trailer, if this is greater than the permissible vertical load of the towing vehicle",
+      "- maximum authorised mass of the trailer less the vertical load of the trailer, if this is less than the permissible vertical load of the towing vehicle",
+      "- load capacity of the trailer less the vertical load of the trailer, if this is greater than the permissible vertical load of the towing vehicle"
+    ],
+    "correctAnswers": [
+      "- maximum authorised mass of the trailer less the vertical load of the trailer, if this is greater than the permissible vertical load of the towing vehicle"
+    ],
+    "explanation": "You calculate the total permissible towed mass using the following data:\nMaximum authorised mass of the towing vehicle plus the maximum authorised mass of the trailer minus the drawbar load of the trailer, if this is greater than the maximum authorised drawbar load of the towing vehicle.",
+    "text_de": "Wie ermitteln Sie die zulässige Zuggesamtmasse einer Fahrzeugkombination bestehend aus einem Zugfahrzeug mit Starrdeichselanhänger?",
+    "options_de": [
+      "- zulässige Gesamtmasse des Anhängers minus Stützlast des Anhängers, wenn diese größer ist als die zulässige Stützlast des Zugfahrzeugs",
+      "- zulässige Gesamtmasse des Anhängers minus Stützlast des Anhängers, wenn diese kleiner ist als die zulässige Stützlast des Zugfahrzeugs",
+      "- Nutzlast des Anhängers minus Stützlast des Anhängers, wenn diese größer ist als die zulässige Stützlast des Zugfahrzeugs"
+    ],
+    "correctAnswers_de": [
+      "- zulässige Gesamtmasse des Anhängers minus Stützlast des Anhängers, wenn diese größer ist als die zulässige Stützlast des Zugfahrzeugs"
+    ],
+    "explanation_de": "Du berechnest die zulässige Zuggesamtmasse anhand folgender Daten:\nZulässige Gesamtmasse des Zugfahrzeugs plus zulässige Gesamtmasse des Anhängers minus Stützlast des Anhängers, wenn diese größer ist als die zulässige Stützlast des Zugfahrzeugs.",
+    "text_ar": "كيف يمكنك تحديد الكتلة الإجمالية المسموح بها لمجموعة مركبة تتكون من مركبة قاطرة بمقطورة ذات قضيب جر صلب؟",
+    "options_ar": [
+      "- الكتلة الإجمالية المسموح بها للمقطورة مطروحًا منها حِمل قضيب الجر للمقطورة إذا كان أكبر من حِمل قضيب الجر المسموح به لمركبة القطر",
+      "- الكتلة الإجمالية المسموح بها للمقطورة مطروحًا منها حِمل قضيب الجر للمقطورة إذا كان أصغر من حِمل قضيب الجر المسموح به لمركبة القطر",
+      "- الحمولة الصافية للمقطورة مطروحًا منها حِمل قضيب الجر للمقطورة إذا كان أكبر من حِمل قضيب الجر المسموح به لمركبة القطر"
+    ],
+    "correctAnswers_ar": [
+      "- الكتلة الإجمالية المسموح بها للمقطورة مطروحًا منها حِمل قضيب الجر للمقطورة إذا كان أكبر من حِمل قضيب الجر المسموح به لمركبة القطر"
+    ],
+    "explanation_ar": "يمكنك حساب كتلة الطلاء الكلية المسموح بها باستخدام البيانات التالية:\nكتلة إجمالية مسموح بها لسيارة القطر بالإضافة إلى الكتلة الإجمالية المسموح بها للمقطورة ناقص الحمل للمقطورة إذا كان هذا أكبر من حمولة الدعم المسموح بها لسيارة القطر."
+  },
+  {
+    "id": "2.6.06-401",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-401.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-401.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the maximum permissible width of this truck tractor with mounted implement?",
+    "options": [],
+    "correctAnswers": [
+      "3,0"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie breit darf diese Zugmaschine einschließlich Anbaugerät höchstens sein?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "3,0"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو العرض الأقصى لهذه القاطرة مع الملحقات المركبة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "3,0"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-402",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-402.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-402.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the maximum permissible dimension X for truck tractors?",
+    "options": [
+      "3.5 m",
+      "2.5 m",
+      "4.5 m"
+    ],
+    "correctAnswers": [
+      "3.5 m"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie groß darf das Maß X bei landwirtschaftlichen Zugmaschinen höchstens sein?",
+    "options_de": [
+      "3,5 m",
+      "2,5 m",
+      "4,5 m"
+    ],
+    "correctAnswers_de": [
+      "3,5 m"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو الحد الأقصى ل- X المسموح به للقاطرات الزراعية؟",
+    "options_ar": [
+      "3,5 متر",
+      "2,5 متر",
+      "4,5 متر"
+    ],
+    "correctAnswers_ar": [
+      "3,5 متر"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-403",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-403.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-403.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the maximum permissible dimension X for agricultural truck tractors?",
+    "options": [
+      "12 m",
+      "8 m",
+      "10 m"
+    ],
+    "correctAnswers": [
+      "12 m"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie groß darf das Maß X bei landwirtschaftlichen Zugmaschinen höchstens sein?",
+    "options_de": [
+      "12 m",
+      "8 m",
+      "10 m"
+    ],
+    "correctAnswers_de": [
+      "12 m"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو الحد الأقصى ل- X المسموح به للقاطرات الزراعية؟",
+    "options_ar": [
+      "12 متر",
+      "8 متر",
+      "10 متر"
+    ],
+    "correctAnswers_ar": [
+      "12 متر"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-404",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-404.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-404.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the maximum permissible length of the truck and trailer with load?",
+    "options": [],
+    "correctAnswers": [
+      "20,75"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie lang darf der Zug mit Ladung höchstens sein?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "20,75"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو الحد الأقصى لطول القاطرة مع المقطورات والحمولة؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "20,75"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-405",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-405.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-405.png"
+    ],
+    "videoUrls": [],
+    "text": "From which width onwards must truck tractors be equipped with these warning plates?",
+    "options": [],
+    "correctAnswers": [
+      "2,75"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Bei welcher Breite müssen Zugmaschinen mit solchen Warntafeln ausgerüstet sein?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "2,75"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو العرض الذي يجب أن تزود القاطرة عنده بمثل هذه الألواح التحذيرية؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "2,75"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-406",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-406.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.6.06-406.png"
+    ],
+    "videoUrls": [],
+    "text": "What is the maximum permissible length of dimension X?",
+    "options": [],
+    "correctAnswers": [
+      "3"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie groß darf das Maß X höchstens sein?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "3"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "ما هو الحد الأقصى ل- X المسموح به؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "3"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.6.06-407",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "C1E"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The Road Haulage Act applies to commercial haulage vehicles or vehicle combinations in excess of what gross vehicle weight rating?",
+    "options": [
+      "Over 3.5 t",
+      "2.8 t and over",
+      "3.0 t and over"
+    ],
+    "correctAnswers": [
+      "Over 3.5 t"
+    ],
+    "explanation": "From a maximum mass of 3.5 t for motor vehicles or vehicle combinations with businesslike transport of goods is the road transport law observed.",
+    "text_de": "Ab welcher zulässigen Gesamtmasse ist für Kraftfahrzeuge oder Fahrzeugkombinationen bei geschäftsmäßiger Beförderung von Gütern das Güterkraftverkehrsgesetz zu beachten?",
+    "options_de": [
+      "Über 3,5 t",
+      "Ab 2,8 t",
+      "Ab 3,0 t"
+    ],
+    "correctAnswers_de": [
+      "Über 3,5 t"
+    ],
+    "explanation_de": "Ab einer zulässigen Gesamtmasse von 3,5 t für Kraftfahrzeuge oder Fahrzeugkombinationen bei geschäftsmäßiger Beförderung von Gütern ist das Güterkraftverkehrsgesetz zu beachten.",
+    "text_ar": "إبتداءً من أي وزن كلي مرخّص يسري قانون حركة مرور البضائع على المركبات أو القاطرات والمقطورات عند نقل البضائع تجارياً؟",
+    "options_ar": [
+      "ابتداء من 3,5 طن",
+      "ابتداءً من 2,8 طن",
+      "ابتداءً من 3,0 طن"
+    ],
+    "correctAnswers_ar": [
+      "ابتداء من 3,5 طن"
+    ],
+    "explanation_ar": "من كتلة أقصى من 3.5 طن للسيارات أو مجموعات مركبة مع عملي نقل البضائع هو قانون النقل البري ملاحظتها. - From a maximum mass of 3.5 t for motor vehicles or vehicle combinations with businesslike transport of goods is the road transport law observed. - Ab einer zulässigen Gesamtmasse von 3,5 t für Kraftfahrzeuge oder Fahrzeugkombinationen bei geschäftsmäßiger Beförderung von Gütern ist das Güterkraftverkehrsgesetz zu beachten."
+  },
+  {
+    "id": "2.6.06-408",
+    "categoryId": "2.6.06",
+    "part1": false,
+    "licenses": [
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "The validity period of one of your driving licence classes has expired. What are the consequences of this?",
+    "options": [
+      "The driving licence has ended for this class",
+      "It is prohibited to drive motor vehicles in this class",
+      "The driving licence for this class may only still be used for private journeys"
+    ],
+    "correctAnswers": [
+      "The driving licence has ended for this class",
+      "It is prohibited to drive motor vehicles in this class"
+    ],
+    "explanation": "The consequences are the driving motor vehicles in this class is prohibited and the license of this class is extinguished. It must not be used for private trips.",
+    "text_de": "Die Geltungsdauer einer Ihrer Fahrerlaubnisklassen ist abgelaufen. Welche Folgen hat dies?",
+    "options_de": [
+      "Die Fahrerlaubnis dieser Klasse ist erloschen",
+      "Das Führen von Kraftfahrzeugen dieser Klasse ist untersagt",
+      "Die Fahrerlaubnis dieser Klasse darf nur noch für Privatfahrten genutzt werden"
+    ],
+    "correctAnswers_de": [
+      "Die Fahrerlaubnis dieser Klasse ist erloschen",
+      "Das Führen von Kraftfahrzeugen dieser Klasse ist untersagt"
+    ],
+    "explanation_de": "Die Folgen sind das Führen von Kraftfahrzeugen dieser Klasse ist untersagt und die Fahrerlaubnis dieser Klasse ist erloschen. Sie darf nicht für Privatfahrten genutzt werden.",
+    "text_ar": "مدة سريان إحدى فئات رخصة القيادة لك انتهت. ما هي تبعات هذا؟",
+    "options_ar": [
+      "رخصة القيادة بهذه الفئة انعدمت",
+      "لا يُسمح بقيادة المركبات من هذه الفئة",
+      "لا يُسمح باستخدام رخصة القيادة لهذه الفئة إلا في الرحلات الخاصة"
+    ],
+    "correctAnswers_ar": [
+      "رخصة القيادة بهذه الفئة انعدمت",
+      "لا يُسمح بقيادة المركبات من هذه الفئة"
+    ],
+    "explanation_ar": "فإن العواقب تكون المركبات وقيادة السيارات في يحظر على هذه الطبقة وإطفاء رخصة من هذه الفئة. ويجب ألا تستخدم لرحلات خاصة. - The consequences are the driving motor vehicles in this class is prohibited and the license of this class is extinguished. It must not be used for private trips. - Die Folgen sind das Führen von Kraftfahrzeugen dieser Klasse ist untersagt und die Fahrerlaubnis dieser Klasse ist erloschen. Sie darf nicht für Privatfahrten genutzt werden."
+  }
+]

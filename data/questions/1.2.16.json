@@ -1,0 +1,265 @@
+[
+  {
+    "id": "1.2.16-001",
+    "categoryId": "1.2.16",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you reckon with when you see a hazard warning light flash?",
+    "options": [
+      "- a school bus with children alighting",
+      "- a car being towed",
+      "- a truck broken down"
+    ],
+    "correctAnswers": [
+      "- a school bus with children alighting",
+      "- a car being towed",
+      "- a truck broken down"
+    ],
+    "explanation": "A driver must exercise special caution when perceiving a hazard light. Drivers of a car can use this for a variety of reasons. One example are regular buses that want to allow children to get in and out. Also, when a vehicle is towed, both the towed car and the towing vehicle will turn on their hazard light. A breakdown is also indicated by pressing the warning light and coming to a stop as soon as possible on the edge of the road.",
+    "text_de": "Womit müssen Sie rechnen, wenn Sie Warnblinklicht sehen?",
+    "options_de": [
+      "- Schulbus, aus dem Kinder aussteigen",
+      "- Pkw, der abgeschleppt wird",
+      "- Lkw, der liegen geblieben ist"
+    ],
+    "correctAnswers_de": [
+      "- Schulbus, aus dem Kinder aussteigen",
+      "- Pkw, der abgeschleppt wird",
+      "- Lkw, der liegen geblieben ist"
+    ],
+    "explanation_de": "Der/die Kfz-FahrerIn muss bei Wahrnehmen eines Warnblinklichts unbedingt besondere Vorsicht walten lassen. FahrerInnen eines Pkw können dieses aus verschiedensten Gründen verwenden. Ein Beispiel sind Linienbusse, welche Kinder ein- und aussteigen lassen. Auch beim Abschleppen eines Fahrzeugs werden sowohl der abzuschleppende Pkw als auch das Zugfahrzeug die Warnblinkleuchte einschalten. Eine Panne wird ebenfalls mit dem Betätigen der Warnleuchte und dem Halten möglichst am Fahrbahnrand angedeutet.",
+    "text_ar": "ماذا يجب عليك أن تضع في الحسبان عندما ترى إشارة تحذير ضوئية؟",
+    "options_ar": [
+      "- حافلة نقل مدرسي ينزل منها الأطفال",
+      "- سيارة يتم سحبها",
+      "- شاحنة متوقفة لعطل ما"
+    ],
+    "correctAnswers_ar": [
+      "- حافلة نقل مدرسي ينزل منها الأطفال",
+      "- سيارة يتم سحبها",
+      "- شاحنة متوقفة لعطل ما"
+    ],
+    "explanation_ar": "يجب على سائق السيارة الحرص عند رؤية الإشارات التحذيرية بالسيارة التي أمامه. فقد يستخدم قائدو السيارات الملاكي هذه الإشارات لأسباب متعددة. على سبيل المثال وجود حافلة يصعد وينزل الأطفال منها. وأيضا في حالة وجود سيارة تجر أخرى، تقوم السيارتان بتشغيل إشارات التحذير. وعند حدوث عطل يقوم قائد السيارة بتشغيل الإشارات التحذيرية للإشارة إلى التوقف على جانب الطريق."
+  },
+  {
+    "id": "1.2.16-002",
+    "categoryId": "1.2.16",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you do if you see a vehicle with its hazard lights on?",
+    "options": [
+      "I reduce my speed",
+      "I ready myself for hazards occurring suddenly",
+      "I continue driving just as before"
+    ],
+    "correctAnswers": [
+      "I reduce my speed",
+      "I ready myself for hazards occurring suddenly"
+    ],
+    "explanation": "If the hazard warning lights are switched on, there can be many reasons and causes. To be on the safe side, you should reduce your speed and drive past the vehicle with extra attention.",
+    "text_de": "Wie sollten Sie sich verhalten, wenn Sie ein Fahrzeug mit Warnblinklicht erkennen?",
+    "options_de": [
+      "Ich reduziere meine Geschwindigkeit",
+      "Ich stelle mich auf plötzlich auftretende Gefahren ein",
+      "Ich fahre unvermindert weiter"
+    ],
+    "correctAnswers_de": [
+      "Ich reduziere meine Geschwindigkeit",
+      "Ich stelle mich auf plötzlich auftretende Gefahren ein"
+    ],
+    "explanation_de": "Eingeschaltetes Warnblinklicht kann viele Gründe und Ursachen haben. Um auf Nummer sicher zu gehen sollten Sie Ihre Geschwindigkeit reduzieren und besonders aufmerksam an dem Fahrzeug vorbei fahren.",
+    "text_ar": "كيف ينبغي عليك التصرف عند ملاحظة مركبة تصدر إشارة ضوئية للتحذير؟",
+    "options_ar": [
+      "أقلل من سرعتي",
+      "أستعد للمخاطر التي تظهر فجأة",
+      "أواصل السير بلا هوادة"
+    ],
+    "correctAnswers_ar": [
+      "أقلل من سرعتي",
+      "أستعد للمخاطر التي تظهر فجأة"
+    ],
+    "explanation_ar": "عندما تحول يوم أضواء الخطر يمكن أن يكون لها العديد من الأسباب والمسببات. لتشغيلها بطريقة آمنة، يجب تقليل سرعة الخاصة بك ومحرك يقظ خاصة إلى السيارة من جديد.\n\nWhen switched on hazard lights can have many reasons and causes. To play it safe, you should reduce your speed and drive especially attentive to the vehicle over.\n\nEingeschaltetes Warnblinklicht kann viele Gründe und Ursachen haben. Um auf Nummer sicher zu gehen sollten Sie Ihre Geschwindigkeit reduzieren und besonders aufmerksam an dem Fahrzeug vorbei fahren."
+  },
+  {
+    "id": "1.2.16-101",
+    "categoryId": "1.2.16",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "For which purposes is a horn allowed to be used outside built-up areas?",
+    "options": [
+      "As a warning signal",
+      "As an overtaking signal",
+      "As a calling signal"
+    ],
+    "correctAnswers": [
+      "As a warning signal",
+      "As an overtaking signal"
+    ],
+    "explanation": "You may announce your intention to overtake by horns or by flash light. You may also use a horn or flash light to warn other road uses and alert them of hazards. The operation of the horn as a call sign, without a specific danger situation, is not allowed.",
+    "text_de": "Zu welchem Zweck darf die Hupe außerorts benutzt werden?",
+    "options_de": [
+      "Als Warnsignal",
+      "Als Überholsignal",
+      "Als Rufzeichen"
+    ],
+    "correctAnswers_de": [
+      "Als Warnsignal",
+      "Als Überholsignal"
+    ],
+    "explanation_de": "Die Absicht zu überholen dürfen Sie außerorts durch Hupen oder durch die Lichthupe ankündigen. Hupe oder Lichthupe dürfen Sie außerdem dazu benutzen, um auf Gefahren hinzuweisen und andere Verkehrsteilnehmer zu warnen. Das Betätigen der Hupe ohne konkrete Gefahrensituation, etwa als Rufzeichen, ist nicht erlaubt.",
+    "text_ar": "متى يسمح باستعمال منبه السيارة خارج المجال الحضري؟",
+    "options_ar": [
+      "كإشارة للتحذير",
+      "كإشارة للتجاوز",
+      "كإشارة نداء"
+    ],
+    "correctAnswers_ar": [
+      "كإشارة للتحذير",
+      "كإشارة للتجاوز"
+    ],
+    "explanation_ar": "يجب عليك إظهار رغبتك في التخطي على الطرق السريعة خارج المدن عن طريق آلة التنبيه أو فلاش الإضاءة. كما يجب عليك استخدام آلة التنبيه أو فلاش الإضاءة للإشارة لوجود لخطر أو تحذير مستخدمي الطريق الآخرين. ولا يسمح باستخدام آلة التنبيه دون وجود خطر حقيقي، كوسيلة استدعاء على سبيل المثال."
+  },
+  {
+    "id": "1.2.16-102",
+    "categoryId": "1.2.16",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "For which purposes is a horn allowed to be used in built-up areas?",
+    "options": [
+      "As a warning signal",
+      "As an overtaking signal",
+      "As a calling signal"
+    ],
+    "correctAnswers": [
+      "As a warning signal"
+    ],
+    "explanation": "In built-up areas, the horn may only be used by the driver as a warning signal in the event of a dangerous situation. As it would be an unnecessary noise nuisance, the use of the horn for greeting purposes or to indicate that you want to overtake, is inadmissible in built-up areas. Only outside of built-up areas, you may use the horn or flash light to announce an overtaking process.",
+    "text_de": "Zu welchem Zweck darf die Hupe innerorts benutzt werden?",
+    "options_de": [
+      "Als Warnsignal",
+      "Als Überholsignal",
+      "Als Rufzeichen"
+    ],
+    "correctAnswers_de": [
+      "Als Warnsignal"
+    ],
+    "explanation_de": "Innerorts darf die Hupe durch den/die Kfz-FahrerIn nur als Warnsignal beim Vorliegen einer Gefahrenlage verwendet werden. Da es eine unnötige Lärmbelästigung wäre, ist innerorts die Nutzung der Hupe zum Grüßen oder als Überholsignal unzulässig. Ausschließlich außerorts dürfen Sie die Hupe oder die Lichthupe zur Ankündigung eines Überholvorgangs benutzen.",
+    "text_ar": "متى يسمح باستعمال منبه السيارة داخل المجال الحضري؟",
+    "options_ar": [
+      "كإشارة للتحذير",
+      "كإشارة للتجاوز",
+      "كإشارة نداء"
+    ],
+    "correctAnswers_ar": [
+      "كإشارة للتحذير"
+    ],
+    "explanation_ar": "وفي داخل المدن لا يُسمح باستخدام آلة التنبيه إلا كإشارة تحذير لوجود خطر حقيقي، وذلك لتجنب وجود ضوضاء غير ضرورية، كما لا يسمح باستخدام آلة التنبيه داخل المدن لتحية شخص أو كإشارة على الرغبة في التخطي."
+  },
+  {
+    "id": "1.2.16-103",
+    "categoryId": "1.2.16",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What do you do in case of a breakdown in a tunnel?",
+    "options": [
+      "Switch on the hazard warning lights",
+      "If possible, park the vehicle in an emergency bay",
+      "Let the engine run by way of precaution"
+    ],
+    "correctAnswers": [
+      "Switch on the hazard warning lights",
+      "If possible, park the vehicle in an emergency bay"
+    ],
+    "explanation": "In the tunnel, the alternatives for subsequent traffic are low. Therefore, if possible, stop in one of the marked emergency bays in the event of a breakdown. Switch on the hazard light on your car and switch off the engine due to the high risk of poisoning by exhaust gases in the tunnel.",
+    "text_de": "Wie verhalten Sie sich bei einer Panne in einem Tunnel?",
+    "options_de": [
+      "Warnblinklicht einschalten",
+      "Fahrzeug möglichst in einer Pannenbucht abstellen",
+      "Motor vorsorglich laufen lassen"
+    ],
+    "correctAnswers_de": [
+      "Warnblinklicht einschalten",
+      "Fahrzeug möglichst in einer Pannenbucht abstellen"
+    ],
+    "explanation_de": "Im Tunnel sind die Ausweichmöglichkeiten für den nachfolgenden Verkehr gering. Halten Sie daher falls möglich bei einer Panne in einer der gekennzeichneten Pannenbuchten. Schalten Sie das Warnblinklicht an Ihrem Pkw ein und stellen Sie wegen der hohen Vergiftungsgefahr durch Abgase im Tunnel den Motor ab.",
+    "text_ar": "كيف تتصرف في حال تعرضت مركبتك إلى عطل داخل نفق؟",
+    "options_ar": [
+      "تشغيل أضواء التحذير",
+      "إيقاف السيارة على موقف التعطل إن أممكن",
+      "إبقاء المحرك مشغلا من باب الإحتياط"
+    ],
+    "correctAnswers_ar": [
+      "تشغيل أضواء التحذير",
+      "إيقاف السيارة على موقف التعطل إن أممكن"
+    ],
+    "explanation_ar": "نظرًا لتعذر تفادي المركبات اللاحقة داخل الأنفاق، قم بالتوقف في حالة وجود عطل فقط داخل أحد الأماكن المخصصة لذلك بقدر الإمكان. وقم بتشغيل الإشارات التحذيرية وإطفاء المحرك بسبب وجود خطر التسمم بسبب العوادم داخل النفق."
+  },
+  {
+    "id": "1.2.16-104",
+    "categoryId": "1.2.16",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving in a tunnel and approach the end of a traffic jam. What do you do?",
+    "options": [
+      "Switch on the hazard warning lights",
+      "Make a U-turn and leave the tunnel",
+      "At the end of the traffic jam, switch off the engine and leave the vehicle"
+    ],
+    "correctAnswers": [
+      "Switch on the hazard warning lights"
+    ],
+    "explanation": "If you recognize a traffic jam in front of you, it is important to immediately press the hazard light to warn the drivers behind you of the coming situation. This way, they can react better to the situation. During traffic jams, the car driver should stop the engine but not leave the car. Turning in the tunnel is not allowed.",
+    "text_de": "Beim Befahren eines Tunnels nähern Sie sich einem Stauende. Wie verhalten Sie sich?",
+    "options_de": [
+      "Warnblinklicht einschalten",
+      "Wenden und den Tunnel verlassen",
+      "Am Stauende Motor abstellen und das Fahrzeug verlassen"
+    ],
+    "correctAnswers_de": [
+      "Warnblinklicht einschalten"
+    ],
+    "explanation_de": "Wenn Sie vor sich einen Stau erkennen, ist es wichtig, sofort die Warnblinkleuchte zu betätigen, um den Nachfolgeverkehr vor der kommenden Situation zu warnen. Dieser kann so besser auf die Situation reagieren. Während des Staugeschehens sollte der/die Kfz-FahrerIn den Motor zwar abstellen, das Auto jedoch nicht verlassen. Wenden im Tunnel ist nicht erlaubt.",
+    "text_ar": "أثناء سيرك داخل النفق تقترب من نهاية زحام مروري. كيف تتصرف؟",
+    "options_ar": [
+      "تشغل ضوء التحذير الوامض",
+      "تستدير وتغادر النفق",
+      "تطفئ المحرك عند نهاية الزحام المروري وتغادر المركبة"
+    ],
+    "correctAnswers_ar": [
+      "تشغل ضوء التحذير الوامض"
+    ],
+    "explanation_ar": "عند معرفتك بوجود زحام أمامك، يكون من المهم جدًا استخدام إشارات التحذير، لتنبيه السيارات القادمة خلفك لذلك، مما يمكنهم بالتصرف بشكل أفضل مع الموقف. وفي أثناء الزحام يجب على قائد المركبة إيقاف المحرك وعدم مغادرة السيارة. غير مسموح بإعادة توجيه السيارة داخل النفق."
+  }
+]

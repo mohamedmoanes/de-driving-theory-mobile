@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1.4.43-101",
+    "categoryId": "1.4.43",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can red-white warning plates on vehicles indicate?",
+    "options": [
+      "A trailer parked on the roadway within a built-up area",
+      "A vehicle with excessive width",
+      "A vehicle transporting dangerous goods"
+    ],
+    "correctAnswers": [
+      "A trailer parked on the roadway within a built-up area",
+      "A vehicle with excessive width"
+    ],
+    "explanation": "Red and white warning signs point to vehicles with excess width (e.g., abnormal wide agricultural vehicles). Trailers parked inside a built-up area must either be illuminated or marked with reflective warning signs. So, warning signs do not refer to hazmat trucks.",
+    "text_de": "Worauf können rot-weiße Warntafeln an Fahrzeugen hinweisen?",
+    "options_de": [
+      "Auf einen Anhänger, der innerhalb einer geschlossenen Ortschaft auf der Fahrbahn abgestellt ist",
+      "Auf ein Fahrzeug mit Überbreite",
+      "Auf ein Gefahrgutfahrzeug"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Anhänger, der innerhalb einer geschlossenen Ortschaft auf der Fahrbahn abgestellt ist",
+      "Auf ein Fahrzeug mit Überbreite"
+    ],
+    "explanation_de": "Rot-weiße Warntafeln weisen auf Fahrzeuge mit Überbreite hin (z.B. überbreite landwirtschaftliche Fahrzeuge). Anhänger, die innerhalb einer geschlossenen Ortschaft abgestellt wurden, müssen entweder beleuchtet oder durch reflektierende Warntafeln gekennzeichnet werden. Warntafeln weisen also nicht auf ein Gefahrgutfahrzeug hin.",
+    "text_ar": "إلى ماذا يمكن أن تشير اللوحات التحذيرية ذات اللون أحمر-أبيض الموجودة على السيارات؟",
+    "options_ar": [
+      "إلى مقطورة موضوعة على الطريق داخل منطقة مبنية",
+      "سيارة ذات عرض كبير",
+      "شاحنة نقل البضائع الخطيرة"
+    ],
+    "correctAnswers_ar": [
+      "إلى مقطورة موضوعة على الطريق داخل منطقة مبنية",
+      "سيارة ذات عرض كبير"
+    ],
+    "explanation_ar": "تشير لافتات التحذير ذو اللونين الأحمر والأبيض إلى المركبات ذو العرض الواسع (مثل المركبات الزراعية ذو العرض الواسع). يجب إضاءة المقطورات المتوقفة داخل كتلة سكانية أو الإشارة لوجودها عن طريق اللافتات التحذيرية. ولا تشير اللافتات التحذيرية إلى المركبات التي تحمل بضائع خطرة."
+  }
+]

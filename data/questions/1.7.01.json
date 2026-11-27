@@ -1,0 +1,88 @@
+[
+  {
+    "id": "1.7.01-003",
+    "categoryId": "1.7.01",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What influences the degree of centrifugal force on bends?",
+    "options": [
+      "The radius of the bend",
+      "Speed",
+      "Headwind"
+    ],
+    "correctAnswers": [
+      "The radius of the bend",
+      "Speed"
+    ],
+    "explanation": "The centrifugal force can throw your vehicle out of the curve. When doubling the speed, the centrifugal force quadruples. In addition, the curve radius influences this force as well. The tighter the curve, the more the centrifugal force increases. Therefore, you must brake early in tight corners.",
+    "text_de": "Wodurch wird die Größe der Fliehkraft in Kurven beeinflusst?",
+    "options_de": [
+      "Durch den Kurvenradius",
+      "Durch die Geschwindigkeit",
+      "Durch den Fahrtwind"
+    ],
+    "correctAnswers_de": [
+      "Durch den Kurvenradius",
+      "Durch die Geschwindigkeit"
+    ],
+    "explanation_de": "Die Fliehkraft kann Ihr Fahrzeug aus der Kurve schleudern. Bei der Verdopplung der Geschwindigkeit vervierfacht sich die Fliehkraft. Zusätzlich beeinflusst der Kurvenradius diese. Je enger die Kurve ist, desto stärker erhöht sich die Fliehkraft. Daher müssen Sie bei engen Kurven frühzeitig abbremsen.",
+    "text_ar": "بماذا يتأثر حجم قوة الطرد المركزية في المنعطفات؟",
+    "options_ar": [
+      "بنصف قطر المنعطف",
+      "بالسرعة",
+      "بدرجة الرياح المعاكسة"
+    ],
+    "correctAnswers_ar": [
+      "بنصف قطر المنعطف",
+      "بالسرعة"
+    ],
+    "explanation_ar": "قد تنزلق سيارتك في المنحنى بسبب قوة الطرد المركزية، فعند مضاعفة السرعة تزداد قوة الطرد المركزية لأربعة أضعاف. كما تتحكم أيضا طبيعة قوس المنحنى في ذلك، فكلما ضاق المنحنى، زادات قوة الطرد المركزية، ولذلك يجب استخدام المكابح في الوقت المناسب عند المنحنيات."
+  },
+  {
+    "id": "1.7.01-006",
+    "categoryId": "1.7.01",
+    "part1": true,
+    "licenses": [
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Wet conditions can impair the effectiveness of drum brakes. What should you do?",
+    "options": [
+      "I carefully drive to dry the brakes",
+      "I apply the brakes repeatedly while stationary",
+      "I refill the brake fluid"
+    ],
+    "correctAnswers": [
+      "I carefully drive to dry the brakes"
+    ],
+    "explanation": "The drum brake can run dry. For that you as the car driver brake cautiously. The drum brake heats up and the water can evaporate. Of course, you brake only when the traffic flow allows it. A rear-end collision must be avoided at all costs. Keep an eye on the traffic behind you.",
+    "text_de": "Nässe kann die Wirkung von Trommelbremsen beeinträchtigen. Was sollten Sie dann tun?",
+    "options_de": [
+      "Ich fahre die Bremse vorsichtig trocken",
+      "Ich betätige die Bremse mehrfach im Stand",
+      "Ich fülle Bremsflüssigkeit nach"
+    ],
+    "correctAnswers_de": [
+      "Ich fahre die Bremse vorsichtig trocken"
+    ],
+    "explanation_de": "Die Trommelbremse kann trocken gefahren werden. Dafür bremsen Sie als der/die Kfz-FahrerIn vorsichtig. Dabei erwärmt sich die Trommelbremse und das Wasser kann verdunsten. Natürlich bremsen Sie nur, wenn der Verkehrsfluss es zulässt. Ein Auffahrunfall muss unbedingt vermieden werden. Behalten Sie daher den rückwärtigen Verkehr im Blick.",
+    "text_ar": "يمكن أن يؤثر البلل على مكابح الطلي بشكل سلبي. ماذا يتعين عليك فعله بعدها؟",
+    "options_ar": [
+      "أقود بحذر والمكابح جافة",
+      "أضغط على المكابح بشكل متكرر في حالة توقف",
+      "أعيد تعبئة سائل المكابح"
+    ],
+    "correctAnswers_ar": [
+      "أقود بحذر والمكابح جافة"
+    ],
+    "explanation_ar": "عند تيبس المكبج الطبلي، قم بالكبح بكل حرص.فعندها يسخن المكبح الطبلي وقد تتبخر المياه.وبالطبع قم بالكبح فقط إذا تطلبت الحالة المرورية. ولتجنب وقوع حادث، قم بمراعاة الحالة المرورية خلفك عند الكبح."
+  }
+]

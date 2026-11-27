@@ -1,0 +1,835 @@
+[
+  {
+    "id": "2.2.14-001",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How must you safeguard your motorcycle against unauthorized use?",
+    "options": [
+      "By removing the ignition key",
+      "By locking the steering",
+      "By engaging top gear"
+    ],
+    "correctAnswers": [
+      "By removing the ignition key",
+      "By locking the steering"
+    ],
+    "explanation": "To avoid other people to use your motorcycle, remove the ignition key and lock the steering.",
+    "text_de": "Wie müssen Sie Ihr Motorrad gegen unbefugte Benutzung sichern?",
+    "options_de": [
+      "Zündschlüssel abziehen",
+      "Lenkung verriegeln",
+      "Größten Gang einlegen"
+    ],
+    "correctAnswers_de": [
+      "Zündschlüssel abziehen",
+      "Lenkung verriegeln"
+    ],
+    "explanation_de": "Um zu vermeiden, dass andere Personen Ihr Motorrad benutzen, ziehen Sie den Zündschlüssel ab und verriegeln Sie die Lenkung.",
+    "text_ar": "كيف يمكنك تأمين دراجتك النارية ضد السرقة أو الاستعمال غير المشروع؟",
+    "options_ar": [
+      "إزالة مفتاح الإشعال",
+      "إقفال مقود التوجيه",
+      "تشغيل أقصى درجات السرعة"
+    ],
+    "correctAnswers_ar": [
+      "إزالة مفتاح الإشعال",
+      "إقفال مقود التوجيه"
+    ],
+    "explanation_ar": "لتجنب الآخرين لاستخدام الدراجات النارية الخاصة بك، وإزالة مفتاح التشغيل وقفل المقود. - To avoid other people to use your motorcycle, remove the ignition key and lock the steering. - Um zu vermeiden, dass andere Personen Ihr Motorrad benutzen, ziehen Sie den Zündschlüssel ab und verriegeln Sie die Lenkung."
+  },
+  {
+    "id": "2.2.14-002",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to park your motorcycle on its prop stand. What do you have to consider?",
+    "options": [
+      "The surface under the prop stand must be firm",
+      "You must extend the prop stand to the end position",
+      "You should only park your motorcycle on an upward slope"
+    ],
+    "correctAnswers": [
+      "The surface under the prop stand must be firm",
+      "You must extend the prop stand to the end position"
+    ],
+    "explanation": "To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle and that you swing the side stand all the way up to the stop.",
+    "text_de": "Sie wollen Ihr Motorrad auf dem Seitenständer abstellen. Worauf müssen Sie achten?",
+    "options_de": [
+      "Die Fläche unter dem Seitenständer muss aus festem Untergrund bestehen",
+      "Der Seitenständer muss bis zum Anschlag ausgeklappt werden",
+      "Das Abstellen darf ausschließlich in Steigungen erfolgen"
+    ],
+    "correctAnswers_de": [
+      "Die Fläche unter dem Seitenständer muss aus festem Untergrund bestehen",
+      "Der Seitenständer muss bis zum Anschlag ausgeklappt werden"
+    ],
+    "explanation_de": "Um zu vermeiden, dass Ihr Motorrad umkippt, stellen Sie sicher, dass der Untergrund fest ist und das Gewicht des Motorrads tragen kann und dass Sie den Seitenständer bis zum Anschlag schwenken.",
+    "text_ar": "تريد إيقاف دراجتك النارية على الحامل الجانبي. ما الذي يجب أن تنتبه إليه؟",
+    "options_ar": [
+      "يجب أن تكون المنطقة التي يقف عليها الحامل الجانبي صلبة",
+      "يجب فتح الحامل الجانبي بشكل كامل",
+      "يسمح بالوقوف فقط في المنحدرات الصاعدة"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تكون المنطقة التي يقف عليها الحامل الجانبي صلبة",
+      "يجب فتح الحامل الجانبي بشكل كامل"
+    ],
+    "explanation_ar": "لتجنب دراجة نارية لأكثر من طرف، تأكد من سطح ثابت ويمكن أن تدعم وزن دراجة نارية وأنك تتأرجح الجانب يقف كل وسيلة تصل إلى المحطة. - To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle and that you swing the side stand all the way up to the stop. - Um zu vermeiden, dass Ihr Motorrad umkippt, stellen Sie sicher, dass der Untergrund fest ist und das Gewicht des Motorrads tragen kann und dass Sie den Seitenständer bis zum Anschlag schwenken."
+  },
+  {
+    "id": "2.2.14-003",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to park your motorcycle on its main stand. What do you have to consider?",
+    "options": [
+      "The surface under the main stand must be firm",
+      "You may only use the main stand to park your motorcycle for a short time"
+    ],
+    "correctAnswers": [
+      "The surface under the main stand must be firm"
+    ],
+    "explanation": "To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle. You can park your bike that way for a short or long time.",
+    "text_de": "Sie wollen Ihr Motorrad auf dem Hauptständer abstellen. Worauf müssen Sie achten?",
+    "options_de": [
+      "Die Fläche unter dem Hauptständer muss aus festem Untergrund bestehen",
+      "Der Hauptständer darf nur zum kurzen Abstellen genutzt werden"
+    ],
+    "correctAnswers_de": [
+      "Die Fläche unter dem Hauptständer muss aus festem Untergrund bestehen"
+    ],
+    "explanation_de": "Um ein Umkippen des Motorrads zu vermeiden, stellen Sie sicher, dass der Untergrund fest ist und das Gewicht des Motorrads tragen kann. Sie können Ihr Motorrad für kurze oder lange Zeit auf diese Weise abstellen.",
+    "text_ar": "تريد إيقاف دراجتك النارية على الحامل الأساسي. ما الذي يجب أن تنتبه إليه؟",
+    "options_ar": [
+      "يجب أن تكون المنطقة التي يقف عليها الحامل الرئيسي صلبة",
+      "يمكن استعمال الحامل الأساسي فقط بالنسبة للتوقف لمدة قصيرة"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تكون المنطقة التي يقف عليها الحامل الرئيسي صلبة"
+    ],
+    "explanation_ar": "لتجنب دراجة نارية لأكثر من طرف، تأكد من سطح ثابت ويمكن أن تدعم وزن دراجة نارية. يمكنك إيقاف الدراجة الخاصة بك بهذه الطريقة لفترة قصيرة أو طويلة. - To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle. You can park your bike that way for a short or long time. - Um ein Umkippen des Motorrads zu vermeiden, stellen Sie sicher, dass der Untergrund fest ist und das Gewicht des Motorrads tragen kann. Sie können Ihr Motorrad für kurze oder lange Zeit auf diese Weise abstellen."
+  },
+  {
+    "id": "2.2.14-004",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Where should you not park a motorcycle (using main or side stand)?",
+    "options": [
+      "On soft ground",
+      "Where the parking surface is a steep downward slope",
+      "On firm ground"
+    ],
+    "correctAnswers": [
+      "On soft ground",
+      "Where the parking surface is a steep downward slope"
+    ],
+    "explanation": "To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle. Also make sure that the surface is not too steep downwards which would make the main or side stand unsafe and at risk of tipping over",
+    "text_de": "Wo soll ein Motorrad nicht abgestellt (Haupt- oder Seitenständer) werden?",
+    "options_de": [
+      "Auf weichem Untergrund",
+      "Bei starker Neigung der Abstellfläche",
+      "Auf festem Untergrund"
+    ],
+    "correctAnswers_de": [
+      "Auf weichem Untergrund",
+      "Bei starker Neigung der Abstellfläche"
+    ],
+    "explanation_de": "Um ein Umkippen des Motorrads zu vermeiden, stellen Sie sicher, dass der Untergrund fest ist und das Gewicht des Motorrads tragen kann. Achten Sie auch darauf, dass der Untergrund nicht zu steil ist, wodurch der Haupt- oder Seitenständer unsicher und kipp gefährdet wäre.",
+    "text_ar": "أين لا يجب إيقاف الدراجة النارية (بالنسبة للحامل الجانبي أو الأساسي)؟",
+    "options_ar": [
+      "على أرض غير صلبة",
+      "على انحدار شديد في مستوى مكان التوقف",
+      "على أرضية صلبة"
+    ],
+    "correctAnswers_ar": [
+      "على أرض غير صلبة",
+      "على انحدار شديد في مستوى مكان التوقف"
+    ],
+    "explanation_ar": "لتجنب دراجة نارية لأكثر من طرف، تأكد من سطح ثابت ويمكن أن تدعم وزن دراجة نارية. وتأكد أيضا من أن السطح ليس هبوطا حاد جدا التي من شأنها أن تجعل الرئيسية أو الجانب الوقوف غير آمنة ومعرضة للخطر من يقلب - To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle. Also make sure that the surface is not too steep downwards which would make the main or side stand unsafe and at risk of tipping over - Um ein Umkippen des Motorrads zu vermeiden, stellen Sie sicher, dass der Untergrund fest ist und das Gewicht des Motorrads tragen kann. Achten Sie auch darauf, dass der Untergrund nicht zu steil ist, wodurch der Haupt- oder Seitenständer unsicher und kipp gefährdet wäre."
+  },
+  {
+    "id": "2.2.14-005",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Which precautionary measures must you take when parking a motorcycle?",
+    "options": [
+      "Park on firm ground",
+      "Remove the ignition key",
+      "Lock the handlebar"
+    ],
+    "correctAnswers": [
+      "Park on firm ground",
+      "Remove the ignition key",
+      "Lock the handlebar"
+    ],
+    "explanation": "You must make sure that no other people can use your motorcycle by removing the ignition key and locking in the handlebar/steering. Also make sure that the groud is firm to avoid the motorcycle to tip over.",
+    "text_de": "Welche Vorsichtsmaßnahmen sind beim Parken des Motorrads zu beachten?",
+    "options_de": [
+      "Auf festem Untergrund abstellen",
+      "Zündschlüssel abziehen",
+      "Lenker verriegeln"
+    ],
+    "correctAnswers_de": [
+      "Auf festem Untergrund abstellen",
+      "Zündschlüssel abziehen",
+      "Lenker verriegeln"
+    ],
+    "explanation_de": "Sie müssen dafür sorgen, dass keine anderen Personen mit Ihrem Motorrad fahren können, indem Sie den Zündschlüssel abziehen und den Lenker/Lenker verriegeln. Achten Sie auch darauf, dass der Bodenbelag fest ist, um ein Umkippen des Motorrads zu vermeiden.",
+    "text_ar": "ما هي إجراءات السلامة التي يجب الانتباه إليها عند إيقاف الدراجة النارية؟",
+    "options_ar": [
+      "إيقافها على أرضية صلبة",
+      "إزالة مفتاح الإشعال",
+      "قفل مقود التوجيه"
+    ],
+    "correctAnswers_ar": [
+      "إيقافها على أرضية صلبة",
+      "إزالة مفتاح الإشعال",
+      "قفل مقود التوجيه"
+    ],
+    "explanation_ar": "يجب عليك التأكد من أن أي شعب آخر يمكن استخدام الدراجات النارية الخاصة بك عن طريق إزالة مفتاح التشغيل وقفل في المقود / القيادة. وتأكد أيضا من أن و groud ثابت لتجنب دراجة نارية لأكثر من طرف. - You must make sure that no other people can use your motorcycle by removing the ignition key and locking in the handlebar/steering. Also make sure that the groud is firm to avoid the motorcycle to tip over. - Sie müssen dafür sorgen, dass keine anderen Personen mit Ihrem Motorrad fahren können, indem Sie den Zündschlüssel abziehen und den Lenker/Lenker verriegeln. Achten Sie auch darauf, dass der Bodenbelag fest ist, um ein Umkippen des Motorrads zu vermeiden."
+  },
+  {
+    "id": "2.2.14-006",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to park your motorcycle. What must you consider?",
+    "options": [
+      "The parking surface must be firm",
+      "You can lean the motorcycle against a lamppost if you put it into gear",
+      "You must switch on the dipped headlight"
+    ],
+    "correctAnswers": [
+      "The parking surface must be firm"
+    ],
+    "explanation": "When parking, to avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle.",
+    "text_de": "Sie wollen Ihr Motorrad abstellen. Worauf müssen Sie achten?",
+    "options_de": [
+      "Die Abstellfläche muss fest sein",
+      "Das Motorrad kann an Laternenpfahl oder Hauswand angelehnt werden, wenn ein Gang eingelegt wird",
+      "Das Abblendlicht muss eingeschaltet sein"
+    ],
+    "correctAnswers_de": [
+      "Die Abstellfläche muss fest sein"
+    ],
+    "explanation_de": "Achten Sie beim Einparken darauf, dass der Untergrund fest ist und das Gewicht des Motorrads tragen kann, um ein Umkippen des Motorrads zu vermeiden.",
+    "text_ar": "تريد إيقاف دراجتك النارية. ما الذي يجب الانتباه إليه؟",
+    "options_ar": [
+      "يجب أن يكون سطح الإيقاف صلبا",
+      "يمكن اسناد الدراجة النارية على عمود النور أو حائط البيت بشرط وضع إحدى درجات السرعة (تعشيق التروس)",
+      "يجب تشغيل الأضواء الأمامية المنخفضة"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن يكون سطح الإيقاف صلبا"
+    ],
+    "explanation_ar": "عند وقوف السيارات، لتجنب دراجة نارية لأكثر من طرف، تأكد من سطح ثابت ويمكن أن تدعم وزن دراجة نارية. - When parking, to avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle. - Achten Sie beim Einparken darauf, dass der Untergrund fest ist und das Gewicht des Motorrads tragen kann, um ein Umkippen des Motorrads zu vermeiden."
+  },
+  {
+    "id": "2.2.14-008",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How do you secure your motorcycle against being used without permission?",
+    "options": [
+      "- remove the ignition key",
+      "- close the steering lock",
+      "- disconnect the battery"
+    ],
+    "correctAnswers": [
+      "- remove the ignition key",
+      "- close the steering lock"
+    ],
+    "explanation": "The steering lock prevents steering in the event of unauthorised access. The engine cannot be started by removing the ignition key.",
+    "text_de": "Wie müssen Sie Ihr Kraftrad gegen unbefugte Benutzung sichern?",
+    "options_de": [
+      "- den Zündschlüssel abziehen",
+      "- das Lenkschloss verriegeln",
+      "- die Batterie abklemmen"
+    ],
+    "correctAnswers_de": [
+      "- den Zündschlüssel abziehen",
+      "- das Lenkschloss verriegeln"
+    ],
+    "explanation_de": "Das Lenkschloss verhindert im Falle von Fremdzugriff das Lenken. Durch das abziehen des Zündschlüssels kann der Motor nicht gestartet werden.",
+    "text_ar": "كيف يمكنك تأمين دراجتك النارية من الاستخدام غير المشروع؟",
+    "options_ar": [
+      "- أسحب مفتاح التشغيل",
+      "- أقفل عجلة القيادة",
+      "- أفصل البطارية"
+    ],
+    "correctAnswers_ar": [
+      "- أسحب مفتاح التشغيل",
+      "- أقفل عجلة القيادة"
+    ],
+    "explanation_ar": "وقفل مقود يمنع القيادة في حالة الوصول غير المصرح به. قبل سحب مفتاح الإشعال، المحرك لا يمكن بدء.\n\nThe steering lock prevents the steering in the event of unauthorized access. By pull the ignition key, the engine can not be started.\n\nDas Lenkschloss verhindert im Falle von Fremdzugriff das Lenken. Durch das abziehen des Zündschlüssels kann der Motor nicht gestartet werden."
+  },
+  {
+    "id": "2.2.14-009",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you be aware of when using a prop stand?",
+    "options": [
+      "The gradient of the parking place",
+      "The characteristics of the ground surface",
+      "That the prop stand is completely folded away before driving off"
+    ],
+    "correctAnswers": [
+      "The gradient of the parking place",
+      "The characteristics of the ground surface",
+      "That the prop stand is completely folded away before driving off"
+    ],
+    "explanation": "If the side stand is not fully retracted, it can cause a fall when cornering. If the slope is too great, the motorbike can slide forward because the side stand folds in on its own. If the ground is too soft, the motorbike may sink until it falls.",
+    "text_de": "Was sollten Sie bei der Nutzung eines Seitenständers beachten?",
+    "options_de": [
+      "Die Neigung der Abstellfläche",
+      "Die Beschaffenheit des Untergrunds",
+      "Das vollständige Einklappen des Seitenständers vor dem Anfahren"
+    ],
+    "correctAnswers_de": [
+      "Die Neigung der Abstellfläche",
+      "Die Beschaffenheit des Untergrunds",
+      "Das vollständige Einklappen des Seitenständers vor dem Anfahren"
+    ],
+    "explanation_de": "Ist der Seitenständer nicht vollständig eingeklappt kann das bei Kurvenfahrt zum Sturz führen. Ist die Neigung zu groß kann das Motorrad nach vorne rutschen, weil der Seitenständer von allein einklappt. Ist der Untergrund zu weich, kann das Motorrad so weit einsinken bis es fällt.",
+    "text_ar": "ما الذي ينبغي عليك الانتباه إليه عند استخدام الحامل الجانبي؟",
+    "options_ar": [
+      "انحدار سطح مكان الركن",
+      "حالة الأرضية",
+      "الطي الكامل للحامل الجانبي قبل الإنطلاق"
+    ],
+    "correctAnswers_ar": [
+      "انحدار سطح مكان الركن",
+      "حالة الأرضية",
+      "الطي الكامل للحامل الجانبي قبل الإنطلاق"
+    ],
+    "explanation_ar": "إذا لم يتم سحب الحامل الجانبي بالكامل ، فقد يتسبب ذلك في السقوط عند الانعطاف. إذا كان المنحدر كبيرًا جدًا ، يمكن أن تنزلق الدراجة النارية للأمام لأن الحامل الجانبي يطوي من تلقاء نفسه. إذا كانت الأرض ناعمة جدًا ، فقد تغرق الدراجة النارية حتى تسقط."
+  },
+  {
+    "id": "2.2.14-010",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should be noted when using the prop stand?",
+    "options": [
+      "Where possible, the motorbike should not be parked on a slope",
+      "The prop stand should be fully extended",
+      "The prop stand switch can prevent you driving off with the prop stand extended"
+    ],
+    "correctAnswers": [
+      "Where possible, the motorbike should not be parked on a slope",
+      "The prop stand should be fully extended",
+      "The prop stand switch can prevent you driving off with the prop stand extended"
+    ],
+    "explanation": "If the side stand is still folded out and you engage a gear, the side stand switch will automatically switch off the engine. The side stand switch is a safety measure that prevents you from riding off with the side stand folded out.\nThe side stand is designed for parking a motorbike. Try to avoid slopes when parking. Always make sure that your motorbike is stable and that the side stand is fully extended to avoid danger and damage.",
+    "text_de": "Was ist bei der Benutzung des Seitenständers zu beachten?",
+    "options_de": [
+      "Das Motorrad sollte möglichst nicht im Gefälle abgestellt werden",
+      "Der Seitenständer muss vollständig ausgeklappt werden",
+      "Der Seitenständerschalter kann das Losfahren mit ausgeklapptem Seitenständer verhindern"
+    ],
+    "correctAnswers_de": [
+      "Das Motorrad sollte möglichst nicht im Gefälle abgestellt werden",
+      "Der Seitenständer muss vollständig ausgeklappt werden",
+      "Der Seitenständerschalter kann das Losfahren mit ausgeklapptem Seitenständer verhindern"
+    ],
+    "explanation_de": "Wenn der Seitenständer noch ausgeklappt ist und du einen Gang einlegst, lässt der Seitenständerschalter den Motor automatisch ausgehen. Der Seitenständerschalter ist eine Sicherheitsmaßnahme, die verhindert, dass du mit ausgeklapptem Seitenständer losfährst.\nDer Seitenständer ist dafür gemacht, ein Motorrad abzustellen. Versuche Gefälle zum Abstellen zu vermeiden. Versichere dich immer, dass dein Motorrad stabil steht und der Seitenständer komplett ausgeklappt ist, um Gefährdung und Beschädigung zu vermeiden.",
+    "text_ar": "ما الذي يجب الانتباه إليه عند استخدام الحامل الجانبي؟",
+    "options_ar": [
+      "ينبغي قدر الإمكان عدم ركن الدراجة النارية في منحدر",
+      "يجب فصل الحامل الجانبي بشكل كامل",
+      "يمكن أن يمنع مفتاح الحامل الجانبي البدء بالقيادة بحامل جانبي مفصول"
+    ],
+    "correctAnswers_ar": [
+      "ينبغي قدر الإمكان عدم ركن الدراجة النارية في منحدر",
+      "يجب فصل الحامل الجانبي بشكل كامل",
+      "يمكن أن يمنع مفتاح الحامل الجانبي البدء بالقيادة بحامل جانبي مفصول"
+    ],
+    "explanation_ar": "إذا كان الحامل الجانبي لا يزال خارجًا وأدخلت الترس ، فإن مفتاح الحامل الجانبي ينفد تلقائيًا المحرك. مفتاح الحامل الجانبي هو مقياس أمان يمنعك من القيادة مع الحامل الجانبي المطوي.\nصُنع الحامل الجانبي لإيقاف دراجة نارية. تجارب لتجنب السقوط في الحديقة. تأكد دائمًا من أن دراجتك النارية مستقرة وأن الحامل الجانبي قد خرج تمامًا من طيه لتجنب المخاطر والأضرار."
+  },
+  {
+    "id": "2.2.14-101",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How must you safeguard your vehicle against theft?",
+    "options": [
+      "By removing the ignition key, engaging the steering wheel lock and closing the windows",
+      "By locking the doors and boot",
+      "By activating the differential lock"
+    ],
+    "correctAnswers": [
+      "By removing the ignition key, engaging the steering wheel lock and closing the windows",
+      "By locking the doors and boot"
+    ],
+    "explanation": "To secure the car against theft, you must first close all the windows and doors. The ignition key must be removed in any case. Snap the steering wheel lock into place to additionally secure the car.",
+    "text_de": "Wie müssen Sie Ihren Pkw gegen Diebstahl sichern?",
+    "options_de": [
+      "Zündschlüssel abziehen, Lenkradschloss einrasten lassen und Fenster schließen",
+      "Türen und Kofferraum abschließen",
+      "Differentialsperre einschalten (aktivieren)"
+    ],
+    "correctAnswers_de": [
+      "Zündschlüssel abziehen, Lenkradschloss einrasten lassen und Fenster schließen",
+      "Türen und Kofferraum abschließen"
+    ],
+    "explanation_de": "Um den Pkw gegen Diebstahl zu sichern, wenn man das Auto verlässt, müssen vorher alle Fenster und Türen geschlossen werden. Der Zündschlüssel ist auf jeden Fall abzuziehen. Lassen Sie das Lenkradschloss einrasten, um den Wagen zusätzlich abzusichern.",
+    "text_ar": "كيف يمكنك حماية سيارتك الشخصية من السرقة؟",
+    "options_ar": [
+      "سحب مفتاح تشغيل السيارة، إحكام قفل مقود السيارة في مكانه و إغلاق نوافذ السيارة",
+      "إغلاق الأبواب وصندوق السيارة",
+      "تشغيل (تفعيل) القفل التفاضلي"
+    ],
+    "correctAnswers_ar": [
+      "سحب مفتاح تشغيل السيارة، إحكام قفل مقود السيارة في مكانه و إغلاق نوافذ السيارة",
+      "إغلاق الأبواب وصندوق السيارة"
+    ],
+    "explanation_ar": "لحماية السيارة من السرقة يجب إغلاق جميع النوافذ و الأبواب مسبقًا عند مغادرة السيارة . كما يجب دائمًا نزع مفتاح تشغيل السيارة. ووضع قفل عجلة القيادة في مكانه من أجل تأمين السيارة بشكل إضافي."
+  },
+  {
+    "id": "2.2.14-102",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do when leaving your car?",
+    "options": [
+      "Before opening the door, look out for traffic behind",
+      "Secure the vehicle against rolling away",
+      "Secure the vehicle against unauthorized use"
+    ],
+    "correctAnswers": [
+      "Before opening the door, look out for traffic behind",
+      "Secure the vehicle against rolling away",
+      "Secure the vehicle against unauthorized use"
+    ],
+    "explanation": "Before leaving the vehicle, you have to protect it against rolling away uncontrolled, for example on a downhill slope. Before exiting you have to make sure not to endanger other road users. This also applies to your passengers. Opening doors carelessly when getting out is a common cause of accidents. The vehicle must also be protected against unauthorized use.",
+    "text_de": "Was müssen Sie beim Verlassen Ihres Pkws tun?",
+    "options_de": [
+      "Vor dem Öffnen der Tür den nachfolgenden Verkehr beachten",
+      "Das Fahrzeug gegen Wegrollen sichern",
+      "Das Fahrzeug gegen unbefugte Benutzung sichern"
+    ],
+    "correctAnswers_de": [
+      "Vor dem Öffnen der Tür den nachfolgenden Verkehr beachten",
+      "Das Fahrzeug gegen Wegrollen sichern",
+      "Das Fahrzeug gegen unbefugte Benutzung sichern"
+    ],
+    "explanation_de": "Vor Verlassen des Fahrzeugs haben Sie es vor unkontrolliertem Wegrollen abzusichern, etwa am Gefälle. Vor dem Aussteigen ist eine Gefährdung anderer Verkehrsteilnehmer auszuschließen. Das gilt auch für Ihre Mitfahrer. Das unbedachte Öffnen der Türen beim Aussteigen ist eine häufige Unfallursache. Das Fahrzeug ist ferner vor unbefugter Benutzung zu schützen.",
+    "text_ar": "ماذا يجب أن تفعل عندما تترك سيارتك؟",
+    "options_ar": [
+      "ملاحظة حركة المرور التالية قبل فتح الباب",
+      "تأمين السيارة ضد التدحرج",
+      "تأمين السيارة ضد الاستخدام غير المسموح به"
+    ],
+    "correctAnswers_ar": [
+      "ملاحظة حركة المرور التالية قبل فتح الباب",
+      "تأمين السيارة ضد التدحرج",
+      "تأمين السيارة ضد الاستخدام غير المسموح به"
+    ],
+    "explanation_ar": "قبل مغادرة السيارة يجب عليك حمايتها من التدحرج بعيدا بشكل خارج عن السيطرة على منحدر مثلا. قبل الخروج من السيارة يجب إبعاد مستخدمين الطريق الاخرين عن الخطر. كما ينطبق ذلك أيضا علي مرافقيك في الرحلة. كما يعد فتح الأبواب دون تفكير عند الخروج سببا شائعا للحوادث. فضلا عن أنه يجب أيضا حماية السيارة من الاستخدام دون ترخيص."
+  },
+  {
+    "id": "2.2.14-104",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your car is standing on the edge of the roadway. What should you do when getting into the car?",
+    "options": [
+      "Let passengers get into the car, if possible, from the pavement",
+      "Open the doors on the roadway side only when traffic permits",
+      "The doors on the right-hand side can always be opened without danger"
+    ],
+    "correctAnswers": [
+      "Let passengers get into the car, if possible, from the pavement",
+      "Open the doors on the roadway side only when traffic permits"
+    ],
+    "explanation": "When entering and exiting, you must take care not to endanger the other road users. The entry from the right - from the sidewalk - is safer, but not without any danger. Before you open the doors, make sure that the traffic situation permits that. Make sure that there are no pedestrians or cyclists on the sidewalk at this time.",
+    "text_de": "Ihr Pkw steht am Fahrbahnrand. Was ist beim Einsteigen richtig?",
+    "options_de": [
+      "Mitfahrer möglichst vom Gehweg aus einsteigen lassen",
+      "Türen auf der Fahrbahnseite erst öffnen, wenn es der Verkehr erlaubt",
+      "Das Öffnen der Türen auf der rechten Seite ist immer gefahrlos möglich"
+    ],
+    "correctAnswers_de": [
+      "Mitfahrer möglichst vom Gehweg aus einsteigen lassen",
+      "Türen auf der Fahrbahnseite erst öffnen, wenn es der Verkehr erlaubt"
+    ],
+    "explanation_de": "Beim Ein- und Aussteigen müssen Sie darauf achten, die anderen Verkehrsteilnehmer nicht zu gefährden. Der Einstieg von rechts – von der Gehwegseite – ist zwar sicherer, aber nicht unbedingt gefahrlos. Bevor Sie die Türen öffnen, müssen Sie sich vergewissern, dass der Verkehr dies zulässt. Achten Sie darauf, dass sich zu diesem Zeitpunkt keine Fußgänger oder Radfahrer auf dem Gehweg befinden.",
+    "text_ar": "سيارتك متوقفة على حافة الطريق. ما هو التصرف الصحيح عند الصعود؟",
+    "options_ar": [
+      "تمكين الركاب من الصعود إلى السيارة انطلاقا من رصيف الراجلين إن أمكن ذلك",
+      "فتح الأبواب على جانب الطريق فقط عندما تسمح حركة المرور بذلك",
+      "فتح الأبواب على الجانب الأيمن يكون دائما آمنا"
+    ],
+    "correctAnswers_ar": [
+      "تمكين الركاب من الصعود إلى السيارة انطلاقا من رصيف الراجلين إن أمكن ذلك",
+      "فتح الأبواب على جانب الطريق فقط عندما تسمح حركة المرور بذلك"
+    ],
+    "explanation_ar": "عند ركوب السيارة أو النزول منهايجب الحرص على عدم تعريض مستخدمي الطريق الآخرين للخطر. الركوب من اليمين - من جانب الرصيف - أكثر أمانًا، ولكنه ليس آمنًا تمامًا بالضرورة. لذلك قبل فتح الباب تأكد من أن حركة المرور تسمح بذلك واحترس من وجود مشاة أو راكبي دراجات على الرصيف في هذا الوقت."
+  },
+  {
+    "id": "2.2.14-105",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is important when children are getting in and out of a car?",
+    "options": [
+      "Let the children in or out, if possible, on the pavement side",
+      "Let the children in or out on the roadway side only under supervision",
+      "Children are not allowed to get in or out of a car on public roads"
+    ],
+    "correctAnswers": [
+      "Let the children in or out, if possible, on the pavement side",
+      "Let the children in or out on the roadway side only under supervision"
+    ],
+    "explanation": "As a car driver, you should make sure that children get on and off directly on the sidewalk. If the situation does not allow this, they should only get in or out on the side of the road under the supervision of an adult. Children are seen worse and are unpredictable in their behavior.",
+    "text_de": "Was ist beim Ein- oder Aussteigen von Kindern richtig?",
+    "options_de": [
+      "Kinder möglichst auf der Gehwegseite ein- oder aussteigen lassen",
+      "Kinder auf der Fahrbahnseite nur unter Beaufsichtigung ein- oder aussteigen lassen",
+      "Kinder dürfen auf öffentlichen Straßen nicht ein- oder aussteigen"
+    ],
+    "correctAnswers_de": [
+      "Kinder möglichst auf der Gehwegseite ein- oder aussteigen lassen",
+      "Kinder auf der Fahrbahnseite nur unter Beaufsichtigung ein- oder aussteigen lassen"
+    ],
+    "explanation_de": "Als Kfz-Fahrer/in sollten Sie darauf achten, dass Kinder direkt auf der Gehwegseite ein- und aussteigen. Sollte die Situation das nicht zulassen, sollten sie nur unter Beaufsichtigung eines Erwachsenen auf der Fahrbahnseite ein- oder aussteigen. Kinder werden schlechter gesehen und sind in ihrem Verhalten unberechenbar.",
+    "text_ar": "ما هو الفعل الصحيح عند صعود الأطفال أو نزولهم من السيارة؟",
+    "options_ar": [
+      "تمكين الأطفال من الصعود أو النزول من السيارة انطلاقا من رصيف المشاة إن أمكن ذلك",
+      "لا يسمح للأطفال بالدخول أو الخروج من مسار الطريق إلا تحت المراقبة",
+      "لا يسمح للأطفال بالدخول أو الخروج على الطرقات العامة"
+    ],
+    "correctAnswers_ar": [
+      "تمكين الأطفال من الصعود أو النزول من السيارة انطلاقا من رصيف المشاة إن أمكن ذلك",
+      "لا يسمح للأطفال بالدخول أو الخروج من مسار الطريق إلا تحت المراقبة"
+    ],
+    "explanation_ar": "كسائق سيارة يجب أن تتأكد من ركوب الأطفال أو نزولهم مباشرة على جانب الرصيف. إذا لم يسمح الموقف بذلك، فيجب عليهم الركوب أو النزول على جانب الطريق فقط تحت إشراف شخص بالغ، وذلك لآنه يصعب رؤية الأطفال وكذلك لا يمكن التنبؤ بسلوكهم."
+  },
+  {
+    "id": "2.2.14-106",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you call the attention of your passengers to before exiting?",
+    "options": [
+      "- they should heed the traffic flowing on the left-side",
+      "- they should heed the pedestrians walking on the right-side",
+      "- cyclists are required to wait on cycle paths"
+    ],
+    "correctAnswers": [
+      "- they should heed the traffic flowing on the left-side",
+      "- they should heed the pedestrians walking on the right-side"
+    ],
+    "explanation": "As a car driver you must take the necessary measures to avoid accidents or traffic disruptions when passengers leave the vehicle. Point that out to passengers when they get off on a bike path. Cyclists are not required to wait on bike paths. Anyone entering or leaving the car may not endanger other road users.",
+    "text_de": "Worauf sollten Sie Mitfahrer vor dem Aussteigen hinweisen?",
+    "options_de": [
+      "- nach links der fließende Verkehr zu beachten ist",
+      "- nach rechts auf Fußgänger zu achten ist",
+      "- an Radwegen Radfahrer wartepflichtig sind"
+    ],
+    "correctAnswers_de": [
+      "- nach links der fließende Verkehr zu beachten ist",
+      "- nach rechts auf Fußgänger zu achten ist"
+    ],
+    "explanation_de": "Als Kfz-Fahrer/In müssen Sie die nötigen Maßnahmen treffen, um Unfälle oder Verkehrsstörungen zu vermeiden, wenn Mitfahrer das Fahrzeug verlassen. Weisen Sie die Mitfahrer darauf hin, wenn sie auf einen Radweg aussteigen. Radfahrer sind an Radwegen nicht wartepflichtig. Wer ein- oder aussteigt, darf dadurch andere Verkehrsteilnehmer nicht gefährden.",
+    "text_ar": "علام يجب أن تلفت إنتباه الركاب قبل نزولهم من السيارة؟",
+    "options_ar": [
+      "- الانتباه إلى حركة المرور يسارا",
+      "- الانتباه إلى المشاة يمينا",
+      "- وجوب انتظار راكبي الدراجة الهوائية على طريق الدراجات"
+    ],
+    "correctAnswers_ar": [
+      "- الانتباه إلى حركة المرور يسارا",
+      "- الانتباه إلى المشاة يمينا"
+    ],
+    "explanation_ar": "كسائق سيارة يجب عليك اتخاذ التدابير اللازمة لتجنب الحوادث أو الاضطرابات المرورية عند مغادرة الركاب للسيارة.نبه الركاب عند نزولهم في طريق للدراجات، حيث أن راكبي الدراجات غيرملزمين بالانتظار في طرق الدراجات، ولا يجوز لأي شخص أن يعرض مستخدمي الطريق الآخرين للخطر بركوبه أو نزوله من السيارة"
+  },
+  {
+    "id": "2.2.14-107-M",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C1",
+      "D1"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.2.14-107-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.2.14-107-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/2.2.14-107-M.mp4"
+    ],
+    "text": "Why may you not exit now?",
+    "options": [
+      "Because [of the cyclist]",
+      "Because of the motorbike",
+      "Because [of the pedestrian]"
+    ],
+    "correctAnswers": [
+      "Because [of the cyclist]"
+    ],
+    "explanation": "Anyone getting in or out of the car must behave in such a way as to avoid endangering other road users. An approaching cyclist can be seen in your left-hand side mirror, you must let him pass first.",
+    "text_de": "Warum dürfen Sie jetzt nicht aussteigen?",
+    "options_de": [
+      "Wegen [des Radfahrers]",
+      "Wegen des Motorrads",
+      "Wegen [der Fußgängerin]"
+    ],
+    "correctAnswers_de": [
+      "Wegen [des Radfahrers]"
+    ],
+    "explanation_de": "Wer ein- oder aussteigt, muss sich so verhalten, dass eine Gefährdung anderer Verkehrsteilnehmer ausgeschlossen ist. In deinem linken Außenspiegel ist ein herankommender Radfahrer zu sehen, diesen musst du zuerst passieren lassen",
+    "text_ar": "لماذا لا يُسمح لك بالنزول الآن؟",
+    "options_ar": [
+      "بسبب [قائد الدراجة]",
+      "بسبب الدراجة النارية",
+      "بسبب [المُترجلة]"
+    ],
+    "correctAnswers_ar": [
+      "بسبب [قائد الدراجة]"
+    ],
+    "explanation_ar": "يجب على أي شخص يدخل أو ينزل من السيارة أن يتصرف بطريقة تتجنب تعريض مستخدمي الطريق الآخرين للخطر. يمكن رؤية راكب دراجة يقترب في مرآتك اليسرى ، يجب أن تدعه يمر أولاً."
+  },
+  {
+    "id": "2.2.14-108-M",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.2.14-108-M.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.2.14-108-M.png"
+    ],
+    "videoUrls": [],
+    "text": "You have stopped in a parking strip and now want to exit your vehicle. What must you do in this situation?",
+    "options": [
+      "- by looking in my left-hand exterior rear-view mirror before opening the door",
+      "- by glancing over my left shoulder before opening the door",
+      "- just by looking through the slightly opened door"
+    ],
+    "correctAnswers": [
+      "- by looking in my left-hand exterior rear-view mirror before opening the door",
+      "- by glancing over my left shoulder before opening the door"
+    ],
+    "explanation": "Before you open the door and leave the vehicle, check in the left-hand mirror that no one is coming from behind. You must also look to your left to make sure that there are no other vehicles in your blind spot.",
+    "text_de": "Sie haben auf einem Parkstreifen angehalten und möchten aussteigen. Wie müssen Sie sich in dieser Situation verhalten?",
+    "options_de": [
+      "- im linken Außenspiegel vor dem Öffnen der Tür",
+      "- durch einen Schulterblick nach links vor dem Öffnen der Tür",
+      "- ausschließlich durch die leicht geöffnete Tür"
+    ],
+    "correctAnswers_de": [
+      "- im linken Außenspiegel vor dem Öffnen der Tür",
+      "- durch einen Schulterblick nach links vor dem Öffnen der Tür"
+    ],
+    "explanation_de": "Bevor du die Tür öffnest und aussteigst, musst du dich im linken Außenspiegel vergewissern, dass niemand von hinten kommt. Außerdem musst du einen Schulterblick nach links machen, um auszuschließen das sich andere Verkehrsteilnehmer im toten Winkel befinden.",
+    "text_ar": "توقفت في شريط وقوف السيارات وترغب في النزول. كيف يجب عليك التصرف في هذا الموقف؟",
+    "options_ar": [
+      "- في المرآة الخارجية قبل فتح الباب",
+      "- من خلال النظر عبر الكتف نحو اليسار قبل فتح الباب",
+      "- فقط من خلال الباب المفتوح بشكل خفيف"
+    ],
+    "correctAnswers_ar": [
+      "- في المرآة الخارجية قبل فتح الباب",
+      "- من خلال النظر عبر الكتف نحو اليسار قبل فتح الباب"
+    ],
+    "explanation_ar": "قبل أن تفتح الباب وتخرج ، عليك أن تتأكد في المرآة الخارجية اليسرى من أن لا أحد يأتي من الخلف. عليك أيضًا أن تنظر من فوق كتفك إلى اليسار لاستبعاد وجود مستخدمي الطريق الآخرين في النقطة العمياء."
+  },
+  {
+    "id": "2.2.14-109",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When leaving your car, how do you secure it against unauthorised use?",
+    "options": [
+      "I lock the doors",
+      "I close the windows",
+      "I activate the child-safety lock"
+    ],
+    "correctAnswers": [
+      "I lock the doors",
+      "I close the windows"
+    ],
+    "explanation": "You have to make sure that no unauthorised persons use your car. Therefore, remove the key from the starter and make sure that all windows and doors are closed.",
+    "text_de": "Wie sichern Sie Ihren Pkw beim Verlassen gegen unbefugte Benutzung?",
+    "options_de": [
+      "Ich verschließe die Türen",
+      "Ich schließe die Fenster",
+      "Ich aktiviere die Kindersicherung"
+    ],
+    "correctAnswers_de": [
+      "Ich verschließe die Türen",
+      "Ich schließe die Fenster"
+    ],
+    "explanation_de": "Du musst sicherstellen, dass unbefugte dein Fahrzeug nicht benutzen. Zieh deshalb den Zündschlüssel ab und achte darauf, dass alle Fenster und Türen geschlossen sind.",
+    "text_ar": "كيف تقوم بتأمين سيارة الركوب الخاصة بك أثناء المغادرة من الاستخدام غير المسموح به؟",
+    "options_ar": [
+      "أغلق الأبواب",
+      "أغلق النوافذ",
+      "أقوم بتفعيل خاصية قفل سلامة الأطفال"
+    ],
+    "correctAnswers_ar": [
+      "أغلق الأبواب",
+      "أغلق النوافذ"
+    ],
+    "explanation_ar": "يجب عليك التأكد من أن الأشخاص غير المصرح لهم لا يستخدمون سيارتك. لذلك ، قم بإزالة مفتاح الإشعال وتأكد من إغلاق جميع النوافذ والأبواب."
+  },
+  {
+    "id": "2.2.14-110",
+    "categoryId": "2.2.14",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to let a child out of your car. What should you be aware of when doing so?",
+    "options": [
+      "- exit the car on the same side as the footpath",
+      "- not have to cross over the carriageway",
+      "- be warned of possible dangers when getting out of the car"
+    ],
+    "correctAnswers": [
+      "- exit the car on the same side as the footpath",
+      "- not have to cross over the carriageway",
+      "- be warned of possible dangers when getting out of the car"
+    ],
+    "explanation": "As a car driver, you should make sure that children get on and off directly on the pavement side. If the situation does not allow this, they should only get in or out of the vehicle on the carriageway side under supervision and with prior warning of possible dangers. Children are harder to see and their behaviour is unpredictable, so you should make sure that they no longer have to cross the road.",
+    "text_de": "Sie möchten ein Kind aus Ihrem Pkw aussteigen lassen. Was sollten Sie dabei beachten?",
+    "options_de": [
+      "- auf der Gehwegseite aussteigen",
+      "- die Fahrbahn nicht mehr überqueren müssen",
+      "- vor möglichen Gefahren beim Aussteigen gewarnt werden"
+    ],
+    "correctAnswers_de": [
+      "- auf der Gehwegseite aussteigen",
+      "- die Fahrbahn nicht mehr überqueren müssen",
+      "- vor möglichen Gefahren beim Aussteigen gewarnt werden"
+    ],
+    "explanation_de": "Als KFZ-Fahrer solltest du darauf achten, dass Kinder direkt auf der Gehwegseite ein- und aussteigen. Sollte die Situation das nicht zulassen, sollten sie nur unter Beaufsichtigung und unter vorherigen Warnung vor möglichen Gefahren auf der Fahrbahnseite ein- oder aussteigen. Kinder werden schlechter gesehen und sind in ihrem Verhalten unberechenbar, daher sollte man darauf achten, dass sie die Straße nicht mehr überqueren müssen.",
+    "text_ar": "ترغب في إنزال طفل من سيارة الركوب الخاصة بك. ما الذي ينبغي عليك الانتباه إليه حينها؟",
+    "options_ar": [
+      "- أن ينزل الطفل من جهة رصيف المشاة",
+      "- ألا يكون الطفل مضطرًا لعبور حارة السير",
+      "- تحذير الطفل من المخاطر المحتملة أثناء النزول"
+    ],
+    "correctAnswers_ar": [
+      "- أن ينزل الطفل من جهة رصيف المشاة",
+      "- ألا يكون الطفل مضطرًا لعبور حارة السير",
+      "- تحذير الطفل من المخاطر المحتملة أثناء النزول"
+    ],
+    "explanation_ar": "بصفتك سائق سيارة ، يجب عليك التأكد من خروج الأطفال ويخرجون مباشرة على جانب الرصيف. إذا لم يسمح الموقف بذلك ، فيجب عليك فقط الحصول على أو إيقاف تشغيله تحت الإشراف ، ومع تحذير مسبق من المخاطر المحتملة ، على جانب الطريق. يُنظر إلى الأطفال بشكل أسوأ ولا يمكن التنبؤ بهم في سلوكهم ، لذلك يجب عليك التأكد من أنهم لم يعودوا مضطرون لعبور الشارع."
+  }
+]

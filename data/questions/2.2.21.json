@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "2.2.21-001",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What effects does a pillion passenger have on driving a motorcycle?",
+    "options": [
+      "Driving off is more difficult because a motorcycle only becomes stable at higher speeds",
+      "The motorcycle becomes more susceptible to side wind",
+      "The motorcycle's braking behaviour can change"
+    ],
+    "correctAnswers": [
+      "Driving off is more difficult because a motorcycle only becomes stable at higher speeds",
+      "The motorcycle becomes more susceptible to side wind",
+      "The motorcycle's braking behaviour can change"
+    ],
+    "explanation": "Having a passenger sitting behind you will increase your weight which makes starting to drive and gaining speed more difficult, it will also increase your breaking distance to stop. Given that it creates more side surface, it increases your sensitivity to side winds",
+    "text_de": "Welche Auswirkungen hat der Soziusbetrieb auf das Fahrverhalten eines Motorrades?",
+    "options_de": [
+      "Das Anfahren ist schwieriger, da sich das Motorrad erst bei höheren Geschwindigkeiten stabilisiert",
+      "Die Seitenwindempfindlichkeit nimmt zu",
+      "Das Bremsverhalten kann sich ändern"
+    ],
+    "correctAnswers_de": [
+      "Das Anfahren ist schwieriger, da sich das Motorrad erst bei höheren Geschwindigkeiten stabilisiert",
+      "Die Seitenwindempfindlichkeit nimmt zu",
+      "Das Bremsverhalten kann sich ändern"
+    ],
+    "explanation_de": "Wenn ein Fahrgast hinter Ihnen sitzt, erhöht sich Ihr Gewicht, was das Anfahren und die Geschwindigkeitserhöhung erschwert, und auch der Bremsweg zum Anhalten verlängert sich. Da dadurch mehr Seitenfläche entsteht, erhöht sich Ihre Empfindlichkeit gegenüber Seitenwind.",
+    "text_ar": "ما هي الآثار المترتبة على سلوك القيادة عند نقل راكب آخر على دراجة نارية؟",
+    "options_ar": [
+      "يصبح الانطلاق أصعب حيث لا تثبت الدراجة النارية إلى أن تصل إلى السرعات العالية",
+      "تتأثر أسرع بالرياح الجانبية",
+      "يمكن أن تتغير عملية الفرملة"
+    ],
+    "correctAnswers_ar": [
+      "يصبح الانطلاق أصعب حيث لا تثبت الدراجة النارية إلى أن تصل إلى السرعات العالية",
+      "تتأثر أسرع بالرياح الجانبية",
+      "يمكن أن تتغير عملية الفرملة"
+    ],
+    "explanation_ar": "وجود راكب يجلس وراء سوف تزيد وزنك مما يجعل البدء بالسير واكتساب سرعة أكثر صعوبة، وسوف تزيد أيضا بعد الانهيار لتوقف. نظرا لأنه يخلق المزيد من سطح الجانب، لأنه يزيد حساسية لالرياح الجانبية - Having a passenger sitting behind you will increase your weight which makes starting to drive and gaining speed more difficult, it will also increase your breaking distance to stop. Given that it creates more side surface, it increases your sensitivity to side winds - Wenn ein Fahrgast hinter Ihnen sitzt, erhöht sich Ihr Gewicht, was das Anfahren und die Geschwindigkeitserhöhung erschwert, und auch der Bremsweg zum Anhalten verlängert sich. Da dadurch mehr Seitenfläche entsteht, erhöht sich Ihre Empfindlichkeit gegenüber Seitenwind."
+  },
+  {
+    "id": "2.2.21-002",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to take a passenger on your motorcycle. What should you pay attention to before you drive off?",
+    "options": [
+      "Your passenger has to wear a prescribed helmet",
+      "Agree on the conduct during the journey",
+      "Carefully and cautiously familiarize inexperienced passengers with riding on a motorbike"
+    ],
+    "correctAnswers": [
+      "Your passenger has to wear a prescribed helmet",
+      "Agree on the conduct during the journey",
+      "Carefully and cautiously familiarize inexperienced passengers with riding on a motorbike"
+    ],
+    "explanation": "When taking an inexperienced passenger with you, make sure that he wears a helmet, agrees on how to behave during the ride and gradually get used to the new environment",
+    "text_de": "Sie wollen auf Ihrem Motorrad eine Person mitnehmen. Worauf sollten Sie vor Beginn der Fahrt achten?",
+    "options_de": [
+      "Auf die Benutzung des vorgeschriebenen Helms durch den Mitfahrer",
+      "Auf Absprachen über das Verhalten während der Fahrt",
+      "Unerfahrene Mitfahrer erst vorsichtig und behutsam an das Fahren auf dem Motorrad heranführen"
+    ],
+    "correctAnswers_de": [
+      "Auf die Benutzung des vorgeschriebenen Helms durch den Mitfahrer",
+      "Auf Absprachen über das Verhalten während der Fahrt",
+      "Unerfahrene Mitfahrer erst vorsichtig und behutsam an das Fahren auf dem Motorrad heranführen"
+    ],
+    "explanation_de": "Wenn Sie einen unerfahrenen Passagier mitnehmen, achten Sie darauf, dass er einen Helm trägt, mit ihm über sein Verhalten während der Fahrt Einigkeit besteht und er sich allmählich an die neue Umgebung gewöhnt.",
+    "text_ar": "تريد أن تأخذ معك شخصا على دراجة نارية. ما الذي ينبغي عليك الانتباه إليه قبل الانطلاق؟",
+    "options_ar": [
+      "الحرص على استعمال الخوذة المنصوص عليها من طرف الراكب الآخر",
+      "الاتفاق حول السلوك أثناء القيادة",
+      "تعريف الركاب قليلي الخبرة بحيطة وحذر على ركوب الدراجة النارية"
+    ],
+    "correctAnswers_ar": [
+      "الحرص على استعمال الخوذة المنصوص عليها من طرف الراكب الآخر",
+      "الاتفاق حول السلوك أثناء القيادة",
+      "تعريف الركاب قليلي الخبرة بحيطة وحذر على ركوب الدراجة النارية"
+    ],
+    "explanation_ar": "عندما أخذ الركاب عديم الخبرة معك، تأكد من أنه يرتدي خوذة، يوافق على كيفية التصرف أثناء الركوب وتدريجيا التعود على البيئة الجديدة - When taking an inexperienced passenger with you, make sure that he wears a helmet, agrees on how to behave during the ride and gradually get used to the new environment - Wenn Sie einen unerfahrenen Passagier mitnehmen, achten Sie darauf, dass er einen Helm trägt, mit ihm über sein Verhalten während der Fahrt Einigkeit besteht und er sich allmählich an die neue Umgebung gewöhnt."
+  },
+  {
+    "id": "2.2.21-003",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you remember if you want to take a pillion passenger?",
+    "options": [
+      "The motorcycle must be licensed to carry 2 persons",
+      "There must be a safety helmet for the pillion passenger",
+      "No safety helmet is required for the pillion passenger when driving in built-up areas"
+    ],
+    "correctAnswers": [
+      "The motorcycle must be licensed to carry 2 persons",
+      "There must be a safety helmet for the pillion passenger"
+    ],
+    "explanation": "When taking another passenger ensure that he wears a helmet and that the motorcycle is licensed to have him on board",
+    "text_de": "Worauf müssen Sie achten, wenn Sie einen Beifahrer mitnehmen wollen?",
+    "options_de": [
+      "Das Motorrad muss für 2 Personen zugelassen sein",
+      "Für den Beifahrer muss ein Schutzhelm vorhanden sein",
+      "Für den Beifahrer muss bei Fahrten innerhalb geschlossener Ortschaften kein Schutzhelm vorhanden sein"
+    ],
+    "correctAnswers_de": [
+      "Das Motorrad muss für 2 Personen zugelassen sein",
+      "Für den Beifahrer muss ein Schutzhelm vorhanden sein"
+    ],
+    "explanation_de": "Wenn Sie einen anderen Passagier mitnehmen, vergewissern Sie sich, dass er einen Helm trägt und dass das Motorrad eine Lizenz hat, um ihn mitzunehmen.",
+    "text_ar": "ما الذي يجب الانتباه إليه قبل أخذ شخص آخر معك على الدراجة النارية؟",
+    "options_ar": [
+      "يجب أن تكون الدراجة النارية من النوع الذي يسمح لشخصين",
+      "يجب أن يتوفر الرديف على خوذة",
+      "يسمح للراكب الرديف بامتطاء الدراجة النارية داخل المجال الحضري دون الحاجة لارتداء خوذة"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تكون الدراجة النارية من النوع الذي يسمح لشخصين",
+      "يجب أن يتوفر الرديف على خوذة"
+    ],
+    "explanation_ar": "عند التقاط راكب آخر تأكد من أن يرتدي خوذة وأن دراجة نارية مرخص أن يكون له على متن الطائرة - When taking another passenger ensure that he wears a helmet and that the motorcycle is licensed to have him on board - Wenn Sie einen anderen Passagier mitnehmen, vergewissern Sie sich, dass er einen Helm trägt und dass das Motorrad eine Lizenz hat, um ihn mitzunehmen."
+  },
+  {
+    "id": "2.2.21-004",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you point out to your pillion passenger before setting off?",
+    "options": [
+      "- must put his feet on the footrests",
+      "- must wear a safety helmet",
+      "- must always lean to the outside on bends"
+    ],
+    "correctAnswers": [
+      "- must put his feet on the footrests",
+      "- must wear a safety helmet"
+    ],
+    "explanation": "Make sure that your passenger wears a helmet, keeps his feet on the footrests (otherwise it increases the risk of accident and injury). Your passenger does not have to lean to the outside of the bend to compensate when turning",
+    "text_de": "Worauf müssen Sie Ihren Beifahrer vor der Fahrt hinweisen?",
+    "options_de": [
+      "- die Füße auf die Fußstützen stellen muss",
+      "- einen Schutzhelm tragen muss",
+      "- sich in Kurven immer nach außen legen muss"
+    ],
+    "correctAnswers_de": [
+      "- die Füße auf die Fußstützen stellen muss",
+      "- einen Schutzhelm tragen muss"
+    ],
+    "explanation_de": "Achten Sie darauf, dass Ihr Mitfahrer einen Helm trägt, halten Sie seine Füße auf den Fußstützen (sonst erhöht sich das Unfall- und Verletzungsrisiko). Ihr Beifahrer muss sich beim Wenden nicht zur Außenseite der Kurve lehnen, um Gegenzuwirken.",
+    "text_ar": "ما الذي ينبغي عليك أن تنبه إليه رديفك قبل الركوب؟",
+    "options_ar": [
+      "- يجب وضع القدمين على سناد القدمين",
+      "- يجب أن يرتدي الرديف خوذة للحماية",
+      "- يجب أن يميل إلى الخارج عند المنعطفات"
+    ],
+    "correctAnswers_ar": [
+      "- يجب وضع القدمين على سناد القدمين",
+      "- يجب أن يرتدي الرديف خوذة للحماية"
+    ],
+    "explanation_ar": "تأكد من أن الركاب الخاصة بك يرتدي خوذة، وتبقي قدميه على مسند القدمين (وإلا فإنه يزيد من خطر وقوع الحوادث والإصابات). لم يقم الركاب لتتكئ إلى الخارج من منعطف للتعويض عندما تحول - Make sure that your passenger wears a helmet, keeps his feet on the footrests (otherwise it increases the risk of accident and injury). Your passenger does not have to lean to the outside of the bend to compensate when turning - Achten Sie darauf, dass Ihr Mitfahrer einen Helm trägt, halten Sie seine Füße auf den Fußstützen (sonst erhöht sich das Unfall- und Verletzungsrisiko). Ihr Beifahrer muss sich beim Wenden nicht zur Außenseite der Kurve lehnen, um Gegenzuwirken."
+  },
+  {
+    "id": "2.2.21-006",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to take a five-year old child on your motorized bicycle. Which seats are permissible for this?",
+    "options": [
+      "A special child's seat with footrests",
+      "Luggage rack with a cushion",
+      "Tank with attached padding"
+    ],
+    "correctAnswers": [
+      "A special child's seat with footrests"
+    ],
+    "explanation": "In order to carry a child as a passenger, you need a special child seat with footrests",
+    "text_de": "Sie wollen auf einem Mofa ein fünfjähriges Kind mitnehmen. Welche Sitzgelegenheiten sind dafür zulässig?",
+    "options_de": [
+      "Besonderer Kindersitz mit Fußstützen",
+      "Gepäckträger mit Kissen",
+      "Tank mit aufgeschnalltem Polster"
+    ],
+    "correctAnswers_de": [
+      "Besonderer Kindersitz mit Fußstützen"
+    ],
+    "explanation_de": "Um ein Kind als Passagier zu befördern, benötigen Sie einen speziellen Kindersitz mit Fußstützen.",
+    "text_ar": "تريد أن تأخذ معك طفلا في سن 5 سنوات على دراجة بمحرك. ما هي إمكانيات الجلوس المسموح بها؟",
+    "options_ar": [
+      "توفر مقعد خاص للأطفال مع سناد للقدمين",
+      "حامل أمتعة بوسادة",
+      "خزان وقود مزود بوسائد"
+    ],
+    "correctAnswers_ar": [
+      "توفر مقعد خاص للأطفال مع سناد للقدمين"
+    ],
+    "explanation_ar": "من أجل القيام الطفل بأنه أحد الركاب، كنت في حاجة الى مقعد الطفل خاص مع مسند القدمين - In order to carry a child as a passenger, you need a special child seat with footrests - Um ein Kind als Passagier zu befördern, benötigen Sie einen speziellen Kindersitz mit Fußstützen."
+  },
+  {
+    "id": "2.2.21-007",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why is it dangerous if passengers sitting in the rear do not wear their seatbelts?",
+    "options": [
+      "- could result in injuries even at low speeds",
+      "- could result in injuries to persons in the front seats",
+      "- could propel these persons from the vehicle"
+    ],
+    "correctAnswers": [
+      "- could result in injuries even at low speeds",
+      "- could result in injuries to persons in the front seats",
+      "- could propel these persons from the vehicle"
+    ],
+    "explanation": "In the event of a collision, people on the rear seats can be thrown forward or sideways. If they are thrown forward, the front backrests do not provide adequate protection. As a result, the driver and co-driver are at risk. Even at low speeds, injuries can occur.",
+    "text_de": "Warum ist es gefährlich, wenn Personen auf den hinteren Sitzen die Sicherheitsgurte nicht benutzen?",
+    "options_de": [
+      "- kann es schon bei niedrigen Geschwindigkeiten zu Verletzungen kommen",
+      "- kann es zur Gefährdung der Personen auf den vorderen Sitzen kommen",
+      "- können diese Personen aus dem Fahrzeug geschleudert werden"
+    ],
+    "correctAnswers_de": [
+      "- kann es schon bei niedrigen Geschwindigkeiten zu Verletzungen kommen",
+      "- kann es zur Gefährdung der Personen auf den vorderen Sitzen kommen",
+      "- können diese Personen aus dem Fahrzeug geschleudert werden"
+    ],
+    "explanation_de": "Bei einem Aufprall können Personen auf den hinteren Sitzen nach vorne oder zur Seite geschleudert werden. Wenn sie nach vorne geschleudert werden, bieten die vorderen Rückenlehnen keinen ausreichenden Schutz. In der Folge sind auch Fahrer/In und Beifahrer/In gefährdet. Auch bei niedrigen Geschwindigkeiten kann es zu Verletzungen kommen.",
+    "text_ar": "لماذا يعد جلوس الأشخاص في المقاعد الخلفية دون استخدام حزام أمان أمرا خطيراً؟",
+    "options_ar": [
+      "- فقد تحصل إصابات حتى بسرعات منخفضة",
+      "- فقد يتعرض الأشخاص في المقاعد الأمامية للخطر",
+      "- ققد يقذف بالركاب إلى خارج السيارة"
+    ],
+    "correctAnswers_ar": [
+      "- فقد تحصل إصابات حتى بسرعات منخفضة",
+      "- فقد يتعرض الأشخاص في المقاعد الأمامية للخطر",
+      "- ققد يقذف بالركاب إلى خارج السيارة"
+    ],
+    "explanation_ar": "في حالة حدوث تصادم يمكن وضع الأشخاص للأمام أو بشكل جانبي على المقاعد الخلفية، في حالة وضعهم للأمام فإن مساند ظهر المقاعد الأمامية لا توفر الحماية الكافية، ونتيجة لذلك يتعرض السائق والراكب أيضًا للخطر، حتى في السرعات المنخفضة يمكن أن تحدث إصابات."
+  },
+  {
+    "id": "2.2.21-008",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "To what should you pay attention if you want to take a passenger on the motorbike?",
+    "options": [
+      "The passenger should also be wearing protective motorcycling clothing",
+      "The chassis should be adjusted accordingly",
+      "The tyre inflation pressure should be adjusted"
+    ],
+    "correctAnswers": [
+      "The passenger should also be wearing protective motorcycling clothing",
+      "The chassis should be adjusted accordingly",
+      "The tyre inflation pressure should be adjusted"
+    ],
+    "explanation": "When increasing the load on your motorcycle, make sure to increase the tire pressure, adjust the chassis/suspension. Your passenger should also wear a helmet and protective gear",
+    "text_de": "Worauf sollten Sie achten, wenn Sie eine weitere Person auf dem Motorrad mitnehmen?",
+    "options_de": [
+      "Auch die weitere Person sollte Motorradschutzkleidung tragen",
+      "Das Fahrwerk sollte entsprechend eingestellt sein",
+      "Der Reifenfülldruck sollte angepasst sein"
+    ],
+    "correctAnswers_de": [
+      "Auch die weitere Person sollte Motorradschutzkleidung tragen",
+      "Das Fahrwerk sollte entsprechend eingestellt sein",
+      "Der Reifenfülldruck sollte angepasst sein"
+    ],
+    "explanation_de": "Wenn Sie die Belastung Ihres Motorrads erhöhen, achten Sie darauf, den Reifendruck zu erhöhen und das Fahrgestell/Fahrwerk anzupassen. Ihr Beifahrer sollte außerdem einen Helm und eine Schutzausrüstung tragen.",
+    "text_ar": "علام يجب أن تنتبه عند اصطحاب أشخاص أخرين على الدراجة النارية؟",
+    "options_ar": [
+      "يجب أيضاً على الأشخاص الأخرين ارتداء ملابس الحماية المخصصة لركوب الدراجات النارية",
+      "يجب أن تضبط مجموعة حركة الدراجة النارية بشكل مناسب لذلك",
+      "يجب ضبط ضغط امتلاء الإطارات"
+    ],
+    "correctAnswers_ar": [
+      "يجب أيضاً على الأشخاص الأخرين ارتداء ملابس الحماية المخصصة لركوب الدراجات النارية",
+      "يجب أن تضبط مجموعة حركة الدراجة النارية بشكل مناسب لذلك",
+      "يجب ضبط ضغط امتلاء الإطارات"
+    ],
+    "explanation_ar": "عند زيادة الحمل على دراجة نارية، للتأكد من زيادة ضغط الهواء في الإطارات، وضبط الهيكل / التعليق. يجب أن الركاب الخاصة بك أيضا ارتداء خوذة واقية - When increasing the load on your motorcycle, make sure to increase the tire pressure, adjust the chassis/suspension. Your passenger should also wear a helmet and protective gear - Wenn Sie die Belastung Ihres Motorrads erhöhen, achten Sie darauf, den Reifendruck zu erhöhen und das Fahrgestell/Fahrwerk anzupassen. Ihr Beifahrer sollte außerdem einen Helm und eine Schutzausrüstung tragen."
+  },
+  {
+    "id": "2.2.21-009",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you be aware of if you want to take a pillion rider with you?",
+    "options": [
+      "The motorbike must be licensed to carry 2 people",
+      "The pillion rider must be capable of riding with you",
+      "A child pillion rider over 7 years of age, must be able to use the existing footrests and hand grips"
+    ],
+    "correctAnswers": [
+      "The motorbike must be licensed to carry 2 people",
+      "The pillion rider must be capable of riding with you",
+      "A child pillion rider over 7 years of age, must be able to use the existing footrests and hand grips"
+    ],
+    "explanation": "The passenger(s) must be physically and mentally able to ride, and the motorbike must be adequately equipped.",
+    "text_de": "Worauf müssen Sie achten, wenn Sie einen Sozius mitnehmen möchten?",
+    "options_de": [
+      "Das Kraftrad muss für 2 Personen zugelassen sein",
+      "Der Sozius muss zum Mitfahren geeignet sein",
+      "Ein mitfahrendes Kind über 7 Jahre muss die vorhandenen Fußstützen und Festhaltemöglichkeiten nutzen können"
+    ],
+    "correctAnswers_de": [
+      "Das Kraftrad muss für 2 Personen zugelassen sein",
+      "Der Sozius muss zum Mitfahren geeignet sein",
+      "Ein mitfahrendes Kind über 7 Jahre muss die vorhandenen Fußstützen und Festhaltemöglichkeiten nutzen können"
+    ],
+    "explanation_de": "Der/die Sozius/-a muss körperlich und geistig in der Lage sein mitfahren zu können, zusätzlich muss das Motorrad dafür ausreichend ausgestattet sein.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند رغبتك في اصطحاب شخص معك على متن المقعد الخلفي؟",
+    "options_ar": [
+      "يجب أن تكون الدراجة النارية حاصلة على تصريح لركوب شخصين",
+      "يجب أن يكون الشخص المسافر على المقعد الخلفي ملائمًا للسفر معك",
+      "إن كان المسافر طفلًا فوق 7 سنوات فيجب أن يكون قادرًا على استخدام مسند القدمين ومعدات الإمساك"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تكون الدراجة النارية حاصلة على تصريح لركوب شخصين",
+      "يجب أن يكون الشخص المسافر على المقعد الخلفي ملائمًا للسفر معك",
+      "إن كان المسافر طفلًا فوق 7 سنوات فيجب أن يكون قادرًا على استخدام مسند القدمين ومعدات الإمساك"
+    ],
+    "explanation_ar": "يجب أن يكون الراكب قادرًا جسديًا وذهنيًا على الركوب ، ويجب أن تكون الدراجة النارية مجهزة بشكل مناسب لذلك."
+  },
+  {
+    "id": "2.2.21-010",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How does riding with a pillion rider affect the handling of a motorbike?",
+    "options": [
+      "It is more difficult to keep the motorbike stable",
+      "Its behaviour changes when braking",
+      "There is a reduction in its sensitivity to side winds"
+    ],
+    "correctAnswers": [
+      "It is more difficult to keep the motorbike stable",
+      "Its behaviour changes when braking"
+    ],
+    "explanation": "The pillion rider's own movement destabilises the motorbike. Riding with a passenger should be practised.",
+    "text_de": "Welche Auswirkung hat die Mitnahme eines Sozius auf das Fahrverhalten eines Kraftrads?",
+    "options_de": [
+      "Das Kraftrad ist schwerer zu stabilisieren",
+      "Das Verhalten beim Bremsen ändert sich",
+      "Die Empfindlichkeit gegenüber Seitenwind nimmt ab"
+    ],
+    "correctAnswers_de": [
+      "Das Kraftrad ist schwerer zu stabilisieren",
+      "Das Verhalten beim Bremsen ändert sich"
+    ],
+    "explanation_de": "Die Eigenbewegung des/r Sozius/-a destabilisiert das Motorrad. Das Fahren mit Sozius sollte geübt werden.",
+    "text_ar": "ما هو تأثير اصطحاب شخص على المقعد الخلفي على سلوك قيادة الدراجة النارية؟",
+    "options_ar": [
+      "يصبح استقرار الدراجة النارية أكثر صعوبة",
+      "يتغير السلوك عند الفرملة",
+      "يقل الشعور بالرياح العرضية"
+    ],
+    "correctAnswers_ar": [
+      "يصبح استقرار الدراجة النارية أكثر صعوبة",
+      "يتغير السلوك عند الفرملة"
+    ],
+    "explanation_ar": "حركة الراكب تزعزع استقرار الدراجة النارية. الركوب بالمليار يجب أن يمارس."
+  },
+  {
+    "id": "2.2.21-011",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to transport a pillion passenger and luggage on your motorbike. What must you be aware of?",
+    "options": [
+      "The maximum authorised mass may not be exceeded",
+      "Pieces of luggage must be securely fastened",
+      "Lighting systems may not be obscured"
+    ],
+    "correctAnswers": [
+      "The maximum authorised mass may not be exceeded",
+      "Pieces of luggage must be securely fastened",
+      "Lighting systems may not be obscured"
+    ],
+    "explanation": "You must not exceed the permissible total weight for the motorbike. This is made up of the unladen weight and the maximum permitted load. To prevent luggage from flying around, it must be securely fastened. The lighting equipment must be visible at all times and must not be obscured by the loaded luggage.",
+    "text_de": "Sie möchten auf Ihrem Motorrad einen Sozius und Gepäck mitnehmen. Was müssen Sie beachten?",
+    "options_de": [
+      "Die zulässige Gesamtmasse darf nicht überschritten werden",
+      "Gepäckstücke müssen sicher befestigt sein",
+      "Beleuchtungseinrichtungen dürfen nicht verdeckt sein"
+    ],
+    "correctAnswers_de": [
+      "Die zulässige Gesamtmasse darf nicht überschritten werden",
+      "Gepäckstücke müssen sicher befestigt sein",
+      "Beleuchtungseinrichtungen dürfen nicht verdeckt sein"
+    ],
+    "explanation_de": "Du darfst das zulässige Gesamtgewicht für das Motorrad nicht überschreiten. Dieses setzt sich aus dem Leergewicht und der maximal erlaubten Zuladung zusammen. Um ein mögliches Herumfliegen von Gepäckstücken zu vermeiden, müssen diese sicher befestigt sein. Die Beleuchtungseinrichtungen müssen zu jeder Zeit sichtbar sein und dürfen nicht durch das aufgeladenen Gepäck verdeckt werden.",
+    "text_ar": "ترغب في اصطحاب شخص وأمتعة على المقعد الخلفي للدراجة النارية الخاصة بك. ما الذي يجب عليك الانتباه إليه؟",
+    "options_ar": [
+      "لا يجوز تخطي الكتلة الإجمالية المسموح بها",
+      "يجب تثبيت الأمتعة بشكل آمن",
+      "لا يجوز تغطية معدات الإضاءة"
+    ],
+    "correctAnswers_ar": [
+      "لا يجوز تخطي الكتلة الإجمالية المسموح بها",
+      "يجب تثبيت الأمتعة بشكل آمن",
+      "لا يجوز تغطية معدات الإضاءة"
+    ],
+    "explanation_ar": "يجب ألا يتجاوز الوزن الإجمالي المسموح به للدراجة النارية. يتكون هذا من الوزن الصافي والحمل الأقصى المسموح به. لمنع الأمتعة من التحليق ، يجب تثبيتها بإحكام. يجب أن تكون معدات الإضاءة مرئية في جميع الأوقات ويجب ألا تحجبها الأمتعة المحملة."
+  },
+  {
+    "id": "2.2.21-012",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "Mofa",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to transport a pillion passenger. What must you ensure before commencing your journey?",
+    "options": [
+      "- that my pillion passenger is wearing a suitable helmet",
+      "- I have instructed my pillion passenger on how to behave while we are driving on the road",
+      "- the bike's technical adjustment settings for carrying a pillion passenger are used"
+    ],
+    "correctAnswers": [
+      "- that my pillion passenger is wearing a suitable helmet",
+      "- I have instructed my pillion passenger on how to behave while we are driving on the road",
+      "- the bike's technical adjustment settings for carrying a pillion passenger are used"
+    ],
+    "explanation": "In principle, when a pillion passenger is carried, the passenger seat, footrests and a holding device must be available on the motorbike. Both rider and pillion passenger must wear a suitable safety helmet while riding. To ensure a safe ride, you must instruct the pillion passenger on the correct behaviour before the ride.",
+    "text_de": "Sie möchten auf Ihrem Zweirad einen Sozius mitnehmen. Worauf sollten Sie vor Beginn der Fahrt achten?",
+    "options_de": [
+      "- der Sozius einen geeigneten Schutzhelm trägt",
+      "- der Sozius zu seinem Verhalten während der Fahrt eingewiesen ist",
+      "- vorhandene technische Einstellmöglichkeiten am Zweirad für den Soziusbetrieb genutzt werden"
+    ],
+    "correctAnswers_de": [
+      "- der Sozius einen geeigneten Schutzhelm trägt",
+      "- der Sozius zu seinem Verhalten während der Fahrt eingewiesen ist",
+      "- vorhandene technische Einstellmöglichkeiten am Zweirad für den Soziusbetrieb genutzt werden"
+    ],
+    "explanation_de": "Grundsätzlich müssen bei der Mitnahme eines Sozius Beifahrersitz, Fußrasten und eine Haltevorrichtung am Motorrad vorhanden sein. Sowohl Fahrer als auch Mitfahrer müssen während der Fahrt einen geeigneten Schutzhelm tragen. Um eine sichere Fahrt zu gewährleisten, musst du den Sozius vor der Fahrt über das richtige Verhalten aufklären.",
+    "text_ar": "ترغب في اصطحاب شخص على المقعد الخلفي للدراجة ذات العجلتين الخاصة بك. ما الذي ينبغي عليك الانتباه إليه قبل بداية الرحلة؟",
+    "options_ar": [
+      "- أن الشخص المرافق لي يرتدي خوذة وقاية مناسبة",
+      "- أن الشخص المرافق لي يحصل على إرشادات بشأن سلوكه أثناء الرحلة",
+      "- تُستخدم إمكانيات الضبط التقنية المتوفرة بالدراجة ذات العجلتين لنقل الركاب"
+    ],
+    "correctAnswers_ar": [
+      "- أن الشخص المرافق لي يرتدي خوذة وقاية مناسبة",
+      "- أن الشخص المرافق لي يحصل على إرشادات بشأن سلوكه أثناء الرحلة",
+      "- تُستخدم إمكانيات الضبط التقنية المتوفرة بالدراجة ذات العجلتين لنقل الركاب"
+    ],
+    "explanation_ar": "من حيث المبدأ ، عندما يتم نقل راكب مقفول ، يجب أن يكون مقعد الراكب ومساند القدمين وجهاز حمل على الدراجة النارية. يجب أن يرتدي كل من الراكب والراكب خوذة أمان مناسبة أثناء الركوب. لضمان رحلة آمنة ، يجب عليك إرشاد الراكب المليار على السلوك الصحيح قبل الركوب."
+  },
+  {
+    "id": "2.2.21-013",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you anticipate if you want to take a pillion passenger with you?",
+    "options": [
+      "The vehicle's handling will be different when cornering",
+      "The overtaking distance may be longer",
+      "The braking distance will be reduced"
+    ],
+    "correctAnswers": [
+      "The vehicle's handling will be different when cornering",
+      "The overtaking distance may be longer"
+    ],
+    "explanation": "Be aware that the additional weight of the passenger will make your motorbike more slow and shift the centre of gravity backwards. You will therefore no longer be able to corner quite as dynamically as without a passenger.\nYou should also be aware that the additional weight can make your overtaking distance noticeably longer.",
+    "text_de": "Womit müssen Sie rechnen, wenn Sie einen Sozius mitnehmen?",
+    "options_de": [
+      "Das Fahrverhalten in Kurven verändert sich",
+      "Der Überholweg kann länger werden",
+      "Der Bremsweg verkürzt sich"
+    ],
+    "correctAnswers_de": [
+      "Das Fahrverhalten in Kurven verändert sich",
+      "Der Überholweg kann länger werden"
+    ],
+    "explanation_de": "Sei dir bewusst, dass durch das zusätzliche Gewicht des Sozius dein Motorrad träger wird und sich der Schwerpunkt nach hinten verlagert. Du wirst deshalb nicht mehr ganz so dynamisch um Kurven fahren können, wie ohne Sozius.\nAußerdem solltest du auch beachten das durch das zusätzliche Gewicht dein Überholweg merklich länger werden kann.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند اصطحاب راكب معك؟",
+    "options_ar": [
+      "يتغير سلوك القيادة في المنعطفات",
+      "يمكن أن تصبح مسافة التجاوز أطول",
+      "مسافة الفرملة تقل"
+    ],
+    "correctAnswers_ar": [
+      "يتغير سلوك القيادة في المنعطفات",
+      "يمكن أن تصبح مسافة التجاوز أطول"
+    ],
+    "explanation_ar": "انتبه إلى أن الوزن الإضافي للراكب الخلفي سيجعل دراجتك النارية أكثر بطئًا وسيتحرك مركز الجاذبية إلى الخلف. وبالتالي، لن تتمكن بعد الآن من القيادة حول المنعطفات بنفس الديناميكية التي كنت تفعلها دون وجود راكب في المقعد الخلفي.\nيجب عليك أيضًا ملاحظة أن الوزن الإضافي يمكن أن يجعل مسافة التجاوز أطول بشكل ملحوظ."
+  },
+  {
+    "id": "2.2.21-014",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "Mofa"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What conditions must you fulfil to be allowed to carry a five-year-old child on your moped?",
+    "options": [
+      "- be at least 16 years old",
+      "- fit the moped with a special child seat",
+      "- make sure that the child’s feet cannot get caught in the wheels"
+    ],
+    "correctAnswers": [
+      "- be at least 16 years old",
+      "- fit the moped with a special child seat",
+      "- make sure that the child’s feet cannot get caught in the wheels"
+    ],
+    "explanation": "It is required by law that you must be at least 16 years old if you want to take a child under 7 years old with you on the moped. \nSince the child is under 7 years old, you must be able to attach a special child seat to the moped. The child's height and body control are not yet sufficient to hold on to the moped safely and independently. You also need to make sure that the child's feet cannot get caught in the wheels. There are special protective devices for this, such as: B. Footrests.",
+    "text_de": "Welche Bedingung müssen Sie erfüllen, damit Sie ein fünfjähriges Kind auf Ihrem Mofa mitnehmen dürfen?",
+    "options_de": [
+      "- mindestens 16 Jahre alt sein",
+      "- das Mofa mit einem speziellen Kindersitz ausrüsten",
+      "- sicherstellen, dass die Füße des Kindes nicht in die Räder geraten können"
+    ],
+    "correctAnswers_de": [
+      "- mindestens 16 Jahre alt sein",
+      "- das Mofa mit einem speziellen Kindersitz ausrüsten",
+      "- sicherstellen, dass die Füße des Kindes nicht in die Räder geraten können"
+    ],
+    "explanation_de": "Es ist gesetzlich vorgeschrieben, dass du mindestens das 16. Lebensjahr vollendet haben musst, wenn du ein Kind unter 7 Jahren auf dem Mofa mitnehmen willst. \nDa das Kind unter 7 Jahre alt ist, musst du auf dem Mofa einen speziellen Kindersitz befestigen können. Die Körpergröße und Körperbeherrschung des Kindes reichen noch nicht aus, um sich sicher und eigenständig auf dem Mofa festzuhalten. Außerdem musst du sicherstellen, dass die Füße des Kindes nicht in die Räder geraten können. Hierfür gibt es spezielle Schutzvorrichtungen, wie z. B. Fußrasten.",
+    "text_ar": "ما هي الشروط الواجب الوفاء بها حتى يمكنك اصطحاب طفل يبلغ من العمر خمس سنوات معك على دراجة هوائية بمحرك؟",
+    "options_ar": [
+      "- أبلغ من العمر 16 عامًا على الأقل",
+      "- أجهز الدراجة الهوائية ذات المحرك بمقعد طفل خاص",
+      "- أتأكد من أن قدمي الطفل لا يمكنها التعثر في العجلات"
+    ],
+    "correctAnswers_ar": [
+      "- أبلغ من العمر 16 عامًا على الأقل",
+      "- أجهز الدراجة الهوائية ذات المحرك بمقعد طفل خاص",
+      "- أتأكد من أن قدمي الطفل لا يمكنها التعثر في العجلات"
+    ],
+    "explanation_ar": "يشترط القانون أن يكون عمرك 16 عامًا على الأقل إذا كنت تريد اصطحاب طفل يقل عمره عن 7 سنوات معك على الدراجة البخارية. \nنظرًا لأن عمر الطفل أقل من 7 سنوات، يجب أن تكون قادرًا على تثبيت مقعد خاص للأطفال بالدراجة. إن طول الطفل وقدرته على التحكم في جسمه ليسا كافيين حتى الآن للإمساك بالدراجة بشكل آمن واستقلالي. تحتاج أيضًا إلى التأكد من عدم تعلق قدم الطفل بالعجلات. وهناك أجهزة حماية خاصة لذلك مثل: ب. مساند القدمين."
+  },
+  {
+    "id": "2.2.21-102",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a truck with a trailer and wish to give someone a lift as a favour. Where are you allowed to carry such a passenger?",
+    "options": [
+      "In the driver's cab",
+      "On the floor of the truck",
+      "On the floor of the trailer"
+    ],
+    "correctAnswers": [
+      "In the driver's cab"
+    ],
+    "explanation": "For safety reasons, you may only carry people inside the cab of a truck. Taking somebody with you on the load platform is not permitted. Only certain persons may exceptionally ride on the loading platform, if, for example, they are responsible for escorting the load.",
+    "text_de": "Sie sind mit einem Lkw mit Anhänger unterwegs und wollen gefälligkeitshalber eine Person mitnehmen. Wo dürfen Sie diese unterbringen?",
+    "options_de": [
+      "Im Führerhaus",
+      "Auf der Ladefläche des Lkws",
+      "Auf der Ladefläche des Anhängers"
+    ],
+    "correctAnswers_de": [
+      "Im Führerhaus"
+    ],
+    "explanation_de": "Aus Sicherheitsgründen dürfen Sie Personen grundsätzlich nur im Inneren des Führerhauses eines Lkw befördern. Die Mitnahme auf der Ladefläche ist prinzipiell nicht gestattet. Nur bestimmte Personen dürfen ausnahmsweise auf der Ladefläche mitfahren, wenn sie beispielsweise für die Begleitung der Ladung zuständig sind.",
+    "text_ar": "تقود شاحنة بمقطورة على الطريق وتريد أن تأخذ شخصا على سبيل المجاملة. أين يستطيع أن يجلس؟",
+    "options_ar": [
+      "بمقصورة السائق",
+      "على سطح تحميل الشاحنة",
+      "على سطح تحميل المقطورة"
+    ],
+    "correctAnswers_ar": [
+      "بمقصورة السائق"
+    ],
+    "explanation_ar": "لأسباب تتعلق بالسلامة لا يُسمح لك بصفة عامة سوى بنقل أشخاص داخل صندوق شاحنة. لا يُسمح بوجه عام باصطحاب أحد في صندوق التحميل. يمكن لبعض الأشخاص فقط الركوب بالصندوق بشكل استثنائي، فعلى سبيل المثال إذا كانوا مسؤولين عن مرافقة الشحنة."
+  },
+  {
+    "id": "2.2.21-103",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you ensure before setting off on a journey in your car?",
+    "options": [
+      "That the passengers can put on the existing safety belts",
+      "That you have an adequate view to the rear",
+      "That no objects (e.g. first-aid kit, road atlas, camera) are lying loose on the rear parcel shelf"
+    ],
+    "correctAnswers": [
+      "That the passengers can put on the existing safety belts",
+      "That you have an adequate view to the rear",
+      "That no objects (e.g. first-aid kit, road atlas, camera) are lying loose on the rear parcel shelf"
+    ],
+    "explanation": "The car driver is responsible for the safety of the passengers and the cargo. He/she must take all necessary measures to prevent or minimize damage. The loading must be carried out in accordance with regulations and must be carefully secured.",
+    "text_de": "Wofür müssen Sie vor Antritt einer Fahrt mit Ihrem Pkw sorgen?",
+    "options_de": [
+      "Dass auch die Mitfahrer die vorhandenen Sicherheitsgurte anlegen können",
+      "Dass Sie nach hinten ausreichende Sicht haben",
+      "Dass keine Gegenstände (z. B. Verbandkasten, Autoatlas, Fotoapparat) lose auf der hinteren Ablage liegen"
+    ],
+    "correctAnswers_de": [
+      "Dass auch die Mitfahrer die vorhandenen Sicherheitsgurte anlegen können",
+      "Dass Sie nach hinten ausreichende Sicht haben",
+      "Dass keine Gegenstände (z. B. Verbandkasten, Autoatlas, Fotoapparat) lose auf der hinteren Ablage liegen"
+    ],
+    "explanation_de": "Der/Die Kfz-Fahrer/In ist verantwortlich für die Sicherheit der Mitfahrer/Innen und der Ladung. Er/Sie muss alle notwendigen Maßnahmen treffen, um Schäden zu verhindern oder zu minimieren. Die Beladung ist vorschriftsmäßig vorzunehmen und sorgfältig abzusichern.",
+    "text_ar": "ما الذي يجب مراعاته قبل الشروع في قيادة السيارة؟",
+    "options_ar": [
+      "أن يتمكن الركاب أيضا من وضع حزام الأمان المتوفر",
+      "الانتباه إلى توفر رؤية واضحة لك إلى الخلف",
+      "عدم وجود أِشياء (من قبيل آلة تصوير، صندوق الإسعافات الأولية، خارطة الطريق) بشكل غير ثابت بالرف الخلفي للسيارة"
+    ],
+    "correctAnswers_ar": [
+      "أن يتمكن الركاب أيضا من وضع حزام الأمان المتوفر",
+      "الانتباه إلى توفر رؤية واضحة لك إلى الخلف",
+      "عدم وجود أِشياء (من قبيل آلة تصوير، صندوق الإسعافات الأولية، خارطة الطريق) بشكل غير ثابت بالرف الخلفي للسيارة"
+    ],
+    "explanation_ar": "سائق السيارة مسؤول عن سلامة الركاب والشحنة، فيجب عليه أو عليها اتخاذ جميع التدابير اللازمة لمنع أو تقليل الضرر. يجب أن يتم التحميل وفقًا للوائح ويجب تأمينه بعناية."
+  },
+  {
+    "id": "2.2.21-104",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How are you allowed to transport a small child in your car?",
+    "options": [
+      "In an approved child restraint with test mark",
+      "On the lap of an adult",
+      "In a baby carrycot on one of the back seats"
+    ],
+    "correctAnswers": [
+      "In an approved child restraint with test mark"
+    ],
+    "explanation": "Toddlers must be specially secured. This is only possible with an age-appropriate restraining device. This is to be mounted on the back seat. Infants are at risk to be suffocated by the airbag in the event of an impact. A baby seat is not secure enough.",
+    "text_de": "Wie dürfen Sie in Ihrem Pkw ein Kleinkind mitnehmen?",
+    "options_de": [
+      "In einer für das Kind geeigneten Rückhalteeinrichtung mit Prüfzeichen",
+      "Auf dem Schoß einer erwachsenen Person",
+      "In einer Baby-Tragetasche auf den hinteren Sitzen"
+    ],
+    "correctAnswers_de": [
+      "In einer für das Kind geeigneten Rückhalteeinrichtung mit Prüfzeichen"
+    ],
+    "explanation_de": "Kleinkinder müssen besonders gesichert werden. Dies ist nur mit einer altersgerechten Rückhalteeinrichtung möglich. Diese ist auf dem Rücksitz anzubringen. Kleinkinder sind im Fall eines Aufpralls durch den Airbag gefährdet (Erstickungsgefahr). Eine Babyschale reicht zur Sicherung nicht aus.",
+    "text_ar": "كيف يمكنك أن تأخذ معك طفلا صغيرا في سيارتك؟",
+    "options_ar": [
+      "على مقعد خلفي مخصص للأطفال يتوفر على رمز للاختبار",
+      "في حضن شخص بالغ",
+      "في حقيبة الأطفال المحمولة في المقاعد الخلفية"
+    ],
+    "correctAnswers_ar": [
+      "على مقعد خلفي مخصص للأطفال يتوفر على رمز للاختبار"
+    ],
+    "explanation_ar": "يجب تأمين الرضع بشكل خاص، يمكن أن يحدث هذا فقط باستخدام جهاز التقييد المناسب للفئة العمرية للطفل، فيجب تثبيته في المقعد الخلفي. في حالة حدوث اصطدام فإن الرضع يكونوا معرضون للخطر بسبب الوسادة هوائية (خطر الاختناق)، لذا فمقعد الطفل لا يكفي لتأمينه."
+  },
+  {
+    "id": "2.2.21-105",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How are you allowed to transport a five-year-old child in your car?",
+    "options": [
+      "In a suitable and approved child seat with test mark",
+      "In a back seat with standard three-point safety belt",
+      "On a back seat with waist belt fastened"
+    ],
+    "correctAnswers": [
+      "In a suitable and approved child seat with test mark"
+    ],
+    "explanation": "If you want to bring a five-year-old child with you in your car, you must use a child seat that has been tested and adapted to the size of the child. This is mandatory for all children under 12 years.",
+    "text_de": "Wie dürfen Sie in Ihrem Pkw ein fünfjähriges Kind mitnehmen?",
+    "options_de": [
+      "In einem für das Kind geeigneten Kindersitz mit Prüfzeichen",
+      "Auf einem hinteren Sitz mit serienmäßigem Dreipunktgurt",
+      "Auf der hinteren Sitzbank mit angelegtem Beckengurt"
+    ],
+    "correctAnswers_de": [
+      "In einem für das Kind geeigneten Kindersitz mit Prüfzeichen"
+    ],
+    "explanation_de": "Wenn Sie in Ihrem Pkw ein fünfjähriges Kind mitnehmen möchten, müssen Sie einen geprüften und an die Größe des Kindes angepassten Kindersitz verwenden. Dieser ist für alle Kinder unter 12 Jahren grundsätzlich vorgeschrieben.",
+    "text_ar": "كيف يمكنك أن تأخذ معك على متن السيارة طفلا في سن 5 سنوات؟",
+    "options_ar": [
+      "في مقعد خاص بالأطفال متوفر على رمز للاختبار",
+      "على المقعد الخلفي بحزام ثلاثي النقاط",
+      "في المقعد الخلفي بحزام الأمان على منطقة الحوض"
+    ],
+    "correctAnswers_ar": [
+      "في مقعد خاص بالأطفال متوفر على رمز للاختبار"
+    ],
+    "explanation_ar": "اذا كنت تريد اصطحاب طفل يبلغ من العمر 5 سنوات في سيارتك فيجب عليك استخدام مقعد مخصص للطفل مختبر و مناسب لحجمه. و يعد ذلك الزامي لجميع الأطفال دون سن 12 عامًا"
+  },
+  {
+    "id": "2.2.21-106",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How are you allowed to transport an eleven-year-old child of 140 cm (4'11\") in your car?",
+    "options": [
+      "On an approved raised seat with test mark and with three-point safety belt fastened",
+      "With three-point safety belt fastened",
+      "On a back seat with waist belt fastened"
+    ],
+    "correctAnswers": [
+      "On an approved raised seat with test mark and with three-point safety belt fastened"
+    ],
+    "explanation": "An eleven-year-old child that is 140 cm tall needs a children's seat or a booster seat. The child is to be fastened with the belt. Children under the age of twelve or under 150 cm tall must be carried. If the strap rests on the neck, there is a risk of strangulation.",
+    "text_de": "Wie dürfen Sie in Ihrem Pkw ein elfjähriges Kind von 140 cm Größe mitnehmen?",
+    "options_de": [
+      "Auf einer Sitzerhöhung mit Prüfzeichen und mit angelegtem Dreipunktgurt",
+      "Mit angelegtem Dreipunktgurt",
+      "Auf der hinteren Sitzbank mit angelegtem Beckengurt"
+    ],
+    "correctAnswers_de": [
+      "Auf einer Sitzerhöhung mit Prüfzeichen und mit angelegtem Dreipunktgurt"
+    ],
+    "explanation_de": "Ein elfjähriges Kind von 140 cm Größe benötigt einen Kindersitz oder eine Sitzerhöhung. Das Kind ist mit dem Gurt anzuschnallen. Kinder unter zwölf Jahren oder unter einer Größe von 150 cm müssen so befördert werden. Falls der Gurt am Hals anliegt, besteht Strangulationsgefahr,.",
+    "text_ar": "كيف يمكنك أن تأخذ معك طفلا في سن إحدى عشر سنة بطول 140 سنتمترا؟",
+    "options_ar": [
+      "على مقعد مرتفع مزود برمز للاختبار وحزام أمان ثلاي النقاط",
+      "بحزام ثلاثي النقاط",
+      "في المقعد الخلفي بحزام الأمان على منطقة الحوض"
+    ],
+    "correctAnswers_ar": [
+      "على مقعد مرتفع مزود برمز للاختبار وحزام أمان ثلاي النقاط"
+    ],
+    "explanation_ar": "يحتاج الطفل البالغ من العمر 11 عامًا و يبلغ طوله 140 سم لمقعد أطفال أو مقعد معزز. يجب أن يثبت الطفل بالحزام، كما يجب أن يتم حمل الأطفال الأقل من سن الثانية عشرة عاما او أقل من 150 سم. في حالة استقرار الحزام علي رقبة الطفل فإن ذلك يشكل عليه خطر الاختناق."
+  },
+  {
+    "id": "2.2.21-107",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should be borne in mind when using an approved child seat with test mark?",
+    "options": [
+      "The child seat must be appropriate for the height and weight of the child",
+      "The child seat must be capable of attachment to the seat of the vehicle for which it is intended",
+      "Nothing apart from the test mark"
+    ],
+    "correctAnswers": [
+      "The child seat must be appropriate for the height and weight of the child",
+      "The child seat must be capable of attachment to the seat of the vehicle for which it is intended"
+    ],
+    "explanation": "Child seats are made for different age groups. They are safety-tested for the specified weight and size groups. You should pay attention to this when using it. The child seat may only be used on those car seats for which it is suitable and approved.",
+    "text_de": "Was ist bei der Verwendung eines Kindersitzes mit Prüfzeichen zu beachten?",
+    "options_de": [
+      "Der Kindersitz muss für die Größe und das Gewicht des Kindes geeignet sein",
+      "Der Kindersitz muss für die Anbringung auf dem vorgesehenen Fahrzeugsitz geeignet sein",
+      "Außer dem Prüfzeichen ist nichts weiter zu beachten"
+    ],
+    "correctAnswers_de": [
+      "Der Kindersitz muss für die Größe und das Gewicht des Kindes geeignet sein",
+      "Der Kindersitz muss für die Anbringung auf dem vorgesehenen Fahrzeugsitz geeignet sein"
+    ],
+    "explanation_de": "Kindersitze werden für unterschiedliche Altersklassen hergestellt. Für die jeweils angegebenen Gewichts- und Größengruppen sind sie sicherheitstechnisch geprüft. Das sollten Sie bei der Verwendung beachten. Der Kindersitz darf nur auf solchen Autositzen verwendet werden, für die er geeignet und zugelassen ist.",
+    "text_ar": "ما الذي يجب الانتباه إليه عند استعمال مقعد للأطفال مزود برمز الاختبار؟",
+    "options_ar": [
+      "يجب أن يكون مقعد الطفل مناسب لحجم ووزن الطفل",
+      "يجب أن يكون مقعد الطفل مناسبا للتثبيت على مقعد السيارة المعين",
+      "لا يجب الانتباه سوى لعلامة الاختبار"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن يكون مقعد الطفل مناسب لحجم ووزن الطفل",
+      "يجب أن يكون مقعد الطفل مناسبا للتثبيت على مقعد السيارة المعين"
+    ],
+    "explanation_ar": "مقاعد الأطفال مصنوعة لمختلف الفئات العمرية. بالنسبة لبنود الوزن والحجم المحددة فإنها مختبرة بشكل أمن، كما يجب الانتباه لذلك عند استخدام المقعد. ولا يمكن استخدام مقعد الطفل إلا على مقاعد السيارة التي يكون مقعد الطفل مناسب ومقبول لها."
+  },
+  {
+    "id": "2.2.21-108",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Why is it dangerous not to wear safety belts?",
+    "options": [
+      "Because you cannot adequately protect yourself in case of an impact at a speed of about 20 km/h",
+      "Because in case of an accident you can be projected out of the vehicle",
+      "Because of the low speed there is no danger in urban traffic"
+    ],
+    "correctAnswers": [
+      "Because you cannot adequately protect yourself in case of an impact at a speed of about 20 km/h",
+      "Because in case of an accident you can be projected out of the vehicle"
+    ],
+    "explanation": "In an accident, a person may be easily thrown out of the vehicle by the impact energy, or injured in the vehicle by a collision. Already at 20 km/h the impact energy is so high that injuries can occur.",
+    "text_de": "Warum ist es gefährlich, Sicherheitsgurte nicht anzulegen?",
+    "options_de": [
+      "Weil man sich schon bei einer Aufprallgeschwindigkeit von ca. 20 km/h nicht mehr ausreichend abstützen kann",
+      "Weil man bei einem Unfall aus dem Fahrzeug geschleudert werden kann",
+      "Im Stadtverkehr ist es wegen der geringen Geschwindigkeit ungefährlich"
+    ],
+    "correctAnswers_de": [
+      "Weil man sich schon bei einer Aufprallgeschwindigkeit von ca. 20 km/h nicht mehr ausreichend abstützen kann",
+      "Weil man bei einem Unfall aus dem Fahrzeug geschleudert werden kann"
+    ],
+    "explanation_de": "Bei einem Unfall kann eine Person durch die Aufprallenergie leicht aus dem Fahrzeug geschleudert werden oder sich im Fahrzeug selbst durch einen Aufprall verletzen. Die Aufprallenergie ist bereits bei 20 km/h so hoch, dass es zu Verletzungen kommen kann.",
+    "text_ar": "لماذا يعتبر عدم استعمال حزام الأمان خطيرا؟",
+    "options_ar": [
+      "لأنه حتى مع سرعة اصطدام 20 كلم في الساعة لا يمكن للمرء الثبات في مقعده",
+      "لأنه يمكن للمرء أن يتعرض للقذف خارج السيارة في حال حصول حادث",
+      "يعتبر غير خطيرا داخل المدار الحضري بسبب السرعة المنخفضة"
+    ],
+    "correctAnswers_ar": [
+      "لأنه حتى مع سرعة اصطدام 20 كلم في الساعة لا يمكن للمرء الثبات في مقعده",
+      "لأنه يمكن للمرء أن يتعرض للقذف خارج السيارة في حال حصول حادث"
+    ],
+    "explanation_ar": "في حالة وقوع حادث فقد يتم الاطاحة بشخص ما بسهولة من السيارة أو أن يصاب داخلها نتيجة الاصطدام. عندما تكون سرعة السيارة بالفعل 20 كم/الساعة فأن طاقة الاصطدام تكون مرتفعة لدرجة يمكن أن تقع أثناءها إصابات."
+  },
+  {
+    "id": "2.2.21-111",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "At which impact speed must you reckon with serious or deadly injuries when no safety belt is worn?",
+    "options": [
+      "From 30 km/h onward",
+      "From 50 km/h onward",
+      "From 80 km/h onward"
+    ],
+    "correctAnswers": [
+      "From 30 km/h onward"
+    ],
+    "explanation": "Without a seat belt, serious injuries can occur in a collision just over 20 km/h. This also applies to rear-end collisions which are often wrongly considered harmless. That's why you should always fasten your seat belt, even on short distances.",
+    "text_de": "Ab welcher Aufprallgeschwindigkeit müssen Sie mit schweren oder tödlichen Verletzungen rechnen, wenn Sie keinen Sicherheitsgurt angelegt haben?",
+    "options_de": [
+      "Ab 30 km/h",
+      "Ab 50 km/h",
+      "Ab 80 km/h"
+    ],
+    "correctAnswers_de": [
+      "Ab 30 km/h"
+    ],
+    "explanation_de": "Ohne Sicherheitsgurt kommt es bereits bei einem Zusammenstoß knapp über 20 km/h zu ernsthaften Verletzungen. Dies gilt auch für die fälschlicherweise als harmlos geltenden Auffahrunfälle. Legen Sie daher auch über kürzeste Distanzen stets den Gurt an.",
+    "text_ar": "ما هي سرعة الاصطدام التي يمكن أن تنجم عنها إصابات خطيرة أو مميتة في حالة عدم ربط حزام الأمان؟",
+    "options_ar": [
+      "ابتداء من 30 كلم في الساعة",
+      "ابتداء من 50 كلم في الساعة",
+      "ابتداء من 80 كلم في الساعة"
+    ],
+    "correctAnswers_ar": [
+      "ابتداء من 30 كلم في الساعة"
+    ],
+    "explanation_ar": "دون حزام الأمان يمكن أن تحدث إصابات خطيرة في تصادم يزيد قليلاً عن 20 كم / ساعة. ينطبق هذا أيضًا على التصادمات الخلفية غير الضارة التي تحدث عن طريق الخطأ، لذلك ارتدى دائما حزام الأمان حتى على أقصر المسافات."
+  },
+  {
+    "id": "2.2.21-112",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A car is equipped with two front air bags. On which seats must safety belts be worn?",
+    "options": [
+      "On all seats",
+      "Not on the front seats",
+      "On the front seats only"
+    ],
+    "correctAnswers": [
+      "On all seats"
+    ],
+    "explanation": "The front airbags protect the car driver and the co-driver in the front seat in the event of a strong impact, for example a rear-end collision. However, they are not sufficient for comprehensive protection. All passengers must fasten their seat belts each time they drive.",
+    "text_de": "Ein Pkw ist mit zwei Frontairbags ausgerüstet. Auf welchen Sitzplätzen müssen Sicherheitsgurte angelegt werden?",
+    "options_de": [
+      "Auf allen Sitzen",
+      "Nicht auf den Vordersitzen",
+      "Nur auf den Vordersitzen"
+    ],
+    "correctAnswers_de": [
+      "Auf allen Sitzen"
+    ],
+    "explanation_de": "Die Frontairbags schützen den/die Kfz-FahrerIn und den/die BeifahrerIn auf dem vorderen Sitz bei einem starken Aufprall, beispielsweise einem Auffahrunfall. Sie reichen jedoch für einen umfänglichen Schutz nicht aus. Alle Fahrzeuginsassen müssen bei jeder Fahrt die Sicherheitsgurte anlegen.",
+    "text_ar": "تم تجهيز سيارة باثنين من وسادات الهواء الأمامية. ما هي المقاعد التي يجب أن يتم فيها ربط حزام الأمان؟",
+    "options_ar": [
+      "على جميع المقاعد",
+      "ليس بالنسبة للمقاعد الأمامية",
+      "فقط بالنسبة للمقاعد الأمامية"
+    ],
+    "correctAnswers_ar": [
+      "على جميع المقاعد"
+    ],
+    "explanation_ar": "تعمل الوسائد الهوائية الأمامية على حماية سائق السيارة والراكب في المقعد الأمامي في حالة حدوث صدمة قوية، على سبيل المثال في حالة وقوع اصطدام خلفي. ومع ذلك، فهي ليست كافية للحماية الكاملة. يجب على جميع الركاب ارتداء أحزمة الأمان في كل مرة يسيروا بالسيارة."
+  },
+  {
+    "id": "2.2.21-113",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.2.21-113.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/2.2.21-113.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this warning sign mean?",
+    "options": [
+      "- you are not allowed to install a child seat opposite to the direction in which the vehicle is travelling",
+      "- you may only install a child seat facing the direction in which the vehicle is travelling",
+      "- you must install the child seat as illustrated"
+    ],
+    "correctAnswers": [
+      "- you are not allowed to install a child seat opposite to the direction in which the vehicle is travelling",
+      "- you may only install a child seat facing the direction in which the vehicle is travelling"
+    ],
+    "explanation": "The note warns against the wrong installation of the children's seat. If the children's seat is mounted so that the child sits in the opposite direction of travel, the child may be seriously injured in the event of a collision and the impact of the airbag. The children's seat must be installed in the direction of travel.",
+    "text_de": "Was bedeutet dieser Warnhinweis?",
+    "options_de": [
+      "- darf kein Kindersitz entgegen der Fahrtrichtung angebracht werden",
+      "- darf ein Kindersitz nur in Fahrtrichtung angebracht werden",
+      "- muss der Kindersitz in der dargestellten Weise angebracht werden"
+    ],
+    "correctAnswers_de": [
+      "- darf kein Kindersitz entgegen der Fahrtrichtung angebracht werden",
+      "- darf ein Kindersitz nur in Fahrtrichtung angebracht werden"
+    ],
+    "explanation_de": "Der Hinweis warnt vor der falschen Installation des Kindersitzes. Wenn der Kindersitz so montiert wird, dass das Kind entgegen der Fahrtrichtung sitzt, kann bei einem Aufprall und einem mit Wucht auslösenden Airbag das Kind schwer verletzt werden. Der Kindersitz muss in Fahrtrichtung angebracht werden.",
+    "text_ar": "ماذا يعني هذا التحذير؟",
+    "options_ar": [
+      "- لا يجب أن يثبت عليه مقعد أطفال معاكس لاتجاه السير",
+      "- يسمح فقط بوضع مقعد الأطفال فقط في اتجاه السير",
+      "- يجب وضع مقعد الأطفال حسب الطريقة المشار إليها"
+    ],
+    "correctAnswers_ar": [
+      "- لا يجب أن يثبت عليه مقعد أطفال معاكس لاتجاه السير",
+      "- يسمح فقط بوضع مقعد الأطفال فقط في اتجاه السير"
+    ],
+    "explanation_ar": "كما تحذر الارشادات من التثبيت الخاطئ لمقعد الطفل. في حالة تثبيت مقعد الطفل في الاتجاه المعاكس لاتجاه سير الطريق فأن قوة الاصطدام وقوة اندفاع الوسائد الهوائية خلال انطلاقها قد تصيب الطفل بجروح خطيرة. لذا يجب تثبيت مقعد الطفل في اتجاه سير الطريق."
+  },
+  {
+    "id": "2.2.21-114",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You wish to take several small children home after a children's birthday party. What must you observe when using your car?",
+    "options": [
+      "The children must be secured with the prescribed child restraints",
+      "Child restraints need not be used within built-up areas",
+      "It is sufficient to secure the children with the existing safety belts"
+    ],
+    "correctAnswers": [
+      "The children must be secured with the prescribed child restraints"
+    ],
+    "explanation": "If you want to bring several small children home with your car, you must ensure that your passengers are secured in all places with the legally required restraining devices.",
+    "text_de": "Sie wollen nach einem Kindergeburtstag mehrere kleine Kinder nach Hause bringen. Was ist bei der Beförderung in Ihrem Pkw zu beachten?",
+    "options_de": [
+      "Die Kinder sind mit den vorgeschriebenen Rückhalteeinrichtungen zu sichern",
+      "Rückhalteeinrichtungen für Kinder brauchen innerhalb geschlossener Ortschaften nicht benutzt zu werden",
+      "Das Anschnallen der Kinder mit den vorhandenen Sicherheitsgurten reicht aus"
+    ],
+    "correctAnswers_de": [
+      "Die Kinder sind mit den vorgeschriebenen Rückhalteeinrichtungen zu sichern"
+    ],
+    "explanation_de": "Wenn Sie mit Ihrem Pkw mehrere kleine Kinder nach Hause bringen möchten, müssen Sie dafür sorgen, dass Ihre Fahrgäste auf allen Plätzen mit den gesetzlich vorgeschriebenen Rückhalteeinrichtungen gesichert sind.",
+    "text_ar": "بعد حفلة عيد ميلاد تود العودة بأطفال صغار إلى البيت. ما هي المتطلبات التي يجب توفرها في السيارة؟",
+    "options_ar": [
+      "يجب تأمين الأطفال بالمقاعد الخلفية الخاصة لهم والمطابقة للمعايير",
+      "لست ملزما باستخدام المقاعد الخلفية الخاصة للأطفال داخل المناطق الحضرية",
+      "يكفي ربط الأطفال بحزام الأمان المتوفر"
+    ],
+    "correctAnswers_ar": [
+      "يجب تأمين الأطفال بالمقاعد الخلفية الخاصة لهم والمطابقة للمعايير"
+    ],
+    "explanation_ar": "إذا كنت تريد إحضار العديد من الأطفال الصغار إلى المنزل بسيارتك ، فيجب عليك التأكد من أن الأطفال في جميع الأماكن مؤمنون بالاحزمة الحاجزة المنصوص عليها بالقانون."
+  },
+  {
+    "id": "2.2.21-115",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you observe if you wish to drive a vehicle with front passenger air bag?",
+    "options": [
+      "You may not install a child restraint on the front passenger seat facing backwards",
+      "You may install a child restraint on the front passenger seat facing forwards",
+      "You may install a child restraint on the front passenger seat facing backwards"
+    ],
+    "correctAnswers": [
+      "You may not install a child restraint on the front passenger seat facing backwards",
+      "You may install a child restraint on the front passenger seat facing forwards"
+    ],
+    "explanation": "The children's seat must be facing forward. If it is placed in the opposite direction, the children's seat must not be used as the airbag poses a risk to the child in the event of an accident.",
+    "text_de": "Worauf müssen Sie achten, wenn Sie ein Fahrzeug mit Beifahrer-Airbag fahren wollen?",
+    "options_de": [
+      "Eine nach hinten gerichtete Rückhalteeinrichtung für Kinder darf auf dem Beifahrersitz nicht angebracht werden",
+      "Auf dem Beifahrersitz darf eine nach vorn gerichtete Rückhalteeinrichtung für Kinder angebracht werden",
+      "Auf dem Beifahrersitz darf eine nach hinten gerichtete Rückhalteeinrichtung für Kinder angebracht werden"
+    ],
+    "correctAnswers_de": [
+      "Eine nach hinten gerichtete Rückhalteeinrichtung für Kinder darf auf dem Beifahrersitz nicht angebracht werden",
+      "Auf dem Beifahrersitz darf eine nach vorn gerichtete Rückhalteeinrichtung für Kinder angebracht werden"
+    ],
+    "explanation_de": "Die Rückhalteeinrichtung für den Kindersitz muss nach vorn gerichtet sein. Im umgekehrten Fall, darf der Kindersitz nicht verwendet werden, da der Airbag bei einem Unfall durch die Entzündung des Aufprallkissens eine Gefahr für das Kind darstellt.",
+    "text_ar": "ما الذي يجب الانتباه إليه عند قيادة سيارة ذات وسادات هوائية بالمقعد المحاذي لمقعد السائق؟",
+    "options_ar": [
+      "لا يسمح بوضع نطام تثبيت للأطفال معاكس لاتجاه السير على المقعد المحاذي لمقعد السائق",
+      "يسمح بتثبيت مقعد خاص للأطفال موازي لاتجاه السير على المقعد المحاذي لمقعد السائق",
+      "يسمح بتثبيت مقعد خاص للأطفال معاكس لاتجاه السير على المقعد المحاذي لمقعد السائق"
+    ],
+    "correctAnswers_ar": [
+      "لا يسمح بوضع نطام تثبيت للأطفال معاكس لاتجاه السير على المقعد المحاذي لمقعد السائق",
+      "يسمح بتثبيت مقعد خاص للأطفال موازي لاتجاه السير على المقعد المحاذي لمقعد السائق"
+    ],
+    "explanation_ar": "يجب أن تكون الاحزمة الحاجزة المثبتة علي مقعد الطفل موجهة للأمام، فإن كانت عكس ذلك وموجهة للخلف فيجب عدم استخدام مقعد الطفل لأن الوسادة الهوائية تشكل خطرًا على الطفل في حالة وقوع حادث."
+  },
+  {
+    "id": "2.2.21-117",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is important to consider about headrests?",
+    "options": [
+      "Adjust them to head height according to the operating manual",
+      "They are optimally adjusted by the factory",
+      "For the rear seats they replace the safety belts"
+    ],
+    "correctAnswers": [
+      "Adjust them to head height according to the operating manual"
+    ],
+    "explanation": "Head restraints must always be adjusted to suit the height of the occupants. Only then, can they best absorb the impact energy and protect the driver and other passengers in the event of a collision. However, the headrests do not serve as a substitute for safety belts.",
+    "text_de": "Was ist bei Kopfstützen zu beachten?",
+    "options_de": [
+      "Sie sind nach der Kopfhöhe entsprechend der Betriebsanleitung einzustellen",
+      "Sie werden werksseitig optimal eingestellt",
+      "Auf den Rücksitzen ersetzen sie den Sicherheitsgurt"
+    ],
+    "correctAnswers_de": [
+      "Sie sind nach der Kopfhöhe entsprechend der Betriebsanleitung einzustellen"
+    ],
+    "explanation_de": "Kopfstützen müssen immer so eingestellt werden, dass sie an die Körpergröße der Insassen angepasst sind. Nur dann können sie im Fall eines Aufpralls die Aufprallenergie bestmöglich abfangen und den/die Kfz-FahrerIn und weitere Mitfahrer schützen. Als Ersatz für Sicherheitsgurte dienen die Kopfstützen allerdings nicht.",
+    "text_ar": "ما الذي يجب الانتباه إليه بالنسبة لمساند الرأس؟",
+    "options_ar": [
+      "يجب ضبطهم حسب ارتفاع الرأس وفقا لتعليمات التشغيل",
+      "يتم ضبطها بشكل مثالي من طرف الشركة المصنعة",
+      "تحل محل حزام الأمان في المقاعد الخلفية"
+    ],
+    "correctAnswers_ar": [
+      "يجب ضبطهم حسب ارتفاع الرأس وفقا لتعليمات التشغيل"
+    ],
+    "explanation_ar": "يجب ضبط مساند الرأس دائمًا لتناسب طول قامة الركاب، عند ذلك فقط تتمكن تلك المساند من امتصاص طاقة الاصطدام بأفضل صورة وتحمي السائق والركاب الاخرين في حالة وقوع تصادم، ومع ذلك فإن مساند الرأس لا تعد بديلًا لأحزمة الأمان."
+  },
+  {
+    "id": "2.2.21-118",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "While you are driving, the airbag control light stays on constantly. What must you do?",
+    "options": [
+      "Go to a garage workshop",
+      "Take the vehicle off the road immediately",
+      "Nothing because it is an indication for the garage workshop"
+    ],
+    "correctAnswers": [
+      "Go to a garage workshop"
+    ],
+    "explanation": "If the airbag control lamp is lit up, it signals a defect in the airbag system. An error of this sensory and electronic system can usually only be fixed in a car workshop. This should be done as soon as possible. For this reason, you as a car driver do not have to immediately pull the vehicle out of circulation.",
+    "text_de": "Während der Fahrt leuchtet die Airbag-Kontrollleuchte ständig. Was müssen Sie tun?",
+    "options_de": [
+      "Eine Werkstatt aufsuchen",
+      "Das Fahrzeug sofort aus dem Straßenverkehr entfernen",
+      "Nichts, weil das ein Signal für die Werkstatt ist"
+    ],
+    "correctAnswers_de": [
+      "Eine Werkstatt aufsuchen"
+    ],
+    "explanation_de": "Das Aufleuchten der Airbag Kontrolllampe signalisiert einen Defekt an dem Airbag-System. Den Fehler dieses sensorischen und elektronischen Systems kann in der Regel nur eine Werkstatt beheben. Dies sollte möglichst zeitnah geschehen. Sie als Kfz-Fahrer/In müssen aus diesem Grund das Fahrzeug nicht sofort aus dem Verkehr ziehen.",
+    "text_ar": "خلال السياقة تضيء إشارة الوسادة الهوائية بشكل مستمر. ما الذي يجب عليك فعله؟",
+    "options_ar": [
+      "التوجه لورشة إصلاح السيارات",
+      "إبعاد السيارة فورا عن حركة المرور",
+      "لا شيء، لأن هذه إشارة لورشة إصلاح السيارات"
+    ],
+    "correctAnswers_ar": [
+      "التوجه لورشة إصلاح السيارات"
+    ],
+    "explanation_ar": "إن إضاءة اللمبة المؤشرة الخاصة بالوسادة الهوائية يدل على وجود خلل في نظام الوسائد الهوائية. عادة ما يتم إصلاح عيب النظام الأكتروني و نظام الاستشعار في ورشة لإصلاح السيارات، ويجب أن يتم ذلك في أقرب وقت ممكن، ولا يتعين عليك كسائق سيارة أن تتوقف علي الفور عن استخدام السيارة لهذا السبب."
+  },
+  {
+    "id": "2.2.21-120",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Are you allowed to transport persons on the loading platform of your truck?",
+    "options": [
+      "Yes, if they must carry out necessary work",
+      "Yes, if they have to accompany the load",
+      "Yes, to secure the load"
+    ],
+    "correctAnswers": [
+      "Yes, if they must carry out necessary work"
+    ],
+    "explanation": "It is forbidden to carry persons on the load platform or in the shipping space of motor vehicles. A derogation applies, provided that these people have to do necessary work there. The ban also does not apply to the transport of construction site personnel within construction sites.",
+    "text_de": "Dürfen Sie auf der Ladefläche Ihres Lkw Personen befördern?",
+    "options_de": [
+      "Ja, wenn diese dort notwendige Arbeiten auszuführen haben",
+      "Ja, wenn diese die Ladung begleiten müssen",
+      "Ja, zum Sichern der Ladung"
+    ],
+    "correctAnswers_de": [
+      "Ja, wenn diese dort notwendige Arbeiten auszuführen haben"
+    ],
+    "explanation_de": "Personen auf der Ladefläche oder in Laderäumen von Kraftfahrzeugen mitzunehmen, ist verboten. Es gilt eine Ausnahmeregelung, sofern die mitgenommenen Personen dort notwendige Arbeiten auszurichten haben. Das Verbot gilt auch nicht für die Beförderung von Baustellenpersonal innerhalb von Baustellen.",
+    "text_ar": "هل يحق لك نقل أشخاص على منطقة التحميل التابعة لشاحنتك؟",
+    "options_ar": [
+      "نعم، في حال قيامهم بأعمال ضرورية هناك",
+      "نعم، إن كانوا ملزمين بمرافقة الحمولة",
+      "نعم، لتأمين الحمولة"
+    ],
+    "correctAnswers_ar": [
+      "نعم، في حال قيامهم بأعمال ضرورية هناك"
+    ],
+    "explanation_ar": "يحذر نقل الأشخاص في مناطق التحميل و شحن السيارات. و يستثنى من ذلك نقل الأشخاص المنظمون للأعمال الضرورية هناك، كما لا ينطبق ذلك المنع أيضًا علي نقل عمال مواقع البناء داخل الموقع."
+  },
+  {
+    "id": "2.2.21-121",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you prevent a child from opening a door while the vehicle is moving?",
+    "options": [
+      "- the child safety locks on the rear doors",
+      "- the central locking system"
+    ],
+    "correctAnswers": [
+      "- the child safety locks on the rear doors"
+    ],
+    "explanation": "With the central locking, and child safety you can close all doors at the push of a button at the same time. This way you can prevent a child from opening the door while driving and thus being injured.",
+    "text_de": "Wie können Sie verhindern, dass ein Kind während der Fahrt eine hintere Tür öffnet?",
+    "options_de": [
+      "- die Kindersicherung der hinteren Türen",
+      "- die Zentralverriegelung"
+    ],
+    "correctAnswers_de": [
+      "- die Kindersicherung der hinteren Türen"
+    ],
+    "explanation_de": "Dank der Kindersicherung können Sie die hinteren Türen gesondert verriegeln. So verhindern Sie, dass ein Kind während der Fahrt die Tür öffnet und dadurch zu Schaden kommt.",
+    "text_ar": "كيف يمكنك أن تمنع طفل من فتح الباب الخلفي خلال الرحلة؟",
+    "options_ar": [
+      "- قفل الأبواب الخلفية لسلامة الطفل",
+      "- القفل المركزي"
+    ],
+    "correctAnswers_ar": [
+      "- قفل الأبواب الخلفية لسلامة الطفل"
+    ],
+    "explanation_ar": "يُفضل إغلاق مفاتيح الأمان للطفل، يمكنك قفل الأبواب الخلفية بشكل منفصل، مما يمنع الطفل من فتح الباب أثناء القيادة و بالتالي يمنع حدوث أي خسائر."
+  },
+  {
+    "id": "2.2.21-122",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to carry a child in your car. When must you use a child seat for this purpose?",
+    "options": [
+      "If the child is younger than 12 years old and is under 150 cm in height",
+      "If the child is older than 12 years old and is taller than 150 cm",
+      "If the child is older than 12 years old and is under 150 cm in height"
+    ],
+    "correctAnswers": [
+      "If the child is younger than 12 years old and is under 150 cm in height"
+    ],
+    "explanation": "You need a child seat if the child is younger than 12 years and smaller than 150 cm. If you do not have it with you, you risk a fine.",
+    "text_de": "Sie möchten in Ihrem Pkw ein Kind mitnehmen. Wann müssen Sie hierzu einen Kindersitz verwenden?",
+    "options_de": [
+      "Wenn das Kind jünger als 12 Jahre und kleiner als 150 cm ist",
+      "Wenn das Kind älter als 12 Jahre und größer als 150 cm ist",
+      "Wenn das Kind älter als 12 Jahre und kleiner als 150 cm ist"
+    ],
+    "correctAnswers_de": [
+      "Wenn das Kind jünger als 12 Jahre und kleiner als 150 cm ist"
+    ],
+    "explanation_de": "Ein Kindersitz benötigst du, wenn das Kind jünger als 12 Jahre und kleiner als 150 cm ist. Solltest du diesen nicht dabei haben, riskierst du ein Bußgeld.",
+    "text_ar": "ترغب في اصطحاب طفل في سيارة الركاب الخاصة بك. متي يجب عليك هنا استخدام مقعد للأطفال؟",
+    "options_ar": [
+      "إن كان الطفل أقل من 12 عاماً وأقصر من 150 سنتيمتر",
+      "إن كان الطفل أكبر من 12 عاماً وأطول من 150 سنتيمتر",
+      "إن كان الطفل أكبر من 12 عاماً وأقصر من 150 سنتيمتر"
+    ],
+    "correctAnswers_ar": [
+      "إن كان الطفل أقل من 12 عاماً وأقصر من 150 سنتيمتر"
+    ],
+    "explanation_ar": "أنت بحاجة إلى مقعد طفل إذا كان الطفل أصغر من 12 عامًا وأقصر من 150 سم. إذا لم يكن معك ، فإنك تخاطر بدفع غرامة."
+  },
+  {
+    "id": "2.2.21-123",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to drive with a baby in the passenger seat. What do you have to be aware of when using an infant carrier?",
+    "options": [
+      "The infant carrier must be positioned reversed to the direction of travel",
+      "If installed, the passenger airbag must be deactivated",
+      "The baby must be strapped into the infant carrier"
+    ],
+    "correctAnswers": [
+      "The infant carrier must be positioned reversed to the direction of travel",
+      "If installed, the passenger airbag must be deactivated",
+      "The baby must be strapped into the infant carrier"
+    ],
+    "explanation": "The baby carrier must be placed against the direction of travel and the passenger airbag must be switched off to protect the baby. The muscles are not yet strong enough to absorb such a collision.",
+    "text_de": "Sie möchten auf dem Beifahrersitz ein Baby mitnehmen. Was müssen Sie bei der Verwendung einer Baby-Trageschale beachten?",
+    "options_de": [
+      "Die Baby-Trageschale muss entgegen der Fahrtrichtung angebracht sein",
+      "Ein vorhandener Beifahrer-Airbag muss deaktiviert sein",
+      "Das Baby muss in der Baby-Trageschale angeschnallt sein"
+    ],
+    "correctAnswers_de": [
+      "Die Baby-Trageschale muss entgegen der Fahrtrichtung angebracht sein",
+      "Ein vorhandener Beifahrer-Airbag muss deaktiviert sein",
+      "Das Baby muss in der Baby-Trageschale angeschnallt sein"
+    ],
+    "explanation_de": "Die Baby-Trageschale muss entgegen der Fahrtrichtung angebracht sein und der Beifahrer Airbag muss ausgeschaltet werden um das Baby zu schützen. Die Muskulatur ist noch nicht so stark ausgeprägt um solch einen Aufprall abfangen zu können.",
+    "text_ar": "ترغب في اصطحاب طفل رضيع على مقعد الراكب الأمامي. ما الذي يجب عليك الانتباه إليه عند استخدام مقعد الرضيع؟",
+    "options_ar": [
+      "يجب تركيب مقعد الرضيع بعكس اتجاه السير",
+      "يجب إلغاء عمل الوسادة الهوائية الموجودة بمقعد الراكب الأمامي",
+      "يجب ربط الرضيع في مقعده بحزام الأمان"
+    ],
+    "correctAnswers_ar": [
+      "يجب تركيب مقعد الرضيع بعكس اتجاه السير",
+      "يجب إلغاء عمل الوسادة الهوائية الموجودة بمقعد الراكب الأمامي",
+      "يجب ربط الرضيع في مقعده بحزام الأمان"
+    ],
+    "explanation_ar": "يجب تثبيت حاملة الأطفال في عكس اتجاه السفر ويجب إغلاق الوسادة الهوائية للراكب لحماية الطفل. العضلات ليست قوية بما يكفي لامتصاص مثل هذا التأثير."
+  },
+  {
+    "id": "2.2.21-124",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should be noted when using a seatbelt?",
+    "options": [
+      "The seatbelt should not be twisted",
+      "Once you have put it on, the seatbelt should be pulled tight",
+      "A damaged seatbelt should be replaced"
+    ],
+    "correctAnswers": [
+      "The seatbelt should not be twisted",
+      "Once you have put it on, the seatbelt should be pulled tight",
+      "A damaged seatbelt should be replaced"
+    ],
+    "explanation": "The seat belt is the most important protective device of a vehicle occupant in the event of an accident. Therefore, when creating the seat belt, care must be taken that it is not twisted or damaged.\nAfter putting on the belt, you should pull the belt once again to ensure that the seat belt sits properly.\nIf you determine damage to the seat belt, it must be repaired immediately.",
+    "text_de": "Was ist bei der Benutzung eines Sicherheitsgurts zu beachten?",
+    "options_de": [
+      "Der Sicherheitsgurt sollte nicht verdreht sein",
+      "Der Sicherheitsgurt sollte nach dem Anlegen straff gezogen werden",
+      "Ein beschädigter Sicherheitsgurt muss ausgetauscht werden"
+    ],
+    "correctAnswers_de": [
+      "Der Sicherheitsgurt sollte nicht verdreht sein",
+      "Der Sicherheitsgurt sollte nach dem Anlegen straff gezogen werden",
+      "Ein beschädigter Sicherheitsgurt muss ausgetauscht werden"
+    ],
+    "explanation_de": "Der Sicherheitsgurt ist die wichtigste Schutzvorrichtung eines Fahrzeuginsassen im Falle eines Unfalls. Daher muss beim Anlegen des Sicherheitsgurtes darauf geachtet werden, dass dieser nicht verdreht oder beschädigt ist.\nNach dem Anlegen des Gurtes solltest du den Gurt noch einmal straff ziehen, um sicherzustellen, dass der Sicherheitsgurt richtig sitzt.\nSolltest du eine Beschädigung des Sicherheitsgurtes feststellen, muss er umgehend instand gesetzt werden.",
+    "text_ar": "ما الذي يجب الانتباه إليه عند استخدام حزام الأمان؟",
+    "options_ar": [
+      "ينبغي عدم لف حزام الأمان",
+      "ينبغي أن يكون حزام الأمان مشدودًا بعد ارتدائه",
+      "يجب استبدال حزام المان إن كان تالفًا"
+    ],
+    "correctAnswers_ar": [
+      "ينبغي عدم لف حزام الأمان",
+      "ينبغي أن يكون حزام الأمان مشدودًا بعد ارتدائه",
+      "يجب استبدال حزام المان إن كان تالفًا"
+    ],
+    "explanation_ar": "حزام الأمان هو أهم جهاز واقعي لشاغل السيارة في حالة وقوع حادث. لذلك ، عند إنشاء حزام الأمان ، يجب توخي الحذر بأنه غير ملتوي أو تالف.\nبعد وضعه على الحزام ، يجب عليك سحب الحزام مرة أخرى لضمان جلس حزام الأمان بشكل صحيح.\nإذا حددت الأضرار التي لحقت بحزام الأمان ، فيجب إصلاحه على الفور."
+  },
+  {
+    "id": "2.2.21-125",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What inhibits the operation of a three-point seatbelt?",
+    "options": [
+      "Wearing a thick winter coat",
+      "Passing the belt under both arms",
+      "Not fully locking the belt into the harness buckle"
+    ],
+    "correctAnswers": [
+      "Wearing a thick winter coat",
+      "Passing the belt under both arms",
+      "Not fully locking the belt into the harness buckle"
+    ],
+    "explanation": "In order to ensure the maximum protective effect of the seat belt, it must be really cried out into the belt lock and run over the shoulder and hip. Performing the belt under both arms can lead to injuries. Furthermore, the function of the seat belt can be impaired by wearing a thick winter jacket, since there is a lot of air between body and seat belt.",
+    "text_de": "Was schränkt die Funktion eines Dreipunkt-Sicherheitsgurts ein?",
+    "options_de": [
+      "Das Tragen einer dicken Winterjacke",
+      "Das Durchführen des Gurts unter beide Arme",
+      "Das unvollständige Einrasten des Gurts im Gurtschloss"
+    ],
+    "correctAnswers_de": [
+      "Das Tragen einer dicken Winterjacke",
+      "Das Durchführen des Gurts unter beide Arme",
+      "Das unvollständige Einrasten des Gurts im Gurtschloss"
+    ],
+    "explanation_de": "Um die maximale Schutzwirkung des Sicherheitsgurtes sicherzustellen, muss dieser richtig ins Gurtschloss eingerastet sein und über die Schulter und Hüfte verlaufen. Das Durchführen des Gurts unter beide Arme kann zu Verletzungen führen. Des Weiteren kann die Funktion des Sicherheitsgurts durch Tragen einer dicken Winterjacke beeinträchtigt werden, da zwischen Körper und Sicherheitsgurt viel Luft ist.",
+    "text_ar": "ما الذي يقيد من وظيفة حزام الأمان ثلاثي النقاط؟",
+    "options_ar": [
+      "ارتداء جاكت شتوي ثقيل",
+      "وضع الحزام أسفل الذراعين",
+      "عدم اكتمال دخول الحزام في قفل الحزام"
+    ],
+    "correctAnswers_ar": [
+      "ارتداء جاكت شتوي ثقيل",
+      "وضع الحزام أسفل الذراعين",
+      "عدم اكتمال دخول الحزام في قفل الحزام"
+    ],
+    "explanation_ar": "من أجل ضمان الحد الأقصى للتأثير الوقائي لحزام الأمان ، يجب أن يبكي حقًا في قفل الحزام ويركض فوق الكتف والورك. يمكن أن يؤدي أداء الحزام تحت الذراعين إلى إصابات. علاوة على ذلك ، يمكن أن تضعف وظيفة حزام الأمان من خلال ارتداء سترة شتوية سميكة ، حيث يوجد الكثير من الهواء بين الجسم وحزام المقعد."
+  },
+  {
+    "id": "2.2.21-126",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should you check before starting your journey?",
+    "options": [
+      "- every passenger has put on their seatbelt",
+      "- I can ensure that I can properly observe other road traffic",
+      "- I have the registration certificate Part II with me"
+    ],
+    "correctAnswers": [
+      "- every passenger has put on their seatbelt",
+      "- I can ensure that I can properly observe other road traffic"
+    ],
+    "explanation": "You should check some points before every start.\nYou should make sure that all mirrors are set correctly so that you can ensure sufficient traffic observation.\nYou should also make sure that all those traveling have created the seat belt, since the seat belt is the most important protective device in the event of an accident.\nIn the best case, you should keep the registration certificate Part II in a safe place and not carry it in the car. While you always have to carry the registration certificate part I (also called vehicle license) in the original in the car. The vehicle registration document documents the official approval for the participation of the vehicle in road traffic.",
+    "text_de": "Was sollten Sie vor Fahrtantritt prüfen?",
+    "options_de": [
+      "- jede mitfahrende Person den Sicherheitsgurt angelegt hat",
+      "- ich eine ausreichende Verkehrsbeobachtung sicherstellen kann",
+      "- ich die Zulassungsbescheinigung Teil II mitführe"
+    ],
+    "correctAnswers_de": [
+      "- jede mitfahrende Person den Sicherheitsgurt angelegt hat",
+      "- ich eine ausreichende Verkehrsbeobachtung sicherstellen kann"
+    ],
+    "explanation_de": "Vor jedem Fahrantritt solltest du einige Punkte prüfen.\nDu solltest darauf achten, dass alle Spiegel richtig eingestellt sind, damit du eine ausreichende Verkehrsbeobachtung sicherstellen kannst.\nAußerdem solltest du darauf achten, dass alle mitfahrenden Personen den Sicherheitsgurt angelegt haben, da der Sicherheitsgurt die wichtigste Schutzvorrichtung im Falle eines Unfalls ist.\nDie Zulassungsbescheinigung Teil II solltest du im besten Fall an einem sicheren Ort aufbewahren und diese nicht im Auto mitführen. Wohingegen du die Zulassungsbescheinigung Teil I (auch Fahrzeugschein genannt) immer im original im Auto mitführen musst. Der Fahrzeugschein dokumentiert die amtliche Genehmigung für die Teilnahme des Fahrzeugs am Straßenverkehr.",
+    "text_ar": "ما الذي ينبغي عليك فحصه قبل البدء بالرحلة؟",
+    "options_ar": [
+      "- ارتداء كل شخص يسافر معي لحزام الأمان",
+      "- إمكانية مراقبة حركة المرور بقدر كافٍ",
+      "- أني أحمل معي شهادة تسجيل المركبة من الفئة II"
+    ],
+    "correctAnswers_ar": [
+      "- ارتداء كل شخص يسافر معي لحزام الأمان",
+      "- إمكانية مراقبة حركة المرور بقدر كافٍ"
+    ],
+    "explanation_ar": "يجب عليك التحقق من بعض النقاط قبل كل بداية.\nيجب عليك التأكد من ضبط جميع المرايا بشكل صحيح حتى تتمكن من ضمان مراقبة حركة المرور كافية.\nيجب عليك أيضًا التأكد من أن جميع المسافرين قد أنشأوا حزام الأمان ، لأن حزام الأمان هو أهم جهاز وقائي في حالة وقوع حادث.\nفي أفضل الحالة ، يجب عليك الاحتفاظ بشهادة التسجيل في الجزء الثاني في مكان آمن وعدم حملها في السيارة. على الرغم من أنه يتعين عليك دائمًا حمل شهادة التسجيل الجزء الأول (يسمى أيضًا ترخيص السيارة) في الأصل في السيارة. توثق وثيقة تسجيل المركبات الموافقة الرسمية لمشاركة السيارة في حركة المرور على الطرق."
+  },
+  {
+    "id": "2.2.21-127",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What should be noted regarding the desired protective effect of airbags?",
+    "options": [
+      "Airbags can only achieve their full effect if the vehicle’s passengers are in the right seating position",
+      "The airbag deployment zone may not be encroached",
+      "Airbags can replace car seatbelts when driving in town"
+    ],
+    "correctAnswers": [
+      "Airbags can only achieve their full effect if the vehicle’s passengers are in the right seating position",
+      "The airbag deployment zone may not be encroached"
+    ],
+    "explanation": "The prerequisite for the protective effect of the airbag is that it can develop properly. While the airbag unfolds, it is important that no objects or obstacles hinder the development.\nThe desired protective effect of airbags is only guaranteed if the passengers are upright and sitting on the back with their backs.",
+    "text_de": "Was ist hinsichtlich der gewünschten Schutzwirkung von Airbags zu beachten?",
+    "options_de": [
+      "Airbags können ihre volle Funktion nur bei richtiger Sitzposition der mitfahrenden Personen erzielen",
+      "Der Entfaltungsraum von Airbags darf nicht beeinträchtigt sein",
+      "Airbags können bei Fahrten in der Stadt den Sicherheitsgurt ersetzen"
+    ],
+    "correctAnswers_de": [
+      "Airbags können ihre volle Funktion nur bei richtiger Sitzposition der mitfahrenden Personen erzielen",
+      "Der Entfaltungsraum von Airbags darf nicht beeinträchtigt sein"
+    ],
+    "explanation_de": "Voraussetzung für die Schutzwirkung des Airbags ist, dass er sich ordnungsgemäß entfalten kann. Während sich der Airbag entfaltet ist es wichtig, dass keine Gegenstände oder Hindernisse die Entfaltung behindern. \nDie gewünschte Schutzwirkung von Airbags ist nur dann gewährleistet, wenn die mitfahrenden Personen aufrecht und mit dem Rücken an der Rückenlehne sitzen.",
+    "text_ar": "ما الذي يجب الانتباه إليه بخصوص الأثر الوقائي المطلوب للوسادات الهوائية؟",
+    "options_ar": [
+      "لا يمكن أن تحقق الوسادات الهوائية وظيفتها بشكل كامل إلا إذا كانت وضعية جلوس الأشخاص المسافرين صحيحة",
+      "لا يجوز إعاقة منطقة تمدد الوسادات الهوائية",
+      "يمكن أن تكون الوسادات الهوائية بديلًا لحزام الأمان في المدينة"
+    ],
+    "correctAnswers_ar": [
+      "لا يمكن أن تحقق الوسادات الهوائية وظيفتها بشكل كامل إلا إذا كانت وضعية جلوس الأشخاص المسافرين صحيحة",
+      "لا يجوز إعاقة منطقة تمدد الوسادات الهوائية"
+    ],
+    "explanation_ar": "الشرط المسبق للتأثير الوقائي للوسادة الهوائية هو أنه يمكن أن يتطور بشكل صحيح. بينما تتكشف الوسادة الهوائية ، من المهم ألا تعيق أي أشياء أو عقبات التطور.\nلا يتم ضمان التأثير الوقائي المطلوب للوسائد الهوائية إلا إذا كان الركاب في وضع مستقيم ويجلسون على ظهرهم."
+  },
+  {
+    "id": "2.2.21-128",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You want to transport a person in a vehicle, and that person must remain seated in a wheelchair during the drive. What must you be aware of?",
+    "options": [
+      "The motor vehicle must be equipped with a wheelchair space",
+      "The wheelchair must be secured using a wheelchair restraint system",
+      "The person must be secured using a wheelchair-user restraint system"
+    ],
+    "correctAnswers": [
+      "The motor vehicle must be equipped with a wheelchair space",
+      "The wheelchair must be secured using a wheelchair restraint system",
+      "The person must be secured using a wheelchair-user restraint system"
+    ],
+    "explanation": "Some points should be considered for the safe transportation of a wheelchair. Special passenger and wheelchair retention systems are used for this. Furthermore, there should be a special wheelchair parking space, at which, for example, anchoring points on the vehicle are attached to ensure the wheelchair.\n\n§ 21a StVO\n(1) prescribed seat belts must be created while driving; This also applies to prescribed wheelchair retention systems and prescribed wheelchair user retention systems.",
+    "text_de": "Sie möchten in einem Kraftfahrzeug eine Person befördern, die während der Fahrt im Rollstuhl sitzen bleiben muss. Was müssen Sie beachten?",
+    "options_de": [
+      "Das Kraftfahrzeug muss mit einem Rollstuhlstellplatz ausgerüstet sein",
+      "Der Rollstuhl muss mit einem Rollstuhl-Rückhaltesystem gesichert sein",
+      "Die Person muss mit einem Rollstuhlnutzer-Rückhaltesystem gesichert sein"
+    ],
+    "correctAnswers_de": [
+      "Das Kraftfahrzeug muss mit einem Rollstuhlstellplatz ausgerüstet sein",
+      "Der Rollstuhl muss mit einem Rollstuhl-Rückhaltesystem gesichert sein",
+      "Die Person muss mit einem Rollstuhlnutzer-Rückhaltesystem gesichert sein"
+    ],
+    "explanation_de": "Für die sichere Beförderung eines Rollstuhles sollten einige Punkte beachtet werden. Eingesetzt werden hierfür spezielle Personen- und Rollstuhlrückhaltesysteme. Des Weiteren sollte es einen speziellen Rollstuhlstellplatz geben, an dem z.B. fahrzeugseitige Verankerungspunkte angebracht sind, um den Rollstuhl zusichern. \n\n§ 21a StVO\n(1) Vorgeschriebene Sicherheitsgurte müssen während der Fahrt angelegt sein; dies gilt ebenfalls für vorgeschriebene Rollstuhl-Rückhaltesysteme und vorgeschriebene Rollstuhlnutzer-Rückhaltesysteme.",
+    "text_ar": "ترغب في نقل شخص معك في السيارة يجب عليه البقاء طوال الرحلة في كرسي متحرك. ما الذي يجب عليك الانتباه إليه؟",
+    "options_ar": [
+      "يجب أن تكون السيارة مزودة بمكان لوضع الكرسي المتحرك",
+      "يجب تأمين الكرسي المتحرك بنظام تأمين الكرسي المتحرك",
+      "يجب تأمين الشخص بنظام بنظام تأمين مستخدم الكرسي المتحرك"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن تكون السيارة مزودة بمكان لوضع الكرسي المتحرك",
+      "يجب تأمين الكرسي المتحرك بنظام تأمين الكرسي المتحرك",
+      "يجب تأمين الشخص بنظام بنظام تأمين مستخدم الكرسي المتحرك"
+    ],
+    "explanation_ar": "ينبغي النظر في بعض النقاط للنقل الآمن على كرسي متحرك. تستخدم أنظمة الاحتفاظ بالركاب والكراسي المتحركة الخاصة لهذا. علاوة على ذلك ، يجب أن يكون هناك مساحة خاصة لوقوف السيارات على كرسي متحرك ، على سبيل المثال ، يتم إرفاق نقاط ترسيخ على السيارة لضمان الكرسي المتحرك.\n\n§ 21A STVO\n(1) يجب إنشاء أحزمة المقاعد المحددة أثناء القيادة ؛ ينطبق هذا أيضًا على أنظمة الاحتفاظ بالكراسي المتحركة المقررة وأنظمة الاحتفاظ بمستخدمي الكراسي المقررة."
+  },
+  {
+    "id": "2.2.21-201",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a public transport bus. Where may you allow passengers to board and alight the bus?",
+    "options": [
+      "At designated bus stops",
+      "At red traffic lights",
+      "At taxi ranks"
+    ],
+    "correctAnswers": [
+      "At designated bus stops"
+    ],
+    "explanation": "You are only allowed to let passengers get on and off the bus at the specified stops to be able to eliminate any danger.",
+    "text_de": "Sie fahren einen Bus im Linienverkehr. Wo dürfen Sie Fahrgäste ein- und aussteigen lassen?",
+    "options_de": [
+      "An festgelegten Haltestellen",
+      "An roten Ampeln",
+      "An Taxiständen"
+    ],
+    "correctAnswers_de": [
+      "An festgelegten Haltestellen"
+    ],
+    "explanation_de": "Du darfst Fahrgäste nur an den festgelegten Haltestellen ein- und aussteigen lassen, um eine Gefährdung ausschließen zu können.",
+    "text_ar": "تقود حافلة في طريق الحافلات العامة. أين يُسمح لك بترك الركاب يصعدون وينزلون؟",
+    "options_ar": [
+      "في محطات التوقف المحددة",
+      "في الإشارات الحمراء",
+      "في مواقف سيارات التاكسي"
+    ],
+    "correctAnswers_ar": [
+      "في محطات التوقف المحددة"
+    ],
+    "explanation_ar": "يُسمح لك فقط بالسماح للركاب بالصعود والنزول في محطات التوقف المحددة حتى تتمكن من استبعاد أي خطر."
+  },
+  {
+    "id": "2.2.21-202",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "As the driver of a public transport bus, what should you do when approaching a bus stop?",
+    "options": [
+      "I steadily reduce my speed",
+      "I open the doors only after the bus has come to a stop",
+      "I turn on my indicator in plenty of time"
+    ],
+    "correctAnswers": [
+      "I steadily reduce my speed",
+      "I open the doors only after the bus has come to a stop",
+      "I turn on my indicator in plenty of time"
+    ],
+    "explanation": "When nearing a bus stop, it is important to switch on the blinkers and reduce speed smoothly. Do not open the doors until the bus has come to a stop.",
+    "text_de": "Wie verhalten Sie sich als Fahrer eines Linienbusses beim Annähern an eine Haltestelle richtig?",
+    "options_de": [
+      "Ich verringere die Geschwindigkeit gleichmäßig",
+      "Ich öffne die Türen erst nach dem Stillstand des Busses",
+      "Ich schalte rechtzeitig den Blinker ein"
+    ],
+    "correctAnswers_de": [
+      "Ich verringere die Geschwindigkeit gleichmäßig",
+      "Ich öffne die Türen erst nach dem Stillstand des Busses",
+      "Ich schalte rechtzeitig den Blinker ein"
+    ],
+    "explanation_de": "Beim Annähern an eine Haltestelle ist es wichtig rechtzeitig den Blinker einzuschalten und die Geschwindigkeit gleichmäßig zu verringern. Erst nach dem Stillstand dürfen die Türen geöffnet werden.",
+    "text_ar": "كيف تتصرف بالشكل الصحيح بصفتك قائدًا لحافلة (أتوبيس) بخصوص النقل العام عند الاقتراب من محطة توقف؟",
+    "options_ar": [
+      "أقلل السرعة بِشَكْلٍ مُتَسَاوٍ",
+      "لا أفتح الأبواب إلا بعد توقف الحافلة",
+      "أقوم بتشغل ضوء الانتظار في الوقت المناسب"
+    ],
+    "correctAnswers_ar": [
+      "أقلل السرعة بِشَكْلٍ مُتَسَاوٍ",
+      "لا أفتح الأبواب إلا بعد توقف الحافلة",
+      "أقوم بتشغل ضوء الانتظار في الوقت المناسب"
+    ],
+    "explanation_ar": "عند الاقتراب من محطة الحافلات ، من المهم تشغيل إشارة الانعطاف في الوقت المناسب وتقليل السرعة بشكل متساوٍ. لا يجوز فتح الأبواب إلا بعد توقف السيارة."
+  },
+  {
+    "id": "2.2.21-301",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "D",
+      "D1",
+      "D1E",
+      "DE"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are driving a bus for the occasional carriage of passengers, and you are supposed to convey passengers and luggage. What must you observe?",
+    "options": [
+      "Including the driver, it is only permitted to convey the maximum number of individuals as seats indicated in the registration certificate Part I",
+      "The loading of luggage may not result in the gross axle weight rating and the gross vehicle weight rating becoming exceeded",
+      "With duly stowed luggage, the gross vehicle weight rating may be exceeded by 10 %"
+    ],
+    "correctAnswers": [
+      "Including the driver, it is only permitted to convey the maximum number of individuals as seats indicated in the registration certificate Part I",
+      "The loading of luggage may not result in the gross axle weight rating and the gross vehicle weight rating becoming exceeded"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Sie fahren einen Bus im Gelegenheitsverkehr und sollen Personen und Reisegepäck befördern. Was müssen Sie beachten?",
+    "options_de": [
+      "Es dürfen einschließlich Fahrer höchstens so viele Personen befördert werden, wie in der Zulassungsbescheinigung Teil I Sitzplätze ausgewiesen sind",
+      "Durch die Zuladung von Gepäck dürfen die zulässigen Achslasten und die zulässige Gesamtmasse nicht überschritten werden",
+      "Bei ordnungsgemäß verstautem Gepäck darf die zulässige Gesamtmasse um 10 % überschritten werden"
+    ],
+    "correctAnswers_de": [
+      "Es dürfen einschließlich Fahrer höchstens so viele Personen befördert werden, wie in der Zulassungsbescheinigung Teil I Sitzplätze ausgewiesen sind",
+      "Durch die Zuladung von Gepäck dürfen die zulässigen Achslasten und die zulässige Gesamtmasse nicht überschritten werden"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "تقود حافلة وفق قانون نقل الركاب وينبغي عليك نقل أشخاص وأمتعة سفر. ما الذي يجب عليك الانتباه إليه؟",
+    "options_ar": [
+      "لا يجوز إلا نقل نفس العدد المذكور في وثيقة القبول الجزء I بما في ذلك السائق نفسه بشأن عدد المقاعد وذلك بحد أقصى",
+      "لا يجوز تخطي أحمال المحور المسموح بها والكتلة الإجمالية المسموح بها بسبب الأمتعة",
+      "عند توزيع الأمتعة بشكل صحيح يجوز زيادة الكتلة الإجمالية المسموح بها بمقدار 10 %"
+    ],
+    "correctAnswers_ar": [
+      "لا يجوز إلا نقل نفس العدد المذكور في وثيقة القبول الجزء I بما في ذلك السائق نفسه بشأن عدد المقاعد وذلك بحد أقصى",
+      "لا يجوز تخطي أحمال المحور المسموح بها والكتلة الإجمالية المسموح بها بسبب الأمتعة"
+    ],
+    "explanation_ar": "قريبا..."
+  },
+  {
+    "id": "2.2.21-401",
+    "categoryId": "2.2.21",
+    "part1": false,
+    "licenses": [
+      "L",
+      "T"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How are you allowed to transport persons on trailers used for agricultural purposes?",
+    "options": [
+      "Sitting, if they are sitting on adequate seats",
+      "Standing up, if this is required to accompany the load",
+      "Standing up on empty trailers"
+    ],
+    "correctAnswers": [
+      "Sitting, if they are sitting on adequate seats",
+      "Standing up, if this is required to accompany the load"
+    ],
+    "explanation": "Coming soon...",
+    "text_de": "Wie dürfen auf landwirtschaftlich eingesetzten Anhängern Personen mitgenommen werden?",
+    "options_de": [
+      "Sitzend auf geeigneten Sitzgelegenheiten",
+      "Stehend, wenn es zur Begleitung der Ladung nötig ist",
+      "Stehend auf leeren Anhängern"
+    ],
+    "correctAnswers_de": [
+      "Sitzend auf geeigneten Sitzgelegenheiten",
+      "Stehend, wenn es zur Begleitung der Ladung nötig ist"
+    ],
+    "explanation_de": "Demnächst...",
+    "text_ar": "كيف يمكن اصطحاب أشخاص آخرين على متن مقطورات فلاحية؟",
+    "options_ar": [
+      "يجب أن يكونوا جالسين على الأماكن المخصصة للجلوس",
+      "واقفين، إذا كان ذلك ضروريا بالنسبة لمرافقة الحمولة",
+      "واقفين بالنسبة للمقطورات الفارغة"
+    ],
+    "correctAnswers_ar": [
+      "يجب أن يكونوا جالسين على الأماكن المخصصة للجلوس",
+      "واقفين، إذا كان ذلك ضروريا بالنسبة لمرافقة الحمولة"
+    ],
+    "explanation_ar": "قريبا..."
+  }
+]

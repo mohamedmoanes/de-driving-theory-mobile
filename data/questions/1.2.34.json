@@ -1,0 +1,800 @@
+[
+  {
+    "id": "1.2.34-002",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You have damaged a parked vehicle. Though you have waited for a reasonable length of time, the injured party has not appeared. What must you do?",
+    "options": [
+      "Leave your name and address on the damaged vehicle and immediately report the accident to the police",
+      "You may leave the scene of the accident without taking further action",
+      "It is sufficient to give your name and address to a witness who was not involved"
+    ],
+    "correctAnswers": [
+      "Leave your name and address on the damaged vehicle and immediately report the accident to the police"
+    ],
+    "explanation": "After leaving the personal data on the damaged vehicle, you must inform a nearby police station about the incident. This can also be done by phone. Default is considered as a hit and run and is a criminal offense that may cost more than the driving license. The often-quoted reasonable waiting time on the damaged vehicle is relative and not a legally specified time. Direct contact can only facilitate the transaction.",
+    "text_de": "Sie haben ein geparktes Fahrzeug beschädigt. Trotz angemessener Wartezeit ist der Geschädigte nicht erschienen. Was müssen Sie tun?",
+    "options_de": [
+      "Ihren Namen und Ihre Anschrift am beschädigten Fahrzeug hinterlassen und den Unfall unverzüglich der Polizei melden",
+      "Sie dürfen den Unfallort ohne weiteres verlassen",
+      "Es genügt, Ihren Namen und Ihre Anschrift einem unbeteiligten Zeugen zu geben"
+    ],
+    "correctAnswers_de": [
+      "Ihren Namen und Ihre Anschrift am beschädigten Fahrzeug hinterlassen und den Unfall unverzüglich der Polizei melden"
+    ],
+    "explanation_de": "Nach Hinterlassen der persönlichen Daten am beschädigten Fahrzeug haben Sie eine nahe gelegene Polizeidienststelle über den Vorfall zu informieren. Das kann auch telefonisch erfolgen. Unterlassung gilt als Fahrerflucht und ist eine Straftat, die mehr als die Fahrerlaubnis kosten kann. Die oft zitierte angemessene Wartezeit am beschädigten Fahrzeug ist relativ und keine rechtliche Größe. Der direkte Kontakt kann lediglich die Abwicklung erleichtern.",
+    "text_ar": "ألحقت ضررا بسيارة مركونة ورغم إنتظارك للشخص المتضررصاحب السيارة لوقت كاف لكنه لم يأت، ما الذي يجب عليك فعله؟",
+    "options_ar": [
+      "تترك إسمك وعنوانك على السيارة المتضررة وتقوم بإعلام الشرطة بالحادث على الفور",
+      "تستطيع مغادرة مكان الحادث دون فعل أي شيء آخر",
+      "يكفي أن تعطي إسمك وعنوانك لشاهد لم يشارك في الحادث"
+    ],
+    "correctAnswers_ar": [
+      "تترك إسمك وعنوانك على السيارة المتضررة وتقوم بإعلام الشرطة بالحادث على الفور"
+    ],
+    "explanation_ar": "في حالة تعطل المركبة يجب عليك ترك بياناتك الشخصية عليها وإبلاغ أقرب مركز شرطة عن الحادث، يمكن أن يتم ذلك تليفونيًا أيضًا. ويعتبر الامتناع عن فعل ذلك هروبًا لا يًكتفى فيه بسحب رخصة القيادة فقط. ويعد الانتظار في السيارة المتعطلة غير مجدٍ، ومن الأفضل الاتصال المباشر بمركز الشرطة."
+  },
+  {
+    "id": "1.2.34-004",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.34-004_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.34-004_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.34-004.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "- leave the ignition key or transponder behind when leaving the vehicle",
+      "- exit the tunnel via the emergency exit",
+      "- wait in the vehicle for the scene of the accident to be cleared"
+    ],
+    "correctAnswers": [
+      "- leave the ignition key or transponder behind when leaving the vehicle",
+      "- exit the tunnel via the emergency exit"
+    ],
+    "explanation": "If there has been an accident in the tunnel and if at least one car burns and there's smoke, you have to stop and leave your car. You can leave the tunnel via the emergency exit and follow the emergency lights. If none exist, you have to feel your way along the tunnel wall. Since the fire department may need to move your car away, the ignition key or transponder should be left in the car.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "- lasse beim Verlassen den Zündschlüssel oder Transponder im Fahrzeug",
+      "- verlasse den Tunnel über den Notausgang",
+      "- warte im Fahrzeug auf die Räumung der Unfallstelle"
+    ],
+    "correctAnswers_de": [
+      "- lasse beim Verlassen den Zündschlüssel oder Transponder im Fahrzeug",
+      "- verlasse den Tunnel über den Notausgang"
+    ],
+    "explanation_de": "Hat es im Tunnel einen Unfall gegeben und brennt dadurch mindestens ein Auto mit Rauchentwicklung, müssen Sie anhalten und Ihr Auto stehen lassen. Sie können den Tunnel über den Notausgang verlassen und sich an Notlichtern orientieren. Sollten keine vorhanden sein, muss man sich entlang der Tunnelwand durchtasten. Da die Feuerwehr möglicherweise Ihr Auto wegbewegen muss, sollte der Zündschlüssel bzw. Transponder im Auto gelassen werden.",
+    "text_ar": "ما هو التّصرف الصحيح هنا؟",
+    "options_ar": [
+      "- أترك مفتاح التشغيل أو جهاز الإرسال والاستقبال في السيارة عند الخروج منها",
+      "- أترك النّفق عن طريق مخرج الطوارئ",
+      "- أنتظر في السيارة حتّى إخلاء مكان الحادث"
+    ],
+    "correctAnswers_ar": [
+      "- أترك مفتاح التشغيل أو جهاز الإرسال والاستقبال في السيارة عند الخروج منها",
+      "- أترك النّفق عن طريق مخرج الطوارئ"
+    ],
+    "explanation_ar": "في حالة وجود حادث داخل أحد الأنفاق واحتراق أكثر من سيارة، يجب عليك التوقف ومغادرة السيارة. حيث يمكنك مغادرة النفق من مخرج الطوارئ عن طريق إضاءة الطوارئ. وفي حالة عدم وجود تلك الإضاءة قم بالسير مع تحسس جدران النفق. يجب عليك ترك مفتاح الإشعال أو جهاز الاستقبال في السيارة، لأن النيران قد تلحق بسيارتك."
+  },
+  {
+    "id": "1.2.34-005",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Under what emergency numbers can you call the police and the emergency services in Germany?",
+    "options": [
+      "110",
+      "112",
+      "115"
+    ],
+    "correctAnswers": [
+      "110",
+      "112"
+    ],
+    "explanation": "In Germany emergency numbers for the police are 110 as well as 112 for the accident ambulance and the fire department. The numbers also work if your mobile phone has no more credit.",
+    "text_de": "Unter welcher Notrufnummer erreichen Sie in Deutschland die Polizei und den Rettungsdienst?",
+    "options_de": [
+      "110",
+      "112",
+      "115"
+    ],
+    "correctAnswers_de": [
+      "110",
+      "112"
+    ],
+    "explanation_de": "In Deutschland sind Notrufnummern für die Polizei 110 sowie für den Rettungsdienst und die Feuerwehr 112. Die Nummern funktionieren auch, wenn Ihr Handy kein Guthaben mehr hat.",
+    "text_ar": "ما هو رقم الطواريء الذي يمكنك الوصول من خلاله في ألمانيا إلى الشرطة والإسعاف؟",
+    "options_ar": [
+      "110",
+      "112",
+      "115"
+    ],
+    "correctAnswers_ar": [
+      "110",
+      "112"
+    ],
+    "explanation_ar": "رقم الطوارئ داخل ألمانيا هو 110 للاتصال بالشرطة وفرق الإنقاذ و112 للاتصال برجال الإطفاء. ويمكن الاتصال بتلك الطوارئ حتى في حالة عدم وجود رصيد بهاتفك."
+  },
+  {
+    "id": "1.2.34-006",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are involved in an accident. What document must you present to the other person involved in the accident, if requested?",
+    "options": [
+      "My driving licence",
+      "The registration certificate Part I or the operating permit",
+      "The liability insurance contract"
+    ],
+    "correctAnswers": [
+      "My driving licence",
+      "The registration certificate Part I or the operating permit"
+    ],
+    "explanation": "In the event of a traffic accident, all parties involved must show the following documents upon request: driver's license and certificate of registration part 1 (registration certificate) or the operating license. You must also provide information about the liability insurance to the best of your knowledge.",
+    "text_de": "Sie sind an einem Unfall beteiligt. Welches Dokument müssen Sie anderen Unfallbeteiligten auf Verlangen vorweisen?",
+    "options_de": [
+      "Den Führerschein",
+      "Die Zulassungsbescheinigung Teil I oder die Betriebserlaubnis",
+      "Den Vertrag zur Haftpflichtversicherung"
+    ],
+    "correctAnswers_de": [
+      "Den Führerschein",
+      "Die Zulassungsbescheinigung Teil I oder die Betriebserlaubnis"
+    ],
+    "explanation_de": "Bei einem Verkehrsunfall müssen alle Beteiligten auf Verlangen die folgenden Dokumente vorweisen: Führerschein und die Zulassungsbescheinigung Teil 1 (Fahrzeugschein) oder die Betriebserlaubnis. Sie müssen außerdem nach bestem Wissen Angaben über die Haftpflichtversicherung machen.",
+    "text_ar": "أنت مشارك في حادث. ما هي الوثيقة التي يجب عليك إبرازها لأطراف الحادث الآخرين بناء على طلبهم؟",
+    "options_ar": [
+      "رخصة القيادة",
+      "وثيقة القبول الجزء I أو رخصة التشغيل",
+      "عقد التأمين ضد الغير"
+    ],
+    "correctAnswers_ar": [
+      "رخصة القيادة",
+      "وثيقة القبول الجزء I أو رخصة التشغيل"
+    ],
+    "explanation_ar": "في حالة وقوع حادث يجب على كل أطرافه تقديم الأوراق التالية: رخصة القيادة والجزء الأول من شهادة تسجيل المركبة (رخصة السيارة) أورخصة التشغيل. كما يجب عليك تقديم أوراق التأمين ضد الغير."
+  },
+  {
+    "id": "1.2.34-007",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are the first to arrive at the scene of the accident where there are injured people. You secure the scene of the accident and have gained an overview of the situation. What else do you have to do?",
+    "options": [
+      "- deliver first aid to the injured",
+      "- notify the emergency services",
+      "- document the accident"
+    ],
+    "correctAnswers": [
+      "- deliver first aid to the injured",
+      "- notify the emergency services"
+    ],
+    "explanation": "Before you take care of the injured, you must alert the ambulance service, after which you are obliged to provide first aid to the injured.",
+    "text_de": "Sie kommen als Erster an eine Unfallstelle mit Verletzten. Sie sichern die Unfallstelle ab und haben sich einen Überblick verschafft. Was müssen Sie noch tun?",
+    "options_de": [
+      "- Verletzten Erste Hilfe leisten",
+      "- Rettungsdienst alarmieren",
+      "- Unfall dokumentieren"
+    ],
+    "correctAnswers_de": [
+      "- Verletzten Erste Hilfe leisten",
+      "- Rettungsdienst alarmieren"
+    ],
+    "explanation_de": "Bevor du dich um die Verletzten kümmerst, musst du den Rettungsdienst alarmieren danach bist du dazu verpflichtet, den Verletzten Erste Hilfe zu leisten.",
+    "text_ar": "كنت أول الواصلين إلى موقع حادث به مصابون. وقمت بتأمين موقع الحادث وألقيت نظرة عامة. ما الذي يجب عليك فعله أيضًا؟",
+    "options_ar": [
+      "- أقدم الإسعافات الأولية للمُصابين",
+      "- أتصل بالإسعاف",
+      "- أوثق الحادث"
+    ],
+    "correctAnswers_ar": [
+      "- أقدم الإسعافات الأولية للمُصابين",
+      "- أتصل بالإسعاف"
+    ],
+    "explanation_ar": "قبل أن تعتني بالجرحى ، عليك تنبيه خدمة الإسعاف ، وبعد ذلك تكون ملزمًا بتقديم الإسعافات الأولية للمصاب."
+  },
+  {
+    "id": "1.2.34-008",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are involved in an accident in a carpark. The vehicle damage is minor. Everyone involved agrees that the police do not need to be informed. What would be helpful now for the claims process?",
+    "options": [
+      "Photographing the scene of the accident from a number of angles",
+      "Exchanging the necessary details with those involved",
+      "Describing the cause of the accident in the accident report"
+    ],
+    "correctAnswers": [
+      "Photographing the scene of the accident from a number of angles",
+      "Exchanging the necessary details with those involved",
+      "Describing the cause of the accident in the accident report"
+    ],
+    "explanation": "You should exchange the most important information with the other party involved in the accident in order to be able to get in touch. You should also mutually record the course of the accident. Document the damage with photos. This enables the insurance company to better assess and evaluate the damage.",
+    "text_de": "Sie sind an einem Unfall auf einem Parkplatz beteiligt. Es ist geringer Sachschaden entstanden. Alle Beteiligten sehen von einer Information der Polizei ab. Was ist für die Schadensregulierung jetzt hilfreich?",
+    "options_de": [
+      "Das Fotografieren der Unfallstelle von mehreren Seiten",
+      "Der Austausch erforderlicher Angaben von Beteiligten",
+      "Die Beschreibung des Unfallhergangs im Unfallbericht"
+    ],
+    "correctAnswers_de": [
+      "Das Fotografieren der Unfallstelle von mehreren Seiten",
+      "Der Austausch erforderlicher Angaben von Beteiligten",
+      "Die Beschreibung des Unfallhergangs im Unfallbericht"
+    ],
+    "explanation_de": "Du solltest die wichtigsten Angaben mit deinem Unfallgegner austauschen, um in Kontakt treten zu können. Ihr solltet ebenfalls einvernehmlich den Unfallhergang festhalten. Dokumentiert den Schaden mithilfe von Fotos. So kann die Versicherung den Schaden besser einschätzen und bewerten.",
+    "text_ar": "أنت مشارك في حادث في مكان لركن السيارات. وقد نتج عنه ضرر مادي بسيط. ويصرف جميع الأطراف النظر عن إعلام الشرطة بالأمر. ما المفيد الآن لتسوية المطالبات؟",
+    "options_ar": [
+      "تصوير موقع الحادث من العديد من الجهات",
+      "تبادل البيانات الضرورية للمشاركين",
+      "شرح مجريات الحادث في تقرير الحادث"
+    ],
+    "correctAnswers_ar": [
+      "تصوير موقع الحادث من العديد من الجهات",
+      "تبادل البيانات الضرورية للمشاركين",
+      "شرح مجريات الحادث في تقرير الحادث"
+    ],
+    "explanation_ar": "يجب عليك تبادل أهم المعلومات مع الطرف الآخر المتورط في الحادث حتى تتمكن من الاتصال. يجب عليك أيضًا تسجيل مسار الحادث بشكل متبادل. وثق الضرر بالصور. وهذا يمكّن شركة التأمين من تقييم الضرر وتقييمه بشكل أفضل."
+  },
+  {
+    "id": "1.2.34-009",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Your vehicle has damaged someone else’s parked vehicle. Despite waiting a reasonable period of time, the owner of the damaged car fails to appear. What is the right course of action now?",
+    "options": [
+      "- leave my name and address at the scene of the accident",
+      "- report the accident to the police",
+      "- give my name and address to a witness not involved in the accident"
+    ],
+    "correctAnswers": [
+      "- leave my name and address at the scene of the accident",
+      "- report the accident to the police"
+    ],
+    "explanation": "StVO § 34 6. a) - 7. allows you to leave the scene of an accident after a reasonable waiting period if you have left your name and address at the scene of the accident and reported the accident to the police.",
+    "text_de": "Sie haben mit Ihrem Fahrzeug ein fremdes geparktes Fahrzeug beschädigt. Trotz angemessener Wartezeit ist der Geschädigte nicht erschienen. Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "- meinen Namen und meine Anschrift am Unfallort hinterlassen",
+      "- den Unfall der Polizei melden",
+      "- meinen Namen und meine Anschrift einem unbeteiligten Zeugen mitteilen"
+    ],
+    "correctAnswers_de": [
+      "- meinen Namen und meine Anschrift am Unfallort hinterlassen",
+      "- den Unfall der Polizei melden"
+    ],
+    "explanation_de": "Nach StVO § 34 6. a) - 7. darfst du nach einer angemessenen Wartezeit den Unfallort verlassen, wenn du deinen Namen und deine Anschrift am Unfallort hinerlassen hast und der Polizei den Unfall gemeldet hast.",
+    "text_ar": "تسبب بسيارتك في إحداث ضرر بمركبة أخرى مركونة. وبالرغم من وقت الانتظار لفترة معقولة لم يحضر المتضرر. كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "- أترك اسمي وعنواني بمكان الحادث",
+      "- أبلغ الشرطة بالحادث",
+      "- أبلغ شاهدًا غير مشارك بالحادث عن اسمي وعنواني"
+    ],
+    "correctAnswers_ar": [
+      "- أترك اسمي وعنواني بمكان الحادث",
+      "- أبلغ الشرطة بالحادث"
+    ],
+    "explanation_ar": "وفقًا لـ StVO § 34 6. a) - 7. يمكنك مغادرة مكان الحادث بعد فترة انتظار معقولة إذا تركت اسمك وعنوانك في مكان الحادث وأبلغت الشرطة بالحادث."
+  },
+  {
+    "id": "1.2.34-010",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.2.34-010.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.2.34-010.png"
+    ],
+    "videoUrls": [],
+    "text": "You are involved in an accident with another vehicle to which the following orange-coloured sign is attached. You see a liquid leaking from the vehicle. What is the right course of action?",
+    "options": [
+      "I provide the number of the orange-coloured sign when making the emergency call",
+      "I avoid walking in the area into which the liquid has leaked",
+      "I attempt to block the leak in the vehicle"
+    ],
+    "correctAnswers": [
+      "I provide the number of the orange-coloured sign when making the emergency call",
+      "I avoid walking in the area into which the liquid has leaked"
+    ],
+    "explanation": "Vehicles with orange warning signs are transporting dangerous goods.\n\nIn the event of an accident involving a hazardous goods transport, you must state the numbers on the orange-coloured sign when making an emergency call. This way, the emergency call centre knows which substances the vehicle is transporting and can send the appropriate special forces. You should avoid contact with the leaking liquids and keep your distance if possible.",
+    "text_de": "Sie sind an einem Unfall mit einem Fahrzeug beteiligt, an dem die dargestellte orangefarbene Tafel angebracht ist. Sie sehen, dass aus dem Fahrzeug eine Flüssigkeit austritt. Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich gebe beim Notruf die Zahlen auf der orangefarbenen Tafel an",
+      "Ich vermeide es, den Bereich mit der ausgelaufenen Flüssigkeit zu betreten",
+      "Ich versuche, das Leck am Fahrzeug abzudichten"
+    ],
+    "correctAnswers_de": [
+      "Ich gebe beim Notruf die Zahlen auf der orangefarbenen Tafel an",
+      "Ich vermeide es, den Bereich mit der ausgelaufenen Flüssigkeit zu betreten"
+    ],
+    "explanation_de": "Bei Fahrzeugen mit orangefarbenen Warntafeln handelt es sich um einen Gefahrguttransport.\n\nBei einem Unfall mit einem Gefahrguttransport musst du beim Notruf die Zahlen auf dem orangefarbenen Schild angeben. So weiß die Notrufzentrale, welche Stoffe das Fahrzeug transportiert und kann entsprechende Spezialkräfte schicken. Du solltest den Kontakt mit den auslaufenden Flüssigkeiten vermeiden und nach Möglichkeit Abstand halten.",
+    "text_ar": "شاركت في حادث مع مركبة تحمل اللوحة البرتقالية الموضحة. وترى أن مادة سائلة تتسرب من المركبة. كيف تتصرف بالشكل الصحيح؟",
+    "options_ar": [
+      "أذكر خلال اتصال الطواريء الأرقام المذكورة على اللوحة البرتقالية",
+      "أتجنب الدخول إلى المنطقة التي تحتوي على المادة السائلة المتسربة",
+      "أحاول سد ثقب التسرب بالمركبة"
+    ],
+    "correctAnswers_ar": [
+      "أذكر خلال اتصال الطواريء الأرقام المذكورة على اللوحة البرتقالية",
+      "أتجنب الدخول إلى المنطقة التي تحتوي على المادة السائلة المتسربة"
+    ],
+    "explanation_ar": "المركبات مع لوحات التحذير البرتقالي هي نقل السلع الخطرة.\n\nفي حالة وقوع حادث مع نقل البضائع الخطرة ، يجب عليك تحديد الأرقام في علامة البرتقال عند مكالمة الطوارئ. يعرف مركز الاتصال في حالات الطوارئ الأقمشة التي تنقل المركبات ويمكنها إرسال القوات الخاصة المقابلة. يجب عليك تجنب الاتصال بالسوائل المتسربة والاحتفاظ بالمسافة إن أمكن."
+  },
+  {
+    "id": "1.2.34-011",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "Under what emergency telephone number can you call the emergency services anywhere in Europe?",
+    "options": [],
+    "correctAnswers": [
+      "112"
+    ],
+    "explanation": "You can reach the emergency call centre free of charge anywhere in Europe by dialling 112. This will take you directly to the emergency services, police and fire brigade",
+    "text_de": "Unter welcher Notrufnummer erreichen Sie europaweit den Rettungsdienst?",
+    "options_de": [],
+    "correctAnswers_de": [
+      "112"
+    ],
+    "explanation_de": "Unter der Rufnummer 112 erreichst du überall in Europa gebührenfrei die Notrufzentrale. So gelangst du unmittelbar zu Rettungsdienst, Polizei und Feuerwehr",
+    "text_ar": "ما هو رقم الطواريء الذي يمكنك من خلاله الاتصال بخدمة الإنقاذ (الإسعاف) في كافة أرجاء أوروبا؟",
+    "options_ar": [],
+    "correctAnswers_ar": [
+      "112"
+    ],
+    "explanation_ar": "بموجب الرقم 112 ، يمكنك الوصول إلى مركز الطوارئ دون رسوم في كل مكان في أوروبا. حتى تتمكن من الوصول مباشرة إلى خدمات الطوارئ والشرطة وإطلاق النار"
+  },
+  {
+    "id": "1.2.34-102",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are the first person to arrive at the scene of an accident with injured persons. In which order do you proceed?",
+    "options": [
+      "Make the scene of the accident safe - give first aid - call the rescue service",
+      "Give first aid - call the rescue service - make the scene of the accident safe",
+      "Call the rescue service - make the scene of the accident safe - give first aid"
+    ],
+    "correctAnswers": [
+      "Make the scene of the accident safe - give first aid - call the rescue service"
+    ],
+    "explanation": "The correct order of the necessary action steps is: 1. Secure the accident site so that no following vehicles drive into the accident. 2. Provide first aid to the injured, 3. Alert the accident ambulance. If you are not traveling alone and have passengers, these three steps or some of them can be processed at the same time. For example, you provide first aid while a passenger informs the ambulance.",
+    "text_de": "Sie kommen als Erster an eine Unfallstelle mit Verletzten. In welcher Reihenfolge gehen Sie vor?",
+    "options_de": [
+      "Unfallstelle absichern - Erste Hilfe leisten - Rettungsdienst alarmieren",
+      "Erste Hilfe leisten - Rettungsdienst alarmieren - Unfallstelle absichern",
+      "Rettungsdienst alarmieren - Unfallstelle absichern - Erste Hilfe leisten"
+    ],
+    "correctAnswers_de": [
+      "Unfallstelle absichern - Erste Hilfe leisten - Rettungsdienst alarmieren"
+    ],
+    "explanation_de": "Die richtige Reihenfolge der notwendigen Handlungsschritte ist: 1. Unfallstelle absichern, damit keine folgenden Fahrzeuge in die Unfallstelle fahren. 2. Erste Hilfe bei den Verletzten leisten, 3. Rettungsdienste alarmieren. Wenn Sie nicht allein unterwegs sind und Mitfahrer haben, können diese drei Handlungsschritte oder einige davon parallel abgearbeitet werden, bspw. Sie leisten Erste Hilfe während ein/e MitfahrerIn den Rettungsdienst verständigt.",
+    "text_ar": "وصلت أولا إلى مكان حادثة أدت إلى وقوع جرحى، ما الذي يجب أن تقوم به بالتتابع؟",
+    "options_ar": [
+      "تأمين مكان الحادثة - تقديم المساعدة الأولية - إخبار رجال الإسعاف",
+      "تقديم المساعدة الأولية - إخبار رجال الإسعاف - تأمين مكان الحادثة",
+      "إخبار رجال الإسعاف - تأمين مكان الحادثة - تقديم المساعدة الأولية"
+    ],
+    "correctAnswers_ar": [
+      "تأمين مكان الحادثة - تقديم المساعدة الأولية - إخبار رجال الإسعاف"
+    ],
+    "explanation_ar": "ويعتبر التالي هو الترتيب الصحيح لخطوات التصرف: 1. تأمين مكان الحادث، حتى لا تسير مركبات أخرى في نفس المكان. 2. تقديم الإسعافات الأولية للمصابين. 3. إبلاغ فرق الإنقاذ. وفي حالة وجود سائقين آخرين على الطريق، يمكن تقاسم خطوات التصرف معهم، على سبيل المثال تقوم أنت بالإسعافات الأولية بينما يقوم آخر باستدعاء فرق الإنقاذ."
+  },
+  {
+    "id": "1.2.34-103",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are the first person to arrive at the scene of an accident with injured persons. What should you do first as a rule?",
+    "options": [
+      "Make the scene of the accident safe",
+      "Drive to the next telephone box and call the rescue service",
+      "Check the seriousness of the injuries"
+    ],
+    "correctAnswers": [
+      "Make the scene of the accident safe"
+    ],
+    "explanation": "If you are the first to reach an accident with an injured person, keep a cool head and first secure the accident scene as your first act. This allows you to actively prevent further accidents and protect the injured. Then look for the injured and administer first aid. Inform the ambulance.",
+    "text_de": "Sie kommen als Erster an eine Unfallstelle mit Verletzten. Was sollten Sie in der Regel zuerst tun?",
+    "options_de": [
+      "Unfallstelle absichern",
+      "Zur nächsten Telefonzelle fahren und Rettungsdienst alarmieren",
+      "Prüfen, wie schwer die Verletzungen sind"
+    ],
+    "correctAnswers_de": [
+      "Unfallstelle absichern"
+    ],
+    "explanation_de": "Erreichen Sie als Erste/r eine Unfallstelle mit Verletzten, so bewahren Sie einen kühlen Kopf und sichern als Ihre erste Handlung zuerst die Unfallstelle ab. So können Sie aktiv weitere Unfälle vermeiden und schützen die Verletzten. Sehen Sie dann nach den Verletzten und leisten Erste Hilfe. Informieren Sie den Rettungsdienst.",
+    "text_ar": "أنت وصلت أولا إلى مكان حادثة نجم عنها أشخاص جرحى. ما الذي يجب عليك القيام به في العادة أولا؟",
+    "options_ar": [
+      "تأمين مكان الحادثة",
+      "التوجه إلى أقرب مقصورة هاتف وإخبار رجال الإسعاف",
+      "التحقيق من درجة خطورة الجروح"
+    ],
+    "correctAnswers_ar": [
+      "تأمين مكان الحادثة"
+    ],
+    "explanation_ar": "إذا كنت أول شخص يصل مكان الحادث مع وجود مصابين، قم بالحفاظ على هدوئك وتأمين مكان الحادث كخطوة أولى. وبذلك يمكنك منع وقوع حوادث أخرى وحماية المصابين. قم بعمل الإسعافات الأولية للمصابين وإبلاغ فرق الإنقاذ."
+  },
+  {
+    "id": "1.2.34-106",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you get help on an autobahn?",
+    "options": [
+      "From the autobahn service areas",
+      "Use an emergency call box",
+      "Dial 112 or 110"
+    ],
+    "correctAnswers": [
+      "From the autobahn service areas",
+      "Use an emergency call box",
+      "Dial 112 or 110"
+    ],
+    "explanation": "In the event of a breakdown or accident on the highway, you can call for help at the emergency telephone number and at 112 or 110. If your vehicle can still be brought to the nearest rest stop, you can also make your call for help there.",
+    "text_de": "Wie können Sie auf der Autobahn Hilfe anfordern?",
+    "options_de": [
+      "Über Autobahnraststätten",
+      "Über Notrufsäulen",
+      "Über die Telefonnummern 112 oder 110"
+    ],
+    "correctAnswers_de": [
+      "Über Autobahnraststätten",
+      "Über Notrufsäulen",
+      "Über die Telefonnummern 112 oder 110"
+    ],
+    "explanation_de": "Im Fall einer Panne oder eines Unfalls auf der Autobahn können Sie an der Notrufsäule sowie mit den Telefonnummern 112 oder 110 Hilfe anfordern. Wenn sich Ihr Fahrzeug noch bis zur nächsten Raststätte bringen lässt, können Sie auch dort Ihren Hilferuf tätigen.",
+    "text_ar": "كيف يمكنك طلب المساعدة على الطريق السريع؟",
+    "options_ar": [
+      "على باحات الاستراحة الموجودة على الطريق السريع",
+      "عن طريق هواتف الطوارئ",
+      "عن طريق الاتصال بالرقم الهاتفي 112 أو 110"
+    ],
+    "correctAnswers_ar": [
+      "على باحات الاستراحة الموجودة على الطريق السريع",
+      "عن طريق هواتف الطوارئ",
+      "عن طريق الاتصال بالرقم الهاتفي 112 أو 110"
+    ],
+    "explanation_ar": "في حالة وجود عطل أو حادث على الطريق السريع يمكنك الاتصال بالطوارئ أو طلب المساعدة عبر أرقام 112 و110. وفي حالة قيادة سيارتك حتى الاستراحة التالية، يمكنك حينها طلب المساعدة."
+  },
+  {
+    "id": "1.2.34-109",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You notice an accident in the tunnel. What do you have to do?",
+    "options": [
+      "Switch on the hazard warning lights",
+      "Inform emergency services via the SOS-telephone",
+      "Do not leave your vehicle"
+    ],
+    "correctAnswers": [
+      "Switch on the hazard warning lights",
+      "Inform emergency services via the SOS-telephone"
+    ],
+    "explanation": "In the event of an accident in a tunnel, the driver is obliged to immediately use the hazard light to warn the following traffic. Park the vehicle on the right-hand side of the lane or, if possible, in a passenger bay and step out carefully to inspect the scene of the accident and do the emergency call. Secure the accident scene and provide first aid. Also pay attention to your own protection, emergency exits and emergency telephones.",
+    "text_de": "Sie bemerken im Tunnel einen Unfall. Was ist zu tun?",
+    "options_de": [
+      "Warnblinklicht einschalten",
+      "Notdienste über Notrufstation informieren",
+      "Fahrzeug nicht verlassen"
+    ],
+    "correctAnswers_de": [
+      "Warnblinklicht einschalten",
+      "Notdienste über Notrufstation informieren"
+    ],
+    "explanation_de": "Bei einem Unfall im Tunnel ist der/die Kfz-FahrerIn dazu verpflichtet, sofort die Warnblinkleuchte zu betätigen, um den Nachfolgeverkehr zu warnen. Stellen Sie das Fahrzeug am rechten Fahrbahnrand oder, wenn möglich, in einer Haltebucht ab und steigen Sie vorsichtig aus, um den Unfallort zu inspizieren und den Notruf zu wählen. Sichern Sie die Unfallstelle und leisten Sie Erste Hilfe. Achten Sie auch auf Ihren eigenen Schutz, auf Notausgänge sowie Notruftelefone.",
+    "text_ar": "داخل نفق تلاحظ وقوع حادث. ماذا يجب فعله؟",
+    "options_ar": [
+      "تشغيل أضواء التحذير",
+      "إبلاغ خدمة الطوارئ عن طريق هواتف الطوارئ",
+      "عدم مغادرة المركبة"
+    ],
+    "correctAnswers_ar": [
+      "تشغيل أضواء التحذير",
+      "إبلاغ خدمة الطوارئ عن طريق هواتف الطوارئ"
+    ],
+    "explanation_ar": "في حالة وجود حادث داخل أحد الأنفاق يجب على قائد السيارة تشغيل الأضواء التحذيرية لتنبيه القادمين خلفه. قم بإيقاف المركبة في أقصى اليمين أو داخل إحدى خلجان التوقف إذا أمكن، واخرج من السيارة بحرص لتفقد مكان الحادث والاتصال برقم الطوارئ. قم بتأمين مكان الحادث والقيام بالإسعافات الأولية. انتبه أيضا لحمايتك الشخصية سواء باستخدام مخارج الطوارئ أو اللاتصال بأرقام الطوارئ."
+  },
+  {
+    "id": "1.2.34-110",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You are involved in a traffic accident. What are you obliged to do?",
+    "options": [
+      "- move promptly to the side of the roadway if damage is minor",
+      "- inform the other persons involved that I was also involved in the accident",
+      "- provide my name and address upon demand to those entitled to this information"
+    ],
+    "correctAnswers": [
+      "- move promptly to the side of the roadway if damage is minor",
+      "- inform the other persons involved that I was also involved in the accident",
+      "- provide my name and address upon demand to those entitled to this information"
+    ],
+    "explanation": "If the damage is minor, the one who caused the accident must immediately move to the side in order to avoid traffic congestion and other hazards. He also has a duty to inform other parties that he was involved in the accident. If he doesn't do that, it will be prosecuted as a hit and run. This entails a previous conviction and the withdrawal of the driver's license. He must give his name and address to authorized persons. These are just some of the duties of an accident perpetrator.",
+    "text_de": "Sie sind an einem Verkehrsunfall beteiligt. Wozu sind Sie verpflichtet?",
+    "options_de": [
+      "- bei geringfügigem Schaden unverzüglich zur Seite fahren",
+      "- den anderen Beteiligten angeben, dass ich auch am Unfall beteiligt war",
+      "- auf Verlangen den Berechtigten meinen Namen und meine Anschrift angeben"
+    ],
+    "correctAnswers_de": [
+      "- bei geringfügigem Schaden unverzüglich zur Seite fahren",
+      "- den anderen Beteiligten angeben, dass ich auch am Unfall beteiligt war",
+      "- auf Verlangen den Berechtigten meinen Namen und meine Anschrift angeben"
+    ],
+    "explanation_de": "Ist der Schaden gering, muss der Verursacher des Unfalls sofort zur Seite fahren, um keinen Verkehrsstau und weitere Gefahren hervorzurufen. Außerdem hat er die Pflicht, anderen Beteiligten mitzuteilen, dass er in den Unfall involviert war. Eine Unterlassung wird als Fahrerflucht strafrechtlich verfolgt. Dies hat eine Vorstrafe sowie den Entzug des Führerscheins zur Folge. Unbedingt muss er Befugten seinen Namen und die Adresse mitteilen. Dies sind nur einige der Pflichten eines Unfallverursachers.",
+    "text_ar": "بأي شيء تكون ملزماً في حال كنت طرفا فاعلا في حادث مروري؟",
+    "options_ar": [
+      "- أن أقود مركبتي فورا إلى جانب الطريق في حالة الضرر الطفيف",
+      "- أن أعلم الأطراف الأخرى الفاعلة أنني متعلق في الحادث أيضا",
+      "- أن أدلي باسمي وعنواني لمن لهم الحق لذلك إذا طالبوني بهذه المعلومات"
+    ],
+    "correctAnswers_ar": [
+      "- أن أقود مركبتي فورا إلى جانب الطريق في حالة الضرر الطفيف",
+      "- أن أعلم الأطراف الأخرى الفاعلة أنني متعلق في الحادث أيضا",
+      "- أن أدلي باسمي وعنواني لمن لهم الحق لذلك إذا طالبوني بهذه المعلومات"
+    ],
+    "explanation_ar": "إذا كانت الأضرار طفيفة، يجب على المتسبب في الحادث التوقف على أقصى اليمين حتى لا يتسبب في التكدس المروري أو وجود خطر آخر. كما يجب عليه إبلاغ أطراف الحادث الآخرين بتحمله للمسؤولية. ويعتبر الامتناع عن فعل ذلك تهربا يستدعي العقوبة عليه، سواء أمام المحكمة أو بسحب الرخصة. ويجب عليه أيضا إبلاغ المنوبين باسمه وعنوانه. يعد ذلك فقط جزءا من التزامات المتسبب في الحادث."
+  },
+  {
+    "id": "1.2.34-111",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You have an accident on a rural road. How do you secure the scene of the accident site?",
+    "options": [
+      "I turn on my hazard lights immediately",
+      "I set up the warning triangle in a well-visible position about 100 m from the scene of the accident",
+      "If necessary, I warn other vehicles, by using hand signals for example"
+    ],
+    "correctAnswers": [
+      "I turn on my hazard lights immediately",
+      "I set up the warning triangle in a well-visible position about 100 m from the scene of the accident",
+      "If necessary, I warn other vehicles, by using hand signals for example"
+    ],
+    "explanation": "Switching on the hazard light is the first measure, but insufficient to protect the scene of the accident. The breakdown triangle should be set up outside of towns about 100 meters before the accident. If necessary, the following road users need to be warned by hand signals, as long as no persons, including their own, are endangered.",
+    "text_de": "Sie haben auf einer Landstraße einen Unfall. Wie sichern Sie diese Unfallstelle ab?",
+    "options_de": [
+      "Ich schalte sofort das Warnblinklicht ein",
+      "Ich stelle das Warndreieck gut sichtbar in ca. 100 m Entfernung vor der Unfallstelle auf",
+      "Ich warne, falls erforderlich, andere Fahrzeuge z. B. durch Handzeichen"
+    ],
+    "correctAnswers_de": [
+      "Ich schalte sofort das Warnblinklicht ein",
+      "Ich stelle das Warndreieck gut sichtbar in ca. 100 m Entfernung vor der Unfallstelle auf",
+      "Ich warne, falls erforderlich, andere Fahrzeuge z. B. durch Handzeichen"
+    ],
+    "explanation_de": "Das Einschalten des Warnblinklichts ist die erste Maßnahme, aber unzureichend zur Absicherung der Unfallstelle. Das Warndreieck sollte außerhalb von Ortschaften ca. 100 Meter vor dem Unfall-/Schadensort aufgestellt werden. Falls nötig, sind nachfolgende Verkehrsteilnehmer durch Handzeichen zu warnen, sofern dadurch keine Personen, inklusive der eigenen, gefährdet werden.",
+    "text_ar": "حصل لك حادث على طريق ريفي. كيف تؤمن موقع هذا الحادث؟",
+    "options_ar": [
+      "أشغل ضوء التحذير الوامض فوراً",
+      "أنصب مثلث التحذير بشكل واضح جداً وعلى بعد حوالي 100 متر قبل موقع الحادث",
+      "أحذر المركبات الأخرى في حالة الضرورة عن طريق إشارة اليد على سبيل المثال"
+    ],
+    "correctAnswers_ar": [
+      "أشغل ضوء التحذير الوامض فوراً",
+      "أنصب مثلث التحذير بشكل واضح جداً وعلى بعد حوالي 100 متر قبل موقع الحادث",
+      "أحذر المركبات الأخرى في حالة الضرورة عن طريق إشارة اليد على سبيل المثال"
+    ],
+    "explanation_ar": "يعد تشغيل مصباح التحذير هو الإجراء الأول ولكنه غير كاف لتأمين مكان الحادث. حيث يجب وضع المثلث التحذيري قبل 100 متر من مكان الحادث خارج المناطق السكنية. وفي حالة الضرورة، يجب التلويح لمستخدمي الطريق الآخرين باليد على ألا يتسبب ذلك في أضرار لك أو للآخرين."
+  },
+  {
+    "id": "1.2.34-112",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can you tell the shortest way to the next emergency telephone on federal motorways?",
+    "options": [
+      "- black arrows on the delineators",
+      "- direction markings on the guardrails",
+      "- ground markings on the hard shoulder"
+    ],
+    "correctAnswers": [
+      "- black arrows on the delineators"
+    ],
+    "explanation": "You can recognize the shortest route to the nearest emergency call post using the black arrows (direction triangles) on the reflector post. They point the way on federal motorways.",
+    "text_de": "Woran erkennen Sie den kürzesten Weg zur nächsten Notrufsäule auf Bundesautobahnen?",
+    "options_de": [
+      "- schwarzen Pfeilen auf den Leitpfosten",
+      "- Richtungsmarkierungen auf den Leitplanken",
+      "- Bodenmarkierungen auf dem Standstreifen"
+    ],
+    "correctAnswers_de": [
+      "- schwarzen Pfeilen auf den Leitpfosten"
+    ],
+    "explanation_de": "Sie erkennen den kürzesten Weg zur nächsten Notrufsäule anhand der schwarzen Pfeile (Richtungsdreiecke) auf den Leitpfosten. Sie weisen auf Bundesautobahnen den Weg.",
+    "text_ar": "كيف تتعرف على أقرب طريق إلى هاتف الطوارىء على الطرق السريعة الألمانية؟",
+    "options_ar": [
+      "- الأسهم السوداء على أعمدة الإرشاد على حافة الطريق",
+      "- علامات الاتجاه على حواجز الطريق",
+      "- العلامات الأرضية على مسارات التوقف"
+    ],
+    "correctAnswers_ar": [
+      "- الأسهم السوداء على أعمدة الإرشاد على حافة الطريق"
+    ],
+    "explanation_ar": "يمكنك معرفة أقرب طريق لهاتف اتصال الطوارئ والمحدد بالأسهم السوداء (مثلث التوجيه) بلوحة الإرشاد. تجد تلك الأسهم على الطرق السريعة."
+  },
+  {
+    "id": "1.2.34-113",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What are you obliged to do, if you are involved in a road traffic accident?",
+    "options": [
+      "- stop and determine the consequences of the accident",
+      "- secure the scene of the accident",
+      "- provide aid if anyone has been injured"
+    ],
+    "correctAnswers": [
+      "- stop and determine the consequences of the accident",
+      "- secure the scene of the accident",
+      "- provide aid if anyone has been injured"
+    ],
+    "explanation": "After an accident, the car driver and all other participants must stop and inform themselves about the consequences of the accident. Immediately take care of securing the scene of the accident to avoid further damage. Then administer first aid to injured people.",
+    "text_de": "Wozu sind Sie verpflichtet, wenn Sie an einem Verkehrsunfall beteiligt sind?",
+    "options_de": [
+      "- anhalten und mich über die Unfallfolgen vergewissern",
+      "- die Unfallstelle absichern",
+      "- Hilfe leisten, sollte es Verletzte geben"
+    ],
+    "correctAnswers_de": [
+      "- anhalten und mich über die Unfallfolgen vergewissern",
+      "- die Unfallstelle absichern",
+      "- Hilfe leisten, sollte es Verletzte geben"
+    ],
+    "explanation_de": "Nach einem Unfall müssen der/die Kfz-FahrerIn und alle anderen Beteiligten anhalten und sich über die Unfallfolgen informieren. Sorgen Sie unverzüglich dafür oder helfen Sie dabei, die Unfallstelle abzusichern, um weiteren Schaden zu vermeiden. Leisten Sie anschließend den Verletzten Erste Hilfe.",
+    "text_ar": "ما هي واجباتك في حال كنت متورطا في حادث سير؟",
+    "options_ar": [
+      "- التوقف والتحقق من عواقب الحادث",
+      "- تأمين مكان الحادث",
+      "- تقديم المساعدة في حال وجود جرحى"
+    ],
+    "correctAnswers_ar": [
+      "- التوقف والتحقق من عواقب الحادث",
+      "- تأمين مكان الحادث",
+      "- تقديم المساعدة في حال وجود جرحى"
+    ],
+    "explanation_ar": "بعد وقوع الحادث يجب على كافة أطرافه التوقف والاستعلام عن العواقب المترتبة عليه. احرص فورا أو ساعد في تأمين مكان الحادث لتجنب حدوث أضرار أخرى. وقم بإجراء الإسعافات الأولية."
+  },
+  {
+    "id": "1.2.34-114",
+    "categoryId": "1.2.34",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A vehicle driver has slightly damaged another vehicle, and unlawfully leaves the scene. What consequence could this have?",
+    "options": [
+      "A fine or imprisonment",
+      "A withdrawal of the driving licence or a driving ban",
+      "An order to undergo a medical/psychological examination"
+    ],
+    "correctAnswers": [
+      "A fine or imprisonment",
+      "A withdrawal of the driving licence or a driving ban",
+      "An order to undergo a medical/psychological examination"
+    ],
+    "explanation": "If you leave the scene of an accident on the road, you commit a hit-and-run. According to the Criminal Code, committing a hit-and-run can be punished with a fine or imprisonment for up to three years.\nA hit-and-run can result in points in Flensburg, a driving ban of a maximum of three months and the withdrawal of the driver's license. It is also always possible to order a medical-psychological examination in the event of a significant violation.",
+    "text_de": "Ein Kraftfahrer hat ein anderes Fahrzeug leicht beschädigt und entfernt sich unerlaubt. Welche Folge kann dies haben?",
+    "options_de": [
+      "Eine Geld- oder Haftstrafe",
+      "Einen Entzug der Fahrerlaubnis oder ein Fahrverbot",
+      "Eine Anordnung einer medizinisch-psychologischen Untersuchung"
+    ],
+    "correctAnswers_de": [
+      "Eine Geld- oder Haftstrafe",
+      "Einen Entzug der Fahrerlaubnis oder ein Fahrverbot",
+      "Eine Anordnung einer medizinisch-psychologischen Untersuchung"
+    ],
+    "explanation_de": "Entfernst du dich nach einem Unfall im Straßenverkehr vom Unfallort, begehst du Fahrerflucht. Laut Strafgesetzbuch kann eine begangene Fahrerflucht mit einer Geldstrafe oder einer Freiheitsstrafe von bis zu drei Jahren bestraft werden.\nNach einer Fahrerflucht können Punkte in Flensburg, ein Fahrverbot von maximal drei Monaten sowie die Entziehung der Fahrerlaubnis folgen. Auch ist die Anordnung einer medizinisch-psychologischen Untersuchung bei einem erheblichen Verstoß immer möglich.",
+    "text_ar": "أصاب قائد سيارة سيارةً أخرى بتلف بسيط وابتعد عن المكان بشكل غير مسموح به. ما هي النتيجة المحتملة لهذا التصرف؟",
+    "options_ar": [
+      "غرامة مالية أو عقوبة الحبس",
+      "سحب رخصة القيادة أو حظر القيادة",
+      "الأمر بالخضوع لفحص طبي نفسي"
+    ],
+    "correctAnswers_ar": [
+      "غرامة مالية أو عقوبة الحبس",
+      "سحب رخصة القيادة أو حظر القيادة",
+      "الأمر بالخضوع لفحص طبي نفسي"
+    ],
+    "explanation_ar": "إذا غادرت مكان وقوع حادث مروري ، فإنك ترتكب جريمة كر وفر. ووفقًا للقانون الجنائي ، يمكن معاقبة جريمة الكر والفر بغرامة أو بالسجن لمدة تصل إلى ثلاث سنوات .\nيمكن أن تؤدي جريمة الكر والفر إلى نقاط في فلنسبورغ ، وحظر قيادة لمدة تصل إلى ثلاثة أشهر وسحب رخصة قيادتك. كما أن طلب الفحص الطبي النفسي ممكن دائمًا في حالة ارتكاب جريمة خطيرة."
+  }
+]

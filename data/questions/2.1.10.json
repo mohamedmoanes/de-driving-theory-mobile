@@ -1,0 +1,452 @@
+[
+  {
+    "id": "2.1.10-001",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you do if you notice signs of fatigue when driving on open stretches of road at night (heavy eyelids, feeling chilly, sudden frights etc.)?",
+    "options": [
+      "Interrupt your journey for an adequate break",
+      "Switch on the radio and proceed"
+    ],
+    "correctAnswers": [
+      "Interrupt your journey for an adequate break"
+    ],
+    "explanation": "You can only avoid signs of fatigue if you take sufficiently long breaks in time. Do not turn on the radio to stay awake, as there is a risk it will distract you further. If you already feel the first symptoms of fatigue, find a place where you can take a longer break as soon as possible.",
+    "text_de": "Was müssen Sie tun, wenn Sie bei einer nächtlichen Fahrt auf freier Strecke Ermüdungserscheinungen spüren (Lidschwere, Frösteln, plötzliches Erschrecken usw.)?",
+    "options_de": [
+      "Fahrt für ausreichende Pause unterbrechen",
+      "Radio einschalten und weiterfahren"
+    ],
+    "correctAnswers_de": [
+      "Fahrt für ausreichende Pause unterbrechen"
+    ],
+    "explanation_de": "Sie können Ermüdungserscheinungen nur vermeiden, wenn Sie rechtzeitig ausreichend lange Pausen machen. Schalten Sie nicht das Radio ein, um wach zu bleiben, denn es besteht die Gefahr, dass es Sie zusätzlich ablenkt. Sollten Sie bereits erste Ermüdungserscheinungen spüren, suchen Sie schnellstmöglich einen Ort, an dem Sie eine längere Pause machen können.",
+    "text_ar": "ما الذي يجب أن تفعله إذا كنت تشعر بالتعب في رحلة مسائية على شارع مفتوح (ثقل الجفن، قشعريرة، ذعر مفاجئ، إلخ.)؟",
+    "options_ar": [
+      "التوقف للقيام باستراحة كافية",
+      "تشغيل الراديو ومتابعة القيادة"
+    ],
+    "correctAnswers_ar": [
+      "التوقف للقيام باستراحة كافية"
+    ],
+    "explanation_ar": "يمكنك التخلص من الإحساس بالإرهاق فقط عند قيامك بالحصول على فترات راحة كافية. قم بتشغيل الراديو للحفاظ على استيقاظك. وحتى لا يتسبب الراديو في صرف انتباهك عن الطريق، قم أولا بالحصول على قسط كاف من الراحة بالبحث عن مكان يمكنك الاستراحة فيه لفترة طويلة."
+  },
+  {
+    "id": "2.1.10-002",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "How can fatigue be prevented on a long journey?",
+    "options": [
+      "By well-timed and sufficient stops for rests",
+      "Gymnastic exercises during stops",
+      "Drink coffee and make no stops"
+    ],
+    "correctAnswers": [
+      "By well-timed and sufficient stops for rests",
+      "Gymnastic exercises during stops"
+    ],
+    "explanation": "Timely breaks prevent overfatigue. Gymnastic exercises during the break pep up the circulation and are good for the joints. Coffee has only a short-term mobilizing effect, which can then quickly turn into the opposite. That means you could fall asleep without warning.",
+    "text_de": "Was wirkt auf langen Fahrten der Ermüdung entgegen?",
+    "options_de": [
+      "Rechtzeitige und ausreichende Pausen",
+      "Gymnastische Übungen während der Pausen",
+      "Kaffeetrinken statt Pausen"
+    ],
+    "correctAnswers_de": [
+      "Rechtzeitige und ausreichende Pausen",
+      "Gymnastische Übungen während der Pausen"
+    ],
+    "explanation_de": "Rechtzeitige Pausen beugen einer Übermüdung vor. Gymnastische Übungen in der Pause bringen den Kreislauf in Schwung und sind gut für die Gelenke. Kaffee hat nur einen kurzzeitigen mobilisierenden Effekt, der danach schnell ins Gegenteil umschlagen kann, d.h. Sie könnten ohne Vorwarnung einschlafen.",
+    "text_ar": "ما الذي يمكن القيام به ضد التعب والعياء عند القيادة لفترة طويلة؟",
+    "options_ar": [
+      "أخذ فترات للاستراحة بشكل كاف وفي الوقت المناسب",
+      "تمارين رياضية أثناء الاستراحة",
+      "تناول القهوة عوض أخذ وقت للاستراحة"
+    ],
+    "correctAnswers_ar": [
+      "أخذ فترات للاستراحة بشكل كاف وفي الوقت المناسب",
+      "تمارين رياضية أثناء الاستراحة"
+    ],
+    "explanation_ar": "تعمل فترات الراحة في الوقت الصحيح على تقليل الإرهاق. كما تقوم التمارين الرياضية في فترات الراحة بتنشيط الدورة الدموية وإراحة المفاصل. أما تأثير القهوة فهو يدوم لفترة بسيطة ثم ينقلب سريعا، ويعني ذلك أنك قد تنام دون سابق إنذار."
+  },
+  {
+    "id": "2.1.10-003",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "C1E",
+      "D1E",
+      "DE",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the potential risk when using driver assistance systems?",
+    "options": [
+      "- have false expectations of the systems",
+      "- pay too little attention to the traffic around him",
+      "- neglect his own personal responsibility"
+    ],
+    "correctAnswers": [
+      "- have false expectations of the systems",
+      "- pay too little attention to the traffic around him",
+      "- neglect his own personal responsibility"
+    ],
+    "explanation": "The car driver may have too high expectations of the advanced driver-assistance system. This may result in the car driver neglecting his or her own responsibility and paying too little attention to the traffic. Even when using advanced driver-assistance systems, the responsibility for safe driving remains with the driver.",
+    "text_de": "Welche Gefahr kann bei der Nutzung von Fahrerassistenzsystemen bestehen?",
+    "options_de": [
+      "- falsche Erwartungen an die Systeme haben",
+      "- zu wenig auf das Verkehrsgeschehen achten",
+      "- die Eigenverantwortung vernachlässigen"
+    ],
+    "correctAnswers_de": [
+      "- falsche Erwartungen an die Systeme haben",
+      "- zu wenig auf das Verkehrsgeschehen achten",
+      "- die Eigenverantwortung vernachlässigen"
+    ],
+    "explanation_de": "Der Fahrzeugführer kann bei der Nutzung eines Fahrerassistenzsystems die Eigenverantwortung leicht vernachlässigen, bis hin zu wenig auf das Verkehrsgeschehen zu achten oder sogar falsche Erwartungen an das System haben. Somit sind alle 3 Antworten richtig.",
+    "text_ar": "ما هو الخطر الذي يمكن أن يحدث جراء استخدام أنظمة دعم السائق؟",
+    "options_ar": [
+      "- أن يتوقع أموراً خاطئة من الأنظمة",
+      "- ينتبه بشكل أقل من اللازم لحركة المرور",
+      "- يقلل من المسؤولية الخاصة الواقعة عليه"
+    ],
+    "correctAnswers_ar": [
+      "- أن يتوقع أموراً خاطئة من الأنظمة",
+      "- ينتبه بشكل أقل من اللازم لحركة المرور",
+      "- يقلل من المسؤولية الخاصة الواقعة عليه"
+    ],
+    "explanation_ar": "قد يقوم قائد المركبة بوضع آمال عريضة وخاطئة على نظام المساعدة في القيادة. وقد تكون نتيجة ذلك أن يتنصل قائد المركبة من مسؤوليته ويصب تركيز أقل على القيادة. فحتى عند استخدام أنظمة المساعدة في القيادة تكون المسؤولية الأولى على القائد."
+  },
+  {
+    "id": "2.1.10-004",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the risk if you become distracted while using electronic devices when driving?",
+    "options": [
+      "I may deviate from my lane",
+      "I may fail to notice road traffic signs",
+      "My stopping distance may be reduced"
+    ],
+    "correctAnswers": [
+      "I may deviate from my lane",
+      "I may fail to notice road traffic signs"
+    ],
+    "explanation": "Using electronic devices while driving can cause you to miss traffic signs and wander off your lane (concentration distracted).",
+    "text_de": "Welche Gefahr besteht, wenn Sie durch die Nutzung elektronischer Geräte während der Fahrt abgelenkt werden?",
+    "options_de": [
+      "Ich kann von meinem Fahrstreifen abkommen",
+      "Ich kann Verkehrszeichen übersehen",
+      "Mein Anhalteweg kann sich verkürzen"
+    ],
+    "correctAnswers_de": [
+      "Ich kann von meinem Fahrstreifen abkommen",
+      "Ich kann Verkehrszeichen übersehen"
+    ],
+    "explanation_de": "Die Nutzung elektronischer Geräte (Konzentration abgelenkt) während der Fahrt können dich Verkehrszeichen übersehen lassen und du kannst von deinem Fahrstreifen abkommen.",
+    "text_ar": "ما هو الخطر الذي يحدث عند عدم انتباهك أثناء الرحلة بسبب استخدام الأجهزة الإلكترونية؟",
+    "options_ar": [
+      "يمكن أن أنحرف عن حارة السير الخاصة بي",
+      "يمكن ألا أرى علامات المرور",
+      "يمكن أن تقل مسافة التوقف الخاصة بي"
+    ],
+    "correctAnswers_ar": [
+      "يمكن أن أنحرف عن حارة السير الخاصة بي",
+      "يمكن ألا أرى علامات المرور"
+    ],
+    "explanation_ar": "استخدام الأجهزة الإلكترونية (تركيز يصرف) بينما كان يقود سيارته إشارات المرور يمكنك تجاهلها والتي تبتعد عن الممر الخاص بك."
+  },
+  {
+    "id": "2.1.10-005",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What frequently causes younger drivers to have “disco accidents”?",
+    "options": [
+      "- are over-tired",
+      "- are physically exhausted",
+      "- are not fit to drive"
+    ],
+    "correctAnswers": [
+      "- are over-tired",
+      "- are physically exhausted",
+      "- are not fit to drive"
+    ],
+    "explanation": "All three are correct. The so-called disco accidents are caused by overtiredness, by physical exhaustion and by being unfit to drive.",
+    "text_de": "Welche Ursache führt bei jungen Fahrern häufig zu sogenannten Disco-Unfällen?",
+    "options_de": [
+      "- übermüdet sind",
+      "- körperlich erschöpft sind",
+      "- fahruntauglich sind"
+    ],
+    "correctAnswers_de": [
+      "- übermüdet sind",
+      "- körperlich erschöpft sind",
+      "- fahruntauglich sind"
+    ],
+    "explanation_de": "Alle 3 sind richtig. Die sogenannten Disco-Unfälle entstehen durch Übermüdung, durch körperliche Erschöpfung und durch Fahruntauglichkeit.",
+    "text_ar": "ما هو السبب الذي يؤدي غالبًا لدى قائدي المركبات صغار السِّن إلى ما يُعرف باسم حوادث الديسكو؟",
+    "options_ar": [
+      "- أنهم مُجهدون",
+      "- أنهم مُرهقون جسديًا",
+      "- أنهم غير قادرين للقيادة"
+    ],
+    "correctAnswers_ar": [
+      "- أنهم مُجهدون",
+      "- أنهم مُرهقون جسديًا",
+      "- أنهم غير قادرين للقيادة"
+    ],
+    "explanation_ar": "كل ثلاثة هي الصحيحة. هي سبب ما يسمى الحوادث ديسكو التعب، من الارهاق البدني وعدم القدرة على القيادة."
+  },
+  {
+    "id": "2.1.10-006",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "AM",
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1",
+      "A80"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What is the right thing to do if you sense signs of fatigue during a night-time journey?",
+    "options": [
+      "I interrupt the journey to take an adequate break",
+      "I allow a co-driver to drive, if possible",
+      "I decide against taking a break, and fight the tiredness"
+    ],
+    "correctAnswers": [
+      "I interrupt the journey to take an adequate break",
+      "I allow a co-driver to drive, if possible"
+    ],
+    "explanation": "As soon as you feel tired, you should take a break immediately. The risk of falling asleep increases with every second. If possible, you can let your passenger drive if they have the driving licence.",
+    "text_de": "Wie verhalten Sie sich richtig, wenn Sie bei einer nächtlichen Fahrt Ermüdungserscheinungen spüren?",
+    "options_de": [
+      "Ich unterbreche die Fahrt für eine ausreichende Pause",
+      "Ich lasse nach Möglichkeit einen Mitfahrer fahren",
+      "Ich verzichte auf eine Unterbrechung und kämpfe gegen die Müdigkeit an"
+    ],
+    "correctAnswers_de": [
+      "Ich unterbreche die Fahrt für eine ausreichende Pause",
+      "Ich lasse nach Möglichkeit einen Mitfahrer fahren"
+    ],
+    "explanation_de": "Sobald Sie Müdigkeit verspüren sollten Sie sofort eine Pause einlegen. Das Risiko einzuschlafen steigt mit jeder Sekunde. Falls möglich können Sie Ihren Beifahrer fahren lassen, falls er die Fahrerlaubnis besitzt.",
+    "text_ar": "كيف تتصرف بالشكل الصحيح إذا شعرت أثناء القيادة الليلية بأعراض التعب؟",
+    "options_ar": [
+      "أوقف الرحلة من أجل اتخاذ فترة استراحة كافية",
+      "أترك القيادة لأحد المسافرين معي عندما يتسنَّى لي ذلك",
+      "أتخلى عن قطع الرحلة وأواصل مقاومة التعب"
+    ],
+    "correctAnswers_ar": [
+      "أوقف الرحلة من أجل اتخاذ فترة استراحة كافية",
+      "أترك القيادة لأحد المسافرين معي عندما يتسنَّى لي ذلك"
+    ],
+    "explanation_ar": "مرة واحدة يجب أن تأخذ على الفور التعب تجربة الشوط الاول. النوم يزيد من خطر مع مرور كل ثانية. إذا كان ذلك ممكنا يمكنك يخذل الركاب الخاصة بك، إذا كان لديه رخصة.\n\nOnce you should immediately take a break experience fatigue. asleep The risk increases with each passing second. If possible you can let down your passenger, if it has the license.\n\nSobald Sie Müdigkeit verspüren sollten Sie sofort eine Pause einlegen. Das Risiko einzuschlafen steigt mit jeder Sekunde. Falls möglich können Sie Ihren Beifahrer fahren lassen, falls er die Fahrerlaubnis besitzt."
+  },
+  {
+    "id": "2.1.10-101",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What can diminish alertness in road traffic?",
+    "options": [
+      "Strong emotions (e.g. delight, annoyance, impatience)",
+      "Animated conversation",
+      "Engrossing programs on the car radio"
+    ],
+    "correctAnswers": [
+      "Strong emotions (e.g. delight, annoyance, impatience)",
+      "Animated conversation",
+      "Engrossing programs on the car radio"
+    ],
+    "explanation": "All external stimuli such as joy, anger, interesting things on the radio and lively conversations can negatively affect the attention while driving, as they can be distracting.",
+    "text_de": "Was kann die Aufmerksamkeit im Straßenverkehr beeinträchtigen?",
+    "options_de": [
+      "Starke Emotionen (z. B. Freude, Ärger, Ungeduld)",
+      "Lebhafte Unterhaltung",
+      "Spannende Sendungen im Autoradio"
+    ],
+    "correctAnswers_de": [
+      "Starke Emotionen (z. B. Freude, Ärger, Ungeduld)",
+      "Lebhafte Unterhaltung",
+      "Spannende Sendungen im Autoradio"
+    ],
+    "explanation_de": "Alle äußeren Reize wie Freude, Ärger, Interessantes im Radio und lebhafte Unterhaltungen können die Aufmerksamkeit beim Fahren negativ beeinflussen, da diese ablenkend wirken können.",
+    "text_ar": "ما الذي يمكن أن يشوش على الانتباه في حركة السير؟",
+    "options_ar": [
+      "مشاعر قوية (مثل الفرح، الغضب، عدم الصبر)",
+      "محادثة مفعمة",
+      "برامج مثيرة في الراديو"
+    ],
+    "correctAnswers_ar": [
+      "مشاعر قوية (مثل الفرح، الغضب، عدم الصبر)",
+      "محادثة مفعمة",
+      "برامج مثيرة في الراديو"
+    ],
+    "explanation_ar": "تقوم كافة التأثيرات الخارجية كالسعادة والحزن والشغف في الراديو بالتأثير السلبي على انتباه القائد، لأنها قد تصرف انتباهه عن الطريق."
+  },
+  {
+    "id": "2.1.10-102",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What strongly distracts you while you are driving?",
+    "options": [
+      "Telephoning",
+      "Lighting a cigarette",
+      "Nagging children on the backseats"
+    ],
+    "correctAnswers": [
+      "Telephoning",
+      "Lighting a cigarette",
+      "Nagging children on the backseats"
+    ],
+    "explanation": "Telephoning while driving is only allowed via a hands-free system. Even then it is still a distraction. The lighting of a cigarette is considered a strong distraction, as it directs the view from the roadway to the cigarette. Whining children and passengers can be very distracting, if necessary, take a pause.",
+    "text_de": "Was lenkt Sie während der Fahrt stark ab?",
+    "options_de": [
+      "Telefonieren",
+      "Anzünden einer Zigarette",
+      "Quengelnde Kinder auf den Rücksitzen"
+    ],
+    "correctAnswers_de": [
+      "Telefonieren",
+      "Anzünden einer Zigarette",
+      "Quengelnde Kinder auf den Rücksitzen"
+    ],
+    "explanation_de": "Das Telefonieren während der Fahrt ist nur über eine Freisprechanlage erlaubt. Auch dann ist es noch eine Ablenkung. Das Anzünden einer Zigarette gilt als starke Ablenkung, da es den Blick von der Fahrbahn auf die Zigarette lenkt. Quengelnde Kinder und Mitfahrer können sehr stark ablenken, ggf. Pause einlegen.",
+    "text_ar": "ما الذي يمكن أن يصرف انتباهك بشكل كبير أُثناء القيادة؟",
+    "options_ar": [
+      "استعمال الهاتف",
+      "إشعال سجارة",
+      "صراخ الأطفال في المقاعد الخلفية"
+    ],
+    "correctAnswers_ar": [
+      "استعمال الهاتف",
+      "إشعال سجارة",
+      "صراخ الأطفال في المقاعد الخلفية"
+    ],
+    "explanation_ar": "غير مسموح بالتحدث في الهاتف أثناء القيادة إلا عن طريق جهاز التحدث عن بُعد. كما أنه يصرف انتباه القائد. كما أن إشعال السيجارة أثناء القيادة يصرف انتباه القائد عن الطريق. علاوة على أنين الأطفال وحديث راكبي السيارة الذي يصرف الانتباه، ففي تلك الحالة قم بالتوقف إذا لزم الأمر."
+  },
+  {
+    "id": "2.1.10-103",
+    "categoryId": "2.1.10",
+    "part1": false,
+    "licenses": [
+      "B",
+      "C",
+      "C1",
+      "D",
+      "D1"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When should you interrupt your journey?",
+    "options": [
+      "- want to pick an item that has fallen down in my vehicle",
+      "- notice that the concentration is decreasing",
+      "- want to activate the cruise control system"
+    ],
+    "correctAnswers": [
+      "- want to pick an item that has fallen down in my vehicle",
+      "- notice that the concentration is decreasing"
+    ],
+    "explanation": "Especially on longer trips, it can always happen that concentration subsides. If you notice that your concentration wanes noticeably, you should definitely take a break.\nYou should also stop if you want to cancel an object that has fallen into the vehicle. By searching and lifting an object, you can distract yourself very much. Therefore, you can endanger yourself and other road users.",
+    "text_de": "Wann sollten Sie Ihre Fahrt unterbrechen?",
+    "options_de": [
+      "- einen im Fahrzeug heruntergefallenen Gegenstand aufheben möchte",
+      "- merke, dass meine Konzentration nachlässt",
+      "- die Geschwindigkeitsregelanlage (Tempomat) aktivieren möchte"
+    ],
+    "correctAnswers_de": [
+      "- einen im Fahrzeug heruntergefallenen Gegenstand aufheben möchte",
+      "- merke, dass meine Konzentration nachlässt"
+    ],
+    "explanation_de": "Gerade bei längeren Fahrten kann es immer dazu kommen, dass irgendwann die Konzentration nachlässt. Solltest du merken, dass deine Konzentration merklich nachlässt, solltest du auf jeden Fall eine Pause einlegen.\nGenauso solltest du anhalten, wenn du einen im Fahrzeug heruntergefallenen Gegenstand aufheben möchtest. Durch das Suchen und Aufheben eines Gegenstandes kannst du dich selber sehr stark ablenken. Daher kannst du dich und andere Verkehrsteilnehmer gefährden.",
+    "text_ar": "متي ينبغي عليك قطع رحلتك؟",
+    "options_ar": [
+      "- أرغب في رفع شيء متساقط في المركبة",
+      "- ألاحظ ضعف قدرتي على التركيز",
+      "- أرغب في تشغيل منظومة التحكم في سرعة السيارة (مثبت السرعة)"
+    ],
+    "correctAnswers_ar": [
+      "- أرغب في رفع شيء متساقط في المركبة",
+      "- ألاحظ ضعف قدرتي على التركيز"
+    ],
+    "explanation_ar": "لا سيما في الرحلات الطويلة ، يمكن أن يحدث دائمًا أن يركز التركيز. إذا لاحظت أن تركيزك يتلاشى بشكل ملحوظ ، فيجب عليك بالتأكيد الاستراحة.\nيجب أن تتوقف أيضًا إذا كنت ترغب في إلغاء كائن سقط في السيارة. من خلال البحث ورفع كائن ، يمكنك صرف انتباهك كثيرًا. لذلك ، يمكنك تعريض نفسك للخطر ومستخدمي الطرق الآخرين."
+  }
+]

@@ -1,0 +1,2416 @@
+[
+  {
+    "id": "1.4.40-001",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-001.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-001.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "Reduce speed",
+      "Be ready to brake",
+      "Observe the traffic coming from the right only"
+    ],
+    "correctAnswers": [
+      "Reduce speed",
+      "Be ready to brake"
+    ],
+    "explanation": "This traffic sign alerts you about an approaching, confusing intersection or T-junction. You should slow down your speed and be ready to brake, since the right road user has priority here. You should also pay close attention to the traffic on the left, since you have to expect that it will not fulfill its obligation to wait and possibly ignore your right of way. Adjust your speed so that you can see the traffic coming from the right and, if necessary, brake without any problems.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Geschwindigkeit vermindern",
+      "Bremsbereit sein",
+      "Nur den von rechts kommenden Verkehr beobachten"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit vermindern",
+      "Bremsbereit sein"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen warnt Sie vor einer kommenden, schwer einsehbaren Kreuzung oder Einmündung. Sie sollten die Geschwindigkeit drosseln und bremsbereit sein, da hier der rechte Verkehrsteilnehmer Vorrang hat. Auch auf den Linksverkehr sollten Sie gut achten, da Sie damit rechnen müssen, dass dieser seiner Wartepflicht nicht nachkommt und Ihnen eventuell den Vorrang nimmt. Passen Sie Ihre Geschwindigkeit an, sodass Sie den von rechts kommenden Verkehr einsehen und, wenn notwendig, problemlos bremsen können.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "تخفيف السرعة",
+      "أن تكون مستعدا للفرملة",
+      "مراقبة حركة السير القادمة من اليمين فقط"
+    ],
+    "correctAnswers_ar": [
+      "تخفيف السرعة",
+      "أن تكون مستعدا للفرملة"
+    ],
+    "explanation_ar": "تنبهك علامة المرور هذه إلى تقاطع أو مفترق طريق يصعب رؤيته, لذا يجب أن تبطئ السرعة وتكون مستعدا لاستخدام الفرامل ، نظرًا لأن مستخدم الطريق من الجهة اليمنى له الأولوية هنا. يجب أيضًا إيلاء اهتمام وثيق لحركة المرور على اليسار ، حيث يتعين عليك توقع أنها لن تفي بواجب الانتظار وقد تسلبك حق الأولوية في المرور. اضبط سرعتك حتى تتمكن من رؤية حركة المرور قادمة من اليمين ، وإذا لزم الأمر ، تتمكن من إستخدام الفرامل بسلاسة."
+  },
+  {
+    "id": "1.4.40-002",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-002.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-002.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you remember when you see this traffic sign?",
+    "options": [
+      "Braking distance is greater on downhill slopes than on level ground",
+      "The brakes may become less efficient with prolonged use",
+      "The brakes become more efficient when no gear is selected"
+    ],
+    "correctAnswers": [
+      "Braking distance is greater on downhill slopes than on level ground",
+      "The brakes may become less efficient with prolonged use"
+    ],
+    "explanation": "This traffic sign warns you of an incline of up to 10%. This means that you must be aware of the longer braking distance, which arises at this incline in contrast to a plane road. Since the brakes may become hot during extended braking and may lose function, it is important that the driver shifts to a lower gear to take advantage of the engine braking effect. Under no circumstances should you disengage.",
+    "text_de": "Was müssen Sie bei diesem Verkehrszeichen berücksichtigen?",
+    "options_de": [
+      "Der Bremsweg ist im Gefälle länger als in der Ebene",
+      "Bei längerer Betätigung der Bremse kann die Bremswirkung nachlassen",
+      "Die Bremswirkung wird besser, wenn kein Getriebegang eingelegt ist"
+    ],
+    "correctAnswers_de": [
+      "Der Bremsweg ist im Gefälle länger als in der Ebene",
+      "Bei längerer Betätigung der Bremse kann die Bremswirkung nachlassen"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen warnt Sie vor einem stellenweisen Gefälle von bis zu 10%. Das bedeutet, dass Sie unbedingt den längeren Bremsweg beachten müssen, der bei dieser Steigung im Gegensatz zur Ebene anfällt. Da die Bremsen bei längeren Bremsvorgängen heiß werden und an Funktion einbüßen können, ist es wichtig, dass der/die Kfz-FahrerIn in einen niedrigeren Gang schaltet, um sich die Motorbremswirkung zunutze zu machen. Auf keinen Fall sollten Sie daher auskuppeln.",
+    "text_ar": "ما الذي يجب أن تأخذه بعين الاعتبار عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "المسافة اللازمة للفرملة في المنحدر تكون أطول من الأماكن المستوية",
+      "التشغيل المطول للفرامل يمكن أن يضعف تأثير الكبح",
+      "تأثير الكبح يكون أفضل في حالة عدم وضع صندوق التروس"
+    ],
+    "correctAnswers_ar": [
+      "المسافة اللازمة للفرملة في المنحدر تكون أطول من الأماكن المستوية",
+      "التشغيل المطول للفرامل يمكن أن يضعف تأثير الكبح"
+    ],
+    "explanation_ar": "علامة المرور هذه تحذرك من تدرج هبوطي يصل إلى 10٪. هذا يعني أنه يجب أن تكون على دراية بأطول مسافة للفرملة ، والتي تنشأ عند هذا المنحدر على عكس الطريق المستوى. نظرًا لأن المكابح قد تصبح ساخنة بسبب طول زمن عملية الكبح فقد تفقد وظيفتها ، فمن المهم أن يقوم سائق المركبة بتخفيض السرعة للاستفادة من تأثير ومفعول فرامل المحرك. وتحت أي ظرف من الظروف لا يجب عليك فك ارتباط شىء من اّخر."
+  },
+  {
+    "id": "1.4.40-004",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-004.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-004.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "Give precedence to oncoming traffic",
+      "When there are two lanes in one direction, employ the zipper feed-in method",
+      "Where there are two lanes in one direction and you are driving on the left lane, you take absolute precedence"
+    ],
+    "correctAnswers": [
+      "Give precedence to oncoming traffic",
+      "When there are two lanes in one direction, employ the zipper feed-in method"
+    ],
+    "explanation": "Warning sign: It warns you of a narrowing of the lane in your direction of travel. If two lanes narrow to one, the zip merging takes effect. This means: there is no absolute priority; The driver of the narrowing lane must be able to merge seamlessly into the traffic.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Dem Gegenverkehr Vorrang einräumen",
+      "Bei zwei Fahrstreifen für eine Richtung das Reißverschlussverfahren anwenden",
+      "Wenn Sie bei zwei Fahrstreifen für eine Richtung auf dem linken fahren, haben Sie absoluten Vorrang"
+    ],
+    "correctAnswers_de": [
+      "Dem Gegenverkehr Vorrang einräumen",
+      "Bei zwei Fahrstreifen für eine Richtung das Reißverschlussverfahren anwenden"
+    ],
+    "explanation_de": "Bei diesem Verkehrszeichen handelt es sich um ein Gefahrenzeichen: Es warnt Sie vor einer Verengung der Fahrbahn in Ihrer Fahrtrichtung. Verengen sich zwei Fahrstreifen zu einem, kommt das Reißverschluss-System zur Anwendung. Das bedeutet: Es gibt keinen absoluten Vorrang; der/die Kfz-Fahrer/-in von der sich verengenden Fahrspur muss sich nahtlos in den Verkehr einordnen können.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "تعطي الأسبقية لحركة المرور المعاكسة",
+      "استعمال طريق الاندماج عند الوصول لمسارين في اتجاه واحد",
+      "عندما تتواجد على طريق ذو مسارين في اتجاه واحد وأنت تقود في المسار الأيسر يكون لك حق الأسبقية المطلقة"
+    ],
+    "correctAnswers_ar": [
+      "تعطي الأسبقية لحركة المرور المعاكسة",
+      "استعمال طريق الاندماج عند الوصول لمسارين في اتجاه واحد"
+    ],
+    "explanation_ar": "تشيرعلامة المرور هذه إلى علامة خطر: إنها تحذرك من تضييق الطريق في اتجاه سيرك. إذا قد يضيق مساران ليصلا إلى مسار واحد ، فسيتم استخدام نظام السوستة. هذا يعني: عدم وجود أولوية مطلقة ؛ يجب أن يكون سائق خط السيرالضيق قادرًا على التماسك بسلاسة في حركة المرور."
+  },
+  {
+    "id": "1.4.40-005",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-005.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-005.png"
+    ],
+    "videoUrls": [],
+    "text": "You see this traffic sign. What must you reckon with?",
+    "options": [
+      "Oncoming traffic",
+      "Dazzle from oncoming traffic at night",
+      "Oncoming traffic taking precedence"
+    ],
+    "correctAnswers": [
+      "Oncoming traffic",
+      "Dazzle from oncoming traffic at night"
+    ],
+    "explanation": "If you see this traffic sign, you as a driver will have to expect on oncoming traffic and glare from headlights. It warns you where you would not normally expect oncoming traffic: when driving on one-way streets, along construction sites or at barriers of individual lanes on highways. For black arrows, no direction has priority.",
+    "text_de": "Sie sehen dieses Verkehrszeichen. Womit müssen Sie rechnen?",
+    "options_de": [
+      "Mit Gegenverkehr",
+      "Mit Blendung durch den Gegenverkehr bei Nacht",
+      "Mit Vorrang des Gegenverkehrs"
+    ],
+    "correctAnswers_de": [
+      "Mit Gegenverkehr",
+      "Mit Blendung durch den Gegenverkehr bei Nacht"
+    ],
+    "explanation_de": "Wenn Sie dieses Verkehrszeichen sehen, müssen Sie als Kfz-FahrerIn mit Gegenverkehr und Blendungen durch Scheinwerfer rechnen. Es warnt Sie dort, wo Sie normalerweise nicht mit Gegenverkehr rechnen würden: beim Befahren von Einbahnstraßen, entlang von Baustellen oder bei Absperrungen einzelner Fahrbahnen auf Autobahnen. Bei schwarzen Pfeilen hat keine Fahrtrichtung Vorrang.",
+    "text_ar": "أنت ترى هذه الإشارة المرورية ما الذي يجب أن تضعه في حسبانك؟",
+    "options_ar": [
+      "حركة سير معاكسة",
+      "إضاءة قوية في الليل من طرف حركة السير المعاكسة",
+      "الأسبقية لحركة المرور المعاكسة"
+    ],
+    "correctAnswers_ar": [
+      "حركة سير معاكسة",
+      "إضاءة قوية في الليل من طرف حركة السير المعاكسة"
+    ],
+    "explanation_ar": "ذا رأيت علامة المرور هذه ، فسيتعين عليك كقائد سيارة الاعتماد على حركة المرور القادمة والتوهج من المصابيح الأمامية. يحذرك من حيث قد لا تتوقع عادة حركة المرور المعاكسة: وذلك عند القيادة في الشوارع ذات الاتجاه الواحد ،أو على طول مواقع البناء أو عند حواجز الممرات الفردية على الطرق السريعة. في حالة الأسهم السوداء ، لا يوجد اتجاه له الأولوية."
+  },
+  {
+    "id": "1.4.40-006",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-006.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-006.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign require of you?",
+    "options": [
+      "Greatest alertness",
+      "Readiness to brake",
+      "Reduction in speed"
+    ],
+    "correctAnswers": [
+      "Greatest alertness",
+      "Readiness to brake",
+      "Reduction in speed"
+    ],
+    "explanation": "The sign will point you to a school, kindergarten or playground nearby. Here you have to drive with adapted speed and increased attention. Children could suddenly run onto the road without paying attention to the traffic. Always be ready to brake.",
+    "text_de": "Welches Verhalten verlangt dieses Verkehrszeichen von Ihnen?",
+    "options_de": [
+      "Höchste Aufmerksamkeit",
+      "Bremsbereitschaft",
+      "Geschwindigkeit vermindern"
+    ],
+    "correctAnswers_de": [
+      "Höchste Aufmerksamkeit",
+      "Bremsbereitschaft",
+      "Geschwindigkeit vermindern"
+    ],
+    "explanation_de": "Das Zeichen weist Sie auf eine Schule, einen Kindergarten oder einen Spielplatz in der Nähe hin. Hier müssen Sie mit angepasster Geschwindigkeit und erhöhter Aufmerksamkeit fahren. Kinder könnten unvermittelt auf die Fahrbahn laufen, ohne auf das Verkehrsgeschehen zu achten. Seien Sie stets bremsbereit.",
+    "text_ar": "ما هو التصرف الذي تتطلبه منك هذه الإشارة المرورية؟",
+    "options_ar": [
+      "درجة انتباه عالية",
+      "الاستعداد للفرملة",
+      "تخفيف السرعة"
+    ],
+    "correctAnswers_ar": [
+      "درجة انتباه عالية",
+      "الاستعداد للفرملة",
+      "تخفيف السرعة"
+    ],
+    "explanation_ar": "عندما تلفت العلامة انتباهك إلى مدرسة أو روضة أو ملعب قريب, هنا عليك أن تقود بسرعة مناسبة مع زيادة الاهتمام. فقد يركض الأطفال فجأة على الطريق دون الانتباه إلى حركة المرور, لذا كن مستعدًا دائمًا لاستخدام الفرامل."
+  },
+  {
+    "id": "1.4.40-008",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-008.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-008.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "Danger in connection with horses",
+      "That people on horseback have priority over motor vehicles",
+      "No through-traffic because of a bridle-path"
+    ],
+    "correctAnswers": [
+      "Danger in connection with horses"
+    ],
+    "explanation": "The exclamation mark indicates danger ahead. The sign with a rider shows that you have to expect horses and riders on the road.",
+    "text_de": "Worauf weist diese Kombination von Verkehrszeichen hin?",
+    "options_de": [
+      "Auf eine Gefahrstelle im Zusammenhang mit Pferden",
+      "Auf den Vorrang von Reitern vor Kraftfahrzeugen",
+      "Auf ein Durchfahrtsverbot wegen eines Reitweges"
+    ],
+    "correctAnswers_de": [
+      "Auf eine Gefahrstelle im Zusammenhang mit Pferden"
+    ],
+    "explanation_de": "Das Ausrufezeichen weist Sie auf eine Gefahrenstelle hin. Das Schild mit Reiterin/Reiter zeigt, dass Sie hier mit Pferden und ReiterInnen auf der Fahrbahn rechnen müssen.",
+    "text_ar": "إلام تشير مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "إلى موقع خطر يتعلق بالخيول",
+      "إلى أولوية مرور راكبي الخيول قبل السيارات",
+      "إلى حظر المرور بسبب وجود مسار لركوب الخيل"
+    ],
+    "correctAnswers_ar": [
+      "إلى موقع خطر يتعلق بالخيول"
+    ],
+    "explanation_ar": "تشير علامة التعجب إلى نقطة خطر. كما تُظهر اللافتة التي تحتوي على متسابقة / متسابق أنه يجب عليك توقع ظهور الخيول والفرسان على الطريق."
+  },
+  {
+    "id": "1.4.40-009",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-009.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-009.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "Danger in connection with horse and carriages",
+      "That horse and carriages have priority over motor vehicles",
+      "Horse and carriages are not allowed to pass through"
+    ],
+    "correctAnswers": [
+      "Danger in connection with horse and carriages"
+    ],
+    "explanation": "The exclamation mark stands for a general hazard warning. The exact nature of the hazard is shown by the additional sign: Here you must expect horse and cart on the road.",
+    "text_de": "Worauf weist diese Kombination von Verkehrszeichen hin?",
+    "options_de": [
+      "Auf eine Gefahrstelle im Zusammenhang mit Gespannfuhrwerken",
+      "Auf den Vorrang von Gespannfuhrwerken vor Kraftfahrzeugen",
+      "Auf ein Durchfahrtsverbot für Gespannfuhrwerke"
+    ],
+    "correctAnswers_de": [
+      "Auf eine Gefahrstelle im Zusammenhang mit Gespannfuhrwerken"
+    ],
+    "explanation_de": "Das Ausrufezeichen steht für eine allgemeine Gefahrenwarnung. Die genaue Art der Gefahr zeigt Ihnen das Zusatzzeichen: Hier müssen Sie mit Gespannfuhrwerken auf der Straße rechnen.",
+    "text_ar": "إلام تشير مجموعة إشارات المرور هذه؟",
+    "options_ar": [
+      "إلى موقع خطر بخصوص عربات تجرها الخيول",
+      "إلى أولوية سير العربات التي تجرها الخيول قبل المركبات ذات المحرك",
+      "إلى حظر مرور العربات التي تجرها الخيول"
+    ],
+    "correctAnswers_ar": [
+      "إلى موقع خطر بخصوص عربات تجرها الخيول"
+    ],
+    "explanation_ar": "تشير علامة التعجب عامة إلى تحذيرًا من المخاطر. فيتم توضيح الطبيعة الدقيقة للخطر من خلال علامة إضافية: وهنا يجب أن تتوقع عربات النقل على الطريق."
+  },
+  {
+    "id": "1.4.40-010",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-010.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-010.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate when you see this road sign?",
+    "options": [
+      "A pedestrian crossing that is hard to see",
+      "Pedestrians that might cross the road",
+      "Pedestrians who may only cross the road from the right"
+    ],
+    "correctAnswers": [
+      "A pedestrian crossing that is hard to see",
+      "Pedestrians that might cross the road"
+    ],
+    "explanation": "This is a danger sign warning you of a pedestrian crossing. The pedestrian crossing may be difficult to see. Pedestrians will use the pedestrian crossing to cross the roadway. Be especially alert.",
+    "text_de": "Womit müssen Sie bei diesem Verkehrszeichen rechnen?",
+    "options_de": [
+      "Mit einem Fußgängerüberweg, der schwer zu erkennen ist",
+      "Mit Fußgängern, die möglicherweise die Fahrbahn überqueren",
+      "Mit Fußgängern, die die Fahrbahn nur von rechts überqueren dürfen"
+    ],
+    "correctAnswers_de": [
+      "Mit einem Fußgängerüberweg, der schwer zu erkennen ist",
+      "Mit Fußgängern, die möglicherweise die Fahrbahn überqueren"
+    ],
+    "explanation_de": "Es handelt sich um ein Gefahrzeichen, welches Sie vor einem Fußgängerüberweg warnt. Möglicherweise ist der Fußgängerüberweg schwer zu erkennen. Fußgänger werden zum überqueren der Fahrbahn den Fußgängerüberweg nutzen. Seien Sie besonders aufmerksam.",
+    "text_ar": "ما الذي يجب عليك توقعه عند وجود إشارة المرور هذه؟",
+    "options_ar": [
+      "وجود ممر للمُشاة يصعب التعرف عليه",
+      "وجود مترجلين على الأقدام قد يعبرون طريق السير",
+      "وجود مترجلين على الأقدام لا يُسمح لهم بعبور طريق السير إلا من الجهة اليمنى"
+    ],
+    "correctAnswers_ar": [
+      "وجود ممر للمُشاة يصعب التعرف عليه",
+      "وجود مترجلين على الأقدام قد يعبرون طريق السير"
+    ],
+    "explanation_ar": "هذه علامة خطر تحذرك من وجود معبر للمشاة. قد يكون من الصعب رؤية معبر المشاة. سيستخدم المشاة معبر المشاة لعبور الطريق. كن يقظًا بشكل خاص."
+  },
+  {
+    "id": "1.4.40-011",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/1.4.40-011.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-10-01/1.4.40-011.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you do upon seeing this traffic sign?",
+    "options": [
+      "- drive up to the pedestrian crossing at a moderate speed",
+      "- be particularly attentive",
+      "- be ready to brake"
+    ],
+    "correctAnswers": [
+      "- drive up to the pedestrian crossing at a moderate speed",
+      "- be particularly attentive",
+      "- be ready to brake"
+    ],
+    "explanation": "This danger sign indicates that there is a pedestrian crossing in the immediate vicinity. You must watch out for pedestrians and let them cross the road. You should approach at a moderate speed, stop under certain circumstances and never overtake at the crossing.",
+    "text_de": "Wie müssen Sie sich bei diesem Verkehrszeichen verhalten?",
+    "options_de": [
+      "- mit mäßiger Geschwindigkeit an den Fußgängerüberweg heranfahren",
+      "- besonders aufmerksam sein",
+      "- bremsbereit sein"
+    ],
+    "correctAnswers_de": [
+      "- mit mäßiger Geschwindigkeit an den Fußgängerüberweg heranfahren",
+      "- besonders aufmerksam sein",
+      "- bremsbereit sein"
+    ],
+    "explanation_de": "Dieses Gefahrenschild weist darauf hin, dass hier ein Fußgängerüberweg in nächster Nähe ist. Du musst auf Fußgänger achten und diese über die Straße lassen. Man sollte mit mäßiger Geschwindigkeit heranfahren, unter Umständen anhalten und am Überweg nie überholen.",
+    "text_ar": "كيف يجب أن تتصرف عند رؤية إشارة المرور هذه؟",
+    "options_ar": [
+      "- امر عبر معبر المشاة بسرعة معتدلة",
+      "- أنتبه بشكل كبير",
+      "- أكون مستعدًا للفرملة"
+    ],
+    "correctAnswers_ar": [
+      "- امر عبر معبر المشاة بسرعة معتدلة",
+      "- أنتبه بشكل كبير",
+      "- أكون مستعدًا للفرملة"
+    ],
+    "explanation_ar": "تشير علامة الخطر هذه إلى وجود ممر للمشاة في المنطقة المجاورة مباشرة. يجب أن تنتبه للمشاة وتدعهم يعبرون الطريق. يجب عليك الاقتراب بسرعة معتدلة ، والتوقف في ظل ظروف معينة وعدم التجاوز مطلقًا عند المعبر."
+  },
+  {
+    "id": "1.4.40-012",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.4.40-012.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2024-04-01/1.4.40-012.png"
+    ],
+    "videoUrls": [],
+    "text": "What danger is indicated to you by this traffic sign?",
+    "options": [
+      "Sidewind",
+      "The risk that my vehicle may be shifted sideways",
+      "Air traffic"
+    ],
+    "correctAnswers": [
+      "Sidewind",
+      "The risk that my vehicle may be shifted sideways"
+    ],
+    "explanation": "This traffic sign warns of strong crosswinds and that your vehicle could be displaced sideways.",
+    "text_de": "Vor welcher Gefahr warnt Sie dieses Verkehrszeichen?",
+    "options_de": [
+      "Vor Seitenwind",
+      "Vor einem seitlichen Versetzen meines Fahrzeugs",
+      "Vor Flugbetrieb"
+    ],
+    "correctAnswers_de": [
+      "Vor Seitenwind",
+      "Vor einem seitlichen Versetzen meines Fahrzeugs"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen warnt vor starken Seitenwind und davor das dein Fahrzeug seitlichen versetzt werden könnte.",
+    "text_ar": "ما هو الخطر الذي تحذر منه هذه العلامة المرورية؟",
+    "options_ar": [
+      "من الرياح العرضية",
+      "من التحرك الجانبي لمركبتي",
+      "من تشغيل الطيران"
+    ],
+    "correctAnswers_ar": [
+      "من الرياح العرضية",
+      "من التحرك الجانبي لمركبتي"
+    ],
+    "explanation_ar": "تحذر علامة المرور هذه من الرياح الجانبية القوية ويمكن نقل سيارتك على الجانب."
+  },
+  {
+    "id": "1.4.40-013",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.40-013_a1.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.40-013_a1.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.40-013_a2.png",
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2025-04-01/1.4.40-013_a3.png"
+    ],
+    "videoUrls": [],
+    "text": "You are driving on a road with one lane in each direction. Which roadsign indicates that you must always give way to oncoming traffic?",
+    "options": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers": [
+      "A.",
+      "B."
+    ],
+    "explanation": "The traffic sign “road narrowed on one side from the right” means that your lane will narrow significantly. Here you have to give way to oncoming traffic.\n\nThe traffic sign “Give priority to oncoming traffic” shows with the red arrow that you must give priority to oncoming traffic.",
+    "text_de": "Sie fahren auf einer Straße mit einem Fahrstreifen für jede Richtung. Bei welchem Verkehrszeichen müssen Sie dem Gegenverkehr grundsätzlich Vorrang gewähren?",
+    "options_de": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_de": [
+      "A.",
+      "B."
+    ],
+    "explanation_de": "Das Verkehrsschild „einseitig verengte Fahrbahn von rechts“ bedeutet, dass sich deine Fahrspur deutlich verengen wird. Hier musst du dem Gegenverkehr Vorrang gewähren.\n\nDas Verkehrsschild „dem Gegenverkehr Vorrang gewähren“ zeigt durch den roten Pfeil an, dass du dem Gegenverkehr Vorrang gewähren musst.",
+    "text_ar": "أنت تقود على طريق به حارة مرورية واحدة لكل اتجاه. عند أي علامة مرورية يجب عليك بشكل مبدئي منح الأولوية للحركة المرور المعاكسة؟",
+    "options_ar": [
+      "A.",
+      "B.",
+      "C."
+    ],
+    "correctAnswers_ar": [
+      "A.",
+      "B."
+    ],
+    "explanation_ar": "إشارة المرور \"الطريق ضاقت من جهة اليمين\" تعني أن حارتك سوف تضيق بشكل ملحوظ. هنا عليك أن تفسح المجال لحركة المرور القادمة.\n\nتظهر علامة المرور \"إعطاء الأولوية لحركة المرور القادمة\" مع السهم الأحمر أنه يجب عليك إعطاء الأولوية لحركة المرور القادمة."
+  },
+  {
+    "id": "1.4.40-101",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-101.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-101.png"
+    ],
+    "videoUrls": [],
+    "text": "You pass this traffic sign while driving outside a built-up area. How far off is the hazard to be expected?",
+    "options": [
+      "Between 150 m and 250 m",
+      "Between 50 m and 150 m",
+      "Between 250 m and 350 m"
+    ],
+    "correctAnswers": [
+      "Between 150 m and 250 m"
+    ],
+    "explanation": "The sign warns of danger ahead. Expect the dangerous area outside of built-up areas at a distance of 150 - 250 m. Reduce your speed and drive with increased attention.",
+    "text_de": "Sie fahren außerorts an diesem Verkehrszeichen vorbei. In welcher Entfernung ist die Gefahrstelle zu erwarten?",
+    "options_de": [
+      "Zwischen 150 m und 250 m",
+      "Zwischen 50 m und 150 m",
+      "Zwischen 250 m und 350 m"
+    ],
+    "correctAnswers_de": [
+      "Zwischen 150 m und 250 m"
+    ],
+    "explanation_de": "Das Schild warnt vor einer Gefahrenstelle. Rechnen Sie außerhalb geschlossener Ortschaften in einer Entfernung von 150-250 m mit dem gefährlichen Bereich. Verringern Sie Ihre Geschwindigkeit und fahren Sie mit erhöhter Aufmerksamkeit heran.",
+    "text_ar": "مررت في طريقك خارج المجال الحضري بهذه الإشارة المرورية. كم تتوقع المسافة التي تبعدك عن مكان الخطر؟",
+    "options_ar": [
+      "بين 150 و250 متر",
+      "بين 50 و150 متر",
+      "بين 250 و350 متر"
+    ],
+    "correctAnswers_ar": [
+      "بين 150 و250 متر"
+    ],
+    "explanation_ar": "تحذر اللافتة من منطقة خطر. فتوقع محيط تلك المنطقة الخطرة خارج المناطق السكنية على مسافة 150-250 م.فعندها قلل من سرعتك وقم بقيادة السيارة مع زيادة الاهتمام."
+  },
+  {
+    "id": "1.4.40-103",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-103.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-103.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be prepared for when you pass these traffic signs?",
+    "options": [
+      "- this road may be used for winter sports",
+      "- there is packed snow or black ice on the roadway",
+      "- only the pavements are used for winter sports"
+    ],
+    "correctAnswers": [
+      "- this road may be used for winter sports",
+      "- there is packed snow or black ice on the roadway"
+    ],
+    "explanation": "You must be prepared for skiers and tobogganers crossing the road. This traffic sign informs you that on this road winter sports can be operated and no winter road clearance clears the snow. You need to expect increased danger of slipping due to the snow that sticks to the road.",
+    "text_de": "Worauf müssen Sie sich bei diesen Verkehrszeichen einstellen?",
+    "options_de": [
+      "- auf der Fahrbahn Wintersport betrieben wird",
+      "- auf der Fahrbahn Schnee- oder Eisglätte herrscht",
+      "- Wintersport nur auf den Gehwegen stattfindet"
+    ],
+    "correctAnswers_de": [
+      "- auf der Fahrbahn Wintersport betrieben wird",
+      "- auf der Fahrbahn Schnee- oder Eisglätte herrscht"
+    ],
+    "explanation_de": "Sie müssen sich darauf einstellen, dass Ski- und Rodelschlittenfahrer die Fahrbahn kreuzen. Dieses Verkehrszeichen informiert Sie, dass auf dieser Straße Wintersport betrieben werden darf und kein Winterdienst den Schnee räumt. Es ist mit erhöhter Rutschgefahr durch festgefahrenen Schnee zu rechnen.",
+    "text_ar": "ما الذي يجب أن تستعد له عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "- تتم ممارسة رياضة شتوية على الطريق",
+      "- وجود طبقات من الثلج والجليد على الطريق",
+      "- إمكانية ممارسة رياضة شتوية فقط على طريق المشاة"
+    ],
+    "correctAnswers_ar": [
+      "- تتم ممارسة رياضة شتوية على الطريق",
+      "- وجود طبقات من الثلج والجليد على الطريق"
+    ],
+    "explanation_ar": "يجب أن تكون مستعدًا للعب الزلاجات والمتزلجين الذين يعبرون الطريق. فإشارة المرور هذه تخبرك بأنه يمكن إقامة الرياضات الشتوية على هذا الطريق ولا توجد أية خدمة شتوية تُزيل الثلج. يجب توقع زيادة خطر الانزلاق عبر الثلوج العالقة."
+  },
+  {
+    "id": "1.4.40-105",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-105.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-105.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "Reduce your speed",
+      "Drive as far as possible over on the right-hand side",
+      "Accelerate strongly immediately after the right bend"
+    ],
+    "correctAnswers": [
+      "Reduce your speed",
+      "Drive as far as possible over on the right-hand side"
+    ],
+    "explanation": "The sign warns you of a double bend. First expect a right turn, then a left turn. You could drive onto the oncoming lane. Adjust your speed and drive far to the right to avoid collision with oncoming traffic.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Geschwindigkeit vermindern",
+      "Möglichst weit rechts fahren",
+      "Gleich nach der Rechtskurve kräftig beschleunigen"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit vermindern",
+      "Möglichst weit rechts fahren"
+    ],
+    "explanation_de": "Das Schild warnt Sie vor einer doppelten Kurve. Rechnen Sie zunächst mit einer Rechtskurve, dann einer Linkskurve. Sie könnten auf die Gegenfahrbahn geraten. Passen Sie Ihre Geschwindigkeit an und fahren Sie weit rechts, um eine Kollision mit dem Gegenverkehr zu vermeiden.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "تخفيف السرعة",
+      "قيادة السيارة على أقصى اليمين قدر المستطاع",
+      "الإسراع بعد تجاوز المُنْعَطَف على اليمين"
+    ],
+    "correctAnswers_ar": [
+      "تخفيف السرعة",
+      "قيادة السيارة على أقصى اليمين قدر المستطاع"
+    ],
+    "explanation_ar": "تحذرك اللافتة من انعطاف مزدوج , فتوقع أولاً الانعطاف يمينا ، ثم الانعطاف يسارا وبعدها قد تنتقل إلى الاتجاه المعاكس. اضبط سرعتك وقم بالسير بعيدًا إلى اليمين لتجنب الاصطدام بحركة المرور المواجهة."
+  },
+  {
+    "id": "1.4.40-106",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-106.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-106.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to expect after these traffic signs?",
+    "options": [
+      "A downhill slope 800 m in length",
+      "An uphill slope 800 m in length",
+      "The beginning of a downhill slope 800 m ahead"
+    ],
+    "correctAnswers": [
+      "A downhill slope 800 m in length"
+    ],
+    "explanation": "After this traffic sign, an incline of 10% starts. The additional sign informs about the length of the danger zone of 800 meters. The arrows to the right and left indicate that the incline starts from the sign. Without arrows it would mean that the incline begins at a distance of 800 meters.",
+    "text_de": "Was kommt nach diesen Verkehrszeichen?",
+    "options_de": [
+      "Ein Gefälle von 800 m Länge",
+      "Eine Steigung in 800 m Entfernung",
+      "Ein Gefälle in 800 m Entfernung"
+    ],
+    "correctAnswers_de": [
+      "Ein Gefälle von 800 m Länge"
+    ],
+    "explanation_de": "Nach diesem Verkehrszeichen beginnt ein Gefälle von 10 %. Das Zusatzschild informiert über die Länge der Gefahrenstrecke von 800 Metern. Die Pfeile rechts und links neben der Meter-Angabe bedeuten, dass das Gefälle ab dem Schild beginnt. Ohne Pfeile hieße es, dass das Gefälle in einer Distanz von 800 Metern beginnt.",
+    "text_ar": "ما الذي يتلو هذه الإشارة المرورية؟",
+    "options_ar": [
+      "منحدر طوله 800 متر",
+      "ارتفاع على بعد 800 متر",
+      "منحدر على بعد 800 متر"
+    ],
+    "correctAnswers_ar": [
+      "منحدر طوله 800 متر"
+    ],
+    "explanation_ar": "طبقا لعلامة المرور هذه ، يبدأ الانحدار بنسبة 10٪. وتشير اللافتة الإضافية عن طول نطاق الخطر البالغ 800 متر. تشير الأسهم يمينا ويسارا إلى جانب المقياس إلى أن المنحدر يبدأ من العلامة. بدون سهام فهذا يعني أن المنحدر يبدأ على مسافة 800 متر."
+  },
+  {
+    "id": "1.4.40-107",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-107.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-107.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "Change down gear, if necessary",
+      "Change to a higher gear in order to maintain your speed",
+      "Brake so that your speed will not increase too much on the downhill slope"
+    ],
+    "correctAnswers": [
+      "Change down gear, if necessary"
+    ],
+    "explanation": "The traffic sign informs about a strong incline of 12%. Depending on the vehicle performance, it is necessary to shift down to a lower gear, so that you do not create a traffic obstruction and a danger to others due to driving too slowly. When you accelerate while going uphill and you don't get faster, you need to gear down.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Nötigenfalls herunterschalten",
+      "Heraufschalten, um die Geschwindigkeit beizubehalten",
+      "Bremsen, damit in diesem Gefälle die Geschwindigkeit nicht zu hoch wird"
+    ],
+    "correctAnswers_de": [
+      "Nötigenfalls herunterschalten"
+    ],
+    "explanation_de": "Das Verkehrszeichen informiert über eine starke Steigung von 12 %. Je nach Fahrzeugleistung ist das Herunterschalten in einen niedrigeren Gang erforderlich, damit Sie nicht durch zu langsames Fahren ein Verkehrshindernis und eine Auffahr-Gefahr für andere bilden. Geben Sie beim Bergauffahren Gas, ohne schneller zu werden, falls die Leistung nicht ausreicht und das Auto zu stottern anfängt, dann herunterschalten und gas geben ohne die Geschwindigkeitsbegrenzung zu überschreiten.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "تخفيض درجة السرعة إذا لزم الأمر",
+      "تحويل درجة السرعة إلى الأعلى للحفاظ على السرعة",
+      "الفرملة، لكي لا تصبح السرعة عالية في هذا المنحدر"
+    ],
+    "correctAnswers_ar": [
+      "تخفيض درجة السرعة إذا لزم الأمر"
+    ],
+    "explanation_ar": "تخبرنا علامة المرور عن انحدار قوي بنسبة 12 ٪. واعتمادًا على أداء السيارة ، من الضروري الانتقال إلى ممر أقل سرعة ، حتى لا تتسبب في إعاقة حركة المرور أو تعرض الآخرين لخطر بسبب القيادة البطيئة جدًا. عند الصعود من المنحدر، قم بالضغط على محرك الوقود دون زيادة سرعة."
+  },
+  {
+    "id": "1.4.40-108",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-108.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-108.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you do when you approach this traffic sign?",
+    "options": [
+      "Reduce your speed",
+      "Increase your speed",
+      "Avoid the uneven patches by making sudden steering wheel movements"
+    ],
+    "correctAnswers": [
+      "Reduce your speed"
+    ],
+    "explanation": "The road in front of you is uneven and may have diagonal or longitudinal grooves. This sign warns against them. You cannot only get into a skid in damp and cold weather. Avoid fast steering movements.",
+    "text_de": "Was müssen Sie tun, wenn Sie sich diesem Verkehrszeichen nähern?",
+    "options_de": [
+      "Geschwindigkeit verringern",
+      "Geschwindigkeit erhöhen",
+      "Durch schnelle Lenkbewegungen den Unebenheiten ausweichen"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit verringern"
+    ],
+    "explanation_de": "Die Fahrbahn vor Ihnen ist uneben und kann Quer- oder Längsrillen aufweisen. Davor warnt Sie dieses Schild. Sie könnten nicht nur bei feuchter und kalter Witterung ins Schleudern geraten. Vermeiden Sie schnelle Lenkbewegungen.",
+    "text_ar": "ما الذي يجب عليك القيام به عند اقترابك من هذه الإشارة المرورية؟",
+    "options_ar": [
+      "تخفيف السرعة",
+      "زيادة السرعة",
+      "عن طريق تحريك المقود بسرعة يمكنك تجنب مواضع الطريق غير المستوية"
+    ],
+    "correctAnswers_ar": [
+      "تخفيف السرعة"
+    ],
+    "explanation_ar": "الطريق أمامك غير مستوي وقد يحتوي على أخاديد عرضية أو طولية. لذا تحذر هذه العلامة من ذلك. فلذلك لا تستطيع التزلج في الطقس الرطب والبارد فقط. تجنب حركات التوجيه السريعة."
+  },
+  {
+    "id": "1.4.40-109",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-109.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-109.png"
+    ],
+    "videoUrls": [],
+    "text": "What dangers can arise if this traffic sign is ignored?",
+    "options": [
+      "The vehicle could go into a skid and endanger oncoming traffic",
+      "The vehicle could suffer a broken axle or spring fracture",
+      "The load could be damaged"
+    ],
+    "correctAnswers": [
+      "The vehicle could go into a skid and endanger oncoming traffic",
+      "The vehicle could suffer a broken axle or spring fracture",
+      "The load could be damaged"
+    ],
+    "explanation": "Due to inappropriate driving there is a risk of skidding on this section of the route with endangerment of oncoming traffic. The route is uneven with possible diagonal and longitudinal grooves. This means that your tires will have lower grip. You need to throttle your speed in order to be able to steer the vehicle safely.",
+    "text_de": "Welche Gefahren können sich durch Nichtbeachten dieses Verkehrszeichens ergeben?",
+    "options_de": [
+      "Das Fahrzeug könnte schleudern und den Gegenverkehr gefährden",
+      "Das Fahrzeug könnte einen Achs- oder Federbruch erleiden",
+      "Die Ladung könnte beschädigt werden"
+    ],
+    "correctAnswers_de": [
+      "Das Fahrzeug könnte schleudern und den Gegenverkehr gefährden",
+      "Das Fahrzeug könnte einen Achs- oder Federbruch erleiden",
+      "Die Ladung könnte beschädigt werden"
+    ],
+    "explanation_de": "Durch unangemessene Fahrweise besteht auf diesem Streckenabschnitt Schleudergefahr mit Gefährdung des Gegenverkehrs. Die Fahrstrecke ist uneben mit etwaigen Quer- und Längsrillen. Das bedeutet eine geringere Haftung der Reifen. Die Geschwindigkeit ist zu drosseln, um das Fahrzeug sicher steuern zu können.",
+    "text_ar": "ما هي الأخطار التي يمكن أن تنجم عن عدم الانتباه إلى هذه الإشارة المرورية؟",
+    "options_ar": [
+      "احتمال أن تنحرف السيارة عن الطريق وتشكل خطرا على حركة السير المعاكسة",
+      "يمكن أن تتضرر السيارة",
+      "احتمال إلحاق الضرر بالحمولة"
+    ],
+    "correctAnswers_ar": [
+      "احتمال أن تنحرف السيارة عن الطريق وتشكل خطرا على حركة السير المعاكسة",
+      "يمكن أن تتضرر السيارة",
+      "احتمال إلحاق الضرر بالحمولة"
+    ],
+    "explanation_ar": "ينجم عن طريقة القيادة غير المناسبة على هذا الطريق خطر الانزلاق مع تعريض حركة المرور المعاكسة للخطر. فالطريق غير متساو مع وجود أخاديد عرضية وطولية. وهذا يعني انخفاض نسبة تحكمك في الإطارات. ولهذا يجب أن يتم ضبط السرعة, حتى تتمكن منتوجيه السيارة بأمان."
+  },
+  {
+    "id": "1.4.40-112",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-112.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-112.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign warn you of?",
+    "options": [
+      "Danger of skidding when the roadway is dirty",
+      "Danger of skidding when the roadway is wet",
+      "Drivers under the influence of alcohol"
+    ],
+    "correctAnswers": [
+      "Danger of skidding when the roadway is dirty",
+      "Danger of skidding when the roadway is wet"
+    ],
+    "explanation": "The road in front of you has an increased risk of skidding when it's wet or dirty. You should reduce your speed and not brake or steer abruptly.",
+    "text_de": "Wovor warnt dieses Verkehrszeichen?",
+    "options_de": [
+      "Vor Schleudergefahr bei verschmutzter Fahrbahn",
+      "Vor Schleudergefahr bei nasser Fahrbahn",
+      "Vor alkoholisierten Autofahrern"
+    ],
+    "correctAnswers_de": [
+      "Vor Schleudergefahr bei verschmutzter Fahrbahn",
+      "Vor Schleudergefahr bei nasser Fahrbahn"
+    ],
+    "explanation_de": "Die Fahrbahn vor Ihnen weist eine erhöhte Schleudergefahr bei Nässe und/oder Schmutz auf. Sie sollten Ihre Geschwindigkeit verringern und nicht abrupt bremsen oder lenken.",
+    "text_ar": "من ماذا تحذرك هذه الإشارة المرورية؟",
+    "options_ar": [
+      "خطر التزحلق في الطريق التي تحتوي على أوساخ",
+      "خطر التزحلق في الطريق المبللة",
+      "السائقين المستهلكين للكحول"
+    ],
+    "correctAnswers_ar": [
+      "خطر التزحلق في الطريق التي تحتوي على أوساخ",
+      "خطر التزحلق في الطريق المبللة"
+    ],
+    "explanation_ar": "الطريق أمامك يشير إلى زيادة خطر الانزلاق في الرطوبة و / أو الأوساخ. لذا يجب عليك تقليل سرعتك وعدم استخدام الفرامل أو توجيه المركبة فجأة."
+  },
+  {
+    "id": "1.4.40-114",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-114.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-114.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you do when you see this traffic sign?",
+    "options": [
+      "Reduce your speed",
+      "Refrain from overtaking",
+      "Always stop before the road narrows"
+    ],
+    "correctAnswers": [
+      "Reduce your speed",
+      "Refrain from overtaking"
+    ],
+    "explanation": "This is a warning sign and it warns drivers of an imminent narrowing of the road. You have to expect oncoming traffic and behave as follows: Reduce your speed and refrain from overtaking maneuvers. Stopping in front of the bottleneck is only required if an oncoming vehicle is already in the bottleneck. Instead of a specific priority, zip merging applies, according to which the drivers are merging into the lane.",
+    "text_de": "Wie verhalten Sie sich bei diesem Verkehrszeichen?",
+    "options_de": [
+      "Geschwindigkeit verringern",
+      "Nicht mehr überholen",
+      "Vor Erreichen der Verengung immer anhalten"
+    ],
+    "correctAnswers_de": [
+      "Geschwindigkeit verringern",
+      "Nicht mehr überholen"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen warnt Kfz-FahrerInnen als Gefahrenzeichen vor einer bevorstehenden Verengung der Fahrbahn. Sie müssen mit Gegenverkehr rechnen und sich wie folgt verhalten: Verringern Sie die Geschwindigkeit und unterlassen Sie Überholmanöver. Das Anhalten vor der Engstelle ist nur dann erforderlich, wenn sich ein entgegenkommendes Fahrzeug bereits in der Engstelle befindet. Anstelle eines Vorrangs gilt das Reißverschluss-System, nach dem sich die Kfz-FahrerInnen einordnen.",
+    "text_ar": "كيف تتصرف عند وصولك لهذه الإشارة المرورية؟",
+    "options_ar": [
+      "تخفيف السرعة",
+      "عدم التجاوز بعد الآن",
+      "التوقف دائما قبل الوصول إلى تضييق الطريق"
+    ],
+    "correctAnswers_ar": [
+      "تخفيف السرعة",
+      "عدم التجاوز بعد الآن"
+    ],
+    "explanation_ar": "تحذر علامة المرور هذه قائدي المركبات من تضييق وشيك للطريق. عليك أن تتوقع حركة المرور القادمة وأن تتصرف على النحو التالي: قلل السرعة وامتنع عن المناورات. لا يعد التوقف عند المنطقة الضيقة ضروريًا إلا إذا كانت هناك مركبة قادمة موجودة بالفعل في تلك المنطقة. بدلا من قاعدة الأولوية ،يسري هنا نظام السوستة ، والتي وفقا له يتم تصنيف قائدي المركبات ."
+  },
+  {
+    "id": "1.4.40-115",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-115.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-115.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you reckon with when you see these traffic signs?",
+    "options": [
+      "The roadway narrowing approximately 50 m ahead",
+      "The roadway narrowing for 50 m",
+      "A road widening 50 m ahead"
+    ],
+    "correctAnswers": [
+      "The roadway narrowing approximately 50 m ahead"
+    ],
+    "explanation": "Expect a narrowed lane 50 m ahead. Please drive slowly and ready for braking to the danger area to be able to react to traffic congestion.",
+    "text_de": "Womit müssen Sie bei diesen Verkehrszeichen rechnen?",
+    "options_de": [
+      "Mit einer verengten Fahrbahn in etwa 50 m Entfernung",
+      "Mit einer verengten Fahrbahn von 50 m Länge",
+      "Mit einer Ausweichstelle in 50 m Entfernung"
+    ],
+    "correctAnswers_de": [
+      "Mit einer verengten Fahrbahn in etwa 50 m Entfernung"
+    ],
+    "explanation_de": "Rechnen Sie mit einer verengten Fahrbahn 50 m voraus. Fahren Sie bitte langsam und bremsbereit an den Gefahrenbereich heran, um auf Verkehrsstockungen reagieren zu können.",
+    "text_ar": "ماذا يجب أن تضع في حسبانك عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "تضييق الطريق على بعد 50 متر",
+      "طريق ضيق طوله 50 متر",
+      "تغيير مسار على بعد 50 متر"
+    ],
+    "correctAnswers_ar": [
+      "تضييق الطريق على بعد 50 متر"
+    ],
+    "explanation_ar": "توقع 50 مترًا قبل دخولك الممر الضيق. ومنها يجب القيادة ببطء والاستعداد للفرامل في منطقة الخطر لتكون قادرًا على ردة الفعل عند الازدحام المروري."
+  },
+  {
+    "id": "1.4.40-116",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-116.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-116.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you reckon with when you see this traffic sign?",
+    "options": [
+      "Traffic from road construction vehicles",
+      "Men at work on the roadway",
+      "Construction materials on the roadway"
+    ],
+    "correctAnswers": [
+      "Traffic from road construction vehicles",
+      "Men at work on the roadway",
+      "Construction materials on the roadway"
+    ],
+    "explanation": "When there's a construction site it is to be expected that construction site vehicles and workers can come very close to flowing traffic. Also building materials and tools could be on the road. Even if the construction site is not operated at the moment, a soiled road is to be expected. There is a risk of slipping and skidding.",
+    "text_de": "Womit müssen Sie bei diesem Verkehrszeichen rechnen?",
+    "options_de": [
+      "Mit Verkehr von Baustellenfahrzeugen",
+      "Mit Arbeitern auf der Fahrbahn",
+      "Mit Baumaterial auf der Fahrbahn"
+    ],
+    "correctAnswers_de": [
+      "Mit Verkehr von Baustellenfahrzeugen",
+      "Mit Arbeitern auf der Fahrbahn",
+      "Mit Baumaterial auf der Fahrbahn"
+    ],
+    "explanation_de": "Im Bereich von Baustellen ist damit zu rechnen, dass Baustellenfahrzeuge und Arbeiter dem fließenden Verkehr sehr nahe kommen können. Baumaterialien und Werkzeuge könnten auf der Fahrbahn liegen. Auch wenn die Baustelle ruht, ist mit einer verschmutzten Fahrbahn zu rechnen. Es besteht Rutsch-und-Schleudergefahr.",
+    "text_ar": "ما الذي يجب عليك توقعه عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "حركة مرور لمركبات خاصة بمواقع البناء",
+      "وجود عُمال على الطريق",
+      "وجود مواد بناء على الطريق"
+    ],
+    "correctAnswers_ar": [
+      "حركة مرور لمركبات خاصة بمواقع البناء",
+      "وجود عُمال على الطريق",
+      "وجود مواد بناء على الطريق"
+    ],
+    "explanation_ar": "في مجال مواقع البناء ، من المتوقع أن تكون مركبات عمال البناء والعمال قريبة جدًا من حركة المرور المتدفقة. كما يمكن أن توجد بعض مواد وأدوات البناء على الطريق. حتى ولو خلت موقع البناء من العمل ، فمن المتوقع أن يكون الطريق متسخ وينتج عنه خطر الانزلاق."
+  },
+  {
+    "id": "1.4.40-118",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-118.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-118.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you reckon with when you see this traffic sign?",
+    "options": [
+      "Traffic congestion",
+      "The vehicles driving in front may suddenly brake",
+      "The roadway widens into three lanes"
+    ],
+    "correctAnswers": [
+      "Traffic congestion",
+      "The vehicles driving in front may suddenly brake"
+    ],
+    "explanation": "This traffic sign warns against congestion on this section. Adjust your speed and the safety distance to the vehicle ahead according to the dangerous situation. The vehicle in front of you could suddenly brake. Also keep an eye on the traffic flow in front of the vehicle in front of you. You may drive a little offset within the lane.",
+    "text_de": "Womit müssen Sie bei diesem Verkehrszeichen rechnen?",
+    "options_de": [
+      "Mit einem Stau",
+      "Mit plötzlichem Bremsen der Vorausfahrenden",
+      "Mit Erweiterung der Fahrbahn auf drei Fahrstreifen"
+    ],
+    "correctAnswers_de": [
+      "Mit einem Stau",
+      "Mit plötzlichem Bremsen der Vorausfahrenden"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen warnt vor Staubildung auf diesem Streckenabschnitt. Passen Sie Ihre Geschwindigkeit und den Sicherheitsabstand zum vorausfahrenden Fahrzeug der Gefahrensituation an. Der Vorausfahrende könnte plötzlich bremsen. Behalten Sie auch den Verkehrsfluss vor dem vorausfahrenden Fahrzeug im Blick. Fahren Sie eventuell innerhalb der Fahrspur etwas versetzt.",
+    "text_ar": "ماذا يجب أن تضع في حسبانك عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "ازدحام مروري",
+      "فرملة مفاجئة من السائقين السابقين",
+      "توسع الطريق على شكل ثلاث مسارات"
+    ],
+    "correctAnswers_ar": [
+      "ازدحام مروري",
+      "فرملة مفاجئة من السائقين السابقين"
+    ],
+    "explanation_ar": "علامة المرور هذه تحذر من الازدحام في هذة المنطقة. اضبط سرعتك ومسافة الأمان بنك وبين السيارة أمامك قبل حدوث الخطر. يمكن لقائد سيارة أمامك استخدام الفرامل فجأة. راقب أيضًا حركة مرور السيارة التي أمامك.وقد يتم تعويضك قليلاً داخل الممر."
+  },
+  {
+    "id": "1.4.40-121",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-121.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-121.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "Traffic lights",
+      "A customs post",
+      "A level crossing with flashing red light"
+    ],
+    "correctAnswers": [
+      "Traffic lights"
+    ],
+    "explanation": "Please pay attention to a badly recognizable light indicator like a traffic light. In the further course of the road a danger spot like an intersection or a construction site area might possibly follow.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf eine Ampel",
+      "Auf eine Zollstelle",
+      "Auf einen Bahnübergang mit rotem Blinklicht"
+    ],
+    "correctAnswers_de": [
+      "Auf eine Ampel"
+    ],
+    "explanation_de": "Achten Sie hier bitte auf ein schlecht erkennbares Lichtkennzeichen wie eine Ampel. Möglicherweise folgt im weiteren Straßenverlauf eine Gefahrenstelle wie eine Kreuzung oder ein Baustellenbereich.",
+    "text_ar": "إلى ماذا تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "إلى عمود الإشارات الضوئية",
+      "إلى مركز الجمارك",
+      "إلى مزلقان يحتوي على ضوء تحذير أحمر"
+    ],
+    "correctAnswers_ar": [
+      "إلى عمود الإشارات الضوئية"
+    ],
+    "explanation_ar": "يرجى الانتباه إلى مؤشر ضوئي يمكن التعرف عليه بصعوبة مثل إشارة المرور. ربما يتبعه في مسار آخر من الطريق منطقة خطر مثل تقاطع أو منطقة موقع بناء."
+  },
+  {
+    "id": "1.4.40-127",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-127.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-127.png"
+    ],
+    "videoUrls": [],
+    "text": "What do these traffic signs indicate?",
+    "options": [
+      "A level crossing on the road turning right",
+      "The direction from which a train could come",
+      "A diversion avoiding the level crossing"
+    ],
+    "correctAnswers": [
+      "A level crossing on the road turning right"
+    ],
+    "explanation": "Pay attention to an unguarded level crossing, if you drive to the right at this point or turn. If you continue straight ahead, this sign has no meaning for you.",
+    "text_de": "Worauf weisen diese Verkehrszeichen hin?",
+    "options_de": [
+      "Auf einen Bahnübergang in der nach rechts führenden Straße",
+      "Auf die Richtung, aus der ein Zug kommen kann",
+      "Auf eine Umleitung, die den Bahnübergang umgeht"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Bahnübergang in der nach rechts führenden Straße"
+    ],
+    "explanation_de": "Achten Sie auf einen unbeschrankten Bahnübergang, wenn Sie an dieser Stelle nach rechts fahren beziehungsweise abbiegen. Wenn Sie geradeaus weiterfahren, hat dieses Zeichen für Sie keine Bedeutung.",
+    "text_ar": "إلى ماذا تشير هذه الإشارات المرورية؟",
+    "options_ar": [
+      "إلى مزلقان في الشارع الذي يؤدي إلى اليمين",
+      "إلى الاتجاه الذي يمكن أن يقبل منه القطار",
+      "إلى طريق انحراف على المزلقان"
+    ],
+    "correctAnswers_ar": [
+      "إلى مزلقان في الشارع الذي يؤدي إلى اليمين"
+    ],
+    "explanation_ar": "انتبه إلى نقطة عبور(مزلقان) غير مقيدة ، إذا كنت تقود عند هذه النقطة إلى اليمين أو تريد أن تنعطف. ولكن إذا أردت القيادة للأمام مباشرة ، فليس لهذه العلامة أهمية بالنسبة لك."
+  },
+  {
+    "id": "1.4.40-130",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-130.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-130.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "A level crossing approximately 160 m ahead",
+      "A level crossing approximately 80 m ahead",
+      "A level crossing approximately 240 m ahead"
+    ],
+    "correctAnswers": [
+      "A level crossing approximately 160 m ahead"
+    ],
+    "explanation": "The sign that warns you of a level crossing ahead informs you about a level crossing that is 160 meters away. Approach the danger zone cautiously and ready to brake in case a train crosses your path.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf einen Bahnübergang in etwa 160 m Entfernung",
+      "Auf einen Bahnübergang in etwa 80 m Entfernung",
+      "Auf einen Bahnübergang in etwa 240 m Entfernung"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Bahnübergang in etwa 160 m Entfernung"
+    ],
+    "explanation_de": "Die zweistreifige Bake warnt Sie vor einem Bahnübergang in 160 m Entfernung. Nähern Sie sich dem Gefahrenbereich umsichtig und bremsbereit, für den Fall, dass ein Zug Ihren Weg kreuzt.",
+    "text_ar": "إلى ماذا تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "وجود مزلقان على بعد 160 متر",
+      "وجود مزلقان على بعد 80 متر",
+      "وجود مزلقان على بعد 240 متر"
+    ],
+    "correctAnswers_ar": [
+      "وجود مزلقان على بعد 160 متر"
+    ],
+    "explanation_ar": "تحذرك المنارة ذات الحارتين على بعد 160 متر من المزلقان أن تقترب من منطقة الخطر بحكمة وأن تكون مستعدا لاستخدام الفرامل في حالة عبور القطار لمسارك."
+  },
+  {
+    "id": "1.4.40-131",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-131.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-131.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "A level crossing approximately 80 m ahead",
+      "A level crossing approximately 160 m ahead",
+      "A level crossing approximately 240 m ahead"
+    ],
+    "correctAnswers": [
+      "A level crossing approximately 80 m ahead"
+    ],
+    "explanation": "The traffic sign is a distance beacon. This traffic sign is always placed on both sides of the road. It belongs to the group of danger signs.\nThe traffic sign shown is a one-lane distance beacon. The single red stripe means that there is a level crossing 80 meters away.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf einen Bahnübergang in etwa 80 m Entfernung",
+      "Auf einen Bahnübergang in etwa 160 m Entfernung",
+      "Auf einen Bahnübergang in etwa 240 m Entfernung"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Bahnübergang in etwa 80 m Entfernung"
+    ],
+    "explanation_de": "Das Verkehrszeichen ist eine Entfernungsbake. Dieses Verkehrszeichen wird immer auf beiden Seiten der Straße angebracht. Es gehört zu der Gruppe der Gefahrenzeichen.\nDas abgebildete Verkehrszeichen ist eine einstreifige Entfernungsbake. Der einzelne Rote Streifen bedeutet, dass sich in 80 Meter Distanz ein Bahnübergang befindet.",
+    "text_ar": "إلى ماذا تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "وجود مزلقان على بعد 80 متر",
+      "وجود مزلقان على بعد 160 متر",
+      "وجود مزلقان على بعد 240 متر"
+    ],
+    "correctAnswers_ar": [
+      "وجود مزلقان على بعد 80 متر"
+    ],
+    "explanation_ar": "إشارة المرور هي منارة مسافة. يتم وضع علامة المرور هذه دائمًا على جانبي الطريق. إنه ينتمي إلى مجموعة علامات الخطر.\nإشارة المرور المعروضة عبارة عن منارة للمسافة ذات حارة واحدة. الشريط الأحمر المفرد يعني أن هناك تقاطعًا مستويًا على بعد 80 مترًا."
+  },
+  {
+    "id": "1.4.40-132",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-132.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-132.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "- at a distance of approximately 240 m",
+      "- at a distance of approximately 80 m",
+      "- at a distance of approximately 160 m"
+    ],
+    "correctAnswers": [
+      "- at a distance of approximately 240 m"
+    ],
+    "explanation": "About 240 meters in front of you there is a railroad crossing. The level crossing ahead marker warns from this danger. Each line represents a distance of 80 m.",
+    "text_de": "Worauf weist diese Verkehrszeichenkombination hin?",
+    "options_de": [
+      "- in etwa 240 m Entfernung",
+      "- in etwa 80 m Entfernung",
+      "- in etwa 160 m Entfernung"
+    ],
+    "correctAnswers_de": [
+      "- in etwa 240 m Entfernung"
+    ],
+    "explanation_de": "Etwa 240 m vor Ihnen befindet sich ein Bahnübergang. Vor dieser Gefahrenstelle warnt die dreistreifige Bake. Jeder Streifen steht dabei für eine Entfernung von 80 m.",
+    "text_ar": "إلام تشير مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "- على بعد 240 متر تقريباً",
+      "- على بعد 80 متر تقريباً",
+      "- على بعد 160 متر تقريباً"
+    ],
+    "correctAnswers_ar": [
+      "- على بعد 240 متر تقريباً"
+    ],
+    "explanation_ar": "على بعد حوالي 240 متر أمامك هناك معبر للسكك الحديدية(مزلقان). ثمة منارة ذات ثلاثة حارات تحذر من منطقة الخطر هذه. وتمثلكل حارة مسافة 80 م."
+  },
+  {
+    "id": "1.4.40-133",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-133.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-133.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "Icy conditions",
+      "Snowy conditions",
+      "Avalanches"
+    ],
+    "correctAnswers": [
+      "Icy conditions",
+      "Snowy conditions"
+    ],
+    "explanation": "Pay attention to sudden snow or ice in this area. Individual road sections can be unexpectedly slippery. Adjust your speed to the prevailing weather conditions.",
+    "text_de": "Worauf weist diese Verkehrszeichenkombination hin?",
+    "options_de": [
+      "Eisglätte",
+      "Schneeglätte",
+      "Lawinen"
+    ],
+    "correctAnswers_de": [
+      "Eisglätte",
+      "Schneeglätte"
+    ],
+    "explanation_de": "Achten Sie in diesem Bereich auf plötzlich auftretende Schnee- oder Eisglätte. Einzelne Straßenabschnitte können unerwartet glatt sein. Passen Sie Ihre Geschwindigkeit den herrschenden Witterungsverhältnissen an.",
+    "text_ar": "إلام تشير مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "طريق زلق مغطى بالجليد",
+      "طريق زلق مغطى بالثلوج",
+      "الانهيارات الثلجية"
+    ],
+    "correctAnswers_ar": [
+      "طريق زلق مغطى بالجليد",
+      "طريق زلق مغطى بالثلوج"
+    ],
+    "explanation_ar": "انتبه إلى الثلج أو الصقيع المفاجئ في هذه المنطقة. يمكن أن تصبح بعض الطرق الفردية زلقة بشكل غير متوقع. لذا اضبط سرعتك طبقا للظروف المناخية السائدة."
+  },
+  {
+    "id": "1.4.40-134",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-134.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-134.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate with this road sign combination?",
+    "options": [
+      "A dirt covered roadway",
+      "Farm livestock on the roadway",
+      "Wild animals crossing"
+    ],
+    "correctAnswers": [
+      "A dirt covered roadway",
+      "Farm livestock on the roadway"
+    ],
+    "explanation": "This combination of traffic signs indicates cattle drive, as the animals are polluting the road when passing it. For wild animals crossing there's another traffic sign.",
+    "text_de": "Womit müssen Sie bei dieser Verkehrszeichenkombination rechnen?",
+    "options_de": [
+      "Mit stark verschmutzter Fahrbahn",
+      "Mit Weidetieren auf der Fahrbahn",
+      "Mit Wildwechsel"
+    ],
+    "correctAnswers_de": [
+      "Mit stark verschmutzter Fahrbahn",
+      "Mit Weidetieren auf der Fahrbahn"
+    ],
+    "explanation_de": "Die Verkehrszeichenkombination weist auf Viehtrieb hin, da die Tiere beim Passieren der Straße die Fahrbahn sehr verschmutzen. Für den Wildwechsel ist ein anderes Verkehrszeichen zuständig.",
+    "text_ar": "ما الذي يجب عليك توقعه عند رؤية مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "طريق متسخ جداً",
+      "حيوانات مراعي على الطريق",
+      "عبور الحيوانات البرية للطريق"
+    ],
+    "correctAnswers_ar": [
+      "طريق متسخ جداً",
+      "حيوانات مراعي على الطريق"
+    ],
+    "explanation_ar": "تشير مجموعة إشارات المرور إلى حملة المواشي ، حيث تلوث الحيوانات الطريق عند المرور عليه. وثمة إشارة مرور أخرى مسئولة عن عبور الحيوانات البرية للطريق."
+  },
+  {
+    "id": "1.4.40-135",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-135.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-135.png"
+    ],
+    "videoUrls": [],
+    "text": "What do you have to be aware of when you see this traffic sign combination?",
+    "options": [
+      "A rail crossing at a distance of 240 m",
+      "No overtaking of vehicles permitted",
+      "A rail crossing at a distance of 120 m"
+    ],
+    "correctAnswers": [
+      "A rail crossing at a distance of 240 m",
+      "No overtaking of vehicles permitted"
+    ],
+    "explanation": "The traffic signs warn you of a railroad crossing 240 meters away. From the three-lined level crossing ahead marker to the danger zone including the intersection overtaking other motor vehicles is prohibited. An overtaking maneuver in this area could endanger you and other road users.",
+    "text_de": "Was müssen Sie bei dieser Verkehrszeichenkombination beachten?",
+    "options_de": [
+      "Einen Bahnübergang in 240 m Entfernung",
+      "Kraftfahrzeuge dürfen nicht überholt werden",
+      "Einen Bahnübergang in 120 m Entfernung"
+    ],
+    "correctAnswers_de": [
+      "Einen Bahnübergang in 240 m Entfernung",
+      "Kraftfahrzeuge dürfen nicht überholt werden"
+    ],
+    "explanation_de": "Die Verkehrszeichen warnen Sie vor einem Bahnübergang in 240 m Entfernung. Von der dreistreifigen Bake bis zur Gefahrenstelle einschließlich Kreuzung ist das Überholen anderer Kraftfahrzeuge verboten. Ein Überholmanöver in diesem Bereich könnte Sie und andere VerkehrsteilnehmerInnen gefährden.",
+    "text_ar": "ماذا يجب عليك أن تراعي عند رؤية مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "معبر سكك حديدية على بعد 240 متر تقريباً",
+      "لا يُسمح بتجاوز السيارات",
+      "معبر سكك حديدية على بعد 120 متر"
+    ],
+    "correctAnswers_ar": [
+      "معبر سكك حديدية على بعد 240 متر تقريباً",
+      "لا يُسمح بتجاوز السيارات"
+    ],
+    "explanation_ar": "علامات المرور تحذرك على بعد 240 متر قبل مزلقان السكة الحديد. حيث يحظر تجاوز السيارات الأخرى بداية من المنارة ذات الثلاث حارات وصولا إلى منطقة الخطر بما في ذلك تقاطع طريق. قد تؤدي مناورة التجاوز في هذة المنطقة إلى تعريضك أنت ومستخدمي الطريق الآخرين للخطر."
+  },
+  {
+    "id": "1.4.40-136",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-136.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-136.png"
+    ],
+    "videoUrls": [],
+    "text": "What awaits you with this traffic sign combination?",
+    "options": [
+      "A work site, commencing at a distance of approximately 100 m",
+      "A work site, ending at a distance of approximately 100 m",
+      "A work site that is approximately 100 m in length"
+    ],
+    "correctAnswers": [
+      "A work site, commencing at a distance of approximately 100 m"
+    ],
+    "explanation": "The traffic sign warns you of a construction site in a distance of 100 meters. Pay close attention to the danger zone and be ready to brake in case of traffic congestion.",
+    "text_de": "Was erwartet Sie bei dieser Verkehrszeichenkombination?",
+    "options_de": [
+      "Eine Arbeitsstelle, die in etwa 100 m Entfernung beginnt",
+      "Eine Arbeitsstelle, die nach etwa 100 m endet",
+      "Eine Arbeitsstelle, die eine Länge von etwa 100 m hat"
+    ],
+    "correctAnswers_de": [
+      "Eine Arbeitsstelle, die in etwa 100 m Entfernung beginnt"
+    ],
+    "explanation_de": "Das Verkehrszeichen warnt Sie vor einem Baustellenbereich 100 m voraus. Fahren Sie mit erhöhter Aufmerksamkeit auf die Gefahrenstelle zu und seien Sie für den Fall einer Verkehrsstockung bremsbereit.",
+    "text_ar": "ماذا ينتظرك في حالة وجود هذه التشكيلة من علامات المرور؟",
+    "options_ar": [
+      "ورشة أشغال تبدأ على بعد 100 متر تقريبا",
+      "ورشة أشغال تنتهي بعد مسافة 100 متر تقريبا",
+      "ورشة أشغال طولها 100 متر تقريبا"
+    ],
+    "correctAnswers_ar": [
+      "ورشة أشغال تبدأ على بعد 100 متر تقريبا"
+    ],
+    "explanation_ar": "تحذرك علامة المرور من مساحة موقع البناء قبلها بمسافة 100 متر. انتبه جيدًا لمنطقة الخطر أثناء القيادة, وكن مستعدًا لاستخدام الفرامل في حالة الازدحام المروري."
+  },
+  {
+    "id": "1.4.40-137",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-137.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-137.png"
+    ],
+    "videoUrls": [],
+    "text": "You pass by this traffic sign combination at an outside temperature of +3 °C. What should you do?",
+    "options": [
+      "I reduce my speed",
+      "I continue driving as before, because there is nothing to indicate slippery ice",
+      "I immediately reduce the distance between me and the vehicle in front"
+    ],
+    "correctAnswers": [
+      "I reduce my speed"
+    ],
+    "explanation": "The combination of these traffic signs warns of sudden ice formation on this section. This often happens on bridges. Snow and ice extend the braking distance. Therefore, reduce the speed and increase the distance to the vehicle in front of you.",
+    "text_de": "Sie passieren diese Verkehrszeichenkombination bei einer Außentemperatur von +3 °C. Wie verhalten Sie sich?",
+    "options_de": [
+      "Ich verringere die Geschwindigkeit",
+      "Ich fahre unvermindert weiter, da keine Eisglätte zu erwarten ist",
+      "Ich verringere sofort den Abstand zum Vorausfahrenden"
+    ],
+    "correctAnswers_de": [
+      "Ich verringere die Geschwindigkeit"
+    ],
+    "explanation_de": "Die Kombination dieser Verkehrszeichen warnt vor plötzlicher Glatteisbildung auf diesem Streckenabschnitt. Dies ist häufig bei Brückenabschnitten der Fall. Schnee- und Eisglätte verlängern den Bremsweg. Drosseln Sie daher die Geschwindigkeit und vergrößern Sie den Abstand zum vorausfahrenden Fahrzeug.",
+    "text_ar": "تمر بهذه المجموعة من الإشارات المرورية عند درجة حرارة خارجية مقدارها + 3 درجات مئوية. كيف تتصرف؟",
+    "options_ar": [
+      "أخفض السرعة",
+      "أتابع القيادة دون تخفيض السرعة، لأنه ليس من المتوقع نشوء جليد على الطريق",
+      "أقلل المسافة التي تفصلني عن المركبة التي تسير أمامي فوراً"
+    ],
+    "correctAnswers_ar": [
+      "أخفض السرعة"
+    ],
+    "explanation_ar": "تحذر مجموعة علامات المرور هذة من تكوين الجليد الأسود المفاجئ على امتداد هذا الطريق. هذا هو الحال في كثير من الأحيان لمنطقة الجسر وتتسبب الثلوج والجليد في إطالة مسافة الكبح. لذلك يجب تقليل السرعة وترك مسافة أمان كافية بينك وبين السيارة التي الأمام."
+  },
+  {
+    "id": "1.4.40-138",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-138.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-138.png"
+    ],
+    "videoUrls": [],
+    "text": "What should you avoid when you see this danger sign?",
+    "options": [
+      "Accelerating heavily",
+      "Sudden steering manoeuvres",
+      "Driving close to the vehicle in front"
+    ],
+    "correctAnswers": [
+      "Accelerating heavily",
+      "Sudden steering manoeuvres",
+      "Driving close to the vehicle in front"
+    ],
+    "explanation": "The combination of these traffic signs warns of loose chippings or gravel on this section of the route. Stones and chippings can be whirled up. Therefore, avoid strong acceleration and heavy steering movements. Keep a safe distance from the vehicle in front of you.",
+    "text_de": "Was sollten Sie bei einer so gekennzeichneten Gefahrenstelle vermeiden?",
+    "options_de": [
+      "Starkes Beschleunigen",
+      "Plötzliche Lenkbewegungen",
+      "Geringen Abstand zum vorausfahrenden Fahrzeug"
+    ],
+    "correctAnswers_de": [
+      "Starkes Beschleunigen",
+      "Plötzliche Lenkbewegungen",
+      "Geringen Abstand zum vorausfahrenden Fahrzeug"
+    ],
+    "explanation_de": "Die Kombination dieser Verkehrszeichen warnt vor losem Splitt oder Schotter auf diesem Streckenabschnitt. Steine und Splitt können aufgewirbelt werden. Vermeiden Sie daher starkes Beschleunigen und heftige Lenkbewegungen. Halten Sie einen angemessenen Sicherheitsabstand zum vorausfahrenden Fahrzeug ein.",
+    "text_ar": "ما الذي يجب عليك تجنبه في منطقة خطر مشار إليها هكذا؟",
+    "options_ar": [
+      "الإسراع الشديد",
+      "حركات توجيهية مفاجئة",
+      "مسافة صغيرة بينك وبين المركبة التي تسير أمامك"
+    ],
+    "correctAnswers_ar": [
+      "الإسراع الشديد",
+      "حركات توجيهية مفاجئة",
+      "مسافة صغيرة بينك وبين المركبة التي تسير أمامك"
+    ],
+    "explanation_ar": "تحذر مجموعة علامات المرورهذة من تشققات واسعة أو حصى على هذا امتداد هذا الطريق. تلك الحجارة والحصى يمكن أن تتحرك. لذلك تجنب السرعةوحركات الإنعطاف القوية.وحافظ على مسافة أمان كافية بينك وبين السيارة التي الأمام."
+  },
+  {
+    "id": "1.4.40-139",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-139.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-139.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "A moveable bridge",
+      "A ferry",
+      "Drainage works"
+    ],
+    "correctAnswers": [
+      "A moveable bridge"
+    ],
+    "explanation": "In this combination, the traffic signs warn you of a moving bridge. Watch out for passing ships, for which the bridge can be tilted up or moved.",
+    "text_de": "Worauf weist diese Verkehrszeichenkombination hin?",
+    "options_de": [
+      "Auf eine bewegliche Brücke",
+      "Auf eine Fähre",
+      "Auf Kanalarbeiten"
+    ],
+    "correctAnswers_de": [
+      "Auf eine bewegliche Brücke"
+    ],
+    "explanation_de": "In dieser Kombination warnen die Verkehrszeichen Sie vor einer beweglichen Brücke. Achten Sie auf durchfahrende Schiffe, für welche die Brücke hochgeklappt oder verschoben werden kann.",
+    "text_ar": "إلام تشير مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "إلى جسر متحرك",
+      "إلى عَبَارة",
+      "إلى أعمال قنوات المصارف"
+    ],
+    "correctAnswers_ar": [
+      "إلى جسر متحرك"
+    ],
+    "explanation_ar": "في هذه المجموعة ، تحذرك إشارات المرور من جسر متحرك. فاحترس من السفن العابرة التي يمكن من أجلها طي الجسر أو تحريكه."
+  },
+  {
+    "id": "1.4.40-140",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-140.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-140.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be aware of when you see this traffic sign combination?",
+    "options": [
+      "The road leads to the bank of a waterway",
+      "There is a risk of confusing the water surface and roadway in darkness or in poor visibility",
+      "An entrance exit point must be kept clear for amphibian vehicles"
+    ],
+    "correctAnswers": [
+      "The road leads to the bank of a waterway",
+      "There is a risk of confusing the water surface and roadway in darkness or in poor visibility"
+    ],
+    "explanation": "The combination of these traffic signs informs the car driver that the road leads to a shore. In poor visibility conditions such as fog or darkness, the water surface can be confused with a roadway.",
+    "text_de": "Was haben Sie bei dieser Verkehrszeichenkombination zu beachten?",
+    "options_de": [
+      "Die Straße führt auf ein Ufer zu",
+      "Bei Dunkelheit oder schlechter Sicht kann Verwechslungsgefahr zwischen Wasseroberfläche und Fahrbahn bestehen",
+      "Die Ein- und Ausfahrstelle für schwimmfähige Fahrzeuge ist frei zu halten"
+    ],
+    "correctAnswers_de": [
+      "Die Straße führt auf ein Ufer zu",
+      "Bei Dunkelheit oder schlechter Sicht kann Verwechslungsgefahr zwischen Wasseroberfläche und Fahrbahn bestehen"
+    ],
+    "explanation_de": "Die Kombination dieser Verkehrszeichen informiert den/die Kfz-FahrerIn, dass die Straße auf ein Ufer zuführt. Bei schlechten Sichtverhältnissen wie Nebel oder Dunkelheit kann die Wasseroberfläche mit einer Fahrbahn verwechselt werden.",
+    "text_ar": "ماذا يجب عليك أن تراعي عند رؤية مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "الطريق يؤدي إلى شاطىء",
+      "يمكن أن ينشأ عند الظلام أو الرؤية السيئة خطر الخلط ما بين سطح الماء والطريق",
+      "يجب المحافظة على مكان دخول المركبات العائمة وخروجها خاليا"
+    ],
+    "correctAnswers_ar": [
+      "الطريق يؤدي إلى شاطىء",
+      "يمكن أن ينشأ عند الظلام أو الرؤية السيئة خطر الخلط ما بين سطح الماء والطريق"
+    ],
+    "explanation_ar": "تُخبر مجموعة علامات المرور هذه قائد السيارة بأن الطريق يؤدي إلى شاطئ. في ظروف ضعف الرؤية بسبب الضباب أو الظلام ، يمكن أن يختلط سطح الماء مع الطري."
+  },
+  {
+    "id": "1.4.40-141",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-141.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-141.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be aware of when you see this traffic sign combination?",
+    "options": [
+      "Avoid stopping and parking",
+      "Stones may be lying on the roadway",
+      "Vehicles in front may break suddenly"
+    ],
+    "correctAnswers": [
+      "Avoid stopping and parking",
+      "Stones may be lying on the roadway",
+      "Vehicles in front may break suddenly"
+    ],
+    "explanation": "The combination of these traffic signs warns of falling or fallen rocks, meaning stones may fall on the road or are already on the road. It is to be expected that vehicles driving ahead will brake suddenly to avoid falling rocks. In your own interest, you should not stop or park in these areas.",
+    "text_de": "Was haben Sie bei dieser Verkehrszeichenkombination zu beachten?",
+    "options_de": [
+      "Halten und Parken vermeiden",
+      "Steine könnten auf der Fahrbahn liegen",
+      "Vorausfahrende Fahrzeuge könnten plötzlich abbremsen"
+    ],
+    "correctAnswers_de": [
+      "Halten und Parken vermeiden",
+      "Steine könnten auf der Fahrbahn liegen",
+      "Vorausfahrende Fahrzeuge könnten plötzlich abbremsen"
+    ],
+    "explanation_de": "Die Kombination dieser Verkehrszeichen warnt vor Steinschlag, d.h. Steine können auf die Fahrbahn herabfallen oder liegen bereits auf der Fahrbahn. Es ist damit zu rechnen, dass vorausfahrende Fahrzeuge plötzlich abbremsen, um Steinschlag auszuweichen. Sie sollten im eigenen Interesse in diesen Bereichen nicht halten oder parken.",
+    "text_ar": "ماذا يجب عليك أن تراعي عند رؤية مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "تجنب التوقف والركن",
+      "يمكن أن توجد حجارة على الطريق",
+      "يمكن أن تخفض المركبات أمامي سرعتها فجأة"
+    ],
+    "correctAnswers_ar": [
+      "تجنب التوقف والركن",
+      "يمكن أن توجد حجارة على الطريق",
+      "يمكن أن تخفض المركبات أمامي سرعتها فجأة"
+    ],
+    "explanation_ar": "تحذر مجموعة علامات المرورهذة من الصخور ، أي أنه قد تسقط الأحجار على الطريق أو قد تكون بالفعل على الطريق. من المتوقع أن المركبات الأمامية تستخدم الفرامل فجأة لتجنب سقوط الصخور، لذا يجب ألا تتوقف أو تركن المركبةفي هذه المناطق."
+  },
+  {
+    "id": "1.4.40-142",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-142.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-142.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "A rail crossing",
+      "A rail underpass",
+      "A train station"
+    ],
+    "correctAnswers": [
+      "A rail crossing"
+    ],
+    "explanation": "This traffic sign indicates that you will shortly be crossing a railroad crossing. A train station or underpass does not have to be present.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf einen Bahnübergang",
+      "Auf eine Bahnunterführung",
+      "Auf einen Bahnhof"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Bahnübergang"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen weist Sie darauf hin, dass Sie in Kürze einen Bahnübergang kreuzen werden. Ein Bahnhof oder eine Unterführung muss dabei nicht zwingend vorhanden sein.",
+    "text_ar": "إلام تشير هذه الإشارة المرورية؟",
+    "options_ar": [
+      "إلى معبر سكك حديدية",
+      "إلى نفق سكك حديدية",
+      "إلى محطة قطارات"
+    ],
+    "correctAnswers_ar": [
+      "إلى معبر سكك حديدية"
+    ],
+    "explanation_ar": "تشير إشارة المرور هذه إلى أنك ستعبر تقاطع سكة حديد(مزلقان) بعد قليل. لا يلزم ذلك وجود محطة قطار أو نفق."
+  },
+  {
+    "id": "1.4.40-143",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-143.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-143.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate with this road sign?",
+    "options": [
+      "You are nearing a hard right-hand bend",
+      "Oncoming traffic might cut the corner",
+      "Vehicles in front of me might slow down sharply"
+    ],
+    "correctAnswers": [
+      "You are nearing a hard right-hand bend",
+      "Oncoming traffic might cut the corner",
+      "Vehicles in front of me might slow down sharply"
+    ],
+    "explanation": "This traffic sign warns of a sharp right turn. You should be aware that oncoming vehicles could cut the curve and reach into your lane. It is also to be expected that vehicles driving ahead will brake sharply.",
+    "text_de": "Womit müssen Sie bei diesem Verkehrszeichen rechnen?",
+    "options_de": [
+      "Es folgt eine scharfe Rechtskurve",
+      "Entgegenkommende Fahrzeuge könnten die Kurve schneiden",
+      "Fahrzeuge vor mir könnten stark bremsen"
+    ],
+    "correctAnswers_de": [
+      "Es folgt eine scharfe Rechtskurve",
+      "Entgegenkommende Fahrzeuge könnten die Kurve schneiden",
+      "Fahrzeuge vor mir könnten stark bremsen"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen warnt vor einer scharfen Rechtskurve. Sie sollten darauf gefasst sein, dass entgegenkommende Fahrzeuge die Kurve schneiden und in Ihre Fahrspur hineinreichen. Ebenso ist damit zu rechnen, dass vorausfahrende Fahrzeuge stark abbremsen.",
+    "text_ar": "ما الذي يجب عليك توقعه عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "سوف يأتي منعطف يميني حاد",
+      "من الممكن أن تجتاز المركبات القادمة من الإتجاه المعاكس مسارها إلى المسار المجاور في المنعطف",
+      "من الممكن أن تفرمل المركبات أمامي بقوة"
+    ],
+    "correctAnswers_ar": [
+      "سوف يأتي منعطف يميني حاد",
+      "من الممكن أن تجتاز المركبات القادمة من الإتجاه المعاكس مسارها إلى المسار المجاور في المنعطف",
+      "من الممكن أن تفرمل المركبات أمامي بقوة"
+    ],
+    "explanation_ar": "تحذر علامة المرور هذه من انعطاف شديد نحو اليمين. لذا يجب أن تكون على دراية بأن المركبات القادمة ستقطع المنحنى وتنتقل إلى مسارك. ومن المتوقع أيضًا أن السيارات التي أمامك سوف تكبح السرعة بشكل مفاجيء."
+  },
+  {
+    "id": "1.4.40-144",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-144.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-144.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate with this road sign?",
+    "options": [
+      "With cyclists who may cross the carriageway",
+      "With an underpass for cyclists",
+      "With a \"cyclists prohibited\" zone"
+    ],
+    "correctAnswers": [
+      "With cyclists who may cross the carriageway"
+    ],
+    "explanation": "This traffic sign warns that cyclists can cross the road and could get into your lane, for example when a bike path ends and leads to the road.",
+    "text_de": "Womit müssen Sie bei diesem Verkehrszeichen rechnen?",
+    "options_de": [
+      "Mit Radfahrern, welche die Fahrbahn kreuzen",
+      "Mit einer Unterführung für Radfahrer",
+      "Mit einem Verkehrsverbot für Radfahrer"
+    ],
+    "correctAnswers_de": [
+      "Mit Radfahrern, welche die Fahrbahn kreuzen"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen warnt davor, dass Radfahrer die Fahrbahn kreuzen und in Ihre Fahrspur geraten können, bspw. wenn ein Radweg endet und auf die Fahrbahn mündet.",
+    "text_ar": "ما الذي يجب عليك توقعه عند هذه الإشارة المرورية؟",
+    "options_ar": [
+      "راكبي دراجات هوائية يعبرون الطريق",
+      "نفق لراكبي الدراجات الهوائية",
+      "حظر مرور لراكبي الدراجات الهوائية"
+    ],
+    "correctAnswers_ar": [
+      "راكبي دراجات هوائية يعبرون الطريق"
+    ],
+    "explanation_ar": "تحذر علامة المرور هذه من أن قائدي الدراجات يمكنهم عبور الطريق والدخول في حارة المرور الخاصة بك ، على سبيل المثال ، عندما ينتهي مسار الدراجة ويؤدي إلى الطريق."
+  },
+  {
+    "id": "1.4.40-145",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-145.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-145.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate with this road sign combination?",
+    "options": [
+      "Suddenly occurring noise from aeroplanes",
+      "Other road users becoming distracted",
+      "An entrance to or exit from an aerodrome"
+    ],
+    "correctAnswers": [
+      "Suddenly occurring noise from aeroplanes",
+      "Other road users becoming distracted"
+    ],
+    "explanation": "This traffic sign informs about flying over the road. Sudden aircraft noise can scare a driver. Road users may be distracted by the aircraft and get distracted.",
+    "text_de": "Womit müssen Sie bei dieser Verkehrszeichenkombination rechnen?",
+    "options_de": [
+      "Mit plötzlich auftretendem Fluglärm",
+      "Mit der Ablenkung anderer Verkehrsteilnehmer",
+      "Mit einer Ein- oder Ausfahrt zum Flugplatz"
+    ],
+    "correctAnswers_de": [
+      "Mit plötzlich auftretendem Fluglärm",
+      "Mit der Ablenkung anderer Verkehrsteilnehmer"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen informiert über Flugbetrieb über der Straße. Plötzlich auftretender Fluglärm kann den/die Kfz-FahrerIn erschrecken. Verkehrsteilnehmer können durch die Flugzeuge abgelenkt und unaufmerksam sein.",
+    "text_ar": "ما الذي يجب عليك توقعه عند رؤية مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "ظهور مفاجئ لضجيج الطيارات",
+      "تلهي مستخدمي الطريق الآخرين",
+      "مدخل أو مخرج إلى المطار"
+    ],
+    "correctAnswers_ar": [
+      "ظهور مفاجئ لضجيج الطيارات",
+      "تلهي مستخدمي الطريق الآخرين"
+    ],
+    "explanation_ar": "تشير علامة المرور هذه إلى الطيران فوق الطريق. فضوضاء الطائرة المفاجئ يمكن أن تخيف قائدي السيارات. فهذة الطائرات يمكن أن تصرف انتباه مستخدمي الطريق وتشتتهم."
+  },
+  {
+    "id": "1.4.40-146",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-146.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2018-10-15/1.4.40-146.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign combination indicate?",
+    "options": [
+      "A pedestrian crossing",
+      "An underpass for pedestrians",
+      "An overpass for pedestrians"
+    ],
+    "correctAnswers": [
+      "A pedestrian crossing"
+    ],
+    "explanation": "This combination of road signs indicates a pedestrian crossing. At a pedestrian crossing, pedestrians have priority. The car driver has to allow them to cross the road.",
+    "text_de": "Worauf weist diese Verkehrszeichenkombination hin?",
+    "options_de": [
+      "Auf einen Fußgängerüberweg",
+      "Auf eine Unterführung für Fußgänger",
+      "Auf eine Überführung für Fußgänger"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Fußgängerüberweg"
+    ],
+    "explanation_de": "Diese Kombination von Verkehrszeichen weist auf einen Überweg für Fußgänger hin. An einem Fußgängerüberweg haben Fußgänger Vorrang. Der/die Kfz-FahrerIn hat ihnen den Überweg zu ermöglichen.",
+    "text_ar": "إلام تشير مجموعة الإشارات المرورية هذه؟",
+    "options_ar": [
+      "إلى معبر مشاة",
+      "إلى ممر سفلي لمرور المشاة",
+      "إلى ممر علوي لمرور المشاة"
+    ],
+    "correctAnswers_ar": [
+      "إلى معبر مشاة"
+    ],
+    "explanation_ar": "تشير هذة المجموعة من علامات الطرق إلى معبر للمشاة, حيث تكون الأولوية للمشاة. فعلى قائد السيارة السماح للمشاة بالمرور."
+  },
+  {
+    "id": "1.4.40-147",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-147.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-147.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "Danger in connection with horses",
+      "That people on horseback have priority over motor vehicles",
+      "No through-traffic because of a bridle path"
+    ],
+    "correctAnswers": [
+      "Danger in connection with horses"
+    ],
+    "explanation": "This sign (triangular) indicates a danger zone in connection with horses.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf eine Gefahrstelle im Zusammenhang mit Pferden",
+      "Auf den Vorrang von Reitern vor Kraftfahrzeugen",
+      "Auf ein Durchfahrtsverbot wegen eines Reitweges"
+    ],
+    "correctAnswers_de": [
+      "Auf eine Gefahrstelle im Zusammenhang mit Pferden"
+    ],
+    "explanation_de": "Dieses Schild (dreieckig) weist auf eine Gefahrenstelle im Zusammenhang mit Pferden hin.",
+    "text_ar": "ما الذي تشير إليه علامة المرور هذه؟",
+    "options_ar": [
+      "إلى منطقة خطر لها علاقة بالخيول",
+      "إلى أولوية راكبي الخيول قبل المركبات",
+      "إلى حظر المرور بسبب وجود مُخصَّص لراكبي الأحصنة"
+    ],
+    "correctAnswers_ar": [
+      "إلى منطقة خطر لها علاقة بالخيول"
+    ],
+    "explanation_ar": "هذه الإشارة (الثلاثي) يشير إلى نقطة الخطر في اتصال مع الخيول."
+  },
+  {
+    "id": "1.4.40-148",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-148.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-148.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "Icy conditions",
+      "Packed snow",
+      "Avalanches"
+    ],
+    "correctAnswers": [
+      "Icy conditions",
+      "Packed snow"
+    ],
+    "explanation": "This traffic sign indicates that it is slippery with snow and icy roads.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf Eisglätte",
+      "Auf Schneeglätte",
+      "Auf Lawinen"
+    ],
+    "correctAnswers_de": [
+      "Auf Eisglätte",
+      "Auf Schneeglätte"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen weist auf Schneeglätte und auf Eisglätte hin.",
+    "text_ar": "ما الذي تشير إليه علامة المرور هذه؟",
+    "options_ar": [
+      "إلى انزلاق جليدي",
+      "إلى انزلاق ثلجي",
+      "إلى انهيار جليدي"
+    ],
+    "correctAnswers_ar": [
+      "إلى انزلاق جليدي",
+      "إلى انزلاق ثلجي"
+    ],
+    "explanation_ar": "يشير هذا إشارة المرور الثلوج الكثيفة والثلج الأسود."
+  },
+  {
+    "id": "1.4.40-149",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-149.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-149.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate with this road sign?",
+    "options": [
+      "A dirt-covered roadway",
+      "Farm livestock on the roadway",
+      "Wild animals crossing"
+    ],
+    "correctAnswers": [
+      "A dirt-covered roadway",
+      "Farm livestock on the roadway"
+    ],
+    "explanation": "This sign indicates that the road is very dirty and that you must watch out for grazing animals on the road.",
+    "text_de": "Womit müssen Sie bei diesem Verkehrszeichen rechnen?",
+    "options_de": [
+      "Mit stark verschmutzter Fahrbahn",
+      "Mit Weidetieren auf der Fahrbahn",
+      "Mit Wildwechsel"
+    ],
+    "correctAnswers_de": [
+      "Mit stark verschmutzter Fahrbahn",
+      "Mit Weidetieren auf der Fahrbahn"
+    ],
+    "explanation_de": "Dieses Verkehrszeichen, weist auf eine stark verschmutze Fahrbahn hin und du musst auf Weidetiere auf der Fahrbahn achten.",
+    "text_ar": "ما الذي يجب عليك توقعه عند وجود علامة المرور هذه؟",
+    "options_ar": [
+      "حارة سير متسخة بشدة",
+      "حيوانات رعية في حارة السير",
+      "عبور الحيوانات البرية للطريق"
+    ],
+    "correctAnswers_ar": [
+      "حارة سير متسخة بشدة",
+      "حيوانات رعية في حارة السير"
+    ],
+    "explanation_ar": "يشير هذا إشارة المرور الطريق قذرة جدا وعليك أن تولي اهتماما لرعي الحيوانات على الطريق."
+  },
+  {
+    "id": "1.4.40-150",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-150.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-150.png"
+    ],
+    "videoUrls": [],
+    "text": "How should you act at a point of danger indicated by this sign?",
+    "options": [
+      "- avoid rapid acceleration",
+      "- avoid sudden manoeuvres",
+      "- maintain the greatest possible distance to the vehicle ahead"
+    ],
+    "correctAnswers": [
+      "- avoid rapid acceleration",
+      "- avoid sudden manoeuvres",
+      "- maintain the greatest possible distance to the vehicle ahead"
+    ],
+    "explanation": "You should keep as much distance as possible from the vehicle in front, avoid sudden steering movements and avoid strong acceleration as there is gravel and grit on this road.",
+    "text_de": "Wie sollten Sie sich bei einer so gekennzeichneten Gefahrstelle verhalten?",
+    "options_de": [
+      "- starkes Beschleunigen vermeiden",
+      "- plötzliche Lenkbewegungen vermeiden",
+      "- einen möglichst großen Abstand zum vorausfahrenden Fahrzeug einhalten"
+    ],
+    "correctAnswers_de": [
+      "- starkes Beschleunigen vermeiden",
+      "- plötzliche Lenkbewegungen vermeiden",
+      "- einen möglichst großen Abstand zum vorausfahrenden Fahrzeug einhalten"
+    ],
+    "explanation_de": "Du solltest hier einen möglichst großen Abstand zum vorausfahrenden Fahrzeug einhalten, plötzliche Lenkbewegungen vermeiden und starkes Beschleunigen vermeiden da auf dieser Straße Splitt und Schotter sind.",
+    "text_ar": "كيف ينبغي عليك التصرف عند وجود منطقة خطر محددة بهذا الشكل؟",
+    "options_ar": [
+      "- تجنب التسارع الشديد",
+      "- تجنب حركات القيادة المفاجئة",
+      "- الاحتفاظ بمسافة كبيرة قدر الإمكان بين المركبة السابقة لي"
+    ],
+    "correctAnswers_ar": [
+      "- تجنب التسارع الشديد",
+      "- تجنب حركات القيادة المفاجئة",
+      "- الاحتفاظ بمسافة كبيرة قدر الإمكان بين المركبة السابقة لي"
+    ],
+    "explanation_ar": "يجب هنا ملاحظة، وتجنب الحركات المفاجئة القيادة وتجنب التسارع المفاجئ هناك على هذا الحطام الطريق والحصى أكبر مسافة ممكنة إلى الأمام السيارة."
+  },
+  {
+    "id": "1.4.40-151",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-151.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-151.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "A moveable bridge",
+      "A ferry",
+      "Drainage works"
+    ],
+    "correctAnswers": [
+      "A moveable bridge"
+    ],
+    "explanation": "This sign indicates a movable bridge.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf eine bewegliche Brücke",
+      "Auf eine Fähre",
+      "Auf Kanalarbeiten"
+    ],
+    "correctAnswers_de": [
+      "Auf eine bewegliche Brücke"
+    ],
+    "explanation_de": "Dieses Schild weist auf eine bewegliche Brücke hin.",
+    "text_ar": "ما الذي تشير إليه علامة المرور هذه؟",
+    "options_ar": [
+      "إلى جسر متحرك",
+      "إلى عبَّارة مائيَّة",
+      "إلى أعمال بالقناة"
+    ],
+    "correctAnswers_ar": [
+      "إلى جسر متحرك"
+    ],
+    "explanation_ar": "يشير هذا علامة على جسر متحرك."
+  },
+  {
+    "id": "1.4.40-152",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-152.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-152.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be aware of when you see this road traffic sign?",
+    "options": [
+      "The road leads to the bank of a waterway",
+      "When it is dark or visibility is poor, areas of water are difficult to distinguish from the road",
+      "The entrance and exit point must be kept clear for amphibious vehicles"
+    ],
+    "correctAnswers": [
+      "The road leads to the bank of a waterway",
+      "When it is dark or visibility is poor, areas of water are difficult to distinguish from the road"
+    ],
+    "explanation": "The shape of the sign indicates caution and the picture on the sign indicates what to look out for. This road leads to a shore. Water surfaces are difficult to distinguish from the actual roadway in darkness or poor visibility.",
+    "text_de": "Was haben Sie bei diesem Verkehrszeichen zu beachten?",
+    "options_de": [
+      "Die Straße führt auf ein Ufer zu",
+      "Wasserflächen sind bei Dunkelheit oder schlechter Sicht schwer von der Fahrbahn zu unterscheiden",
+      "Die Ein- und Ausfahrstelle für schwimmfähige Fahrzeuge ist frei zu halten"
+    ],
+    "correctAnswers_de": [
+      "Die Straße führt auf ein Ufer zu",
+      "Wasserflächen sind bei Dunkelheit oder schlechter Sicht schwer von der Fahrbahn zu unterscheiden"
+    ],
+    "explanation_de": "Die Form des Schildes besagt Achtung und der das Bild auf dem Schild worauf zu achten ist. Diese Straße führt auf ein Ufer zu. Wasserflächen sind bei Dunkelheit oder schlechter Sicht schwer von der eigentlichen Fahrbahn zu unterscheiden.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند وجود علامة المرور هذه؟",
+    "options_ar": [
+      "يؤدي الشارع إلى أحد الشواطيء",
+      "تصعب التفرقة بين مسطحات المياه وطريق السير عند حلول الظَّلام أو عندما تكون الرؤية سيئة",
+      "يجب أن تبقى منطقة الدخول والخروج للمركبات العائمة خالية"
+    ],
+    "correctAnswers_ar": [
+      "يؤدي الشارع إلى أحد الشواطيء",
+      "تصعب التفرقة بين مسطحات المياه وطريق السير عند حلول الظَّلام أو عندما تكون الرؤية سيئة"
+    ],
+    "explanation_ar": "شكل علامة يقول الاحترام وأنه يجب أن تكون الصورة على لوحة لمدة ما. هذا الطريق يؤدي إلى البنك. المسطحات المائية يصعب التمييز في الظلام أو ضعف الرؤية من الطريق الفعلي."
+  },
+  {
+    "id": "1.4.40-153",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-153.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-153.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you be aware of when you see this road traffic sign?",
+    "options": [
+      "Avoid stopping and parking",
+      "Stones may be lying on the roadway",
+      "Vehicles in front may brake suddenly"
+    ],
+    "correctAnswers": [
+      "Avoid stopping and parking",
+      "Stones may be lying on the roadway",
+      "Vehicles in front may brake suddenly"
+    ],
+    "explanation": "Please watch out for stones that might be lying on the roadway. Avoid stopping and parking. Vehicles in front may suddenly slow down due to falling stones.",
+    "text_de": "Was haben Sie bei diesem Verkehrszeichen zu beachten?",
+    "options_de": [
+      "Halten und Parken ist zu vermeiden",
+      "Steine könnten auf der Fahrbahn liegen",
+      "Vorausfahrende Fahrzeuge könnten plötzlich abbremsen"
+    ],
+    "correctAnswers_de": [
+      "Halten und Parken ist zu vermeiden",
+      "Steine könnten auf der Fahrbahn liegen",
+      "Vorausfahrende Fahrzeuge könnten plötzlich abbremsen"
+    ],
+    "explanation_de": "Achte bitte auf Steine, die auf der Fahrbahn liegen könnten. Das Halten und parken ist zu vermeiden und vorausfahrende Fahrzeuge könnten plötzlich durch herabfallende Steine plötzlich abbremsen.",
+    "text_ar": "ما الذي يجب عليك الانتباه إليه عند وجود علامة المرور هذه؟",
+    "options_ar": [
+      "يجب تجنب التوقف والركن",
+      "قد تكون هناك أحجارٌ في حارة السير",
+      "يمكن أن تفرمل السيارات التي تسير أمامي بشكل مفاجيء"
+    ],
+    "correctAnswers_ar": [
+      "يجب تجنب التوقف والركن",
+      "قد تكون هناك أحجارٌ في حارة السير",
+      "يمكن أن تفرمل السيارات التي تسير أمامي بشكل مفاجيء"
+    ],
+    "explanation_ar": "الثامنة يرجى الضغط على الحجارة التي يمكن أن تكون على الطريق. عقد ومواقف غير التي ينبغي تجنبها، ويمكن أن المركبات السابقة فجأة يبطئ فجأة بسبب تساقط الحجارة."
+  },
+  {
+    "id": "1.4.40-154",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-154.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-154.png"
+    ],
+    "videoUrls": [],
+    "text": "What must you anticipate with this road sign?",
+    "options": [
+      "Sudden noise from aeroplanes",
+      "Other road users may become distracted",
+      "Vehicles that brake suddenly"
+    ],
+    "correctAnswers": [
+      "Sudden noise from aeroplanes",
+      "Other road users may become distracted",
+      "Vehicles that brake suddenly"
+    ],
+    "explanation": "This sign says that you should expect distractions from other road users, sudden aircraft noise and sudden braking vehicles. All answers are correct.",
+    "text_de": "Womit müssen Sie bei diesem Verkehrszeichen rechnen?",
+    "options_de": [
+      "Mit plötzlich auftretendem Fluglärm",
+      "Mit der Ablenkung anderer Verkehrsteilnehmer",
+      "Mit plötzlich bremsenden Fahrzeugen"
+    ],
+    "correctAnswers_de": [
+      "Mit plötzlich auftretendem Fluglärm",
+      "Mit der Ablenkung anderer Verkehrsteilnehmer",
+      "Mit plötzlich bremsenden Fahrzeugen"
+    ],
+    "explanation_de": "Dieses Schild besagt, dass du mit Ablenkung anderer Verkehrsteilnehmer rechnen musst, mit plötzlich auftretendem Fluglärm und mit plötzlich bremsenden Fahrzeugen. Alle Antworten sind richtig.",
+    "text_ar": "ما الذي يجب عليك توقعه عند وجود علامة المرور هذه؟",
+    "options_ar": [
+      "حدوث ضجيج مفاجيء للطيران",
+      "إلهاء مستخدمي الطريق الآخرين",
+      "فرملة مفاجئة للمركبات"
+    ],
+    "correctAnswers_ar": [
+      "حدوث ضجيج مفاجيء للطيران",
+      "إلهاء مستخدمي الطريق الآخرين",
+      "فرملة مفاجئة للمركبات"
+    ],
+    "explanation_ar": "يقول هذا علامة على أن عليك أن تتوقع الهاء من مستخدمي الطريق الآخرين، مع تحدث فجأة ضوضاء الطائرات والمركبات فرمل فجأة. كل الإجابات صحيحة."
+  },
+  {
+    "id": "1.4.40-155",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2020-04-01/1.4.40-155.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2020-04-01/1.4.40-155.png"
+    ],
+    "videoUrls": [],
+    "text": "What does this traffic sign indicate?",
+    "options": [
+      "A pedestrian crossing",
+      "An underpass for pedestrians",
+      "An overpass for pedestrians"
+    ],
+    "correctAnswers": [
+      "A pedestrian crossing"
+    ],
+    "explanation": "This shield (Attention) indicates a pedestrian crossing.",
+    "text_de": "Worauf weist dieses Verkehrszeichen hin?",
+    "options_de": [
+      "Auf einen Fußgängerüberweg",
+      "Auf eine Unterführung für Fußgänger",
+      "Auf eine Überführung für Fußgänger"
+    ],
+    "correctAnswers_de": [
+      "Auf einen Fußgängerüberweg"
+    ],
+    "explanation_de": "Dieses Schild (Achtung) weist auf einen Fußgängerüberweg hin.",
+    "text_ar": "ما الذي تشير إليه علامة المرور هذه؟",
+    "options_ar": [
+      "إلى معبر مُشاة",
+      "إلى نفق للمُشاة",
+      "إلى جسر للمُشاة"
+    ],
+    "correctAnswers_ar": [
+      "إلى معبر مُشاة"
+    ],
+    "explanation_ar": "هذا الدرع (انتباه) يشير إلى عبور المشاة."
+  },
+  {
+    "id": "1.4.40-156",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-156.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-156.png"
+    ],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox. What must you consider when you see this road sign?",
+    "options": [
+      "The braking distance is longer",
+      "Applying the brakes for a longer time will diminish the braking response",
+      "The braking response will be better if no gear is engaged"
+    ],
+    "correctAnswers": [
+      "The braking distance is longer",
+      "Applying the brakes for a longer time will diminish the braking response"
+    ],
+    "explanation": "In order not to exceed the speed on the slope, you may have to brake lightly throughout. If the brake heats up, the braking effect will diminish over time. Bear in mind that this also increases the braking distance. To avoid unnecessary strain on the brake, you can select lower gears to increase the engine braking effect.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe. Was müssen Sie bei diesem Verkehrszeichen berücksichtigen?",
+    "options_de": [
+      "Der Bremsweg verlängert sich",
+      "Bei längerer Betätigung der Bremse kann die Bremswirkung nachlassen",
+      "Die Bremswirkung wird besser, wenn kein Gang eingelegt ist"
+    ],
+    "correctAnswers_de": [
+      "Der Bremsweg verlängert sich",
+      "Bei längerer Betätigung der Bremse kann die Bremswirkung nachlassen"
+    ],
+    "explanation_de": "Um die Geschwindigkeit bei dem Gefälle nicht zu überschreiten müssen Sie möglicherweise durchgehend leicht bremsen. Erhitzt sich die Bremse lässt die Bremswirkung mit der Zeit nach. Bedenken Sie, dass der Bremsweg sich dadurch auch verlängert. Um die Bremse nicht unnötig zu belasten können Sie niedrigere Gänge wählen um die Motorbremswirkung zu vergrößern.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي. ما الذي يجب عليك الانتباه إليه عند وجود إشارة المرور هذه؟",
+    "options_ar": [
+      "مسافة الفرملة تزيد",
+      "يمكن أن تقل كفاءة الفرامل عند الضغط لفترة طويلة على الفرامل",
+      "تتحسن كفاءة الفرامل في حال ترك ناقل الحركة دون مستوى سرعة مُعيَّنة"
+    ],
+    "correctAnswers_ar": [
+      "مسافة الفرملة تزيد",
+      "يمكن أن تقل كفاءة الفرامل عند الضغط لفترة طويلة على الفرامل"
+    ],
+    "explanation_ar": "سرعة في الفجوة لا تتجاوز قد تحتاج إلى الكبح بشكل مستمر بلطف. مع ارتفاع درجات الحرارة الفرامل تأثير الكبح من الزمن. تذكر أن المسافة الكبح، وهذا أيضا تمديد. إلى الفرامل لا قد ترغب في عبء غير ضروري تحديد أقل التروس إلى محرك الكبح تأثير للتكبير.\n\nThe speed in the gap not to exceed you may need to continuously braking gently. heats the brake the braking effect of time. Remember that the braking distance, this also extended. To the brake does not you may want to unnecessarily burden select lower gears to the engine braking effect to enlarge.\n\nUm die Geschwindigkeit bei dem Gefälle nicht zu überschreiten müssen Sie möglicherweise durchgehend leicht bremsen. Erhitzt sich die Bremse lässt die Bremswirkung mit der Zeit nach. Bedenken Sie, dass der Bremsweg sich dadurch auch verlängert. Um die Bremse nicht unnötig zu belasten können Sie niedrigere Gänge wählen um die Motorbremswirkung zu vergrößern."
+  },
+  {
+    "id": "1.4.40-157",
+    "categoryId": "1.4.40",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-157.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.4.40-157.png"
+    ],
+    "videoUrls": [],
+    "text": "You are driving a motor vehicle with a manual gearbox. What is the correct thing to do when you see this traffic sign?",
+    "options": [
+      "I change down to a lower gear if necessary",
+      "I always change up to a higher gear",
+      "I drive down this descent carefully"
+    ],
+    "correctAnswers": [
+      "I change down to a lower gear if necessary"
+    ],
+    "explanation": "In order to maintain the speed on the incline, you may have to shift down a gear, as otherwise the torque may not be sufficient to propel the vehicle further at the low speed.",
+    "text_de": "Sie fahren ein Kraftfahrzeug mit manuellem Schaltgetriebe. Wie verhalten Sie sich bei diesem Verkehrszeichen richtig?",
+    "options_de": [
+      "Ich schalte gegebenenfalls in einen niedrigeren Gang",
+      "Ich schalte stets in einen höheren Gang",
+      "Ich befahre vorsichtig dieses Gefälle"
+    ],
+    "correctAnswers_de": [
+      "Ich schalte gegebenenfalls in einen niedrigeren Gang"
+    ],
+    "explanation_de": "Um die Geschwindigkeit bei der Steigung halten zu können müssen Sie ggf. einen Gang runterschalten, da ansonsten das Drehmoment bei der niedrigen Drehzahl nicht ausreichen könnte um das Fahrzeug weiter anzutreiben.",
+    "text_ar": "تقودُ مركبة تعمل بناقل حركة يدوي. كيف تتصرف بالشكل الصحيح عند رؤية إشارة المرور هذه؟",
+    "options_ar": [
+      "أنتقل عند الضرورة إلى سرعة أدنى",
+      "أنتقل دائمًا إلى مستوى سرعة أعلى لناقل الحركة",
+      "أسير بحذر عبر المنحدر"
+    ],
+    "correctAnswers_ar": [
+      "أنتقل عند الضرورة إلى سرعة أدنى"
+    ],
+    "explanation_ar": "قد يكون السرعة في إبقاء المنحدر لك لتحويل أسفل والعتاد، وإلا فإن عزم الدوران عند سرعة منخفضة قد لا تكون كافية لمزيد من محرك السيارة.\n\nThe speed at the slope keep to you may have to shift down a gear, otherwise the torque at low speed may not be sufficient to the vehicle further drive.\n\nUm die Geschwindigkeit bei der Steigung halten zu können müssen Sie ggf. einen Gang runterschalten, da ansonsten das Drehmoment bei der niedrigen Drehzahl nicht ausreichen könnte um das Fahrzeug weiter anzutreiben."
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "1.2.07-001",
+    "categoryId": "1.2.07",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What must you remember when you want to change lanes?",
+    "options": [
+      "You must signal your intention to change lanes in time",
+      "You must pay attention to the traffic following behind",
+      "You must always brake heavily before changing lanes"
+    ],
+    "correctAnswers": [
+      "You must signal your intention to change lanes in time",
+      "You must pay attention to the traffic following behind"
+    ],
+    "explanation": "Turn the turn signal on and make sure that you do not endanger other road users before you start to change lanes. Do not brake abruptly. If there are vehicles on the roadway that you want to change to, you have to wait for a sufficiently large gap in the traffic.",
+    "text_de": "Was müssen Sie tun, wenn Sie den Fahrstreifen wechseln wollen?",
+    "options_de": [
+      "Fahrstreifenwechsel rechtzeitig ankündigen",
+      "Auf den nachfolgenden Verkehr achten",
+      "Vor dem Fahrstreifenwechsel immer stark abbremsen"
+    ],
+    "correctAnswers_de": [
+      "Fahrstreifenwechsel rechtzeitig ankündigen",
+      "Auf den nachfolgenden Verkehr achten"
+    ],
+    "explanation_de": "Setzen Sie den Blinker und vergewissern Sie sich, dass Sie keine anderen Verkehrsteilnehmer gefährden, bevor Sie zum Spurwechsel ansetzen. Bremsen Sie dabei nicht abrupt ab. Befinden sich Fahrzeuge auf der Fahrbahn, auf die Sie wechseln wollen, müssen Sie auf eine ausreichend große Lücke im Verkehr warten.",
+    "text_ar": "ما الذي يجب عليك فعله عندما تريد تغيير مسارك؟",
+    "options_ar": [
+      "أن تعلن عن تغيير مسارك في الوقت المناسب",
+      "أن تنتبه إلى حركة السير التالية",
+      "أن تفرمل بشكل قوي قبل تغيير المسار"
+    ],
+    "correctAnswers_ar": [
+      "أن تعلن عن تغيير مسارك في الوقت المناسب",
+      "أن تنتبه إلى حركة السير التالية"
+    ],
+    "explanation_ar": "قم بتشغيل إشارة الوميض وتأكد من عدم تعريضك لمستخدمي الطريق الآخرين للخطر قبل شروعك في تغيير حارتك المرورية. ولا تقم بالكبح المفاجئ. وفي حالة وجود مركبات في الحارة المرورية التي ترغب في الانتقال إليها، ينبغي عليك انتظار وجود مسافة كافية في الطريق تسمح لك بالانتقال إليها."
+  },
+  {
+    "id": "1.2.07-103",
+    "categoryId": "1.2.07",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "On a road with several lanes in one direction, one of the lanes ends ahead. You are driving on the lane which is coming to an end. What should you do?",
+    "options": [
+      "Only move over just before the road starts to narrow by following the zipper feed-in method",
+      "Move into the through lane immediately after you see the first sign indicating that the road will narrow",
+      "Always be the first to move over into the through lane"
+    ],
+    "correctAnswers": [
+      "Only move over just before the road starts to narrow by following the zipper feed-in method"
+    ],
+    "explanation": "If there is an obstacle on a road or if a multi-lane road narrows, then zip merging applies to all vehicles traveling in the same direction. Drive to the end of your lane. Do not change lanes earlier to prevent tailback. Wait here until a vehicle on the adjacent lane lets you enter.",
+    "text_de": "Auf nebeneinanderliegenden Fahrstreifen für eine Fahrtrichtung endet ein Fahrstreifen. Sie befinden sich auf dem nicht durchgehend befahrbaren Fahrstreifen. Welches Verhalten ist richtig?",
+    "options_de": [
+      "Erst unmittelbar vor Beginn der Verengung im Reißverschlussverfahren einordnen",
+      "Unmittelbar nach dem ersten Hinweis auf die Fahrbahnverengung in den durchgehend zu befahrenden Fahrstreifen einordnen",
+      "Beim Einordnen in den durchgehenden Fahrstreifen stets zuerst fahren"
+    ],
+    "correctAnswers_de": [
+      "Erst unmittelbar vor Beginn der Verengung im Reißverschlussverfahren einordnen"
+    ],
+    "explanation_de": "Befindet sich auf einer Fahrbahn ein Hindernis oder verengt sich eine mehrspurige Straße, gilt für alle in gleicher Richtung fahrenden Fahrzeuge das Reißverschlussverfahren. Fahren Sie bis zum Ende Ihrer Fahrspur vor. Wechseln Sie nicht schon früher die Spur, um einen Rückstau zu verhindern. Warten Sie hier, bis ein Fahrzeug auf der benachbarten Spur Sie einfahren lässt.",
+    "text_ar": "ينتهي أحد المسارات المتجاورة في نفس الاتجاه وأنت متواجد على المسار المنتهي بحيث لا يمكنك الاستمرار. ما هو التصرف الصحيح فی ه‍ذه الحالة؟",
+    "options_ar": [
+      "عدم الاندماج في نظام السير بأسلوب التسلسل المتناوب إلا مباشرة قبل بدء التضييق",
+      "الانتقال إلى المسار المستمر مباشرة بعد أول إشارة تدل على أن الطريق ستضيق",
+      "السير دوما أولا عند الاندماج في المسار المستمر"
+    ],
+    "correctAnswers_ar": [
+      "عدم الاندماج في نظام السير بأسلوب التسلسل المتناوب إلا مباشرة قبل بدء التضييق"
+    ],
+    "explanation_ar": "في حالة وجود عائق بالحارة المرورية أو أن الطريق يضيق أمامك، يجب على كافة السيارات التي تسير في نفس الاتجاه تطبيق ما يسمى بطريقة السّحاب. قم بالوصول إلى آخر حارتك المرورية، ولا تتعجل بتغيير الحارة المرورية حتى تتفادى تعطيل المرور بسببك. وانتظر حتى تسمح لك إحدى مركبات الحارة المجاورة بالدخول أمامها."
+  },
+  {
+    "id": "1.2.07-104",
+    "categoryId": "1.2.07",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "What do you do in a tunnel with oncoming traffic?",
+    "options": [
+      "Do not drive over the lane boundary markings",
+      "Do not make a U-turn",
+      "Drive over the lane boundary markings when overtaking"
+    ],
+    "correctAnswers": [
+      "Do not drive over the lane boundary markings",
+      "Do not make a U-turn"
+    ],
+    "explanation": "In a tunnel with oncoming traffic, you must behave as follows: Orient yourself on the right side of the road and avoid looking directly into the light of oncoming traffic. You must not drive over or turn on the road edge marking. If necessary, increase the safety distance, drive anticipatory and pay attention to restriction on overtaking.",
+    "text_de": "Wie verhalten Sie sich in einem Tunnel mit Gegenverkehr?",
+    "options_de": [
+      "Fahrstreifenbegrenzung nicht überfahren",
+      "Nicht wenden",
+      "Zum Überholen Fahrstreifenbegrenzung überfahren"
+    ],
+    "correctAnswers_de": [
+      "Fahrstreifenbegrenzung nicht überfahren",
+      "Nicht wenden"
+    ],
+    "explanation_de": "In einem Tunnel mit Gegenverkehr müssen Sie sich wie folgt verhalten: Orientieren Sie sich am rechten Fahrbahnrand und vermeiden Sie es, direkt in das Licht des Gegenverkehrs zu blicken. Sie dürfen weder die Fahrstreifenbegrenzung überfahren noch wenden. Erhöhen Sie gegebenenfalls den Sicherheitsabstand, fahren Sie vorausschauend und beachten Sie Überholverbote.",
+    "text_ar": "كيف تتصرف داخل نفق مع وجود حركة مرور معاكسة؟",
+    "options_ar": [
+      "عدم إجتياز حدود مسار السير",
+      "عدم الاستدارة",
+      "إجتياز حدود مسار السير عند التجاوز"
+    ],
+    "correctAnswers_ar": [
+      "عدم إجتياز حدود مسار السير",
+      "عدم الاستدارة"
+    ],
+    "explanation_ar": "عند القيادة في نفق مزدوج الاتجاه يجب عليك تطبيق التالي: التزم بأقصى الحارة المرورية اليمنى وتجنب النظر مباشرة إلى إضاءة السيارات المقابلة. وغير مسموح بالسير على خط حد الحارة المرورية أو تخطيه. احرص على زيادة مسافة الأمان ومراعاة الحالة المرورية أمامك والتزم بمنع تخطي السيارات."
+  },
+  {
+    "id": "1.2.07-105-M",
+    "categoryId": "1.2.07",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.07-105-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.07-105-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/1.2.07-105-M.mp4"
+    ],
+    "text": "What is the correct course of action in this situation?",
+    "options": [
+      "I move over to the right-hand lane after around 200 m",
+      "I may overtake the vehicles driving in the right-hand lane",
+      "I move into the right-hand lane now"
+    ],
+    "correctAnswers": [
+      "I move over to the right-hand lane after around 200 m",
+      "I may overtake the vehicles driving in the right-hand lane"
+    ],
+    "explanation": "You drive as close as possible to the barrier and only change to the right-hand lane after about 200 m. You may overtake all vehicles in the right-hand lane.",
+    "text_de": "Wie verhalten Sie sich in dieser Situation richtig?",
+    "options_de": [
+      "Ich wechsle in etwa 200 m auf den rechten Fahrstreifen",
+      "Ich darf die auf dem rechten Fahrstreifen fahrenden Fahrzeuge überholen",
+      "Ich wechsle jetzt auf den rechten Fahrstreifen"
+    ],
+    "correctAnswers_de": [
+      "Ich wechsle in etwa 200 m auf den rechten Fahrstreifen",
+      "Ich darf die auf dem rechten Fahrstreifen fahrenden Fahrzeuge überholen"
+    ],
+    "explanation_de": "Du fährst so nah ans Hindernis wie es nur geht und wechselst erst in ca. 200 m auf den rechten Fahrstreifen. Alle Fahrzeuge die sich auf der rechten Fahrbahn befinden darfst du dabei überholen.",
+    "text_ar": "كيف تتصرف في هذا الموقف بالشكل الصحيح؟",
+    "options_ar": [
+      "أنتقل بعد حوالي 200 متر إلى حارة السير اليمنى",
+      "يجوز لي تجاوز المركبة التي تسير في حارة السير اليمنى",
+      "أنتقل الآن إلى حارة السير اليمنى"
+    ],
+    "correctAnswers_ar": [
+      "أنتقل بعد حوالي 200 متر إلى حارة السير اليمنى",
+      "يجوز لي تجاوز المركبة التي تسير في حارة السير اليمنى"
+    ],
+    "explanation_ar": "أنت تقود بالقرب من العائق قدر الإمكان وتتغير إلى المسار الأيمن فقط بعد حوالي 200 متر. يمكنك تجاوز جميع المركبات الموجودة على الحارة اليمنى."
+  },
+  {
+    "id": "1.2.07-112",
+    "categoryId": "1.2.07",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "In what situations is the alternate merging procedure to be used?",
+    "options": [
+      "When lanes come to an end",
+      "If lanes are not continuously free to traffic due to an obstacle",
+      "Where merging lanes join"
+    ],
+    "correctAnswers": [
+      "When lanes come to an end",
+      "If lanes are not continuously free to traffic due to an obstacle"
+    ],
+    "explanation": "If the road narrows or if there is an obstacle on it so that a lane ends, zipper merging applies. It does not apply to acceleration lanes of slip roads. Here you have to wait.",
+    "text_de": "Für welche Fälle ist das Reißverschlussverfahren vorgesehen?",
+    "options_de": [
+      "Wenn Fahrstreifen enden",
+      "Wenn Fahrstreifen wegen eines Hindernisses nicht durchgehend befahrbar sind",
+      "Wenn Einfädelungsstreifen einmünden"
+    ],
+    "correctAnswers_de": [
+      "Wenn Fahrstreifen enden",
+      "Wenn Fahrstreifen wegen eines Hindernisses nicht durchgehend befahrbar sind"
+    ],
+    "explanation_de": "Verengt sich die Fahrbahn oder befindet sich ein Hindernis darauf, sodass eine Fahrspur endet, gilt das Reißverschlussverfahren. Es gilt nicht auf Einfädelungsstreifen von Autobahnauffahrten. Hier müssen Sie warten.",
+    "text_ar": "ما هي الحالات التي خصصت لها أسلوب الزمام المنزلق (أسلوب التسلسل المتناوب)؟",
+    "options_ar": [
+      "عند انتهاء المسارات",
+      "عندما تكون المسارات غير قابلة للاستخدام بشكل مستمر بسبب وجود عائق ما عليها",
+      "عند انتهاء حارة التسارع"
+    ],
+    "correctAnswers_ar": [
+      "عند انتهاء المسارات",
+      "عندما تكون المسارات غير قابلة للاستخدام بشكل مستمر بسبب وجود عائق ما عليها"
+    ],
+    "explanation_ar": "إذا كان الطريق يضيق أمامك أو كان هناك عائق يقطع حارتك المرورية، يجب تطبيق طريقة السّحاب. ولا تسري في خط الحارة المرورية بمخارج الطريق السريع. في تلك الحالة يجب عليك الانتظار."
+  },
+  {
+    "id": "1.2.07-113",
+    "categoryId": "1.2.07",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "A lane terminates on a road with several lanes heading in the same direction. What should you do when driving on the through-lane?",
+    "options": [
+      "- allow traffic on the terminating lane to merge in accordance with the alternate merging procedure",
+      "- drive past the vehicles on the terminating lane",
+      "- make eye-contact and then decide according to the situation"
+    ],
+    "correctAnswers": [
+      "- allow traffic on the terminating lane to merge in accordance with the alternate merging procedure"
+    ],
+    "explanation": "You must allow the driver, who is prevented from continuing to drive on the terminating lane, to safely change to the adjacent lane. It is mandatory that the vehicles of the ending lane and the vehicles on the continuous lane alternately merge into the lane immediately before the beginning of the lane narrowing. This is called zipper merging.",
+    "text_de": "Auf einer Fahrbahn mit mehreren Fahrstreifen für eine Richtung endet ein Fahrstreifen. Wie haben Sie sich auf dem durchgehenden Fahrstreifen zu verhalten?",
+    "options_de": [
+      "- den am Weiterfahren gehinderten Fahrzeugen den Übergang nach dem Reißverschlussverfahren ermöglichen",
+      "- an den am Weiterfahren gehinderten Fahrzeugen vorbeifahren",
+      "- Blickkontakt aufnehmen und dann je nach Situation entscheiden"
+    ],
+    "correctAnswers_de": [
+      "- den am Weiterfahren gehinderten Fahrzeugen den Übergang nach dem Reißverschlussverfahren ermöglichen"
+    ],
+    "explanation_de": "Sie müssen dem an der Weiterfahrt gehinderten Fahrzeugführer auf dem endenden Fahrstreifen ermöglichen, gefahrlos auf den benachbarten Fahrstreifen zu wechseln. Es ist vorgeschrieben, dass sich die Fahrzeuge vom endenden Fahrstreifen und die Fahrzeuge auf dem durchgehenden Fahrstreifen unmittelbar vor dem Beginn der Fahrbahnverengung abwechselnd einordnen. Dies wird Reißverschlussverfahren genannt.",
+    "text_ar": "تنتهي مسار على طريق لها عدة مسارات لإتجاه واحد. كيف ينبغي أن تتصرف عندما تسير على مسار مستمر؟",
+    "options_ar": [
+      "- أن أتيح للمركبات الغير قادرة على متابعة السير الانتقالَ وفق طريقة الزمام المنزلق (أسلوب التسلسل المتناوب)",
+      "- أن أمر من جنب المركبات الغير قادرة على متابعة السير",
+      "- أن أتواصل بالنظر و بعد ذلك أقرر حسب الحالة"
+    ],
+    "correctAnswers_ar": [
+      "- أن أتيح للمركبات الغير قادرة على متابعة السير الانتقالَ وفق طريقة الزمام المنزلق (أسلوب التسلسل المتناوب)"
+    ],
+    "explanation_ar": "ينيغي عليك السماح للسائق في الحارة المجاورة الذي ضاق الطريق أمامه بالدخول أمامك بكل يسر. فمن المنصوص عليه قانونًا أن مركبات الحارة المرورية التي تمت إعاقتها ومركبات الحارة المرورية المجاورة يمكنهم تغيير الحارة المرورية قبل نهاية الطريق. وهذا ما يسمى بطريقة السّحاب."
+  },
+  {
+    "id": "1.2.07-115",
+    "categoryId": "1.2.07",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.07-115_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.07-115_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.07-115.mp4"
+    ],
+    "text": "You want to continue driving straight ahead. What should you do?",
+    "options": [
+      "I change lanes just before the narrowing of the road",
+      "I move into the right-hand lane now"
+    ],
+    "correctAnswers": [
+      "I change lanes just before the narrowing of the road"
+    ],
+    "explanation": "If a lane ends, vehicles should only merge into the lane right before the beginning of the constriction. This should be done alternately: Each vehicle from the continuing lane lets a vehicle from the ending lane go into the lane. This is called zipper merging. Practically, vehicles often go into the lane themselves too early out of fear of not being let in, thus narrowing the lane earlier than necessary.",
+    "text_de": "Sie möchten geradeaus weiterfahren. Wie sollten Sie sich verhalten?",
+    "options_de": [
+      "Ich wechsle erst unmittelbar vor der Fahrbahnverengung den Fahrstreifen",
+      "Ich ordne mich jetzt rechts ein"
+    ],
+    "correctAnswers_de": [
+      "Ich wechsle erst unmittelbar vor der Fahrbahnverengung den Fahrstreifen"
+    ],
+    "explanation_de": "Endet eine Fahrspur, sollen sich Fahrzeuge erst unmittelbar vor Beginn der Verengung einordnen. Dies soll im Wechsel erfolgen: Ein Fahrzeug von der weiterführenden Spur lässt jeweils ein Fahrzeug von der endenden Spur einscheren. Man spricht vom Reißverschlussverfahren. Praktisch ordnen sich häufig Fahrzeuge aus Angst, nicht hereingelassen zu werden, zu früh ein und verengen damit die Fahrbahn früher als nötig.",
+    "text_ar": "تريد الاستمرار في السير مباشرة. كيف عليك أن تتصرف؟",
+    "options_ar": [
+      "لا أغير مسار السير إلا قبل أن يضيق الطريق بقليل",
+      "أحول الآن مسار سيري يمينا"
+    ],
+    "correctAnswers_ar": [
+      "لا أغير مسار السير إلا قبل أن يضيق الطريق بقليل"
+    ],
+    "explanation_ar": "في حالة انتهاء الحارة المرورية، يجب على المركبات الاصطفاف قبل انتهائها. ويكون ذلك بتغيير الحارة المرورية: أن تسمح سيارة من الحارة المرورية الأخرى بدخول سيارة من الحارة المرورية المنتهية أمامه. وهذا ما يسمى بطريقة السّحاب. ومن الناحية الفعلية تقوم المركبات غالبًا بالاصطفاف بشكل مبكر بدافع الخوف، دون سماح سائق الحارة المجاورة لهم بذلك، مما يسبب ضيق الحارة المرورية بشكل مبكر عن اللازم."
+  },
+  {
+    "id": "1.2.07-116",
+    "categoryId": "1.2.07",
+    "part1": true,
+    "licenses": [
+      "Basic material"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.07-116_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.07-116_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2021-04-01/1.2.07-116.mp4"
+    ],
+    "text": "You want to turn right at the junction. What should you do?",
+    "options": [
+      "I refrain from turning right, and remain in my lane",
+      "I steer clearly to the right, in order to create a space in the right-hand lane",
+      "I wait until all the vehicles have passed by, and then I move into the right-hand lane"
+    ],
+    "correctAnswers": [
+      "I refrain from turning right, and remain in my lane"
+    ],
+    "explanation": "You would have to switch to the right lane, that is blocked by the waiting vehicles. Thus, you would hinder other road users on their lane while waiting. Therefore, you better avoid turning here.",
+    "text_de": "Sie möchten an der Kreuzung nach rechts abbiegen. Wie verhalten Sie sich richtig?",
+    "options_de": [
+      "Ich verzichte auf das Rechtsabbiegen und bleibe in meinem Fahrstreifen",
+      "Ich lenke deutlich nach rechts und schaffe dadurch eine Lücke im rechten Fahrstreifen",
+      "Ich warte, bis alle Fahrzeuge vorbeigefahren sind, und wechsle dann in den rechten Fahrstreifen"
+    ],
+    "correctAnswers_de": [
+      "Ich verzichte auf das Rechtsabbiegen und bleibe in meinem Fahrstreifen"
+    ],
+    "explanation_de": "Sie müssten auf den rechten Fahrstreifen wechseln, den wartende Fahrzeuge blockieren. Sie würden beim Warten andere Verkehrsteilnehmer auf Ihrer Spur behindern. Daher verzichten Sie hier besser aufs Abbiegen.",
+    "text_ar": "ترغب في الانعطاف نحو اليمين في تقاطع. كيف تتصرف بالشكل الصحيح؟",
+    "options_ar": [
+      "أتخلى عن الانعطاف جهة اليمين وأظل في حارة السير الخاصة بي",
+      "أقود بوضوح إلى اليمين وبالتالي أخلق فجوة في حارة السير اليمنى",
+      "أنتظر حتى تمر جميع المركبات، ثم أنتقل بعدها إلى حارة السير اليُمنى"
+    ],
+    "correctAnswers_ar": [
+      "أتخلى عن الانعطاف جهة اليمين وأظل في حارة السير الخاصة بي"
+    ],
+    "explanation_ar": "يجب عليك الانتقال إلى الحارة المرورية اليمنى والمرور أمام المركبات المنتظرة، وإذا أدي هذا الانتظار إلى تعطيل مستخدمي الطريق الآخرين في حارتك المرورية. هنا يجب عليك التخلي عن فكرة الانعطاف."
+  }
+]

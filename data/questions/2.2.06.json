@@ -1,0 +1,95 @@
+[
+  {
+    "id": "2.2.06-001",
+    "categoryId": "2.2.06",
+    "part1": false,
+    "licenses": [
+      "A",
+      "A1",
+      "A2",
+      "A80"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.2.06-001_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.2.06-001_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.2.06-001.mp4"
+    ],
+    "text": "What is the right course of action now?",
+    "options": [
+      "I stop and wait ahead of the constricted point until the oncoming car has passed through",
+      "I pass through the constricted point by carefully driving between the oncoming car and the construction site barrier",
+      "I signal to the driver of the oncoming car that he should drive closer to the edge of the roadway"
+    ],
+    "correctAnswers": [
+      "I stop and wait ahead of the constricted point until the oncoming car has passed through"
+    ],
+    "explanation": "The bottleneck is in your lane. Therefore, you must stop before the bottleneck and wait until the oncoming car has passed.",
+    "text_de": "Wie verhalten Sie sich jetzt richtig?",
+    "options_de": [
+      "Ich warte vor der Engstelle, bis der entgegenkommende Pkw durchgefahren ist",
+      "Ich fahre vorsichtig zwischen dem entgegenkommenden Pkw und der Baustellenabsperrung durch die Engstelle",
+      "Ich signalisiere dem Fahrer des entgegenkommenden Pkws, dass er näher am Fahrbahnrand fahren soll"
+    ],
+    "correctAnswers_de": [
+      "Ich warte vor der Engstelle, bis der entgegenkommende Pkw durchgefahren ist"
+    ],
+    "explanation_de": "Die Engstelle befindet sich auf deiner Fahrspur. Daher musst du vor der Engstelle anhalten und warten, bis der entgegenkommende Pkw durchgefahren ist.",
+    "text_ar": "كيف تتصرف الآن بالشكل الصحيح؟",
+    "options_ar": [
+      "أنتظر أمام منطقة ضيقة حتى تعبر سيارة الركوب المقابلة لي",
+      "أقود بحذر عبر المنطقة الضيقة بين سيارة الركوب المقابلة لي وحاجز الطريق",
+      "أعطي إشارة لقائد سيارة الركوب المقابلة لي بأن عليه أن يقود بشكل أقرب إلى حافة الطريق"
+    ],
+    "correctAnswers_ar": [
+      "أنتظر أمام منطقة ضيقة حتى تعبر سيارة الركوب المقابلة لي"
+    ],
+    "explanation_ar": "عنق الزجاجة في مسارك. لذلك عليك أن تتوقف أمام عنق الزجاجة وتنتظر حتى تمر السيارة القادمة."
+  },
+  {
+    "id": "2.2.06-101-M",
+    "categoryId": "2.2.06",
+    "part1": false,
+    "licenses": [
+      "B"
+    ],
+    "image": "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.2.06-101-M_anfang.png",
+    "imageUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.2.06-101-M_anfang.png"
+    ],
+    "videoUrls": [
+      "https://storage.googleapis.com/theory-svc-production-media/media/de/2023-04-01/2.2.06-101-M.mp4"
+    ],
+    "text": "What is the right course of action here?",
+    "options": [
+      "I slow down and wait",
+      "I queue behind the vehicles already waiting on the right",
+      "I continue driving at a reduced speed"
+    ],
+    "correctAnswers": [
+      "I slow down and wait"
+    ],
+    "explanation": "The distance to the bicycle is not enough. Stop and wait until the biker has passed the bottleneck. This is the only way to be sure that you do not endanger the biker.",
+    "text_de": "Wie verhalten Sie sich hier richtig?",
+    "options_de": [
+      "Ich bremse ab und warte",
+      "Ich reihe mich rechts hinter den bereits wartenden Fahrzeugen ein",
+      "Ich fahre mit verringerter Geschwindigkeit weiter"
+    ],
+    "correctAnswers_de": [
+      "Ich bremse ab und warte"
+    ],
+    "explanation_de": "Der Seitenabstand zum Radfahrer ist nicht ausreichend. Halte an und warte bis er die Engstelle passiert hat. Nur so kannst du gewährleisten, dass du den Radfahrer nicht gefährdest.",
+    "text_ar": "كيف تتصرف هنا بالشكل الصحيح؟",
+    "options_ar": [
+      "أفرمل وأنتظر",
+      "أقف بالصف بالجهة اليمنى خلف المركبات المنتظرة",
+      "أواصل القيادة بسرعة أقل"
+    ],
+    "correctAnswers_ar": [
+      "أفرمل وأنتظر"
+    ],
+    "explanation_ar": "المسافة الجانبية لراكب الدراجة ليست كافية. توقف وانتظر حتى يتجاوز عنق الزجاجة. هذه هي الطريقة الوحيدة للتأكد من عدم تعريض راكب الدراجة للخطر."
+  }
+]

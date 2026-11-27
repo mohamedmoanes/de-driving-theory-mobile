@@ -1,0 +1,95 @@
+[
+  {
+    "id": "1.1.10-001",
+    "categoryId": "1.1.10",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "When ambient temperatures are high, this negatively affects driver concentration during long journeys and accident numbers rise. Which of the following is it advisable to do, so that you remain alert and can drive safely, even during high summer?",
+    "options": [
+      "I plan for regular breaks",
+      "I drink enough",
+      "I try to perform my trips around noon"
+    ],
+    "correctAnswers": [
+      "I plan for regular breaks",
+      "I drink enough"
+    ],
+    "explanation": "When temperatures are high, make sure you drink enough water and take regular breaks to exercise.",
+    "text_de": "Bei hohen Außentemperaturen lässt die Konzentration bei langen Fahrten nach und die Unfallzahlen steigen. Welche Maßnahme ist empfehlenswert, damit Sie auch im Hochsommer aufmerksam und sicher fahren?",
+    "options_de": [
+      "Ich plane regelmäßige Pausen ein",
+      "Ich nehme ausreichend Flüssigkeit zu mir",
+      "Ich lege meine Fahrten bevorzugt in die Mittagszeit"
+    ],
+    "correctAnswers_de": [
+      "Ich plane regelmäßige Pausen ein",
+      "Ich nehme ausreichend Flüssigkeit zu mir"
+    ],
+    "explanation_de": "Bei hohen Temperaturen solltest du ausreichend Flüssigkeit zu dir nehmen und regelmäßige Pausen einplanen, damit du dich etwas bewegen kannst.",
+    "text_ar": "يقل التركيز في الرحلات الطويلة عند وجود درجة حرارة خارجية عالية في الخارج وتزيد أعداد الحوادث. ما هو الإجراء الذي يُنصح به لكي تقوم بالقيادة في ذروة الصيف بتركيز وأمان؟",
+    "options_ar": [
+      "أخطط لقضاء فترات استراحة بشكل منتظم",
+      "أتناول كمية كافية من السوائل",
+      "أفضل قضاء رحلاتي في وقت الظهيرة"
+    ],
+    "correctAnswers_ar": [
+      "أخطط لقضاء فترات استراحة بشكل منتظم",
+      "أتناول كمية كافية من السوائل"
+    ],
+    "explanation_ar": "عندما تكون درجة الحرارة مرتفعة ، يجب أن تشرب كمية كافية من السوائل وأن تخطط لفترات راحة منتظمة حتى تتمكن من التحرك."
+  },
+  {
+    "id": "1.1.10-002",
+    "categoryId": "1.1.10",
+    "part1": true,
+    "licenses": [
+      "Basic material",
+      "GM classes"
+    ],
+    "image": null,
+    "imageUrls": [],
+    "videoUrls": [],
+    "text": "You should refrain from driving any vehicle if you are experiencing what physical symptoms?",
+    "options": [
+      "Nausea",
+      "Dizziness",
+      "Fever"
+    ],
+    "correctAnswers": [
+      "Nausea",
+      "Dizziness",
+      "Fever"
+    ],
+    "explanation": "If you feel ill, you should take a break or let other people drive to ensure the safety of all road users.\nDizziness, nausea and fever affect your concentration and your ability to drive, so wait until you feel better to avoid endangering yourself and other road users.",
+    "text_de": "Bei welchem körperlichen Anzeichen sollten Sie kein Kraftfahrzeug führen?",
+    "options_de": [
+      "Bei Übelkeit",
+      "Bei Schwindel",
+      "Bei Fieber"
+    ],
+    "correctAnswers_de": [
+      "Bei Übelkeit",
+      "Bei Schwindel",
+      "Bei Fieber"
+    ],
+    "explanation_de": "Wenn du dich krank fühlst, solltest du eine Pause einlegen oder andere Personen fahren lassen, um die Sicherheit aller Verkehrsteilnehmer zu gewährleisten.\nSchwindel, Übelkeit und Fieber beeinträchtigen unter anderem deine Konzentration und deine Fahrtüchtigkeit, warte daher bis es dir besser geht um dich und andere Verkehrsteilnehmer nicht zu gefährden.",
+    "text_ar": "ما هي العلامات الجسدية التي ينبغي أن تمنعك من قيادة السيارة؟",
+    "options_ar": [
+      "في حالة الشعور بالغثيان",
+      "في حالة الشعور بالدوار",
+      "في حالة الإصابة بالحُمى"
+    ],
+    "correctAnswers_ar": [
+      "في حالة الشعور بالغثيان",
+      "في حالة الشعور بالدوار",
+      "في حالة الإصابة بالحُمى"
+    ],
+    "explanation_ar": "إذا شعرت بالمرض، فيجب عليك أخذ قسط من الراحة أو السماح لشخص آخر بالقيادة لضمان سلامة جميع مستخدمي الطريق.\nالدوخة والغثيان والحمى، من بين أمور أخرى، تؤثر على تركيزك وقدرتك على القيادة، لذا انتظر حتى تشعر بالتحسن حتى لا تعرض نفسك ومستخدمي الطريق الآخرين للخطر."
+  }
+]
