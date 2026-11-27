@@ -9,3 +9,7 @@ venv/
 .env.bot
 .env.*
 !.env.example*
+.gradle/
+app/**/build/
+.idea/
+local.properties

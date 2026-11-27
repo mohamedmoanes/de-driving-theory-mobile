@@ -1,15 +1,19 @@
 # Kotlin Multiplatform app
 
-Skeleton for a future application built on the question banks in this repository. Nothing here is implemented yet.
+Application built on the question banks in this repository. Only the shared module exists so far.
 
 ## Targets
 
 | Directory | Platform | Status |
 | --- | --- | --- |
-| `shared/` | Common code used by every target | Placeholder |
+| `shared/` | Common code used by every target | JVM target with models, repository and in-memory fake |
 | `androidApp/` | Android | To be implemented later |
 | `iosApp/` | iOS | To be implemented later |
 | `webApp/` | Web | To be implemented later |
+
+## Build
+
+Run `./gradlew :shared:jvmTest` from this directory to compile the shared module and run its tests.
 
 ## Planned approach
 
