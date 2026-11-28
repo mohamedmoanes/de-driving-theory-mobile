@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Driving Theory</string>
+    <string name="intro_title">Welcome</string>
+    <string name="app_language_title">App language</string>
+    <string name="question_language_title">Question language</string>
+    <string name="class_title">Choose a licence class</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="start">Start</string>
+    <string name="walkthrough_1_title">Themes</string>
+    <string name="walkthrough_1_body">Questions are grouped into themes. Each theme covers one area of driving theory.</string>
+    <string name="walkthrough_2_title">Chapters</string>
+    <string name="walkthrough_2_body">Every theme contains chapters. A chapter collects the questions for one topic.</string>
+    <string name="walkthrough_3_title">Questions</string>
+    <string name="walkthrough_3_body">Answer questions, check your result and read the explanation.</string>
+    <string name="walkthrough_4_title">Progress</string>
+    <string name="walkthrough_4_body">Your answers are saved. Unseen, never correct and needs retry questions are shown in separate zones.</string>
+    <string name="walkthrough_5_title">Knowledge base</string>
+    <string name="walkthrough_5_body">Browse answered questions with their correct options and explanations at any time.</string>
+    <string name="home_title">Home</string>
+    <string name="home_summary">Question language: %1$s\nLicence class: %2$s</string>
+</resources>

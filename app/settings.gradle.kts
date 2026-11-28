@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 rootProject.name = "driving-theory"
 
 include(":shared")
+include(":androidApp")

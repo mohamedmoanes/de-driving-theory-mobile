@@ -1,19 +1,19 @@
 # Kotlin Multiplatform app
 
-Application built on the question banks in this repository. Only the shared module exists so far.
+Application built on the question banks in this repository. The shared module and the Android client exist so far.
 
 ## Targets
 
 | Directory | Platform | Status |
 | --- | --- | --- |
 | `shared/` | Common code used by every target | JVM target with models, repository and in-memory fake |
-| `androidApp/` | Android | To be implemented later |
+| `androidApp/` | Android | Compose + Material 3 intro flow and Home stub |
 | `iosApp/` | iOS | To be implemented later |
 | `webApp/` | Web | To be implemented later |
 
 ## Build
 
-Run `./gradlew :shared:jvmTest` from this directory to compile the shared module and run its tests.
+Run `./gradlew :shared:jvmTest` from this directory for shared tests, or `./gradlew :androidApp:assembleDebug` to build the Android app.
 
 ## Planned approach
 

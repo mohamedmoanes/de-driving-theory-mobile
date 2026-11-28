@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نظرية القيادة</string>
+    <string name="intro_title">مرحبًا</string>
+    <string name="app_language_title">لغة التطبيق</string>
+    <string name="question_language_title">لغة الأسئلة</string>
+    <string name="class_title">اختر فئة الرخصة</string>
+    <string name="next">التالي</string>
+    <string name="back">رجوع</string>
+    <string name="start">ابدأ</string>
+    <string name="walkthrough_1_title">الموضوعات</string>
+    <string name="walkthrough_1_body">تُجمّع الأسئلة في موضوعات. يغطي كل موضوع مجالًا من مجالات نظرية القيادة.</string>
+    <string name="walkthrough_2_title">الفصول</string>
+    <string name="walkthrough_2_body">يحتوي كل موضوع على فصول. يجمع كل فصل الأسئلة الخاصة بموضوع واحد.</string>
+    <string name="walkthrough_3_title">الأسئلة</string>
+    <string name="walkthrough_3_body">أجب عن الأسئلة وتحقق من النتيجة واقرأ الشرح.</string>
+    <string name="walkthrough_4_title">التقدم</string>
+    <string name="walkthrough_4_body">تُحفظ إجاباتك. تظهر الأسئلة غير المرئية وغير الصحيحة دائمًا والتي تحتاج إعادة في مناطق منفصلة.</string>
+    <string name="walkthrough_5_title">قاعدة المعرفة</string>
+    <string name="walkthrough_5_body">تصفح الأسئلة المجابة مع الإجابات الصحيحة والشروحات في أي وقت.</string>
+    <string name="home_title">الرئيسية</string>
+    <string name="home_summary">لغة الأسئلة: %1$s\nفئة الرخصة: %2$s</string>
+</resources>

@@ -2,9 +2,19 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     kotlin("multiplatform")
+    id("com.android.kotlin.multiplatform.library")
 }
 
 kotlin {
+    android {
+        namespace = "com.drivingtheory"
+        compileSdk = 36
+        minSdk = 26
+        androidResources {
+            enable = true
+        }
+    }
+
     jvm {
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_17)

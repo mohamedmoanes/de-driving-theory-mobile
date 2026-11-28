@@ -1,5 +1,5 @@
 # Android app
 
-The Android client will consume the models and loading logic from `../shared/` and ship the generated question bundle as app assets.
+Compose + Material 3 client for `com.moanes.drivingtheory` (min SDK 26). It consumes `../shared/` and the generated question bundle.
 
-To be implemented later. No Gradle project, sources or resources exist yet.
+`IntroActivity` (launcher) asks for app language, question language and licence class, then shows a walkthrough. It is skipped once both question language and class are saved. `HomeActivity` is currently a stub showing the saved settings. Build with `./gradlew :androidApp:assembleDebug` from `app/`.

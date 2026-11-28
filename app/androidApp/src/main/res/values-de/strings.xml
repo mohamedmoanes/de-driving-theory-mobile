@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fahrtheorie</string>
+    <string name="intro_title">Willkommen</string>
+    <string name="app_language_title">App-Sprache</string>
+    <string name="question_language_title">Fragensprache</string>
+    <string name="class_title">Führerscheinklasse wählen</string>
+    <string name="next">Weiter</string>
+    <string name="back">Zurück</string>
+    <string name="start">Start</string>
+    <string name="walkthrough_1_title">Themen</string>
+    <string name="walkthrough_1_body">Fragen sind in Themen gruppiert. Jedes Thema behandelt einen Bereich der Fahrtheorie.</string>
+    <string name="walkthrough_2_title">Kapitel</string>
+    <string name="walkthrough_2_body">Jedes Thema enthält Kapitel. Ein Kapitel fasst die Fragen zu einem Thema zusammen.</string>
+    <string name="walkthrough_3_title">Fragen</string>
+    <string name="walkthrough_3_body">Beantworte Fragen, prüfe das Ergebnis und lies die Erklärung.</string>
+    <string name="walkthrough_4_title">Fortschritt</string>
+    <string name="walkthrough_4_body">Deine Antworten werden gespeichert. Unbekannte, nie richtige und zu wiederholende Fragen erscheinen in eigenen Bereichen.</string>
+    <string name="walkthrough_5_title">Wissensdatenbank</string>
+    <string name="walkthrough_5_body">Sieh beantwortete Fragen mit richtigen Antworten und Erklärungen jederzeit nach.</string>
+    <string name="home_title">Startseite</string>
+    <string name="home_summary">Fragensprache: %1$s\nFührerscheinklasse: %2$s</string>
+</resources>

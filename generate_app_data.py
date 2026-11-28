@@ -110,7 +110,7 @@ def write_chapter(output_dir: Path, chapter_id: str, records: List[Dict[str, Any
     return variable
 
 
-def write_catalog(output_dir: Path, manifest: Dict[str, Any], variables: List[str]) -> None:
+def write_catalog(output_dir: Path, manifest: Dict[str, Any], variables: List[str], license_classes: set[str]) -> None:
     lines = [
         "package com.drivingtheory.generated",
         "",
@@ -145,6 +145,7 @@ def write_catalog(output_dir: Path, manifest: Dict[str, Any], variables: List[st
     lines.extend([")", "", "val generatedQuestions: List<Question> = listOf("])
     lines.extend(f"    {variable}," for variable in variables)
     lines.append(").flatten()")
+    lines.extend(["", f"val generatedLicenseClasses: List<String> = {kotlin_list(sorted(license_classes))}"])
     write_text(output_dir / "GeneratedCatalog.kt", "\n".join(lines) + "\n")
 
 
@@ -162,6 +163,7 @@ def generate(manifest_path: Path, output_dir: Path, android_res: Path) -> Dict[s
     data_dir = manifest_path.parent
     strings: Dict[str, Dict[str, str]] = {language: {} for language in LANGUAGES}
     variables: List[str] = []
+    license_classes: set[str] = set()
     question_count = 0
 
     for theme in manifest["themes"]:
@@ -184,6 +186,7 @@ def generate(manifest_path: Path, output_dir: Path, android_res: Path) -> Dict[s
             question_count += len(records)
 
             for question in records:
+                license_classes.update(question.get("licenses", []))
                 base = f"question_{normalize(question['id'])}"
                 localized = {
                     language: {
@@ -203,12 +206,13 @@ def generate(manifest_path: Path, output_dir: Path, android_res: Path) -> Dict[s
                 for key in localized["en"]:
                     add_string(strings, key, {language: localized[language].get(key, "") for language in LANGUAGES})
 
-    write_catalog(output_dir, manifest, variables)
+    write_catalog(output_dir, manifest, variables, license_classes)
     write_android_resources(android_res, strings)
     return {
         "themes": len(manifest["themes"]),
         "chapters": len(variables),
         "questions": question_count,
+        "licenseClasses": len(license_classes),
         "strings": {language: len(strings[language]) for language in LANGUAGES},
     }
 

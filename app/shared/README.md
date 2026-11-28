@@ -6,12 +6,13 @@ Currently in `commonMain`:
 
 - `model/` — `Question`, `Chapter`, `Theme`, `Language`, `QuestionProgress`, `AnswerState`, and `ProgressZone`.
 - `model/inClass` — shared class-pool rule using `part1` and `licenses`.
-- `platform/StringResolver` — contract for resolving resource keys per language; implemented on each platform.
+- `platform/StringResolver` — contract for resolving resource keys per language.
+- `androidMain/` — `AndroidSettingsStore` and `AndroidStringResolver` backed by generated Android resources.
 - `model/ProgressZones` — pure predicates for the four overlapping progress tabs.
 - `repository/QuestionsRepository` — suspend API for themes, chapters, questions, class pools and chapter+class filtering.
 - `repository/InMemoryQuestionsRepository` — fake implementation that indexes themes, chapters and questions.
 - `repository/ProgressRepository` and `InMemoryProgressRepository` — per-question answer history and counts, written through `ProgressStore` after every answer.
-- `repository/LanguageStore` — saved app language; empty means follow the device locale.
+- `repository/SettingsStore` — saved question language and licence class; both set means Intro is complete.
 
 Tests live in `commonTest`. Run `./gradlew :shared:jvmTest` from `app/`.
 
