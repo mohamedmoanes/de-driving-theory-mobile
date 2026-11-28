@@ -20,4 +20,17 @@
     <string name="walkthrough_5_body">تصفح الأسئلة المجابة مع الإجابات الصحيحة والشروحات في أي وقت.</string>
     <string name="home_title">الرئيسية</string>
     <string name="home_summary">لغة الأسئلة: %1$s\nفئة الرخصة: %2$s</string>
+    <string name="home_progress_title">تقدمك</string>
+    <string name="home_progress_answered">%1$d من %2$d تمت الإجابة</string>
+    <string name="home_zone_mastered">متقن: %1$d</string>
+    <string name="home_zone_needs_retry">يحتاج إعادة: %1$d</string>
+    <string name="home_zone_never_correct">لم يكن صحيحًا: %1$d</string>
+    <string name="home_zone_unseen">لم يُعرض: %1$d</string>
+    <string name="home_all_questions">جميع الأسئلة</string>
+    <string name="home_by_theme">حسب الموضوع</string>
+    <string name="home_by_chapter">حسب الفصل</string>
+    <string name="home_exams">الامتحانات (قريبًا)</string>
+    <string name="home_knowledge_base">قاعدة المعرفة</string>
+    <string name="home_settings">الإعدادات</string>
+    <string name="home_placeholder">سيتم تنفيذ %1$s هنا.</string>
 </resources>

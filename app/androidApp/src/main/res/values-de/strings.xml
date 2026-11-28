@@ -20,4 +20,17 @@
     <string name="walkthrough_5_body">Sieh beantwortete Fragen mit richtigen Antworten und Erklärungen jederzeit nach.</string>
     <string name="home_title">Startseite</string>
     <string name="home_summary">Fragensprache: %1$s\nFührerscheinklasse: %2$s</string>
+    <string name="home_progress_title">Ihr Fortschritt</string>
+    <string name="home_progress_answered">%1$d von %2$d beantwortet</string>
+    <string name="home_zone_mastered">Beherrscht: %1$d</string>
+    <string name="home_zone_needs_retry">Wiederholen: %1$d</string>
+    <string name="home_zone_never_correct">Nie richtig: %1$d</string>
+    <string name="home_zone_unseen">Ungesehen: %1$d</string>
+    <string name="home_all_questions">Alle Fragen</string>
+    <string name="home_by_theme">Nach Thema</string>
+    <string name="home_by_chapter">Nach Kapitel</string>
+    <string name="home_exams">Prüfungen (demnächst)</string>
+    <string name="home_knowledge_base">Wissensdatenbank</string>
+    <string name="home_settings">Einstellungen</string>
+    <string name="home_placeholder">%1$s wird hier implementiert.</string>
 </resources>

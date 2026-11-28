@@ -20,4 +20,17 @@
     <string name="walkthrough_5_body">Browse answered questions with their correct options and explanations at any time.</string>
     <string name="home_title">Home</string>
     <string name="home_summary">Question language: %1$s\nLicence class: %2$s</string>
+    <string name="home_progress_title">Your progress</string>
+    <string name="home_progress_answered">%1$d of %2$d answered</string>
+    <string name="home_zone_mastered">Mastered: %1$d</string>
+    <string name="home_zone_needs_retry">Needs retry: %1$d</string>
+    <string name="home_zone_never_correct">Never correct: %1$d</string>
+    <string name="home_zone_unseen">Unseen: %1$d</string>
+    <string name="home_all_questions">All questions</string>
+    <string name="home_by_theme">By theme</string>
+    <string name="home_by_chapter">By chapter</string>
+    <string name="home_exams">Exams (coming soon)</string>
+    <string name="home_knowledge_base">Knowledge base</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_placeholder">%1$s will be implemented here.</string>
 </resources>
