@@ -14,3 +14,4 @@ app/**/build/
 .idea/
 local.properties
 app/shared/src/androidMain/assets/questions/
+app/shared/src/androidMain/res/
