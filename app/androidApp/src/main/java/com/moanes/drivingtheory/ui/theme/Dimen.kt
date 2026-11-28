@@ -21,6 +21,7 @@ object Dimen {
     val cornerLarge = 16.dp
 
     val buttonMinHeight = 48.dp
+    val primaryButtonHeight = 56.dp
 
     val textCaption = 12.sp
     val textBody = 16.sp
