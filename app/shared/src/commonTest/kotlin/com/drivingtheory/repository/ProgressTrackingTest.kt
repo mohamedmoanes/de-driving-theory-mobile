@@ -1,5 +1,6 @@
 package com.drivingtheory.repository
 
+import com.drivingtheory.model.AnswerState
 import com.drivingtheory.model.ProgressZone
 import com.drivingtheory.model.ProgressZones
 import kotlin.test.Test
@@ -44,5 +45,20 @@ class ProgressTrackingTest {
         assertEquals(1, progress.correctCount)
         assertEquals(1, progress.incorrectCount)
         assertEquals(1, repository.getAllProgress().size)
+    }
+
+    @Test
+    fun savesEveryAnswerToStore() = runTest {
+        val store = InMemoryProgressStore()
+        val repository = InMemoryProgressRepository(store)
+        repository.recordAnswer("1.1.01", correct = true)
+        repository.recordAnswer("1.1.01", correct = false)
+
+        val saved = store.load()
+        assertEquals(1, saved.size)
+        assertEquals(1, saved["1.1.01"]!!.correctCount)
+        assertEquals(1, saved["1.1.01"]!!.incorrectCount)
+        assertEquals(AnswerState.Incorrect, saved["1.1.01"]!!.lastAnswerState)
+        assertEquals(saved["1.1.01"], InMemoryProgressRepository(store).getProgress("1.1.01"))
     }
 }

@@ -10,7 +10,8 @@ Currently in `commonMain`:
 - `model/ProgressZones` — pure predicates for the four overlapping progress tabs.
 - `repository/QuestionsRepository` — suspend API for themes, chapters, questions, class pools and chapter+class filtering.
 - `repository/InMemoryQuestionsRepository` — fake implementation that indexes themes, chapters and questions.
-- `repository/ProgressRepository` and `InMemoryProgressRepository` — per-question answer history and counts.
+- `repository/ProgressRepository` and `InMemoryProgressRepository` — per-question answer history and counts, written through `ProgressStore` after every answer.
+- `repository/LanguageStore` — saved app language; empty means follow the device locale.
 
 Tests live in `commonTest`. Run `./gradlew :shared:jvmTest` from `app/`.
 
