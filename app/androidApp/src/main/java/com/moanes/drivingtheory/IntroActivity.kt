@@ -6,7 +6,6 @@ import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.layout.Arrangement
@@ -36,44 +35,46 @@ import androidx.compose.material3.windowsizeclass.ExperimentalMaterial3WindowSiz
 import androidx.compose.material3.windowsizeclass.WindowWidthSizeClass
 import androidx.compose.material3.windowsizeclass.calculateWindowSizeClass
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import androidx.core.os.LocaleListCompat
 import com.drivingtheory.generated.generatedLicenseClasses
 import com.drivingtheory.model.Language
-import com.drivingtheory.platform.AndroidSettingsStore
-import com.drivingtheory.repository.SettingsStore
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
 import java.util.Locale
+import org.koin.androidx.compose.koinViewModel
 
 class IntroActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        val settings = AndroidSettingsStore(this)
-        if (settings.isIntroComplete()) {
-            startHome()
-            return
-        }
 
         setContent {
+            val viewModel: IntroViewModel = koinViewModel()
+            val state by viewModel.uiState.collectAsState()
             DrivingTheoryTheme {
                 Surface(modifier = Modifier.fillMaxSize()) {
-                    IntroScreen(settings, ::startHome)
+                    if (state.introComplete) {
+                        LaunchedEffect(Unit) { startHome(state.licenseClass) }
+                    } else {
+                        IntroScreen(state, viewModel) { startHome(state.licenseClass) }
+                    }
                 }
             }
         }
     }
 
-    private fun startHome() {
-        startActivity(Intent(this, HomeActivity::class.java))
+    private fun startHome(licenseClass: String?) {
+        val intent = Intent(this, HomeActivity::class.java)
+        if (licenseClass != null) {
+            intent.putExtra(EXTRA_LICENSE_CLASS, licenseClass)
+        }
+        startActivity(intent)
         finish()
     }
 }
@@ -86,12 +87,6 @@ private val walkthrough = listOf(
     R.string.walkthrough_5_title to R.string.walkthrough_5_body,
 )
 
-private fun appLanguage(): Language {
-    val code = AppCompatDelegate.getApplicationLocales().get(0)?.language
-        ?: Locale.getDefault().language
-    return Language.entries.firstOrNull { it.code == code.lowercase(Locale.ROOT) } ?: Language.English
-}
-
 private fun languageLabel(language: Language): String {
     val locale = Locale.forLanguageTag(language.code)
     return locale.getDisplayName(locale)
@@ -99,12 +94,16 @@ private fun languageLabel(language: Language): String {
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3WindowSizeClassApi::class)
 @Composable
-private fun IntroScreen(store: SettingsStore, startHome: () -> Unit) {
-    var step by rememberSaveable { mutableIntStateOf(0) }
-    var page by rememberSaveable { mutableIntStateOf(0) }
+private fun IntroScreen(
+    state: IntroUiState,
+    viewModel: IntroViewModel,
+    startHome: (String?) -> Unit,
+) {
     val activity = LocalContext.current as Activity
     val windowSizeClass = calculateWindowSizeClass(activity = activity)
     val twoColumns = windowSizeClass.widthSizeClass != WindowWidthSizeClass.Compact
+    val step = state.step
+    val page = state.page
 
     Scaffold(
         topBar = {
@@ -127,13 +126,8 @@ private fun IntroScreen(store: SettingsStore, startHome: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            val progress = if (step == 3) {
-                (page + 1) / walkthrough.size.toFloat()
-            } else {
-                (step + 1) / 4f
-            }
             LinearProgressIndicator(
-                progress = { progress },
+                progress = { state.progress },
                 modifier = Modifier.fillMaxWidth(),
             )
             Spacer(Modifier.heightIn(min = Dimen.spaceXS))
@@ -148,46 +142,45 @@ private fun IntroScreen(store: SettingsStore, startHome: () -> Unit) {
                     0 -> ChoiceList(
                         title = stringResource(R.string.app_language_title),
                         options = Language.entries.map { it.code to languageLabel(it) },
-                        selected = appLanguage().code,
+                        selected = state.appLanguage.code,
                         twoColumns = twoColumns,
                     ) { code ->
-                        AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(code))
-                        step = 1
+                        viewModel.selectAppLanguage(Language.fromCode(code))
                     }
 
                     1 -> ChoiceList(
                         title = stringResource(R.string.question_language_title),
                         options = Language.entries.map { it.code to languageLabel(it) },
-                        selected = appLanguage().code,
+                        selected = (state.questionLanguage ?: state.appLanguage).code,
                         twoColumns = twoColumns,
                     ) { code ->
-                        store.setQuestionLanguage(Language.fromCode(code))
-                        step = 2
+                        viewModel.selectQuestionLanguage(Language.fromCode(code))
                     }
 
                     2 -> ChoiceList(
                         title = stringResource(R.string.class_title),
                         options = generatedLicenseClasses.map { it to it },
-                        selected = store.licenseClass(),
+                        selected = state.licenseClass,
                         twoColumns = twoColumns,
                     ) { code ->
-                        store.setLicenseClass(code)
-                        step = 3
+                        viewModel.selectClass(code)
                     }
 
                     3 -> WalkthroughStep(
                         page = page,
-                        onNext = { page++ },
-                        onBack = {
-                            if (page > 0) page-- else step = 2
-                        },
-                        onStart = startHome,
+                        progress = state.progress,
+                        onNext = { viewModel.nextPage() },
+                        onBack = { viewModel.previousPage() },
+                        onStart = { startHome(state.licenseClass) },
                     )
                 }
             }
 
             if (step in 1..2) {
-                TextButton(onClick = { step-- }, modifier = Modifier.fillMaxWidth()) {
+                TextButton(
+                    onClick = { viewModel.previousStep() },
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
                     Text(stringResource(R.string.back))
                 }
             }
@@ -245,6 +238,7 @@ private fun ChoiceButton(
 @Composable
 private fun WalkthroughStep(
     page: Int,
+    progress: Float,
     onNext: () -> Unit,
     onBack: () -> Unit,
     onStart: () -> Unit,
@@ -266,7 +260,7 @@ private fun WalkthroughStep(
             }
         }
         LinearProgressIndicator(
-            progress = { (page + 1) / walkthrough.size.toFloat() },
+            progress = { progress },
             modifier = Modifier.fillMaxWidth(),
         )
         Button(
