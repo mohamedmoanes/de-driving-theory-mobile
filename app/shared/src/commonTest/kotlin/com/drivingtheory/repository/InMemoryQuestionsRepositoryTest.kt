@@ -1,6 +1,6 @@
 package com.drivingtheory.repository
 
-import com.drivingtheory.model.Category
+import com.drivingtheory.model.Chapter
 import com.drivingtheory.model.Question
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -8,11 +8,11 @@ import kotlin.test.assertNull
 import kotlinx.coroutines.test.runTest
 
 class InMemoryQuestionsRepositoryTest {
-    private val basics = Category("basics", "Basics")
-    private val signs = Category("signs", "Signs")
+    private val basics = Chapter("1.1.01", "Basics")
+    private val signs = Chapter("2.1.01", "Signs")
     private val questions = listOf(
-        Question("1.1.01", "basics", "First question", listOf("Yes", "No"), listOf("Yes")),
-        Question("2.1.01", "signs", "Second question", listOf("A", "B"), listOf("B")),
+        Question("1.1.01", "1.1.01", "First question", listOf("Yes", "No"), listOf("Yes")),
+        Question("2.1.01", "2.1.01", "Second question", listOf("A", "B"), listOf("B")),
     )
 
     private fun repository() = InMemoryQuestionsRepository(questions, listOf(basics, signs))
@@ -23,8 +23,8 @@ class InMemoryQuestionsRepositoryTest {
     }
 
     @Test
-    fun returnsQuestionsByCategory() = runTest {
-        assertEquals(listOf(questions[1]), repository().getQuestionsByCategory(signs))
+    fun returnsQuestionsByChapter() = runTest {
+        assertEquals(listOf(questions[1]), repository().getQuestionsByChapter(signs))
     }
 
     @Test
@@ -34,7 +34,7 @@ class InMemoryQuestionsRepositoryTest {
     }
 
     @Test
-    fun returnsCategories() = runTest {
-        assertEquals(listOf(basics, signs), repository().getCategories())
+    fun returnsChapters() = runTest {
+        assertEquals(listOf(basics, signs), repository().getChapters())
     }
 }

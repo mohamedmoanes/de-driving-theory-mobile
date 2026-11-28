@@ -86,6 +86,18 @@ def generate(source_dir: Path, output_dir: Path) -> Dict[str, Any]:
         if set(grouped[language]) != chapter_ids:
             raise ValueError(f"Chapter ids differ for language {language}")
 
+    theme_names: Dict[str, Dict[str, str]] = {language: {} for language in LANGUAGE_FILES}
+    for language in LANGUAGE_FILES:
+        for chapter_id, questions in grouped[language].items():
+            theme_match = THEME_ID.match(chapter_id)
+            if not theme_match:
+                continue
+            theme_id = theme_match.group(1)
+            name = questions[0].get("theme_name", "")
+            if theme_id in theme_names[language] and theme_names[language][theme_id] != name:
+                raise ValueError(f"Theme names differ for {theme_id} in {language}")
+            theme_names[language][theme_id] = name
+
     expected_paths: set[Path] = set()
     chapters: List[Dict[str, Any]] = []
 
@@ -110,6 +122,7 @@ def generate(source_dir: Path, output_dir: Path) -> Dict[str, Any]:
         expected_paths.add(output_dir / path)
 
         theme_match = THEME_ID.match(chapter_id)
+        theme_id = theme_match.group(1) if theme_match else ""
         names = {
             "" if language == "en" else f"_{language}": grouped[language][chapter_id][0].get("chapter_name", "")
             for language in LANGUAGE_FILES
@@ -117,7 +130,7 @@ def generate(source_dir: Path, output_dir: Path) -> Dict[str, Any]:
         chapter_entry = {
             "path": path.as_posix(),
             "chapterId": chapter_id,
-            "themeId": theme_match.group(1) if theme_match else "",
+            "themeId": theme_id,
             "questionCount": len(records),
             "imageCount": sum(len(record["imageUrls"]) for record in records),
             "videoCount": sum(len(record["videoUrls"]) for record in records),
@@ -127,11 +140,21 @@ def generate(source_dir: Path, output_dir: Path) -> Dict[str, Any]:
             chapter_entry[f"chapterName{suffix}"] = name
         chapters.append(chapter_entry)
 
+    themes_by_id: Dict[str, Dict[str, Any]] = {}
+    for entry in chapters:
+        theme_id = entry.pop("themeId")
+        theme = themes_by_id.setdefault(theme_id, {"id": theme_id, "chapters": []})
+        theme["chapters"].append(entry)
+    for theme_id, theme in themes_by_id.items():
+        for language in LANGUAGE_FILES:
+            suffix = "" if language == "en" else f"_{language}"
+            theme[f"name{suffix}"] = theme_names[language].get(theme_id, "")
+
     manifest = {
-        "schemaVersion": 2,
+        "schemaVersion": 3,
         "languages": list(LANGUAGE_FILES),
         "classFilter": "id starts with '1.' or licenses contains the class code",
-        "chapters": chapters,
+        "themes": [themes_by_id[theme_id] for theme_id in sorted(themes_by_id)],
     }
     manifest_path = output_dir / "manifest.json"
     write_json(manifest_path, manifest)
@@ -154,7 +177,8 @@ def main() -> None:
     args = parser.parse_args()
 
     manifest = generate(args.source_dir.resolve(), args.output.resolve())
-    print(f"wrote {len(manifest['chapters'])} chapter files to {args.output}")
+    chapter_count = sum(len(theme["chapters"]) for theme in manifest["themes"])
+    print(f"wrote {chapter_count} chapter files to {args.output}")
 
 
 if __name__ == "__main__":
