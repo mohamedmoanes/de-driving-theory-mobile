@@ -3,6 +3,7 @@
     "id": "2.2.34-001-M",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -59,6 +60,7 @@
     "id": "2.2.34-002-M",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -111,6 +113,7 @@
     "id": "2.2.34-003-M",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -163,6 +166,7 @@
     "id": "2.2.34-101",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 3,
     "licenses": [
       "B"
     ],
@@ -207,6 +211,7 @@
     "id": "2.2.34-102",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 3,
     "licenses": [
       "B",
       "C",
@@ -255,6 +260,7 @@
     "id": "2.2.34-103",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 2,
     "licenses": [
       "B"
     ],
@@ -299,6 +305,7 @@
     "id": "2.2.34-104",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 2,
     "licenses": [
       "B"
     ],
@@ -343,6 +350,7 @@
     "id": "2.2.34-201",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "C",
       "C1",
@@ -386,6 +394,7 @@
     "id": "2.2.34-203",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "D",
       "D1",
@@ -433,6 +442,7 @@
     "id": "2.2.34-204",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "D",
       "D1",
@@ -480,6 +490,7 @@
     "id": "2.2.34-205",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "D",
       "D1",
@@ -527,6 +538,7 @@
     "id": "2.2.34-206",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "D",
       "D1",
@@ -577,6 +589,7 @@
     "id": "2.2.34-207",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "C",
       "C1",
@@ -628,6 +641,7 @@
     "id": "2.2.34-208",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "C",
       "C1",
@@ -676,6 +690,7 @@
     "id": "2.2.34-210",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "D",
       "D1"
@@ -724,6 +739,7 @@
     "id": "2.2.34-211",
     "categoryId": "2.2.34",
     "part1": false,
+    "points": 4,
     "licenses": [
       "D",
       "D1"

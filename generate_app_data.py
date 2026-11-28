@@ -72,8 +72,15 @@ def question_lines(question: Dict[str, Any], theme_id: str) -> List[str]:
     question_id = question["id"]
     base = f"question_{normalize(question_id)}"
     chapter_id = question.get("categoryId") or question.get("chapterId") or ""
-    option_keys = [f"{base}_option_{index}" for index in range(1, len(question.get("options", [])) + 1)]
-    answer_keys = [f"{base}_answer_{index}" for index in range(1, len(question.get("correctAnswers", [])) + 1)]
+    options = question.get("options", [])
+    option_keys = [f"{base}_option_{index}" for index in range(1, len(options) + 1)]
+    answer_keys: List[str] = []
+    for index, value in enumerate(question.get("correctAnswers", []), 1):
+        if value in options:
+            answer_keys.append(option_keys[options.index(value)])
+        else:
+            answer_keys.append(f"{base}_answer_{index}")
+    answer_type = "Input" if any(value not in options for value in question.get("correctAnswers", [])) else "Options"
     image = question.get("image")
     return [
         "    Question(",
@@ -82,9 +89,11 @@ def question_lines(question: Dict[str, Any], theme_id: str) -> List[str]:
         f"        chapterId = {kotlin_string(chapter_id)},",
         f"        part1 = {'true' if question.get('part1') else 'false'},",
         f"        licenses = {kotlin_list(question.get('licenses', []))},",
+        f"        points = {int(question.get('points', 0) or 0)},",
         f"        textKey = {kotlin_string(f'{base}_text')},",
         f"        optionKeys = {kotlin_list(option_keys)},",
         f"        answerKeys = {kotlin_list(answer_keys)},",
+        f"        answerType = AnswerType.{answer_type},",
         f"        explanationKey = {kotlin_string(f'{base}_explanation')},",
         f"        image = {kotlin_string(image) if image else 'null'},",
         f"        imageUrls = {kotlin_list(question.get('imageUrls', []))},",
@@ -98,6 +107,7 @@ def write_chapter(output_dir: Path, chapter_id: str, records: List[Dict[str, Any
     lines = [
         "package com.drivingtheory.generated",
         "",
+        "import com.drivingtheory.model.AnswerType",
         "import com.drivingtheory.model.Question",
         "",
         f"val {variable}: List<Question> = listOf(",

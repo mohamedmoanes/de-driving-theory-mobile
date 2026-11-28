@@ -3,6 +3,7 @@
     "id": "1.2.36-001",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -45,6 +46,7 @@
     "id": "1.2.36-002",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -87,6 +89,7 @@
     "id": "1.2.36-003",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -129,6 +132,7 @@
     "id": "1.2.36-004-B",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -176,6 +180,7 @@
     "id": "1.2.36-005-B",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -217,6 +222,7 @@
     "id": "1.2.36-006-B",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -258,6 +264,7 @@
     "id": "1.2.36-007",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -300,6 +307,7 @@
     "id": "1.2.36-008",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -342,6 +350,7 @@
     "id": "1.2.36-011",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -387,6 +396,7 @@
     "id": "1.2.36-012",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -429,6 +439,7 @@
     "id": "1.2.36-013",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -474,6 +485,7 @@
     "id": "1.2.36-014-M",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -518,6 +530,7 @@
     "id": "1.2.36-015-M",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -562,6 +575,7 @@
     "id": "1.2.36-016-M",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -606,6 +620,7 @@
     "id": "1.2.36-101-B",
     "categoryId": "1.2.36",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material"
     ],

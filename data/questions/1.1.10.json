@@ -3,6 +3,7 @@
     "id": "1.1.10-001",
     "categoryId": "1.1.10",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -48,6 +49,7 @@
     "id": "1.1.10-002",
     "categoryId": "1.1.10",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"

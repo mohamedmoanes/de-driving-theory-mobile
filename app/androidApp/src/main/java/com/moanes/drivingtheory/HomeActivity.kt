@@ -1,5 +1,6 @@
 package com.moanes.drivingtheory
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -13,15 +14,11 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -29,6 +26,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import com.drivingtheory.usecase.ProgressSummary
+import com.moanes.drivingtheory.ui.components.AppTopBar
+import com.moanes.drivingtheory.ui.components.SectionCard
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
 import org.koin.androidx.compose.koinViewModel
@@ -41,6 +40,7 @@ class HomeActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val licenseClass = intent.getStringExtra(EXTRA_LICENSE_CLASS) ?: "B"
+        val questionLanguageCode = intent.getStringExtra(EXTRA_QUESTION_LANGUAGE) ?: "en"
 
         setContent {
             val viewModel: HomeViewModel = koinViewModel(
@@ -49,7 +49,14 @@ class HomeActivity : AppCompatActivity() {
             val uiState by viewModel.uiState.collectAsState()
             DrivingTheoryTheme {
                 Surface(modifier = Modifier.fillMaxSize()) {
-                    HomeScreen(uiState, viewModel)
+                    HomeScreen(uiState, viewModel) {
+                        startActivity(
+                            Intent(this, QuizActivity::class.java).apply {
+                                putExtra(EXTRA_LICENSE_CLASS, licenseClass)
+                                putExtra(EXTRA_QUESTION_LANGUAGE, questionLanguageCode)
+                            },
+                        )
+                    }
                 }
             }
         }
@@ -71,19 +78,15 @@ private val homeDestinations = listOf(
     HomeDestination(R.string.home_settings, "settings"),
 )
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun HomeScreen(uiState: HomeUiState, viewModel: HomeViewModel) {
+private fun HomeScreen(
+    uiState: HomeUiState,
+    viewModel: HomeViewModel,
+    onLaunchQuiz: () -> Unit,
+) {
     Scaffold(
         topBar = {
-            TopAppBar(
-                title = {
-                    Text(
-                        stringResource(R.string.home_title),
-                        style = MaterialTheme.typography.titleLarge,
-                    )
-                },
-            )
+            AppTopBar(stringResource(R.string.home_title))
         },
     ) { padding ->
         Column(
@@ -102,7 +105,13 @@ private fun HomeScreen(uiState: HomeUiState, viewModel: HomeViewModel) {
             ) {
                 items(homeDestinations) { destination ->
                     Button(
-                        onClick = { viewModel.selectDestination(destination.key) },
+                        onClick = {
+                            if (destination.key == "all") {
+                                onLaunchQuiz()
+                            } else {
+                                viewModel.selectDestination(destination.key)
+                            }
+                        },
                         enabled = destination.enabled,
                         modifier = Modifier.fillMaxWidth(),
                     ) {
@@ -112,15 +121,9 @@ private fun HomeScreen(uiState: HomeUiState, viewModel: HomeViewModel) {
             }
             uiState.selectedDestination?.let { key ->
                 val labelRes = homeDestinations.first { it.key == key }.labelRes
-                Card(
-                    modifier = Modifier.fillMaxWidth(),
-                    colors = CardDefaults.cardColors(
-                        containerColor = MaterialTheme.colorScheme.surfaceContainer,
-                    ),
-                ) {
+                SectionCard(modifier = Modifier.fillMaxWidth()) {
                     Text(
                         stringResource(R.string.home_placeholder, stringResource(labelRes)),
-                        modifier = Modifier.padding(Dimen.cardPadding),
                         style = MaterialTheme.typography.bodyMedium,
                     )
                 }
@@ -131,14 +134,8 @@ private fun HomeScreen(uiState: HomeUiState, viewModel: HomeViewModel) {
 
 @Composable
 private fun ProgressCard(summary: ProgressSummary?, isLoading: Boolean) {
-    Card(
-        modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer,
-        ),
-    ) {
+    SectionCard(modifier = Modifier.fillMaxWidth()) {
         Column(
-            modifier = Modifier.padding(Dimen.cardPadding),
             verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
         ) {
             Text(

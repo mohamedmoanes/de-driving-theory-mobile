@@ -3,6 +3,7 @@
     "id": "1.1.05-001",
     "categoryId": "1.1.05",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -51,6 +52,7 @@
     "id": "1.1.05-002",
     "categoryId": "1.1.05",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -99,6 +101,7 @@
     "id": "1.1.05-003",
     "categoryId": "1.1.05",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -144,6 +147,7 @@
     "id": "1.1.05-103",
     "categoryId": "1.1.05",
     "part1": true,
+    "points": 5,
     "licenses": [
       "Basic material"
     ],
@@ -192,6 +196,7 @@
     "id": "1.1.05-105",
     "categoryId": "1.1.05",
     "part1": true,
+    "points": 5,
     "licenses": [
       "Basic material"
     ],
@@ -240,6 +245,7 @@
     "id": "1.1.05-107-M",
     "categoryId": "1.1.05",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"

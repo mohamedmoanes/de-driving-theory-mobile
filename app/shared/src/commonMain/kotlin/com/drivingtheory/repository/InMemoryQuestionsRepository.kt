@@ -20,11 +20,17 @@ class InMemoryQuestionsRepository(
 
     override suspend fun getQuestions(): List<Question> = allQuestions
 
+    override suspend fun getQuestionsByThemeAndClass(themeId: String, licenseClass: String): List<Question> =
+        allQuestions.filter { it.themeId == themeId && inClass(it, licenseClass) }
+
     override suspend fun getQuestionsByChapter(chapter: Chapter): List<Question> =
         byChapter[chapter.id].orEmpty()
 
     override suspend fun getQuestionsByChapterAndClass(chapter: Chapter, licenseClass: String): List<Question> =
         byChapter[chapter.id].orEmpty().filter { inClass(it, licenseClass) }
+
+    override suspend fun getQuestionsByChapterIdAndClass(chapterId: String, licenseClass: String): List<Question> =
+        byChapter[chapterId].orEmpty().filter { inClass(it, licenseClass) }
 
     override suspend fun getQuestionById(id: String): Question? = byId[id]
 

@@ -3,6 +3,7 @@
     "id": "1.4.40-001",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -50,6 +51,7 @@
     "id": "1.4.40-002",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -97,6 +99,7 @@
     "id": "1.4.40-004",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -144,6 +147,7 @@
     "id": "1.4.40-005",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -191,6 +195,7 @@
     "id": "1.4.40-006",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 5,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -241,6 +246,7 @@
     "id": "1.4.40-008",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -284,6 +290,7 @@
     "id": "1.4.40-009",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -327,6 +334,7 @@
     "id": "1.4.40-010",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -374,6 +382,7 @@
     "id": "1.4.40-011",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -424,6 +433,7 @@
     "id": "1.4.40-012",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -471,6 +481,7 @@
     "id": "1.4.40-013",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -520,6 +531,7 @@
     "id": "1.4.40-101",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -563,6 +575,7 @@
     "id": "1.4.40-103",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -609,6 +622,7 @@
     "id": "1.4.40-105",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -655,6 +669,7 @@
     "id": "1.4.40-106",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -698,6 +713,7 @@
     "id": "1.4.40-107",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -741,6 +757,7 @@
     "id": "1.4.40-108",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -784,6 +801,7 @@
     "id": "1.4.40-109",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -833,6 +851,7 @@
     "id": "1.4.40-112",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -879,6 +898,7 @@
     "id": "1.4.40-114",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -925,6 +945,7 @@
     "id": "1.4.40-115",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -968,6 +989,7 @@
     "id": "1.4.40-116",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1017,6 +1039,7 @@
     "id": "1.4.40-118",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1063,6 +1086,7 @@
     "id": "1.4.40-121",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1106,6 +1130,7 @@
     "id": "1.4.40-127",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1149,6 +1174,7 @@
     "id": "1.4.40-130",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1192,6 +1218,7 @@
     "id": "1.4.40-131",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1235,6 +1262,7 @@
     "id": "1.4.40-132",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1278,6 +1306,7 @@
     "id": "1.4.40-133",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1324,6 +1353,7 @@
     "id": "1.4.40-134",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1370,6 +1400,7 @@
     "id": "1.4.40-135",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1416,6 +1447,7 @@
     "id": "1.4.40-136",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1459,6 +1491,7 @@
     "id": "1.4.40-137",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1502,6 +1535,7 @@
     "id": "1.4.40-138",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1551,6 +1585,7 @@
     "id": "1.4.40-139",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1594,6 +1629,7 @@
     "id": "1.4.40-140",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1640,6 +1676,7 @@
     "id": "1.4.40-141",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1689,6 +1726,7 @@
     "id": "1.4.40-142",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1732,6 +1770,7 @@
     "id": "1.4.40-143",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1781,6 +1820,7 @@
     "id": "1.4.40-144",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 4,
     "licenses": [
       "Basic material",
       "GM classes"
@@ -1825,6 +1865,7 @@
     "id": "1.4.40-145",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -1871,6 +1912,7 @@
     "id": "1.4.40-146",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1914,6 +1956,7 @@
     "id": "1.4.40-147",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -1957,6 +2000,7 @@
     "id": "1.4.40-148",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -2003,6 +2047,7 @@
     "id": "1.4.40-149",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -2049,6 +2094,7 @@
     "id": "1.4.40-150",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -2098,6 +2144,7 @@
     "id": "1.4.40-151",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -2141,6 +2188,7 @@
     "id": "1.4.40-152",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -2187,6 +2235,7 @@
     "id": "1.4.40-153",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -2236,6 +2285,7 @@
     "id": "1.4.40-154",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],
@@ -2285,6 +2335,7 @@
     "id": "1.4.40-155",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -2328,6 +2379,7 @@
     "id": "1.4.40-156",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 3,
     "licenses": [
       "Basic material"
     ],
@@ -2374,6 +2426,7 @@
     "id": "1.4.40-157",
     "categoryId": "1.4.40",
     "part1": true,
+    "points": 2,
     "licenses": [
       "Basic material"
     ],

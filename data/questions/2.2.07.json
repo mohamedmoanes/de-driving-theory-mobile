@@ -3,6 +3,7 @@
     "id": "2.2.07-001",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -48,6 +49,7 @@
     "id": "2.2.07-002",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -84,6 +86,7 @@
     "id": "2.2.07-004",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -133,6 +136,7 @@
     "id": "2.2.07-005",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 5,
     "licenses": [
       "A",
       "A1",
@@ -182,6 +186,7 @@
     "id": "2.2.07-006",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -231,6 +236,7 @@
     "id": "2.2.07-007",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 2,
     "licenses": [
       "A",
       "A1",
@@ -280,6 +286,7 @@
     "id": "2.2.07-008",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 5,
     "licenses": [
       "A",
       "A1",
@@ -329,6 +336,7 @@
     "id": "2.2.07-009",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 5,
     "licenses": [
       "A",
       "A1",
@@ -378,6 +386,7 @@
     "id": "2.2.07-010",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 5,
     "licenses": [
       "A",
       "A1",
@@ -427,6 +436,7 @@
     "id": "2.2.07-011",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -479,6 +489,7 @@
     "id": "2.2.07-012-M",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -531,6 +542,7 @@
     "id": "2.2.07-013-M",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -583,6 +595,7 @@
     "id": "2.2.07-014-M",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -639,6 +652,7 @@
     "id": "2.2.07-201-M",
     "categoryId": "2.2.07",
     "part1": false,
+    "points": 3,
     "licenses": [
       "C",
       "C1"

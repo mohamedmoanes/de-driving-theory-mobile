@@ -3,6 +3,7 @@
     "id": "2.2.14-001",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 2,
     "licenses": [
       "A",
       "A1",
@@ -51,6 +52,7 @@
     "id": "2.2.14-002",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -98,6 +100,7 @@
     "id": "2.2.14-003",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -139,6 +142,7 @@
     "id": "2.2.14-004",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -186,6 +190,7 @@
     "id": "2.2.14-005",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -236,6 +241,7 @@
     "id": "2.2.14-006",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -280,6 +286,7 @@
     "id": "2.2.14-008",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -328,6 +335,7 @@
     "id": "2.2.14-009",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -379,6 +387,7 @@
     "id": "2.2.14-010",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -429,6 +438,7 @@
     "id": "2.2.14-101",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "B"
     ],
@@ -473,6 +483,7 @@
     "id": "2.2.14-102",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "B"
     ],
@@ -520,6 +531,7 @@
     "id": "2.2.14-104",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "B"
     ],
@@ -564,6 +576,7 @@
     "id": "2.2.14-105",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 4,
     "licenses": [
       "B"
     ],
@@ -608,6 +621,7 @@
     "id": "2.2.14-106",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "B"
     ],
@@ -652,6 +666,7 @@
     "id": "2.2.14-107-M",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 4,
     "licenses": [
       "B",
       "C1",
@@ -699,6 +714,7 @@
     "id": "2.2.14-108-M",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "B"
     ],
@@ -745,6 +761,7 @@
     "id": "2.2.14-109",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 3,
     "licenses": [
       "B"
     ],
@@ -789,6 +806,7 @@
     "id": "2.2.14-110",
     "categoryId": "2.2.14",
     "part1": false,
+    "points": 4,
     "licenses": [
       "B"
     ],

@@ -55,10 +55,12 @@ def app_question(questions: Dict[str, Dict[str, Any]]) -> Dict[str, Any]:
     english = questions["en"]
     question_id = english["question_id"]
     image_urls = english.get("image_urls") or []
+    points_match = re.search(r"\d+", english.get("points", ""))
     record = {
         "id": question_id,
         "categoryId": chapter_of(english),
         "part1": question_id.startswith("1."),
+        "points": int(points_match.group()) if points_match else 0,
         "licenses": english.get("licenses", []),
         "image": image_urls[0] if image_urls else None,
         "imageUrls": image_urls,

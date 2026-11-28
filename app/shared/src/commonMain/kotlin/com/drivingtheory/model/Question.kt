@@ -15,6 +15,8 @@ data class Question(
     val image: String? = null,
     val imageUrls: List<String> = emptyList(),
     val videoUrls: List<String> = emptyList(),
+    val answerType: AnswerType = AnswerType.Options,
+    val points: Int = 0,
 ) {
     fun text(resolver: StringResolver, language: Language): String = resolver.resolve(textKey, language)
 

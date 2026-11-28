@@ -3,6 +3,7 @@
     "id": "2.2.06-001",
     "categoryId": "2.2.06",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -51,6 +52,7 @@
     "id": "2.2.06-101-M",
     "categoryId": "2.2.06",
     "part1": false,
+    "points": 5,
     "licenses": [
       "B"
     ],

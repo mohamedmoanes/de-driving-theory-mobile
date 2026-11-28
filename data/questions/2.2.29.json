@@ -3,6 +3,7 @@
     "id": "2.2.29-001",
     "categoryId": "2.2.29",
     "part1": false,
+    "points": 4,
     "licenses": [
       "A",
       "A1",
@@ -54,6 +55,7 @@
     "id": "2.2.29-203",
     "categoryId": "2.2.29",
     "part1": false,
+    "points": 3,
     "licenses": [
       "C",
       "C1",
@@ -100,6 +102,7 @@
     "id": "2.2.29-204",
     "categoryId": "2.2.29",
     "part1": false,
+    "points": 3,
     "licenses": [
       "C",
       "C1E"
@@ -145,6 +148,7 @@
     "id": "2.2.29-205",
     "categoryId": "2.2.29",
     "part1": false,
+    "points": 3,
     "licenses": [
       "C",
       "C1E"

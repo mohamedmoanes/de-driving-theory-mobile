@@ -3,6 +3,7 @@
     "id": "2.8.01-001",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "A",
       "A1",
@@ -48,6 +49,7 @@
     "id": "2.8.01-009",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "A",
       "A1",
@@ -96,6 +98,7 @@
     "id": "2.8.01-010",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "A",
       "A1",
@@ -144,6 +147,7 @@
     "id": "2.8.01-011",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "A",
       "A1",
@@ -189,6 +193,7 @@
     "id": "2.8.01-012",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -240,6 +245,7 @@
     "id": "2.8.01-013",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "A",
       "A1",
@@ -285,6 +291,7 @@
     "id": "2.8.01-014",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 3,
     "licenses": [
       "A",
       "A1",
@@ -336,6 +343,7 @@
     "id": "2.8.01-201",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "C",
       "C1",
@@ -382,6 +390,7 @@
     "id": "2.8.01-202",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "C",
       "C1",
@@ -427,6 +436,7 @@
     "id": "2.8.01-203",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "D",
       "D1"
@@ -472,6 +482,7 @@
     "id": "2.8.01-204",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 3,
     "licenses": [
       "D",
       "D1"
@@ -517,6 +528,7 @@
     "id": "2.8.01-205",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 3,
     "licenses": [
       "D",
       "D1"
@@ -565,6 +577,7 @@
     "id": "2.8.01-206",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "C"
     ],
@@ -609,6 +622,7 @@
     "id": "2.8.01-207",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "D"
     ],
@@ -653,6 +667,7 @@
     "id": "2.8.01-208",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "C",
       "C1",
@@ -700,6 +715,7 @@
     "id": "2.8.01-209",
     "categoryId": "2.8.01",
     "part1": false,
+    "points": 2,
     "licenses": [
       "C",
       "C1",
