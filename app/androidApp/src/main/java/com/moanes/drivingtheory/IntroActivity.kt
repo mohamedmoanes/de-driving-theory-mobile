@@ -1,6 +1,5 @@
 package com.moanes.drivingtheory
 
-import android.content.Intent
 import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -17,7 +16,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -46,28 +44,17 @@ class IntroActivity : AppCompatActivity() {
             val viewModel: IntroViewModel = koinViewModel()
             val state by viewModel.uiState.collectAsState()
             DrivingTheoryTheme {
-                Surface(modifier = Modifier.fillMaxSize()) {
-                    if (state.introComplete) {
-                        LaunchedEffect(Unit) { startHome(state.licenseClass, state.questionLanguage) }
-                    } else {
-                        IntroScreen(state, viewModel) { licenseClass, questionLanguage ->
-                            startHome(licenseClass, questionLanguage)
-                        }
-                    }
+                if (state.introComplete) {
+                    LaunchedEffect(Unit) { startHome() }
+                } else {
+                    IntroScreen(state, viewModel, ::startHome)
                 }
             }
         }
     }
 
-    private fun startHome(licenseClass: String?, questionLanguage: Language?) {
-        val intent = Intent(this, HomeActivity::class.java)
-        if (licenseClass != null) {
-            intent.putExtra(EXTRA_LICENSE_CLASS, licenseClass)
-        }
-        if (questionLanguage != null) {
-            intent.putExtra(EXTRA_QUESTION_LANGUAGE, questionLanguage.code)
-        }
-        startActivity(intent)
+    private fun startHome() {
+        startActivity(HomeActivity.newIntent(this))
         finish()
     }
 }
@@ -87,7 +74,7 @@ private fun languageSubtitle(language: Language): String = when (language) {
 private fun IntroScreen(
     state: IntroUiState,
     viewModel: IntroViewModel,
-    startHome: (String?, Language?) -> Unit,
+    startHome: () -> Unit,
 ) {
     Scaffold { padding ->
         Column(
@@ -108,7 +95,7 @@ private fun IntroScreen(
             when (state.step) {
                 0 -> LanguageStep(state, viewModel)
                 1 -> LicenseStep(state, viewModel)
-                2 -> PillarsStep(state, startHome)
+                2 -> PillarsStep(startHome)
             }
         }
     }
@@ -228,10 +215,7 @@ private fun LicenseStep(state: IntroUiState, viewModel: IntroViewModel) {
 }
 
 @Composable
-private fun PillarsStep(
-    state: IntroUiState,
-    startHome: (String?, Language?) -> Unit,
-) {
+private fun PillarsStep(startHome: () -> Unit) {
     Kicker(stringResource(R.string.intro_pillars_kicker))
     Headline(
         title = stringResource(R.string.intro_pillars_title),
@@ -246,7 +230,7 @@ private fun PillarsStep(
 
     PrimaryButton(
         label = stringResource(R.string.intro_start),
-        onClick = { startHome(state.licenseClass, state.questionLanguage) },
+        onClick = startHome,
     )
     Text(
         stringResource(R.string.intro_settings_note),

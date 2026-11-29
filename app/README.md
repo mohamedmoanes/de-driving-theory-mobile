@@ -7,7 +7,7 @@ Application built on the question banks in this repository. The shared module an
 | Directory | Platform | Status |
 | --- | --- | --- |
 | `shared/` | Common code used by every target | JVM target with models, repository and in-memory fake |
-| `androidApp/` | Android | Compose + Material 3 intro flow and Home with progress |
+| `androidApp/` | Android | Compose + Material 3 intro, Home with progress, quiz |
 | `iosApp/` | iOS | To be implemented later |
 | `webApp/` | Web | To be implemented later |
 

@@ -21,6 +21,7 @@ import kotlinx.coroutines.launch
 data class QuestionsListNav(
     val themeId: String? = null,
     val chapterId: String? = null,
+    val filter: QuestionsListFilter? = null,
 )
 
 class QuestionsListViewModel(
@@ -34,9 +35,13 @@ class QuestionsListViewModel(
     private val nav = QuestionsListNav(
         themeId = savedStateHandle.get<String>(EXTRA_THEME_ID),
         chapterId = savedStateHandle.get<String>(EXTRA_CHAPTER_ID),
+        filter = savedStateHandle.get<String>(EXTRA_QUESTION_FILTER)
+            ?.let { name -> QuestionsListFilter.entries.firstOrNull { it.name == name } },
     )
 
-    private val _uiState = MutableStateFlow(QuestionsListUiState())
+    private val _uiState = MutableStateFlow(
+        QuestionsListUiState(filter = nav.filter ?: QuestionsListFilter.All),
+    )
     val uiState: StateFlow<QuestionsListUiState> = _uiState.asStateFlow()
 
     private var allItems: List<QuestionRow> = emptyList()
@@ -71,6 +76,7 @@ class QuestionsListViewModel(
                 )
             }
             _uiState.value = QuestionsListUiState(
+                filter = nav.filter ?: QuestionsListFilter.All,
                 allCount = allItems.size,
                 needsRetryCount = allItems.count { it.status == QuestionListStatus.NeedsRetry },
                 unseenCount = allItems.count { it.status == QuestionListStatus.Unseen },

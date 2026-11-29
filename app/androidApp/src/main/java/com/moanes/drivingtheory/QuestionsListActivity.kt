@@ -36,6 +36,8 @@ import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
 import org.koin.androidx.compose.koinViewModel
 
+const val EXTRA_QUESTION_FILTER = "question_filter"
+
 class QuestionsListActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -67,12 +69,16 @@ class QuestionsListActivity : AppCompatActivity() {
             context: Context,
             themeId: String? = null,
             chapterId: String? = null,
+            filter: QuestionsListFilter? = null,
         ): Intent = Intent(context, QuestionsListActivity::class.java).apply {
             if (themeId != null) {
                 putExtra(EXTRA_THEME_ID, themeId)
             }
             if (chapterId != null) {
                 putExtra(EXTRA_CHAPTER_ID, chapterId)
+            }
+            if (filter != null) {
+                putExtra(EXTRA_QUESTION_FILTER, filter.name)
             }
         }
     }

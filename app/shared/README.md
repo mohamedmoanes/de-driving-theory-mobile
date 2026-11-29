@@ -4,7 +4,7 @@ Common Kotlin code (`commonMain`) for all targets. The JVM target is set up firs
 
 Currently in `commonMain`:
 
-- `model/` — `Question`, `Chapter`, `Theme`, `Language`, `QuestionProgress`, `AnswerState`, and `ProgressZone`.
+- `model/` — `Question`, `Chapter`, `Theme`, `Language`, `AnswerType`, `QuestionProgress`, `AnswerState`, and `ProgressZone`.
 - `model/inClass` — shared class-pool rule using `part1` and `licenses`.
 - `platform/StringResolver` — contract for resolving resource keys per language.
 - `androidMain/` — `AndroidSettingsStore`, `AndroidProgressStore` and `AndroidStringResolver` backed by generated Android resources.
@@ -14,6 +14,7 @@ Currently in `commonMain`:
 - `repository/ProgressRepository` and `InMemoryProgressRepository` — per-question answer history and counts, written through `ProgressStore` after every answer.
 - `repository/SettingsStore` — saved question language and licence class; both set means Intro is complete.
 - `usecase/ProgressSummaryUseCase` — answered/total counts and zone counts for one licence class.
+- `usecase/QuizSessionUseCase` — scopes questions by class/theme/chapter and picks needs-retry, then unseen, then rest.
 
 Tests live in `commonTest`. Run `./gradlew :shared:jvmTest` from `app/`.
 
