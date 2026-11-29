@@ -18,12 +18,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
-data class QuizNav(
-    val themeId: String? = null,
-    val chapterId: String? = null,
-    val startIndex: Int = 0,
-)
-
 class QuizViewModel(
     private val sessionUseCase: QuizSessionUseCase,
     private val progressRepository: ProgressRepository,
@@ -31,30 +25,24 @@ class QuizViewModel(
     private val settings: SettingsStore,
     savedStateHandle: SavedStateHandle,
 ) : ViewModel() {
-    private val nav = QuizNav(
-        themeId = savedStateHandle.get<String>(EXTRA_THEME_ID),
-        chapterId = savedStateHandle.get<String>(EXTRA_CHAPTER_ID),
-        startIndex = savedStateHandle.get<Int>(EXTRA_START_INDEX) ?: 0,
-    )
+    private val questionId = savedStateHandle.get<String>(EXTRA_QUESTION_ID)
 
     private val _uiState = MutableStateFlow(QuizUiState())
     val uiState: StateFlow<QuizUiState> = _uiState.asStateFlow()
 
     private var questions: List<Question> = emptyList()
-    private var index = nav.startIndex
+    private var index = 0
     private var language: Language = Language.English
     private val videoViews = mutableMapOf<String, Int>()
 
     init {
         viewModelScope.launch {
-            val scope = QuizScope(
-                licenseClass = settings.licenseClass() ?: "B",
-                themeId = nav.themeId,
-                chapterId = nav.chapterId,
-            )
+            val scope = QuizScope(licenseClass = settings.licenseClass() ?: "B")
             language = settings.questionLanguage() ?: Language.English
             questions = sessionUseCase.questionsFor(scope)
-            index = nav.startIndex.coerceIn(0, questions.lastIndex.coerceAtLeast(0))
+            index = questionId?.let { id -> questions.indexOfFirst { it.id == id } }
+                ?.takeIf { it >= 0 }
+                ?: 0
             _uiState.value = bind()
         }
     }

@@ -55,7 +55,7 @@ import org.koin.androidx.compose.koinViewModel
 
 const val EXTRA_THEME_ID = "theme_id"
 const val EXTRA_CHAPTER_ID = "chapter_id"
-const val EXTRA_START_INDEX = "start_index"
+const val EXTRA_QUESTION_ID = "question_id"
 
 private const val MAX_VIDEO_VIEWS = 5
 
