@@ -1,5 +1,7 @@
 package com.moanes.drivingtheory
 
+import android.content.Context
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -71,6 +73,11 @@ class QuizActivity : AppCompatActivity() {
                 QuizScreen(uiState, viewModel)
             }
         }
+    }
+
+    companion object {
+        fun newIntent(context: Context, questionId: String): Intent =
+            Intent(context, QuizActivity::class.java).putExtra(EXTRA_QUESTION_ID, questionId)
     }
 }
 
