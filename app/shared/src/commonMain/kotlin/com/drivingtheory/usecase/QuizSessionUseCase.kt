@@ -31,7 +31,8 @@ class QuizSessionUseCase(
     suspend fun nextQuestion(scope: QuizScope): Question? {
         val questions = questionsFor(scope)
         val progressById = progressRepository.getAllProgress().associateBy { it.questionId }
-        return questions.firstOrNull { ProgressZones.matches(ProgressZone.Unseen, progressById[it.id]) }
+        return questions.firstOrNull { ProgressZones.matches(ProgressZone.NeedsRetry, progressById[it.id]) }
+            ?: questions.firstOrNull { ProgressZones.matches(ProgressZone.Unseen, progressById[it.id]) }
             ?: questions.firstOrNull()
     }
 
