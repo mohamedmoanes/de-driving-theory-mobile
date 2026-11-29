@@ -71,7 +71,6 @@
     <string name="intro_settings_note">يمكنك تغيير الإعدادات في أي وقت</string>
     <string name="quiz_position">السؤال %1$d من %2$d</string>
     <string name="questions_list_title">جميع الأسئلة</string>
-    <string name="browse_title">الموضوعات والفصول</string>
     <string name="browse_question_count">%1$d سؤال</string>
     <string name="questions_search_placeholder">ابحث في %1$d سؤال رسمي...</string>
     <string name="questions_filter_all">الكل (%1$d)</string>
@@ -94,4 +93,25 @@
     <string name="quiz_video_watch">شاهد الفيديو (متبقٍ %1$d مشاهدة)</string>
     <string name="quiz_video_limit">تم بلوغ حد الفيديو — سيتم عرض الصورة بدلاً منه</string>
     <string name="quiz_video_no_image">لا توجد صورة متاحة لهذا السؤال</string>
+    <string name="browse_screen_title">الموضوعات والمنهج</string>
+    <string name="browse_theory_curriculum">منهج النظريات</string>
+    <string name="browse_license_class">فئة الرخصة %1$s</string>
+    <string name="browse_car_van">سيارة وشاحنة</string>
+    <string name="browse_mastered_percent">%1$d%% متقن</string>
+    <string name="browse_themes_stat">الموضوعات</string>
+    <string name="browse_chapters_stat">الفصول</string>
+    <string name="browse_flagged_stat">علامات صعبة</string>
+    <string name="browse_search_placeholder">ابحث عن موضوع أو فصل أو كلمة...</string>
+    <string name="browse_filter_all">كل الموضوعات (%1$d)</string>
+    <string name="browse_filter_review">يحتاج مراجعة (%1$d)</string>
+    <string name="browse_filter_mastered">متقن (%1$d)</string>
+    <string name="browse_exam_strategy">استراتيجية الاختبار</string>
+    <string name="browse_strategy_text">راجع الفصول التي تحتوي على أكبر عدد من الأسئلة المعلّمة أولاً.</string>
+    <string name="browse_theme_number">الموضوع %1$s</string>
+    <string name="browse_chapter_number">الفصل %1$s</string>
+    <string name="browse_chapter_count">%1$d فصل</string>
+    <string name="browse_solved_count">تم حل %1$d من %2$d سؤال</string>
+    <string name="browse_flags">%1$d علامات</string>
+    <string name="browse_practice">تدريب</string>
+    <string name="browse_practice_theme">تدريب الموضوع</string>
 </resources>

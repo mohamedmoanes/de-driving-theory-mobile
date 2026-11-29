@@ -71,7 +71,6 @@
     <string name="intro_settings_note">Du kannst die Einstellungen jederzeit ändern</string>
     <string name="quiz_position">Frage %1$d von %2$d</string>
     <string name="questions_list_title">Alle Fragen</string>
-    <string name="browse_title">Themen &amp; Kapitel</string>
     <string name="browse_question_count">%1$d Fragen</string>
     <string name="questions_search_placeholder">%1$d offizielle Fragen durchsuchen...</string>
     <string name="questions_filter_all">Alle (%1$d)</string>
@@ -94,4 +93,25 @@
     <string name="quiz_video_watch">Video ansehen (%1$d Aufrufe übrig)</string>
     <string name="quiz_video_limit">Videolimit erreicht – stattdessen wird das Bild angezeigt</string>
     <string name="quiz_video_no_image">Für diese Frage ist kein Bild verfügbar</string>
+    <string name="browse_screen_title">Themen &amp; Lehrplan</string>
+    <string name="browse_theory_curriculum">THEORETISCHER LEHRPLAN</string>
+    <string name="browse_license_class">Führerscheinklasse %1$s</string>
+    <string name="browse_car_van">Pkw &amp; Transporter</string>
+    <string name="browse_mastered_percent">%1$d%% Beherrscht</string>
+    <string name="browse_themes_stat">Themen</string>
+    <string name="browse_chapters_stat">Kapitel</string>
+    <string name="browse_flagged_stat">Schwierige Markierungen</string>
+    <string name="browse_search_placeholder">Thema, Kapitel oder Stichwort suchen...</string>
+    <string name="browse_filter_all">Alle Themen (%1$d)</string>
+    <string name="browse_filter_review">Wiederholen (%1$d)</string>
+    <string name="browse_filter_mastered">Beherrscht (%1$d)</string>
+    <string name="browse_exam_strategy">PRÜFUNGSSTRATEGIE</string>
+    <string name="browse_strategy_text">Wiederhole zuerst Kapitel mit den meisten markierten Fragen.</string>
+    <string name="browse_theme_number">Thema %1$s</string>
+    <string name="browse_chapter_number">Kapitel %1$s</string>
+    <string name="browse_chapter_count">%1$d Kapitel</string>
+    <string name="browse_solved_count">%1$d von %2$d Fragen gelöst</string>
+    <string name="browse_flags">%1$d Markierungen</string>
+    <string name="browse_practice">Üben</string>
+    <string name="browse_practice_theme">Thema üben</string>
 </resources>

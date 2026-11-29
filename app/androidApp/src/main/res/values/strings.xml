@@ -71,7 +71,6 @@
     <string name="intro_settings_note">You can change preferences anytime in Settings</string>
     <string name="quiz_position">Question %1$d of %2$d</string>
     <string name="questions_list_title">All Questions</string>
-    <string name="browse_title">Themes &amp; Chapters</string>
     <string name="browse_question_count">%1$d questions</string>
     <string name="questions_search_placeholder">Search %1$d official questions...</string>
     <string name="questions_filter_all">All (%1$d)</string>
@@ -94,4 +93,25 @@
     <string name="quiz_video_watch">Watch video (%1$d views left)</string>
     <string name="quiz_video_limit">Video limit reached — showing image instead</string>
     <string name="quiz_video_no_image">No image available for this question</string>
+    <string name="browse_screen_title">Themes &amp; Curriculum</string>
+    <string name="browse_theory_curriculum">THEORY CURRICULUM</string>
+    <string name="browse_license_class">License Class %1$s</string>
+    <string name="browse_car_van">Car &amp; Van</string>
+    <string name="browse_mastered_percent">%1$d%% Mastered</string>
+    <string name="browse_themes_stat">Themes</string>
+    <string name="browse_chapters_stat">Chapters</string>
+    <string name="browse_flagged_stat">Tricky Flags</string>
+    <string name="browse_search_placeholder">Search theme, chapter or keyword...</string>
+    <string name="browse_filter_all">All Themes (%1$d)</string>
+    <string name="browse_filter_review">Needs Review (%1$d)</string>
+    <string name="browse_filter_mastered">Mastered (%1$d)</string>
+    <string name="browse_exam_strategy">EXAM STRATEGY</string>
+    <string name="browse_strategy_text">Review chapters with the most flagged questions first.</string>
+    <string name="browse_theme_number">Theme %1$s</string>
+    <string name="browse_chapter_number">Chapter %1$s</string>
+    <string name="browse_chapter_count">%1$d Chapters</string>
+    <string name="browse_solved_count">%1$d of %2$d questions solved</string>
+    <string name="browse_flags">%1$d flags</string>
+    <string name="browse_practice">Practice</string>
+    <string name="browse_practice_theme">Practice theme</string>
 </resources>
