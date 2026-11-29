@@ -195,4 +195,11 @@
     <string name="exam_correct_answer">الإجابة الصحيحة:</string>
     <string name="exam_explanation">الشرح: %1$s</string>
     <string name="exam_review_number">س%1$d</string>
+    <string name="questions_points_filter_label">تصفية حسب النقاط</string>
+    <string name="questions_points_filter_all">كل النقاط</string>
+    <string name="questions_points_filter_value">%1$d نقطة</string>
+    <string name="questions_sort_label">ترتيب حسب</string>
+    <string name="questions_sort_default">الافتراضي</string>
+    <string name="questions_sort_points_asc">النقاط: تصاعدي</string>
+    <string name="questions_sort_points_desc">النقاط: تنازلي</string>
 </resources>

@@ -195,4 +195,11 @@
     <string name="exam_correct_answer">Richtige Antwort:</string>
     <string name="exam_explanation">Erklärung: %1$s</string>
     <string name="exam_review_number">F%1$d</string>
+    <string name="questions_points_filter_label">Nach Punkten filtern</string>
+    <string name="questions_points_filter_all">Alle Punkte</string>
+    <string name="questions_points_filter_value">%1$d Punkte</string>
+    <string name="questions_sort_label">Sortieren nach</string>
+    <string name="questions_sort_default">Standard</string>
+    <string name="questions_sort_points_asc">Punkte: aufsteigend</string>
+    <string name="questions_sort_points_desc">Punkte: absteigend</string>
 </resources>

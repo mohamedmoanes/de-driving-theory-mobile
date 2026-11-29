@@ -55,6 +55,8 @@ class QuestionsListActivity : AppCompatActivity() {
                     onBack = { finish() },
                     onSearch = viewModel::setSearch,
                     onFilter = viewModel::setFilter,
+                    onPointsFilter = viewModel::setPointsFilter,
+                    onSort = viewModel::setSort,
                     onOpenQuestion = { questionId ->
                         startActivity(QuizActivity.newIntent(this, questionId))
                     },
@@ -94,6 +96,8 @@ private fun QuestionsListScreen(
     onBack: () -> Unit,
     onSearch: (String) -> Unit,
     onFilter: (QuestionsListFilter) -> Unit,
+    onPointsFilter: (Int?) -> Unit,
+    onSort: (QuestionsListSort) -> Unit,
     onOpenQuestion: (String) -> Unit,
     onShuffle: () -> Unit,
 ) {
@@ -139,6 +143,62 @@ private fun QuestionsListScreen(
                     ),
                     selected = uiState.filter,
                     onSelect = onFilter,
+                )
+
+                Text(
+                    stringResource(R.string.questions_points_filter_label),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                FilterChipRow(
+                    options = persistentListOf(
+                        FilterOption<Int?>(
+                            null,
+                            stringResource(R.string.questions_points_filter_all),
+                        ),
+                        FilterOption(
+                            2,
+                            stringResource(R.string.questions_points_filter_value, 2),
+                        ),
+                        FilterOption(
+                            3,
+                            stringResource(R.string.questions_points_filter_value, 3),
+                        ),
+                        FilterOption(
+                            4,
+                            stringResource(R.string.questions_points_filter_value, 4),
+                        ),
+                        FilterOption(
+                            5,
+                            stringResource(R.string.questions_points_filter_value, 5),
+                        ),
+                    ),
+                    selected = uiState.pointsFilter,
+                    onSelect = onPointsFilter,
+                )
+
+                Text(
+                    stringResource(R.string.questions_sort_label),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                FilterChipRow(
+                    options = persistentListOf(
+                        FilterOption(
+                            QuestionsListSort.Default,
+                            stringResource(R.string.questions_sort_default),
+                        ),
+                        FilterOption(
+                            QuestionsListSort.PointsAscending,
+                            stringResource(R.string.questions_sort_points_asc),
+                        ),
+                        FilterOption(
+                            QuestionsListSort.PointsDescending,
+                            stringResource(R.string.questions_sort_points_desc),
+                        ),
+                    ),
+                    selected = uiState.sort,
+                    onSelect = onSort,
                 )
 
                 Text(

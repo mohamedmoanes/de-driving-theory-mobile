@@ -195,4 +195,11 @@
     <string name="exam_correct_answer">Correct Answer:</string>
     <string name="exam_explanation">Explanation: %1$s</string>
     <string name="exam_review_number">Q%1$d</string>
+    <string name="questions_points_filter_label">Filter by points</string>
+    <string name="questions_points_filter_all">All points</string>
+    <string name="questions_points_filter_value">%1$d pts</string>
+    <string name="questions_sort_label">Sort by</string>
+    <string name="questions_sort_default">Default</string>
+    <string name="questions_sort_points_asc">Points: low to high</string>
+    <string name="questions_sort_points_desc">Points: high to low</string>
 </resources>

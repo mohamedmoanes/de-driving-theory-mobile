@@ -98,6 +98,16 @@ class QuestionsListViewModel(
         publish()
     }
 
+    fun setPointsFilter(points: Int?) {
+        _uiState.update { it.copy(pointsFilter = points) }
+        publish()
+    }
+
+    fun setSort(sort: QuestionsListSort) {
+        _uiState.update { it.copy(sort = sort) }
+        publish()
+    }
+
     fun shuffledQuestionId(): String? = _uiState.value.items.randomOrNull()?.id
 
     private fun publish() {
@@ -110,11 +120,17 @@ class QuestionsListViewModel(
                 QuestionsListFilter.Unseen -> row.status == QuestionListStatus.Unseen
                 QuestionsListFilter.Mastered -> row.status == QuestionListStatus.Mastered
             }
+            val matchesPoints = state.pointsFilter == null || row.points == state.pointsFilter
             val matchesQuery = query.isEmpty() ||
                 row.title.contains(query, ignoreCase = true) ||
                 row.id.contains(query, ignoreCase = true)
-            matchesFilter && matchesQuery
+            matchesFilter && matchesPoints && matchesQuery
         }
-        _uiState.update { it.copy(items = items.toImmutableList()) }
+        val sorted = when (state.sort) {
+            QuestionsListSort.Default -> items
+            QuestionsListSort.PointsAscending -> items.sortedBy { it.points }
+            QuestionsListSort.PointsDescending -> items.sortedByDescending { it.points }
+        }
+        _uiState.update { it.copy(items = sorted.toImmutableList()) }
     }
 }

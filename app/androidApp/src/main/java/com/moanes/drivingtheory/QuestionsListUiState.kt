@@ -17,6 +17,12 @@ enum class QuestionsListFilter {
     Mastered,
 }
 
+enum class QuestionsListSort {
+    Default,
+    PointsAscending,
+    PointsDescending,
+}
+
 data class QuestionRow(
     val id: String,
     val title: String,
@@ -33,5 +39,7 @@ data class QuestionsListUiState(
     val masteredCount: Int = 0,
     val search: String = "",
     val filter: QuestionsListFilter = QuestionsListFilter.All,
+    val pointsFilter: Int? = null,
+    val sort: QuestionsListSort = QuestionsListSort.Default,
     val isLoading: Boolean = true,
 )
