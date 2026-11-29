@@ -140,4 +140,21 @@
     <string name="browse_flags">%1$d Markierungen</string>
     <string name="browse_practice">Üben</string>
     <string name="browse_practice_theme">Thema üben</string>
+    <string name="settings_profile_title">Ihr Profil</string>
+    <string name="settings_profile_subtitle">Führerscheinklasse %1$s</string>
+    <string name="settings_language_audio">SPRACHE &amp; AUDIO</string>
+    <string name="settings_app_interface">App-Oberfläche</string>
+    <string name="settings_app_interface_subtitle">Menüs, Beschriftungen &amp; Navigation</string>
+    <string name="settings_questions_language">Fragensprache</string>
+    <string name="settings_questions_language_subtitle">Offizieller übersetzter Katalog</string>
+    <string name="settings_license_authority">FÜHRERSCHEIN &amp; BEHÖRDE</string>
+    <string name="settings_license_active">Aktiv</string>
+    <string name="settings_license_class">Klasse %1$s</string>
+    <string name="settings_data_management">SPEICHER &amp; DATEN</string>
+    <string name="settings_offline_bank">Offline-Fragenkatalog</string>
+    <string name="settings_offline_subtitle">In der App enthalten</string>
+    <string name="settings_footer">DrivePass v%1$s</string>
+    <string name="settings_select_language">Sprache auswählen</string>
+    <string name="settings_select_class">Führerscheinklasse auswählen</string>
+    <string name="settings_cancel">Abbrechen</string>
 </resources>

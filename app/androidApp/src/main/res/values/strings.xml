@@ -140,4 +140,21 @@
     <string name="browse_flags">%1$d flags</string>
     <string name="browse_practice">Practice</string>
     <string name="browse_practice_theme">Practice theme</string>
+    <string name="settings_profile_title">Your profile</string>
+    <string name="settings_profile_subtitle">Class %1$s student</string>
+    <string name="settings_language_audio">LANGUAGE &amp; AUDIO</string>
+    <string name="settings_app_interface">App Interface</string>
+    <string name="settings_app_interface_subtitle">Menus, labels &amp; navigation</string>
+    <string name="settings_questions_language">Questions language</string>
+    <string name="settings_questions_language_subtitle">Official translated catalogue</string>
+    <string name="settings_license_authority">LICENCE &amp; AUTHORITY</string>
+    <string name="settings_license_active">Active</string>
+    <string name="settings_license_class">Class %1$s</string>
+    <string name="settings_data_management">STORAGE &amp; DATA</string>
+    <string name="settings_offline_bank">Offline question bank</string>
+    <string name="settings_offline_subtitle">Bundled with the app</string>
+    <string name="settings_footer">DrivePass v%1$s</string>
+    <string name="settings_select_language">Select language</string>
+    <string name="settings_select_class">Select licence class</string>
+    <string name="settings_cancel">Cancel</string>
 </resources>

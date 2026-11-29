@@ -19,6 +19,7 @@ import com.moanes.drivingtheory.BrowseViewModel
 import com.moanes.drivingtheory.IntroViewModel
 import com.moanes.drivingtheory.QuestionsListViewModel
 import com.moanes.drivingtheory.QuizViewModel
+import com.moanes.drivingtheory.SettingsViewModel
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
@@ -37,4 +38,5 @@ val appModule = module {
     viewModel { QuizViewModel(get(), get(), get(), get(), get()) }
     viewModel { QuestionsListViewModel(get(), get(), get(), get(), get(), get()) }
     viewModel { BrowseViewModel(get(), get(), get(), get(), get(), get()) }
+    viewModel { SettingsViewModel(get()) }
 }

@@ -140,4 +140,21 @@
     <string name="browse_flags">%1$d علامات</string>
     <string name="browse_practice">تدريب</string>
     <string name="browse_practice_theme">تدريب الموضوع</string>
+    <string name="settings_profile_title">ملفك الشخصي</string>
+    <string name="settings_profile_subtitle">طالب الفئة %1$s</string>
+    <string name="settings_language_audio">اللغة والصوت</string>
+    <string name="settings_app_interface">واجهة التطبيق</string>
+    <string name="settings_app_interface_subtitle">القوائم والتسميات والتنقل</string>
+    <string name="settings_questions_language">لغة الأسئلة</string>
+    <string name="settings_questions_language_subtitle">الكتالوج الرسمي المترجم</string>
+    <string name="settings_license_authority">الرخصة والجهة المُصدرة</string>
+    <string name="settings_license_active">نشط</string>
+    <string name="settings_license_class">الفئة %1$s</string>
+    <string name="settings_data_management">التخزين والبيانات</string>
+    <string name="settings_offline_bank">بنك الأسئلة دون اتصال</string>
+    <string name="settings_offline_subtitle">مضمّن في التطبيق</string>
+    <string name="settings_footer">DrivePass v%1$s</string>
+    <string name="settings_select_language">اختر اللغة</string>
+    <string name="settings_select_class">اختر فئة الرخصة</string>
+    <string name="settings_cancel">إلغاء</string>
 </resources>

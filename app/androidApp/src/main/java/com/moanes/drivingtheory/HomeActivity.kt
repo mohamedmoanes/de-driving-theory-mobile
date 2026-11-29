@@ -78,23 +78,28 @@ class HomeActivity : AppCompatActivity() {
             val viewModel: HomeViewModel = koinViewModel()
             val uiState by viewModel.uiState.collectAsState()
             DrivingTheoryTheme {
-                HomeScreen(uiState, viewModel) { launch ->
-                    val intent = when (launch.key) {
-                        "all" -> QuestionsListActivity.newIntent(this)
-                        "theme" -> BrowseActivity.newIntent(this, BrowseMode.Themes)
-                        "chapter" -> BrowseActivity.newIntent(this, BrowseMode.Chapters)
-                        "resume" -> {
-                            val questionId = launch.questionId ?: return@HomeScreen
-                            QuizActivity.newIntent(this, questionId)
+                HomeScreen(
+                    uiState = uiState,
+                    viewModel = viewModel,
+                    onSettings = { startActivity(SettingsActivity.newIntent(this)) },
+                    onLaunch = { launch ->
+                        val intent = when (launch.key) {
+                            "all" -> QuestionsListActivity.newIntent(this)
+                            "theme" -> BrowseActivity.newIntent(this, BrowseMode.Themes)
+                            "chapter" -> BrowseActivity.newIntent(this, BrowseMode.Chapters)
+                            "resume" -> {
+                                val questionId = launch.questionId ?: return@HomeScreen
+                                QuizActivity.newIntent(this, questionId)
+                            }
+                            "mistakes" -> QuestionsListActivity.newIntent(
+                                context = this,
+                                filter = QuestionsListFilter.NeedsRetry,
+                            )
+                            else -> return@HomeScreen
                         }
-                        "mistakes" -> QuestionsListActivity.newIntent(
-                            context = this,
-                            filter = QuestionsListFilter.NeedsRetry,
-                        )
-                        else -> return@HomeScreen
-                    }
-                    startActivity(intent)
-                }
+                        startActivity(intent)
+                    },
+                )
             }
         }
     }
@@ -108,10 +113,11 @@ class HomeActivity : AppCompatActivity() {
 private fun HomeScreen(
     uiState: HomeUiState,
     viewModel: HomeViewModel,
+    onSettings: () -> Unit,
     onLaunch: (HomeLaunch) -> Unit,
 ) {
     Scaffold(
-        topBar = { HomeTopBar(uiState.licenseClass) },
+        topBar = { HomeTopBar(uiState.licenseClass, onSettings) },
     ) { padding ->
         LazyColumn(
             modifier = Modifier
@@ -166,7 +172,10 @@ private fun placeholderLabel(key: String): Int = when (key) {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun HomeTopBar(licenseClass: String?) {
+private fun HomeTopBar(
+    licenseClass: String?,
+    onSettings: () -> Unit,
+) {
     TopAppBar(
         title = {
             Row(
@@ -229,14 +238,14 @@ private fun HomeTopBar(licenseClass: String?) {
                     }
                 }
                 Surface(
-                    modifier = Modifier.size(36.dp),
+                    modifier = Modifier.size(36.dp).clickable(onClick = onSettings),
                     shape = CircleShape,
                     color = MaterialTheme.colorScheme.primaryContainer,
                 ) {
                     Box(contentAlignment = Alignment.Center) {
                         Icon(
                             Icons.Default.Person,
-                            contentDescription = null,
+                            contentDescription = stringResource(R.string.home_settings),
                             tint = MaterialTheme.colorScheme.onPrimaryContainer,
                         )
                     }
