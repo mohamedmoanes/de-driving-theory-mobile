@@ -284,7 +284,6 @@ fun ChoiceButton(
 
 @Composable
 fun SectionCard(
-    title: String? = null,
     modifier: Modifier = Modifier,
     content: @Composable ColumnScope.() -> Unit,
 ) {
@@ -293,10 +292,8 @@ fun SectionCard(
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
         contentPadding = Dimen.cardPadding,
         verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
-    ) {
-        title?.let { Text(it, style = MaterialTheme.typography.titleMedium) }
-        content()
-    }
+        content = content,
+    )
 }
 
 @Composable

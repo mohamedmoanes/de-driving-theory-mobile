@@ -210,7 +210,6 @@ private fun QuestionCard(row: QuestionRow, onOpenQuestion: (String) -> Unit) {
     }
 }
 
-@Composable
 private fun statusLabel(status: QuestionListStatus): Int = when (status) {
     QuestionListStatus.Unseen -> R.string.questions_status_unseen
     QuestionListStatus.NeedsRetry -> R.string.questions_status_weak
@@ -218,7 +217,6 @@ private fun statusLabel(status: QuestionListStatus): Int = when (status) {
     QuestionListStatus.Practiced -> R.string.questions_status_practiced
 }
 
-@Composable
 private fun actionLabel(status: QuestionListStatus): Int = when (status) {
     QuestionListStatus.Unseen -> R.string.questions_action_start
     QuestionListStatus.NeedsRetry -> R.string.questions_action_retry
