@@ -12,6 +12,9 @@ import com.drivingtheory.repository.ProgressRepository
 import com.drivingtheory.repository.SettingsStore
 import com.drivingtheory.usecase.QuizScope
 import com.drivingtheory.usecase.QuizSessionUseCase
+import kotlinx.collections.immutable.toImmutableList
+import kotlinx.collections.immutable.toImmutableMap
+import kotlinx.collections.immutable.toImmutableSet
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -60,8 +63,12 @@ class QuizViewModel(
             if (state.answerState != QuizAnswerState.Idle) {
                 state
             } else {
-                val selected = if (key in state.selectedKeys) state.selectedKeys - key else state.selectedKeys + key
-                state.copy(selectedKeys = selected)
+                val selected = if (key in state.selectedKeys) {
+                    state.selectedKeys - key
+                } else {
+                    state.selectedKeys + key
+                }
+                state.copy(selectedKeys = selected.toImmutableSet())
             }
         }
     }
@@ -94,7 +101,7 @@ class QuizViewModel(
 
     fun recordVideoView(url: String) {
         videoViews[url] = videoViews.getOrDefault(url, 0) + 1
-        _uiState.update { it.copy(videoViews = videoViews.toMap()) }
+        _uiState.update { it.copy(videoViews = videoViews.toImmutableMap()) }
     }
 
     private fun bind(): QuizUiState {
@@ -109,10 +116,10 @@ class QuizViewModel(
             questionText = resolver.resolve(question.textKey, language),
             options = question.optionKeys.map { key ->
                 QuizOption(key = key, label = resolver.resolve(key, language))
-            },
-            answerKeys = question.answerKeys,
+            }.toImmutableList(),
+            answerKeys = question.answerKeys.toImmutableList(),
             explanation = resolver.resolve(question.explanationKey, language),
-            videoViews = videoViews.toMap(),
+            videoViews = videoViews.toImmutableMap(),
             isLoading = false,
         )
     }

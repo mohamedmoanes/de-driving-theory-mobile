@@ -2,6 +2,12 @@ package com.moanes.drivingtheory
 
 import com.drivingtheory.model.AnswerState
 import com.drivingtheory.model.Question
+import kotlinx.collections.immutable.ImmutableList
+import kotlinx.collections.immutable.ImmutableMap
+import kotlinx.collections.immutable.ImmutableSet
+import kotlinx.collections.immutable.persistentListOf
+import kotlinx.collections.immutable.persistentMapOf
+import kotlinx.collections.immutable.persistentSetOf
 
 enum class QuizAnswerState {
     Idle,
@@ -19,13 +25,13 @@ data class QuizUiState(
     val index: Int = 0,
     val total: Int = 0,
     val questionText: String = "",
-    val options: List<QuizOption> = emptyList(),
-    val answerKeys: List<String> = emptyList(),
+    val options: ImmutableList<QuizOption> = persistentListOf(),
+    val answerKeys: ImmutableList<String> = persistentListOf(),
     val explanation: String = "",
-    val selectedKeys: Set<String> = emptySet(),
+    val selectedKeys: ImmutableSet<String> = persistentSetOf(),
     val inputValue: String = "",
     val answerState: QuizAnswerState = QuizAnswerState.Idle,
     val lastAnswerState: AnswerState? = null,
-    val videoViews: Map<String, Int> = emptyMap(),
+    val videoViews: ImmutableMap<String, Int> = persistentMapOf(),
     val isLoading: Boolean = true,
 )

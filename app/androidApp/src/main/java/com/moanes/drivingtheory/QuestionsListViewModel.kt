@@ -12,6 +12,7 @@ import com.drivingtheory.repository.QuestionsRepository
 import com.drivingtheory.repository.SettingsStore
 import com.drivingtheory.usecase.QuizScope
 import com.drivingtheory.usecase.QuizSessionUseCase
+import kotlinx.collections.immutable.toImmutableList
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -114,6 +115,6 @@ class QuestionsListViewModel(
                 row.id.contains(query, ignoreCase = true)
             matchesFilter && matchesQuery
         }
-        _uiState.update { it.copy(items = items) }
+        _uiState.update { it.copy(items = items.toImmutableList()) }
     }
 }

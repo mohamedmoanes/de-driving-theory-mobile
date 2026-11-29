@@ -1,5 +1,8 @@
 package com.moanes.drivingtheory
 
+import kotlinx.collections.immutable.ImmutableList
+import kotlinx.collections.immutable.persistentListOf
+
 enum class QuestionListStatus {
     Unseen,
     NeedsRetry,
@@ -23,7 +26,7 @@ data class QuestionRow(
 )
 
 data class QuestionsListUiState(
-    val items: List<QuestionRow> = emptyList(),
+    val items: ImmutableList<QuestionRow> = persistentListOf(),
     val allCount: Int = 0,
     val needsRetryCount: Int = 0,
     val unseenCount: Int = 0,

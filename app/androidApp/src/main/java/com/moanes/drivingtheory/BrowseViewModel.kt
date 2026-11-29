@@ -13,6 +13,7 @@ import com.drivingtheory.repository.ProgressRepository
 import com.drivingtheory.repository.QuestionsRepository
 import com.drivingtheory.repository.SettingsStore
 import com.drivingtheory.usecase.ProgressSummaryUseCase
+import kotlinx.collections.immutable.toImmutableList
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -68,13 +69,13 @@ class BrowseViewModel(
                         questionCount = themeQuestions.size,
                         chapterCount = chapters.size,
                         masteryPercent = themeQuestions.masteryPercent(progressById),
-                        chapters = chapters,
+                        chapters = chapters.toImmutableList(),
                     )
                 }
             }
             _uiState.value = BrowseUiState(
                 mode = mode,
-                themes = themes,
+                themes = themes.toImmutableList(),
                 licenseClass = licenseClass,
                 summary = summary,
                 isLoading = false,

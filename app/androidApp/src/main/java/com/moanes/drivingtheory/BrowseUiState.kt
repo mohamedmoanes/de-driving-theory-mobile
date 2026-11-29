@@ -1,6 +1,8 @@
 package com.moanes.drivingtheory
 
 import com.drivingtheory.usecase.ProgressSummary
+import kotlinx.collections.immutable.ImmutableList
+import kotlinx.collections.immutable.persistentListOf
 
 enum class BrowseMode {
     Themes,
@@ -31,12 +33,12 @@ data class BrowseThemeRow(
     val questionCount: Int,
     val chapterCount: Int,
     val masteryPercent: Int,
-    val chapters: List<BrowseChapterRow>,
+    val chapters: ImmutableList<BrowseChapterRow>,
 )
 
 data class BrowseUiState(
     val mode: BrowseMode = BrowseMode.Themes,
-    val themes: List<BrowseThemeRow> = emptyList(),
+    val themes: ImmutableList<BrowseThemeRow> = persistentListOf(),
     val licenseClass: String = "B",
     val summary: ProgressSummary? = null,
     val isLoading: Boolean = true,

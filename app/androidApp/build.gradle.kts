@@ -25,6 +25,10 @@ android {
     }
 }
 
+composeCompiler {
+    stabilityConfigurationFiles.add(layout.projectDirectory.file("compose_compiler_config.conf"))
+}
+
 dependencies {
     implementation(project(":shared"))
     implementation("androidx.appcompat:appcompat:1.8.0")

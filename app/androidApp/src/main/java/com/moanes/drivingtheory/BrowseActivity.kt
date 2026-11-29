@@ -53,6 +53,7 @@ import com.moanes.drivingtheory.ui.components.StatusPill
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
 import kotlinx.collections.immutable.persistentListOf
+import kotlinx.collections.immutable.toImmutableList
 import org.koin.androidx.compose.koinViewModel
 
 const val EXTRA_BROWSE_MODE = "browse_mode"
@@ -134,7 +135,7 @@ private fun BrowseScreen(
                         BrowseFilter.Mastered -> chapter.masteryPercent == 100
                     }
                     matchesSearch && matchesFilter
-                },
+                }.toImmutableList(),
             )
         }
         .filter { it.chapters.isNotEmpty() }
