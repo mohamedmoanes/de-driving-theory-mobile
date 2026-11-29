@@ -15,3 +15,5 @@ app/**/build/
 local.properties
 app/shared/src/androidMain/assets/questions/
 app/shared/src/androidMain/res/
+driving_theory_questions*.json
+data/questions/*.json
