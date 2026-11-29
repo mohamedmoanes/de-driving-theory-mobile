@@ -16,6 +16,7 @@ sealed interface HomeDestination {
     data object Themes : HomeDestination
     data object Chapters : HomeDestination
     data object Mistakes : HomeDestination
+    data object Exam : HomeDestination
     data object KnowledgeBase : HomeDestination
     data class Resume(val questionId: String) : HomeDestination
 }

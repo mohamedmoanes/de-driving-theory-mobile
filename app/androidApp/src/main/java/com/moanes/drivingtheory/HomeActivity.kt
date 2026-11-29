@@ -94,6 +94,8 @@ class HomeActivity : AppCompatActivity() {
                             )
                             is HomeDestination.Resume ->
                                 startActivity(QuizActivity.newIntent(this, destination.questionId))
+                            HomeDestination.Exam ->
+                                startActivity(ExamActivity.newIntent(this))
                             HomeDestination.KnowledgeBase -> viewModel.showKnowledgePlaceholder()
                         }
                     },
@@ -601,12 +603,11 @@ private fun StudyModules(
             ModuleCard(
                 title = stringResource(R.string.home_module_exam),
                 subtitle = stringResource(R.string.home_module_exam_subtitle),
-                footerStart = stringResource(R.string.home_module_exam_subtitle),
+                footerStart = stringResource(R.string.exam_question_count_short),
                 icon = Icons.Default.Timer,
                 accent = true,
-                enabled = false,
                 modifier = Modifier.weight(1f),
-                onClick = {},
+                onClick = { onDestination(HomeDestination.Exam) },
             )
             Spacer(modifier = Modifier.weight(1f))
         }
