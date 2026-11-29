@@ -1,7 +1,10 @@
 package com.moanes.drivingtheory
 
+import android.app.Activity
 import android.content.Context
+import android.content.ContextWrapper
 import android.content.Intent
+import android.content.pm.ActivityInfo
 import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -30,6 +33,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
@@ -84,7 +88,7 @@ private fun QuizScreen(
     onBack: () -> Unit,
 ) {
     var fullImage by remember { mutableStateOf<String?>(null) }
-    var fullVideo by remember { mutableStateOf<String?>(null) }
+    var fullVideo by rememberSaveable { mutableStateOf<String?>(null) }
 
     Scaffold(
         topBar = {
@@ -188,6 +192,12 @@ private fun QuestionContent(
 
 private fun Int?.orZero(): Int = this ?: 0
 
+private tailrec fun Context.findActivity(): Activity? = when (this) {
+    is Activity -> this
+    is ContextWrapper -> baseContext.findActivity()
+    else -> null
+}
+
 @Composable
 private fun ImagePreview(url: String, onClick: () -> Unit) {
     Box(modifier = Modifier.fillMaxWidth().clickable(onClick = onClick)) {
@@ -218,6 +228,8 @@ private fun FullScreenImage(url: String, onDismiss: () -> Unit) {
 @Composable
 private fun FullScreenVideo(url: String, onClose: () -> Unit, onWatched: () -> Unit) {
     val context = LocalContext.current
+    val activity = context.findActivity()
+    val originalOrientation = rememberSaveable { mutableStateOf<Int?>(null) }
     val player = remember(url) {
         ExoPlayer.Builder(context).build().apply {
             setMediaItem(MediaItem.fromUri(url))
@@ -250,8 +262,17 @@ private fun FullScreenVideo(url: String, onClose: () -> Unit, onWatched: () -> U
             prepare()
         }
     }
-    DisposableEffect(player) {
-        onDispose { player.release() }
+    DisposableEffect(activity, player) {
+        if (originalOrientation.value == null) {
+            originalOrientation.value = activity?.requestedOrientation
+                ?: ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+        }
+        activity?.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
+        onDispose {
+            activity?.requestedOrientation = originalOrientation.value
+                ?: ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+            player.release()
+        }
     }
 
     FullScreenDialog(
@@ -262,7 +283,7 @@ private fun FullScreenVideo(url: String, onClose: () -> Unit, onWatched: () -> U
             factory = { viewContext ->
                 PlayerView(viewContext).apply {
                     this.player = player
-                    useController = true
+                    useController = false
                 }
             },
             modifier = Modifier.fillMaxSize(),
