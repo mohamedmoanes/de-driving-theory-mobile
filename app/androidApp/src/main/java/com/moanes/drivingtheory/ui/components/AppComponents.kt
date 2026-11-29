@@ -58,6 +58,7 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.moanes.drivingtheory.R
 import com.moanes.drivingtheory.ui.theme.Dimen
+import com.moanes.drivingtheory.ui.theme.LocalExtraColors
 import kotlinx.collections.immutable.ImmutableList
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -266,17 +267,34 @@ fun FullScreenDialog(
     }
 }
 
+enum class ChoiceButtonState {
+    Idle,
+    Selected,
+    Correct,
+    Incorrect,
+    MissedCorrect,
+}
+
 @Composable
 fun ChoiceButton(
     label: String,
-    selected: Boolean,
+    state: ChoiceButtonState,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    error: Boolean = false,
 ) {
     val buttonModifier = modifier.heightIn(min = Dimen.buttonMinHeight)
-    if (error) {
-        OutlinedButton(
+    val correctColor = LocalExtraColors.current.correct
+    when (state) {
+        ChoiceButtonState.Idle -> OutlinedButton(
+            onClick = onClick,
+            modifier = buttonModifier,
+        ) {
+            Text(label)
+        }
+        ChoiceButtonState.Selected -> FilledTonalButton(onClick = onClick, modifier = buttonModifier) {
+            Text(label)
+        }
+        ChoiceButtonState.Incorrect -> OutlinedButton(
             onClick = onClick,
             modifier = buttonModifier,
             border = BorderStroke(2.dp, MaterialTheme.colorScheme.error),
@@ -286,12 +304,25 @@ fun ChoiceButton(
         ) {
             Text(label)
         }
-    } else if (selected) {
-        FilledTonalButton(onClick = onClick, modifier = buttonModifier) {
+        ChoiceButtonState.Correct -> OutlinedButton(
+            onClick = onClick,
+            modifier = buttonModifier,
+            border = BorderStroke(2.dp, correctColor),
+            colors = ButtonDefaults.outlinedButtonColors(
+                containerColor = correctColor.copy(alpha = 0.09f),
+                contentColor = correctColor,
+            ),
+        ) {
             Text(label)
         }
-    } else {
-        OutlinedButton(onClick = onClick, modifier = buttonModifier) {
+        ChoiceButtonState.MissedCorrect -> OutlinedButton(
+            onClick = onClick,
+            modifier = buttonModifier,
+            border = BorderStroke(1.dp, correctColor.copy(alpha = 0.7f)),
+            colors = ButtonDefaults.outlinedButtonColors(
+                contentColor = correctColor.copy(alpha = 0.8f),
+            ),
+        ) {
             Text(label)
         }
     }

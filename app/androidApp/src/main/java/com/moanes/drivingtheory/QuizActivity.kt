@@ -49,6 +49,7 @@ import coil.compose.AsyncImage
 import com.drivingtheory.model.AnswerType
 import com.moanes.drivingtheory.ui.components.AppTopBar
 import com.moanes.drivingtheory.ui.components.ChoiceButton
+import com.moanes.drivingtheory.ui.components.ChoiceButtonState
 import com.moanes.drivingtheory.ui.components.FullScreenDialog
 import com.moanes.drivingtheory.ui.components.SectionCard
 import com.moanes.drivingtheory.ui.theme.Dimen
@@ -316,13 +317,21 @@ private fun InputAnswer(uiState: QuizUiState, viewModel: QuizViewModel) {
 @Composable
 private fun OptionAnswers(uiState: QuizUiState, viewModel: QuizViewModel) {
     uiState.options.forEach { option ->
+        val isCorrect = option.key in uiState.answerKeys
+        val isSelected = option.key in uiState.selectedKeys
+        val state = when {
+            uiState.answerState == QuizAnswerState.Idle ->
+                if (isSelected) ChoiceButtonState.Selected else ChoiceButtonState.Idle
+            isCorrect && isSelected -> ChoiceButtonState.Correct
+            isCorrect -> ChoiceButtonState.MissedCorrect
+            isSelected -> ChoiceButtonState.Incorrect
+            else -> ChoiceButtonState.Idle
+        }
         ChoiceButton(
             label = option.label,
-            selected = option.key in uiState.selectedKeys,
+            state = state,
             onClick = { viewModel.toggleOption(option.key) },
             modifier = Modifier.fillMaxWidth(),
-            error = uiState.answerState == QuizAnswerState.Incorrect &&
-                option.key in uiState.selectedKeys,
         )
     }
 }
