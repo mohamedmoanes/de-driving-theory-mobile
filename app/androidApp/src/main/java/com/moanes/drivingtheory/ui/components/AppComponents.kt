@@ -1,5 +1,6 @@
 package com.moanes.drivingtheory.ui.components
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -27,6 +28,7 @@ import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -270,9 +272,21 @@ fun ChoiceButton(
     selected: Boolean,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
+    error: Boolean = false,
 ) {
     val buttonModifier = modifier.heightIn(min = Dimen.buttonMinHeight)
-    if (selected) {
+    if (error) {
+        OutlinedButton(
+            onClick = onClick,
+            modifier = buttonModifier,
+            border = BorderStroke(2.dp, MaterialTheme.colorScheme.error),
+            colors = ButtonDefaults.outlinedButtonColors(
+                contentColor = MaterialTheme.colorScheme.error,
+            ),
+        ) {
+            Text(label)
+        }
+    } else if (selected) {
         FilledTonalButton(onClick = onClick, modifier = buttonModifier) {
             Text(label)
         }

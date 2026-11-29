@@ -308,6 +308,7 @@ private fun InputAnswer(uiState: QuizUiState, viewModel: QuizViewModel) {
         onValueChange = viewModel::setInput,
         label = { Text(stringResource(R.string.quiz_input_label)) },
         enabled = uiState.answerState == QuizAnswerState.Idle,
+        isError = uiState.answerState == QuizAnswerState.Incorrect,
         modifier = Modifier.fillMaxWidth(),
     )
 }
@@ -320,6 +321,8 @@ private fun OptionAnswers(uiState: QuizUiState, viewModel: QuizViewModel) {
             selected = option.key in uiState.selectedKeys,
             onClick = { viewModel.toggleOption(option.key) },
             modifier = Modifier.fillMaxWidth(),
+            error = uiState.answerState == QuizAnswerState.Incorrect &&
+                option.key in uiState.selectedKeys,
         )
     }
 }
