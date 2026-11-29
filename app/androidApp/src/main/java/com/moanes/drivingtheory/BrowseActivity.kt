@@ -62,6 +62,7 @@ class BrowseActivity : AppCompatActivity() {
             DrivingTheoryTheme {
                 BrowseScreen(
                     uiState = uiState,
+                    onBack = { finish() },
                     onOpenTheme = { theme ->
                         startActivity(
                             QuestionsListActivity.newIntent(context = this, themeId = theme.id),
@@ -90,6 +91,7 @@ class BrowseActivity : AppCompatActivity() {
 @Composable
 private fun BrowseScreen(
     uiState: BrowseUiState,
+    onBack: () -> Unit,
     onOpenTheme: (BrowseThemeRow) -> Unit,
     onOpenChapter: (BrowseChapterRow) -> Unit,
 ) {
@@ -133,7 +135,7 @@ private fun BrowseScreen(
 
     Scaffold(
         topBar = {
-            AppTopBar(stringResource(R.string.browse_screen_title))
+            AppTopBar(stringResource(R.string.browse_screen_title), onBack)
         },
     ) { padding ->
         if (uiState.isLoading) {

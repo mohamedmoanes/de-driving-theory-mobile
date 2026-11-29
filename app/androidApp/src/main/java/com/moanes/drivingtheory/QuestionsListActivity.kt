@@ -49,6 +49,7 @@ class QuestionsListActivity : AppCompatActivity() {
             DrivingTheoryTheme {
                 QuestionsListScreen(
                     uiState = uiState,
+                    onBack = { finish() },
                     onSearch = viewModel::setSearch,
                     onFilter = viewModel::setFilter,
                     onOpenQuestion = { questionId ->
@@ -87,6 +88,7 @@ class QuestionsListActivity : AppCompatActivity() {
 @Composable
 private fun QuestionsListScreen(
     uiState: QuestionsListUiState,
+    onBack: () -> Unit,
     onSearch: (String) -> Unit,
     onFilter: (QuestionsListFilter) -> Unit,
     onOpenQuestion: (String) -> Unit,
@@ -94,7 +96,7 @@ private fun QuestionsListScreen(
 ) {
     Scaffold(
         topBar = {
-            AppTopBar(stringResource(R.string.questions_list_title))
+            AppTopBar(stringResource(R.string.questions_list_title), onBack)
         },
     ) { padding ->
         if (uiState.isLoading) {

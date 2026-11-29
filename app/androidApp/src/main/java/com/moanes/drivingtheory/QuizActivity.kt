@@ -70,7 +70,7 @@ class QuizActivity : AppCompatActivity() {
             val viewModel: QuizViewModel = koinViewModel()
             val uiState by viewModel.uiState.collectAsState()
             DrivingTheoryTheme {
-                QuizScreen(uiState, viewModel)
+                QuizScreen(uiState, viewModel, onBack = { finish() })
             }
         }
     }
@@ -82,13 +82,17 @@ class QuizActivity : AppCompatActivity() {
 }
 
 @Composable
-private fun QuizScreen(uiState: QuizUiState, viewModel: QuizViewModel) {
+private fun QuizScreen(
+    uiState: QuizUiState,
+    viewModel: QuizViewModel,
+    onBack: () -> Unit,
+) {
     var fullImage by remember { mutableStateOf<String?>(null) }
     var fullVideo by remember { mutableStateOf<String?>(null) }
 
     Scaffold(
         topBar = {
-            AppTopBar(stringResource(R.string.quiz_title))
+            AppTopBar(stringResource(R.string.quiz_title), onBack)
         },
     ) { padding ->
         Column(
