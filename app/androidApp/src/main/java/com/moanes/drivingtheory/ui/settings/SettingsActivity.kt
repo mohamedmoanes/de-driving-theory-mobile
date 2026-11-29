@@ -55,10 +55,10 @@ import com.moanes.drivingtheory.ui.components.AppTopBar
 import com.moanes.drivingtheory.ui.components.ChoiceDialog
 import com.moanes.drivingtheory.ui.components.IconBadge
 import com.moanes.drivingtheory.ui.components.StatusPill
+import com.moanes.drivingtheory.ui.displayName
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
 import org.koin.androidx.compose.koinViewModel
-import java.util.Locale
 import kotlinx.collections.immutable.toImmutableList
 
 class SettingsActivity : AppCompatActivity() {
@@ -127,7 +127,7 @@ private fun SettingsScreen(
                         icon = Icons.Default.Language,
                         title = stringResource(R.string.settings_app_interface),
                         subtitle = stringResource(R.string.settings_app_interface_subtitle),
-                        value = languageLabel(uiState.appLanguage),
+                        value = uiState.appLanguage.displayName(),
                         iconBackground = MaterialTheme.colorScheme.primaryContainer,
                         iconTint = MaterialTheme.colorScheme.onPrimaryContainer,
                         onClick = { dialog = SettingsDialog.AppLanguage },
@@ -136,7 +136,7 @@ private fun SettingsScreen(
                         icon = Icons.Default.School,
                         title = stringResource(R.string.settings_questions_language),
                         subtitle = stringResource(R.string.settings_questions_language_subtitle),
-                        value = languageLabel(uiState.questionLanguage),
+                        value = uiState.questionLanguage.displayName(),
                         iconBackground = MaterialTheme.colorScheme.secondaryContainer,
                         iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
                         onClick = { dialog = SettingsDialog.QuestionLanguage },
@@ -187,7 +187,7 @@ private fun SettingsScreen(
                 items = languageOptions,
                 selectedItem = uiState.appLanguage,
                 cancelLabel = cancelLabel,
-                label = { language -> languageLabel(language) },
+                label = { language -> language.displayName() },
                 onSelect = viewModel::selectAppLanguage,
                 onDismiss = dismiss,
             )
@@ -196,7 +196,7 @@ private fun SettingsScreen(
                 items = languageOptions,
                 selectedItem = uiState.questionLanguage,
                 cancelLabel = cancelLabel,
-                label = { language -> languageLabel(language) },
+                label = { language -> language.displayName() },
                 onSelect = viewModel::selectQuestionLanguage,
                 onDismiss = dismiss,
             )
@@ -213,11 +213,6 @@ private fun SettingsScreen(
             )
         }
     }
-}
-
-private fun languageLabel(language: Language): String {
-    val locale = Locale.forLanguageTag(language.code)
-    return locale.getDisplayName(locale)
 }
 
 @Composable

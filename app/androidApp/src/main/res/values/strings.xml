@@ -74,6 +74,9 @@
     <string name="intro_language_body">Select how you want to read interface labels and highway code exam questions.</string>
     <string name="intro_app_language">App interface language</string>
     <string name="intro_default_english">Default: English</string>
+    <string name="language_region_english">United Kingdom</string>
+    <string name="language_region_german">Germany</string>
+    <string name="language_region_arabic">Standard</string>
     <string name="intro_match_exam">Match exam questions</string>
     <string name="intro_match_body">Keep test materials synchronized with interface language</string>
     <string name="intro_question_language">Separate question language</string>

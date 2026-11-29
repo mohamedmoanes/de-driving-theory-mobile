@@ -74,6 +74,9 @@
     <string name="intro_language_body">اختر كيف تريد قراءة نصوص الواجهة وأسئلة اختبار نظرية القيادة.</string>
     <string name="intro_app_language">لغة واجهة التطبيق</string>
     <string name="intro_default_english">الافتراضي: الإنجليزية</string>
+    <string name="language_region_english">المملكة المتحدة</string>
+    <string name="language_region_german">ألمانيا</string>
+    <string name="language_region_arabic">الفصحى</string>
     <string name="intro_match_exam">مطابقة أسئلة الاختبار</string>
     <string name="intro_match_body">الحفاظ على مواد التدرّب متوافقة مع لغة الواجهة</string>
     <string name="intro_question_language">لغة منفصلة للأسئلة</string>

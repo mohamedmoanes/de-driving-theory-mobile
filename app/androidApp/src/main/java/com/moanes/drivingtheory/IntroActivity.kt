@@ -30,9 +30,10 @@ import com.moanes.drivingtheory.ui.components.PrimaryButton
 import com.moanes.drivingtheory.ui.components.ProgressHeader
 import com.moanes.drivingtheory.ui.components.SelectionCard
 import com.moanes.drivingtheory.ui.components.SectionCard
+import com.moanes.drivingtheory.ui.displayName
+import com.moanes.drivingtheory.ui.regionRes
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
-import java.util.Locale
 import org.koin.androidx.compose.koinViewModel
 
 class IntroActivity : AppCompatActivity() {
@@ -57,17 +58,6 @@ class IntroActivity : AppCompatActivity() {
         startActivity(HomeActivity.newIntent(this))
         finish()
     }
-}
-
-private fun languageLabel(language: Language): String {
-    val locale = Locale.forLanguageTag(language.code)
-    return locale.getDisplayName(locale)
-}
-
-private fun languageSubtitle(language: Language): String = when (language) {
-    Language.English -> "United Kingdom"
-    Language.German -> "Deutschland"
-    Language.Arabic -> "Standard"
 }
 
 @Composable
@@ -132,8 +122,8 @@ private fun LanguageStep(state: IntroUiState, viewModel: IntroViewModel) {
         ) {
             row.forEach { language ->
                 SelectionCard(
-                    title = languageLabel(language),
-                    subtitle = languageSubtitle(language),
+                    title = language.displayName(),
+                    subtitle = stringResource(language.regionRes()),
                     selected = language == state.appLanguage,
                     onClick = { viewModel.selectAppLanguage(language) },
                     modifier = Modifier.weight(1f),
@@ -173,8 +163,8 @@ private fun LanguageStep(state: IntroUiState, viewModel: IntroViewModel) {
         )
         Language.entries.forEach { language ->
             SelectionCard(
-                title = languageLabel(language),
-                subtitle = languageSubtitle(language),
+                title = language.displayName(),
+                subtitle = stringResource(language.regionRes()),
                 selected = language == state.questionLanguage,
                 onClick = { viewModel.selectQuestionLanguage(language) },
                 modifier = Modifier.fillMaxWidth(),

@@ -74,6 +74,9 @@
     <string name="intro_language_body">Wähle, wie du Oberflächentexte und Prüfungsfragen lesen möchtest.</string>
     <string name="intro_app_language">App-Sprache</string>
     <string name="intro_default_english">Standard: Englisch</string>
+    <string name="language_region_english">Vereinigtes Königreich</string>
+    <string name="language_region_german">Deutschland</string>
+    <string name="language_region_arabic">Hocharabisch</string>
     <string name="intro_match_exam">Prüfungsfragen angleichen</string>
     <string name="intro_match_body">Lernmaterial mit der App-Sprache synchronisieren</string>
     <string name="intro_question_language">Eigene Fragensprache</string>
