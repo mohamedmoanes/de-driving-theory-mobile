@@ -1,0 +1,245 @@
+package com.moanes.drivingtheory
+
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AppCompatActivity
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.ExtendedFloatingActionButton
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import com.moanes.drivingtheory.ui.components.AppTopBar
+import com.moanes.drivingtheory.ui.theme.Dimen
+import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
+import org.koin.androidx.compose.koinViewModel
+
+class QuestionsListActivity : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+
+        setContent {
+            val viewModel: QuestionsListViewModel = koinViewModel()
+            val uiState by viewModel.uiState.collectAsState()
+            DrivingTheoryTheme {
+                QuestionsListScreen(
+                    uiState = uiState,
+                    onSearch = viewModel::setSearch,
+                    onFilter = viewModel::setFilter,
+                    onOpenQuestion = { questionId ->
+                        startActivity(QuizActivity.newIntent(this, questionId))
+                    },
+                    onShuffle = {
+                        viewModel.shuffledQuestionId()?.let { questionId ->
+                            startActivity(QuizActivity.newIntent(this, questionId))
+                        }
+                    },
+                )
+            }
+        }
+    }
+
+    companion object {
+        fun newIntent(
+            context: Context,
+            themeId: String? = null,
+            chapterId: String? = null,
+        ): Intent = Intent(context, QuestionsListActivity::class.java).apply {
+            if (themeId != null) {
+                putExtra(EXTRA_THEME_ID, themeId)
+            }
+            if (chapterId != null) {
+                putExtra(EXTRA_CHAPTER_ID, chapterId)
+            }
+        }
+    }
+}
+
+@Composable
+private fun QuestionsListScreen(
+    uiState: QuestionsListUiState,
+    onSearch: (String) -> Unit,
+    onFilter: (QuestionsListFilter) -> Unit,
+    onOpenQuestion: (String) -> Unit,
+    onShuffle: () -> Unit,
+) {
+    Scaffold(
+        topBar = {
+            AppTopBar(stringResource(R.string.questions_list_title))
+        },
+    ) { padding ->
+        if (uiState.isLoading) {
+            LinearProgressIndicator(modifier = Modifier.fillMaxSize().padding(padding))
+        } else {
+            Column(
+                modifier = Modifier.fillMaxSize().padding(padding).padding(Dimen.screenPaddingCompact),
+                verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
+            ) {
+                OutlinedTextField(
+                    value = uiState.search,
+                    onValueChange = onSearch,
+                    placeholder = { Text(stringResource(R.string.questions_search_placeholder, uiState.allCount)) },
+                    singleLine = true,
+                    shape = MaterialTheme.shapes.extraLarge,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+
+                LazyRow(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS),
+                ) {
+                    item {
+                        FilterChip(
+                            selected = uiState.filter == QuestionsListFilter.All,
+                            onClick = { onFilter(QuestionsListFilter.All) },
+                            label = { Text(stringResource(R.string.questions_filter_all, uiState.allCount)) },
+                        )
+                    }
+                    item {
+                        FilterChip(
+                            selected = uiState.filter == QuestionsListFilter.NeedsRetry,
+                            onClick = { onFilter(QuestionsListFilter.NeedsRetry) },
+                            label = {
+                                Text(
+                                    stringResource(
+                                        R.string.questions_filter_weak,
+                                        uiState.needsRetryCount,
+                                    ),
+                                )
+                            },
+                        )
+                    }
+                    item {
+                        FilterChip(
+                            selected = uiState.filter == QuestionsListFilter.Unseen,
+                            onClick = { onFilter(QuestionsListFilter.Unseen) },
+                            label = { Text(stringResource(R.string.questions_filter_unseen, uiState.unseenCount)) },
+                        )
+                    }
+                    item {
+                        FilterChip(
+                            selected = uiState.filter == QuestionsListFilter.Mastered,
+                            onClick = { onFilter(QuestionsListFilter.Mastered) },
+                            label = { Text(stringResource(R.string.questions_filter_mastered, uiState.masteredCount)) },
+                        )
+                    }
+                }
+
+                Text(
+                    stringResource(R.string.questions_count, uiState.items.size),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+
+                LazyColumn(
+                    modifier = Modifier.fillMaxWidth().weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
+                ) {
+                    items(uiState.items) { row ->
+                        QuestionCard(row, onOpenQuestion)
+                    }
+                }
+
+                ExtendedFloatingActionButton(
+                    onClick = onShuffle,
+                    modifier = Modifier.align(Alignment.CenterHorizontally),
+                    icon = { Text("↻") },
+                    text = { Text(stringResource(R.string.questions_shuffle)) },
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun QuestionCard(row: QuestionRow, onOpenQuestion: (String) -> Unit) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+        ),
+        shape = MaterialTheme.shapes.large,
+    ) {
+        Column(
+            modifier = Modifier.padding(Dimen.cardPadding),
+            verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    stringResource(R.string.questions_card_meta, row.id, row.chapterName),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Text(
+                    stringResource(R.string.questions_points, row.points),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            Text(row.title, style = MaterialTheme.typography.titleMedium)
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    stringResource(statusLabel(row.status)),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = statusColor(row.status),
+                )
+                Button(onClick = { onOpenQuestion(row.id) }) {
+                    Text(stringResource(actionLabel(row.status)))
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun statusLabel(status: QuestionListStatus): Int = when (status) {
+    QuestionListStatus.Unseen -> R.string.questions_status_unseen
+    QuestionListStatus.NeedsRetry -> R.string.questions_status_weak
+    QuestionListStatus.Mastered -> R.string.questions_status_mastered
+    QuestionListStatus.Practiced -> R.string.questions_status_practiced
+}
+
+@Composable
+private fun actionLabel(status: QuestionListStatus): Int = when (status) {
+    QuestionListStatus.Unseen -> R.string.questions_action_start
+    QuestionListStatus.NeedsRetry -> R.string.questions_action_retry
+    else -> R.string.questions_action_review
+}
+
+@Composable
+private fun statusColor(status: QuestionListStatus) = when (status) {
+    QuestionListStatus.NeedsRetry -> MaterialTheme.colorScheme.error
+    QuestionListStatus.Mastered -> MaterialTheme.colorScheme.primary
+    else -> MaterialTheme.colorScheme.onSurfaceVariant
+}
