@@ -48,13 +48,13 @@ class QuizSessionUseCaseTest {
     }
 
     @Test
-    fun needsRetryComesBeforeUnseen() = runTest {
+    fun unseenComesBeforeNeedsRetry() = runTest {
         val (useCase, progress) = session()
         progress.recordAnswer(needsRetry.id, correct = true)
         progress.recordAnswer(needsRetry.id, correct = false)
         progress.recordAnswer(mastered.id, correct = true)
 
-        assertEquals(needsRetry.id, useCase.nextQuestion(QuizScope("B"))?.id)
+        assertEquals(unseen.id, useCase.nextQuestion(QuizScope("B"))?.id)
     }
 
     @Test

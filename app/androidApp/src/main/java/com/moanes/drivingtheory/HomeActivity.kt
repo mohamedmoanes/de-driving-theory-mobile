@@ -34,6 +34,7 @@ import androidx.compose.material.icons.filled.LibraryBooks
 import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.ShowChart
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.Button
@@ -110,6 +111,8 @@ class HomeActivity : AppCompatActivity() {
                                 startActivity(QuizActivity.newIntent(this, destination.questionId))
                             HomeDestination.Exam ->
                                 startActivity(ExamActivity.newIntent(this))
+                            HomeDestination.Stats ->
+                                startActivity(StatsActivity.newIntent(this))
                             HomeDestination.KnowledgeBase -> viewModel.showKnowledgePlaceholder()
                         }
                     },
@@ -627,7 +630,14 @@ private fun StudyModules(
                 modifier = Modifier.weight(1f),
                 onClick = { onDestination(HomeDestination.Exam) },
             )
-            Spacer(modifier = Modifier.weight(1f))
+            ModuleCard(
+                title = stringResource(R.string.home_module_stats),
+                subtitle = stringResource(R.string.home_module_stats_subtitle),
+                footerStart = stringResource(R.string.stats_mastery_title),
+                icon = Icons.Default.ShowChart,
+                modifier = Modifier.weight(1f),
+                onClick = { onDestination(HomeDestination.Stats) },
+            )
         }
     }
 }
