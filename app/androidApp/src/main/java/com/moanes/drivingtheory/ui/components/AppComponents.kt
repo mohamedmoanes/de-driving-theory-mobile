@@ -1,11 +1,16 @@
 package com.moanes.drivingtheory.ui.components
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
@@ -13,7 +18,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.CheckCircle
@@ -23,21 +30,32 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import com.moanes.drivingtheory.R
 import com.moanes.drivingtheory.ui.theme.Dimen
+import kotlinx.collections.immutable.ImmutableList
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -63,7 +81,7 @@ fun AppTopBar(
 @Composable
 fun <T> ChoiceDialog(
     title: String,
-    items: List<T>,
+    items: ImmutableList<T>,
     selectedItem: T,
     cancelLabel: String,
     label: @Composable (T) -> String,
@@ -104,6 +122,148 @@ fun <T> ChoiceDialog(
 }
 
 @Composable
+fun AppCard(
+    modifier: Modifier = Modifier,
+    containerColor: Color = MaterialTheme.colorScheme.surfaceContainerLowest,
+    shape: Shape = RoundedCornerShape(Dimen.cornerXL),
+    contentPadding: Dp = Dimen.cardPadding,
+    verticalArrangement: Arrangement.Vertical = Arrangement.spacedBy(Dimen.spaceS),
+    horizontalAlignment: Alignment.Horizontal = Alignment.Start,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    Card(
+        modifier = modifier,
+        colors = CardDefaults.cardColors(containerColor = containerColor),
+        shape = shape,
+    ) {
+        Column(
+            modifier = Modifier.padding(contentPadding),
+            verticalArrangement = verticalArrangement,
+            horizontalAlignment = horizontalAlignment,
+            content = content,
+        )
+    }
+}
+
+@Composable
+fun IconBadge(
+    icon: ImageVector,
+    modifier: Modifier = Modifier,
+    contentDescription: String? = null,
+    size: Dp = 36.dp,
+    iconSize: Dp = 20.dp,
+    shape: Shape = RoundedCornerShape(Dimen.cornerMedium),
+    containerColor: Color = MaterialTheme.colorScheme.surfaceContainerHigh,
+    contentColor: Color = MaterialTheme.colorScheme.primary,
+) {
+    Surface(modifier = modifier.size(size), shape = shape, color = containerColor) {
+        Box(contentAlignment = Alignment.Center) {
+            Icon(
+                icon,
+                contentDescription = contentDescription,
+                modifier = Modifier.size(iconSize),
+                tint = contentColor,
+            )
+        }
+    }
+}
+
+@Composable
+fun StatusPill(
+    text: String,
+    modifier: Modifier = Modifier,
+    containerColor: Color = MaterialTheme.colorScheme.secondaryContainer,
+    contentColor: Color = MaterialTheme.colorScheme.onSecondaryContainer,
+    icon: ImageVector? = null,
+    iconTint: Color = contentColor,
+    iconSize: Dp = 14.dp,
+    textStyle: TextStyle = MaterialTheme.typography.labelSmall,
+    contentPadding: PaddingValues = PaddingValues(horizontal = 10.dp, vertical = 4.dp),
+) {
+    Surface(modifier = modifier, shape = RoundedCornerShape(50), color = containerColor) {
+        Row(
+            modifier = Modifier.padding(contentPadding),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Dimen.spaceXS),
+        ) {
+            if (icon != null) {
+                Icon(
+                    icon,
+                    contentDescription = null,
+                    modifier = Modifier.size(iconSize),
+                    tint = iconTint,
+                )
+            }
+            Text(text, style = textStyle, color = contentColor)
+        }
+    }
+}
+
+@Composable
+fun SearchField(
+    value: String,
+    onValueChange: (String) -> Unit,
+    placeholder: String,
+    modifier: Modifier = Modifier,
+) {
+    OutlinedTextField(
+        value = value,
+        onValueChange = onValueChange,
+        placeholder = { Text(placeholder) },
+        singleLine = true,
+        shape = MaterialTheme.shapes.extraLarge,
+        modifier = modifier.fillMaxWidth(),
+    )
+}
+
+data class FilterOption<T>(val value: T, val label: String)
+
+@Composable
+fun <T> FilterChipRow(
+    options: ImmutableList<FilterOption<T>>,
+    selected: T,
+    onSelect: (T) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    LazyRow(
+        modifier = modifier,
+        horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS),
+    ) {
+        items(options) { option ->
+            FilterChip(
+                selected = option.value == selected,
+                onClick = { onSelect(option.value) },
+                label = { Text(option.label) },
+            )
+        }
+    }
+}
+
+@Composable
+fun FullScreenDialog(
+    closeLabel: String,
+    onDismiss: () -> Unit,
+    content: @Composable BoxScope.() -> Unit,
+) {
+    Dialog(
+        onDismissRequest = onDismiss,
+        properties = DialogProperties(usePlatformDefaultWidth = false),
+    ) {
+        Box(modifier = Modifier.fillMaxSize().background(Color.Black)) {
+            content()
+            Button(
+                onClick = onDismiss,
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .padding(Dimen.screenPaddingCompact),
+            ) {
+                Text(closeLabel)
+            }
+        }
+    }
+}
+
+@Composable
 fun ChoiceButton(
     label: String,
     selected: Boolean,
@@ -128,19 +288,14 @@ fun SectionCard(
     modifier: Modifier = Modifier,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    Card(
+    AppCard(
         modifier = modifier,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer,
-        ),
+        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+        contentPadding = Dimen.cardPadding,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
     ) {
-        Column(
-            modifier = Modifier.padding(Dimen.cardPadding),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
-        ) {
-            title?.let { Text(it, style = MaterialTheme.typography.titleMedium) }
-            content()
-        }
+        title?.let { Text(it, style = MaterialTheme.typography.titleMedium) }
+        content()
     }
 }
 

@@ -6,7 +6,6 @@ import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -32,16 +31,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
-import androidx.compose.ui.window.Dialog
-import androidx.compose.ui.window.DialogProperties
 import androidx.media3.common.MediaItem
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
@@ -50,6 +45,7 @@ import coil.compose.AsyncImage
 import com.drivingtheory.model.AnswerType
 import com.moanes.drivingtheory.ui.components.AppTopBar
 import com.moanes.drivingtheory.ui.components.ChoiceButton
+import com.moanes.drivingtheory.ui.components.FullScreenDialog
 import com.moanes.drivingtheory.ui.components.SectionCard
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
@@ -206,31 +202,16 @@ private fun ImagePreview(url: String, onClick: () -> Unit) {
 
 @Composable
 private fun FullScreenImage(url: String, onDismiss: () -> Unit) {
-    Dialog(
-        onDismissRequest = onDismiss,
-        properties = DialogProperties(usePlatformDefaultWidth = false),
+    FullScreenDialog(
+        closeLabel = stringResource(R.string.quiz_close),
+        onDismiss = onDismiss,
     ) {
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(Color.Black)
-                .clickable(onClick = onDismiss),
-        ) {
-            AsyncImage(
-                model = url,
-                contentDescription = null,
-                contentScale = ContentScale.Fit,
-                modifier = Modifier.fillMaxSize(),
-            )
-            Button(
-                onClick = onDismiss,
-                modifier = Modifier
-                    .align(Alignment.TopEnd)
-                    .padding(Dimen.screenPaddingCompact),
-            ) {
-                Text(stringResource(R.string.quiz_close))
-            }
-        }
+        AsyncImage(
+            model = url,
+            contentDescription = null,
+            contentScale = ContentScale.Fit,
+            modifier = Modifier.fillMaxSize().clickable(onClick = onDismiss),
+        )
     }
 }
 
@@ -273,29 +254,19 @@ private fun FullScreenVideo(url: String, onClose: () -> Unit, onWatched: () -> U
         onDispose { player.release() }
     }
 
-    Dialog(
-        onDismissRequest = onClose,
-        properties = DialogProperties(usePlatformDefaultWidth = false),
+    FullScreenDialog(
+        closeLabel = stringResource(R.string.quiz_close),
+        onDismiss = onClose,
     ) {
-        Box(modifier = Modifier.fillMaxSize().background(Color.Black)) {
-            AndroidView(
-                factory = { viewContext ->
-                    PlayerView(viewContext).apply {
-                        this.player = player
-                        useController = true
-                    }
-                },
-                modifier = Modifier.fillMaxSize(),
-            )
-            Button(
-                onClick = onClose,
-                modifier = Modifier
-                    .align(Alignment.TopEnd)
-                    .padding(Dimen.screenPaddingCompact),
-            ) {
-                Text(stringResource(R.string.quiz_close))
-            }
-        }
+        AndroidView(
+            factory = { viewContext ->
+                PlayerView(viewContext).apply {
+                    this.player = player
+                    useController = true
+                }
+            },
+            modifier = Modifier.fillMaxSize(),
+        )
     }
 }
 

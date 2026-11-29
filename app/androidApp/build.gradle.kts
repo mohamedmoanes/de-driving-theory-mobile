@@ -31,6 +31,7 @@ dependencies {
     implementation("io.insert-koin:koin-androidx-compose:4.1.1")
     implementation("io.insert-koin:koin-core-viewmodel:4.1.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+    implementation("org.jetbrains.kotlinx:kotlinx-collections-immutable:0.4.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.3")
     implementation("androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.3")
     implementation("io.coil-kt:coil-compose:2.7.0")

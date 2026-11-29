@@ -8,26 +8,25 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
+import androidx.compose.material.icons.filled.School
 import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -44,9 +43,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.moanes.drivingtheory.ui.components.AppCard
 import com.moanes.drivingtheory.ui.components.AppTopBar
+import com.moanes.drivingtheory.ui.components.FilterChipRow
+import com.moanes.drivingtheory.ui.components.FilterOption
+import com.moanes.drivingtheory.ui.components.IconBadge
+import com.moanes.drivingtheory.ui.components.SearchField
+import com.moanes.drivingtheory.ui.components.StatusPill
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
+import kotlinx.collections.immutable.persistentListOf
 import org.koin.androidx.compose.koinViewModel
 
 const val EXTRA_BROWSE_MODE = "browse_mode"
@@ -188,21 +194,16 @@ private fun BrowseHero(uiState: BrowseUiState) {
         summary == null || summary.total == 0 -> 0
         else -> summary.mastered * 100 / summary.total
     }
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+        contentPadding = Dimen.cardPadding,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
     ) {
-        Column(
-            modifier = Modifier.padding(Dimen.cardPadding),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.Top,
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.Top,
-            ) {
                 Column {
                     Text(
                         stringResource(R.string.browse_theory_curriculum),
@@ -215,17 +216,11 @@ private fun BrowseHero(uiState: BrowseUiState) {
                         fontWeight = FontWeight.Bold,
                     )
                 }
-                Surface(
-                    shape = RoundedCornerShape(50),
-                    color = MaterialTheme.colorScheme.secondaryContainer,
-                ) {
-                    Text(
-                        stringResource(R.string.browse_car_van),
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSecondaryContainer,
-                    )
-                }
+                StatusPill(
+                    text = stringResource(R.string.browse_car_van),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
+                    textStyle = MaterialTheme.typography.labelMedium,
+                )
             }
             Surface(
                 shape = RoundedCornerShape(16.dp),
@@ -286,7 +281,6 @@ private fun BrowseHero(uiState: BrowseUiState) {
                     modifier = Modifier.weight(1f),
                 )
             }
-        }
     }
 }
 
@@ -327,62 +321,50 @@ private fun BrowseSearchAndFilter(
     masteredCount: Int,
 ) {
     Column(verticalArrangement = Arrangement.spacedBy(Dimen.spaceS)) {
-        OutlinedTextField(
+        SearchField(
             value = search,
             onValueChange = onSearch,
-            placeholder = { Text(stringResource(R.string.browse_search_placeholder)) },
-            singleLine = true,
-            shape = MaterialTheme.shapes.extraLarge,
-            modifier = Modifier.fillMaxWidth(),
+            placeholder = stringResource(R.string.browse_search_placeholder),
         )
-        LazyRow(horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS)) {
-            item {
-                FilterChip(
-                    selected = filter == BrowseFilter.All,
-                    onClick = { onFilter(BrowseFilter.All) },
-                    label = { Text(stringResource(R.string.browse_filter_all, themeCount)) },
-                )
-            }
-            item {
-                FilterChip(
-                    selected = filter == BrowseFilter.Review,
-                    onClick = { onFilter(BrowseFilter.Review) },
-                    label = { Text(stringResource(R.string.browse_filter_review, reviewCount)) },
-                )
-            }
-            item {
-                FilterChip(
-                    selected = filter == BrowseFilter.Mastered,
-                    onClick = { onFilter(BrowseFilter.Mastered) },
-                    label = { Text(stringResource(R.string.browse_filter_mastered, masteredCount)) },
-                )
-            }
-        }
+        FilterChipRow(
+            options = persistentListOf(
+                FilterOption(
+                    BrowseFilter.All,
+                    stringResource(R.string.browse_filter_all, themeCount),
+                ),
+                FilterOption(
+                    BrowseFilter.Review,
+                    stringResource(R.string.browse_filter_review, reviewCount),
+                ),
+                FilterOption(
+                    BrowseFilter.Mastered,
+                    stringResource(R.string.browse_filter_mastered, masteredCount),
+                ),
+            ),
+            selected = filter,
+            onSelect = onFilter,
+        )
     }
 }
 
 @Composable
 private fun BrowseTipCard() {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer,
-        ),
-        shape = RoundedCornerShape(16.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+        shape = RoundedCornerShape(Dimen.cornerLarge),
+        contentPadding = Dimen.cardPadding,
     ) {
         Row(
-            modifier = Modifier.padding(Dimen.cardPadding),
             horizontalArrangement = Arrangement.spacedBy(Dimen.spaceM),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Surface(
-                modifier = Modifier.size(48.dp),
-                shape = RoundedCornerShape(12.dp),
-                color = MaterialTheme.colorScheme.surfaceVariant,
-            ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Text("T", style = MaterialTheme.typography.titleLarge)
-                }
-            }
+            IconBadge(
+                icon = Icons.Default.School,
+                size = 48.dp,
+                iconSize = 24.dp,
+                containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                contentColor = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
             Column(verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS)) {
                 Text(
                     stringResource(R.string.browse_exam_strategy),
@@ -408,34 +390,24 @@ private fun BrowseThemeCard(
     onOpenTheme: () -> Unit,
     onOpenChapter: (BrowseChapterRow) -> Unit,
 ) {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+        contentPadding = Dimen.cardPadding,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
     ) {
-        Column(
-            modifier = Modifier.padding(Dimen.cardPadding),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
+        Row(
+            modifier = Modifier.clickable(onClick = onToggle),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Dimen.spaceM),
         ) {
-            Row(
-                modifier = Modifier.clickable(onClick = onToggle),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(Dimen.spaceM),
-            ) {
-                Surface(
-                    modifier = Modifier.size(48.dp),
-                    shape = RoundedCornerShape(16.dp),
-                    color = MaterialTheme.colorScheme.primaryContainer,
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Text(
-                            "T",
-                            style = MaterialTheme.typography.titleLarge,
-                            color = MaterialTheme.colorScheme.onPrimaryContainer,
-                        )
-                    }
-                }
+            IconBadge(
+                icon = Icons.Default.School,
+                size = 48.dp,
+                iconSize = 24.dp,
+                shape = RoundedCornerShape(Dimen.cornerLarge),
+                containerColor = MaterialTheme.colorScheme.primaryContainer,
+                contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+            )
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
                         stringResource(R.string.browse_theme_number, theme.number),
@@ -456,20 +428,19 @@ private fun BrowseThemeCard(
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
-                        Surface(
-                            shape = RoundedCornerShape(50),
-                            color = MaterialTheme.colorScheme.secondaryContainer,
-                        ) {
-                            Text(
-                                stringResource(R.string.browse_mastered_percent, theme.masteryPercent),
-                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.onSecondaryContainer,
-                            )
-                        }
+                        StatusPill(
+                            text = stringResource(
+                                R.string.browse_mastered_percent,
+                                theme.masteryPercent,
+                            ),
+                            contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp),
+                        )
                     }
                 }
-                Text(if (expanded) "⌃" else "⌄", style = MaterialTheme.typography.titleLarge)
+                Icon(
+                    if (expanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
+                    contentDescription = null,
+                )
             }
             if (expanded) {
                 Column(verticalArrangement = Arrangement.spacedBy(Dimen.spaceS)) {
@@ -481,7 +452,6 @@ private fun BrowseThemeCard(
                     }
                 }
             }
-        }
     }
 }
 
@@ -490,20 +460,16 @@ private fun BrowseChapterCard(
     chapter: BrowseChapterRow,
     onOpenChapter: (BrowseChapterRow) -> Unit,
 ) {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
-        ),
-        shape = RoundedCornerShape(16.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+        shape = RoundedCornerShape(Dimen.cornerLarge),
+        contentPadding = Dimen.cardPadding,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
     ) {
-        Column(
-            modifier = Modifier.padding(Dimen.cardPadding),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-            ) {
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
                         stringResource(R.string.browse_chapter_number, chapter.number),
@@ -557,6 +523,5 @@ private fun BrowseChapterCard(
             ) {
                 Text(stringResource(R.string.browse_practice))
             }
-        }
     }
 }

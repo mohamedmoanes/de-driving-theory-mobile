@@ -11,6 +11,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -36,8 +37,6 @@ import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
@@ -59,7 +58,10 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.drivingtheory.usecase.ProgressSummary
+import com.moanes.drivingtheory.ui.components.AppCard
+import com.moanes.drivingtheory.ui.components.IconBadge
 import com.moanes.drivingtheory.ui.components.SectionCard
+import com.moanes.drivingtheory.ui.components.StatusPill
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
 import org.koin.androidx.compose.koinViewModel
@@ -182,19 +184,14 @@ private fun HomeTopBar(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS),
             ) {
-                Surface(
-                    modifier = Modifier.size(32.dp),
+                IconBadge(
+                    icon = Icons.Default.DirectionsCar,
+                    size = 32.dp,
+                    iconSize = 20.dp,
                     shape = CircleShape,
-                    color = MaterialTheme.colorScheme.primaryContainer,
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(
-                            Icons.Default.DirectionsCar,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                        )
-                    }
-                }
+                    containerColor = MaterialTheme.colorScheme.primaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                )
                 Column {
                     Text(
                         stringResource(R.string.home_brand),
@@ -215,41 +212,24 @@ private fun HomeTopBar(
                 horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS),
             ) {
                 if (licenseClass != null) {
-                    Surface(
-                        shape = RoundedCornerShape(50),
-                        color = MaterialTheme.colorScheme.surfaceContainerHigh,
-                    ) {
-                        Row(
-                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(4.dp),
-                        ) {
-                            Icon(
-                                Icons.Default.DirectionsCar,
-                                contentDescription = null,
-                                modifier = Modifier.size(14.dp),
-                                tint = MaterialTheme.colorScheme.primary,
-                            )
-                            Text(
-                                stringResource(R.string.home_class_chip, licenseClass),
-                                style = MaterialTheme.typography.labelSmall,
-                            )
-                        }
-                    }
+                    StatusPill(
+                        text = stringResource(R.string.home_class_chip, licenseClass),
+                        containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                        contentColor = MaterialTheme.colorScheme.onSurface,
+                        icon = Icons.Default.DirectionsCar,
+                        iconTint = MaterialTheme.colorScheme.primary,
+                    )
                 }
-                Surface(
-                    modifier = Modifier.size(36.dp).clickable(onClick = onSettings),
+                IconBadge(
+                    icon = Icons.Default.Person,
+                    contentDescription = stringResource(R.string.home_settings),
+                    modifier = Modifier.clickable(onClick = onSettings),
+                    size = 36.dp,
+                    iconSize = 24.dp,
                     shape = CircleShape,
-                    color = MaterialTheme.colorScheme.primaryContainer,
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(
-                            Icons.Default.Person,
-                            contentDescription = stringResource(R.string.home_settings),
-                            tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                        )
-                    }
-                }
+                    containerColor = MaterialTheme.colorScheme.primaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                )
             }
         },
     )
@@ -257,51 +237,31 @@ private fun HomeTopBar(
 
 @Composable
 private fun GreetingCard(licenseClass: String?) {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+        contentPadding = Dimen.cardPaddingLarge,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
     ) {
-        Column(
-            modifier = Modifier.padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
-        ) {
-            Text(
-                stringResource(R.string.home_greeting_label),
-                style = MaterialTheme.typography.labelSmall,
-                fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.primary,
+        Text(
+            stringResource(R.string.home_greeting_label),
+            style = MaterialTheme.typography.labelSmall,
+            fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.primary,
+        )
+        Text(
+            stringResource(R.string.home_greeting_title),
+            style = MaterialTheme.typography.titleLarge,
+            fontWeight = FontWeight.Bold,
+        )
+        if (licenseClass != null) {
+            StatusPill(
+                text = stringResource(R.string.home_class_chip, licenseClass),
+                containerColor = MaterialTheme.colorScheme.primary,
+                contentColor = MaterialTheme.colorScheme.onPrimary,
+                icon = Icons.Default.DirectionsCar,
+                iconSize = 16.dp,
+                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
             )
-            Text(
-                stringResource(R.string.home_greeting_title),
-                style = MaterialTheme.typography.titleLarge,
-                fontWeight = FontWeight.Bold,
-            )
-            if (licenseClass != null) {
-                Surface(
-                    shape = RoundedCornerShape(50),
-                    color = MaterialTheme.colorScheme.primary,
-                ) {
-                    Row(
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(6.dp),
-                    ) {
-                        Icon(
-                            Icons.Default.DirectionsCar,
-                            contentDescription = null,
-                            modifier = Modifier.size(16.dp),
-                            tint = MaterialTheme.colorScheme.onPrimary,
-                        )
-                        Text(
-                            stringResource(R.string.home_class_chip, licenseClass),
-                            style = MaterialTheme.typography.labelMedium,
-                            color = MaterialTheme.colorScheme.onPrimary,
-                        )
-                    }
-                }
-            }
         }
     }
 }
@@ -323,17 +283,12 @@ private fun ReadinessCard(summary: ProgressSummary) {
         readiness >= 40 -> R.string.home_confidence_building
         else -> R.string.home_confidence_low
     }
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+        contentPadding = Dimen.cardPaddingLarge,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
     ) {
-        Column(
-            modifier = Modifier.padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
-        ) {
-            Row(
+        Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically,
@@ -353,17 +308,7 @@ private fun ReadinessCard(summary: ProgressSummary) {
                         fontWeight = FontWeight.Bold,
                     )
                 }
-                Surface(
-                    shape = RoundedCornerShape(50),
-                    color = MaterialTheme.colorScheme.secondaryContainer,
-                ) {
-                    Text(
-                        stringResource(confidenceRes),
-                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onSecondaryContainer,
-                    )
-                }
+                StatusPill(text = stringResource(confidenceRes))
             }
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -397,7 +342,6 @@ private fun ReadinessCard(summary: ProgressSummary) {
                     )
                 }
             }
-        }
     }
 }
 
@@ -458,33 +402,23 @@ private fun ResumeCard(
     resume: HomeResume,
     onLaunch: (HomeLaunch) -> Unit,
 ) {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+        contentPadding = Dimen.cardPaddingLarge,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
     ) {
-        Column(
-            modifier = Modifier.padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(Dimen.spaceM),
+            verticalAlignment = Alignment.CenterVertically,
         ) {
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(Dimen.spaceM),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Surface(
-                    modifier = Modifier.size(40.dp),
-                    shape = RoundedCornerShape(16.dp),
-                    color = MaterialTheme.colorScheme.secondaryContainer,
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(
-                            Icons.Default.PlayArrow,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.onSecondaryContainer,
-                        )
-                    }
-                }
+            IconBadge(
+                icon = Icons.Default.PlayArrow,
+                size = 40.dp,
+                iconSize = 24.dp,
+                shape = RoundedCornerShape(Dimen.cornerLarge),
+                containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+            )
                 Column {
                     Text(
                         stringResource(R.string.home_in_progress),
@@ -540,7 +474,6 @@ private fun ResumeCard(
                     Text(stringResource(R.string.home_browse_chapters))
                 }
             }
-        }
     }
 }
 
@@ -549,35 +482,23 @@ private fun AttentionCard(
     count: Int,
     onLaunch: (HomeLaunch) -> Unit,
 ) {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.errorContainer,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.errorContainer,
+        contentPadding = Dimen.cardPaddingLarge,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
     ) {
-        Column(
-            modifier = Modifier.padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS),
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS),
-            ) {
-                Surface(
-                    modifier = Modifier.size(36.dp),
-                    shape = CircleShape,
-                    color = MaterialTheme.colorScheme.error,
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(
-                            Icons.Default.Warning,
-                            contentDescription = null,
-                            modifier = Modifier.size(20.dp),
-                            tint = MaterialTheme.colorScheme.onError,
-                        )
-                    }
-                }
+            IconBadge(
+                icon = Icons.Default.Warning,
+                size = 36.dp,
+                shape = CircleShape,
+                containerColor = MaterialTheme.colorScheme.error,
+                contentColor = MaterialTheme.colorScheme.onError,
+            )
                 Row(
                     modifier = Modifier.weight(1f),
                     horizontalArrangement = Arrangement.SpaceBetween,
@@ -589,17 +510,12 @@ private fun AttentionCard(
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.onErrorContainer,
                     )
-                    Surface(
-                        shape = RoundedCornerShape(50),
-                        color = MaterialTheme.colorScheme.error,
-                    ) {
-                        Text(
-                            stringResource(R.string.home_high_error_rate),
-                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onError,
-                        )
-                    }
+                    StatusPill(
+                        text = stringResource(R.string.home_high_error_rate),
+                        containerColor = MaterialTheme.colorScheme.error,
+                        contentColor = MaterialTheme.colorScheme.onError,
+                        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp),
+                    )
                 }
             }
             Text(
@@ -625,7 +541,6 @@ private fun AttentionCard(
                 Spacer(modifier = Modifier.size(6.dp))
                 Text(stringResource(R.string.home_practice_mistakes))
             }
-        }
     }
 }
 
@@ -730,39 +645,29 @@ private fun ModuleCard(
     } else {
         MaterialTheme.colorScheme.onSurface
     }
-    Surface(
+    AppCard(
         modifier = modifier
             .heightIn(min = 132.dp)
             .clickable(enabled = enabled, onClick = onClick),
-        shape = RoundedCornerShape(28.dp),
-        color = containerColor,
+        containerColor = containerColor,
+        contentPadding = Dimen.cardPadding,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
     ) {
-        Column(
-            modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
-        ) {
-            Surface(
-                modifier = Modifier.size(36.dp),
-                shape = RoundedCornerShape(12.dp),
-                color = if (accent) {
-                    MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.2f)
-                } else {
-                    MaterialTheme.colorScheme.surfaceContainerHigh
-                },
-            ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        icon,
-                        contentDescription = null,
-                        modifier = Modifier.size(20.dp),
-                        tint = if (accent) {
-                            MaterialTheme.colorScheme.onPrimary
-                        } else {
-                            MaterialTheme.colorScheme.primary
-                        },
-                    )
-                }
-            }
+        IconBadge(
+            icon = icon,
+            size = 36.dp,
+            iconSize = 20.dp,
+            containerColor = if (accent) {
+                MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.2f)
+            } else {
+                MaterialTheme.colorScheme.surfaceContainerHigh
+            },
+            contentColor = if (accent) {
+                MaterialTheme.colorScheme.onPrimary
+            } else {
+                MaterialTheme.colorScheme.primary
+            },
+        )
             Text(title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold, color = contentColor)
             Text(
                 subtitle,
@@ -801,34 +706,27 @@ private fun ModuleCard(
                     tint = contentColor,
                 )
             }
-        }
     }
 }
 
 @Composable
 private fun HazardTipCard() {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.primary,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.primary,
+        contentPadding = Dimen.cardPaddingLarge,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS),
     ) {
-        Column(
-            modifier = Modifier.padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS),
-        ) {
-            Text(
-                stringResource(R.string.home_hazard_tip_label),
-                style = MaterialTheme.typography.labelSmall,
-                fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.secondaryContainer,
-            )
-            Text(
-                stringResource(R.string.home_hazard_tip),
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onPrimary,
-            )
-        }
+        Text(
+            stringResource(R.string.home_hazard_tip_label),
+            style = MaterialTheme.typography.labelSmall,
+            fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.secondaryContainer,
+        )
+        Text(
+            stringResource(R.string.home_hazard_tip),
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.onPrimary,
+        )
     }
 }

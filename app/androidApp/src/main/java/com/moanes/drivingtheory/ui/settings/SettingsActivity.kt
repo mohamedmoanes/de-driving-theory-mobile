@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -31,8 +32,6 @@ import androidx.compose.material.icons.filled.School
 import androidx.compose.material.icons.filled.Storage
 import androidx.compose.material.icons.filled.VerifiedUser
 import androidx.compose.material.icons.filled.ChevronRight
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
@@ -53,12 +52,16 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.drivingtheory.generated.generatedLicenseClasses
 import com.drivingtheory.model.Language
+import com.moanes.drivingtheory.ui.components.AppCard
 import com.moanes.drivingtheory.ui.components.AppTopBar
 import com.moanes.drivingtheory.ui.components.ChoiceDialog
+import com.moanes.drivingtheory.ui.components.IconBadge
+import com.moanes.drivingtheory.ui.components.StatusPill
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
 import org.koin.androidx.compose.koinViewModel
 import java.util.Locale
+import kotlinx.collections.immutable.toImmutableList
 
 class SettingsActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -88,6 +91,9 @@ private sealed interface SettingsDialog {
     data object QuestionLanguage : SettingsDialog
     data object LicenseClass : SettingsDialog
 }
+
+private val languageOptions = Language.entries.toImmutableList()
+private val licenseClassOptions = generatedLicenseClasses.toImmutableList()
 
 @Composable
 private fun SettingsScreen(
@@ -180,7 +186,7 @@ private fun SettingsScreen(
         when (current) {
             SettingsDialog.AppLanguage -> ChoiceDialog(
                 title = stringResource(R.string.settings_select_language),
-                items = Language.entries.toList(),
+                items = languageOptions,
                 selectedItem = uiState.appLanguage,
                 cancelLabel = cancelLabel,
                 label = { language -> languageLabel(language) },
@@ -189,7 +195,7 @@ private fun SettingsScreen(
             )
             SettingsDialog.QuestionLanguage -> ChoiceDialog(
                 title = stringResource(R.string.settings_select_language),
-                items = Language.entries.toList(),
+                items = languageOptions,
                 selectedItem = uiState.questionLanguage,
                 cancelLabel = cancelLabel,
                 label = { language -> languageLabel(language) },
@@ -198,7 +204,7 @@ private fun SettingsScreen(
             )
             SettingsDialog.LicenseClass -> ChoiceDialog(
                 title = stringResource(R.string.settings_select_class),
-                items = generatedLicenseClasses,
+                items = licenseClassOptions,
                 selectedItem = uiState.licenseClass,
                 cancelLabel = cancelLabel,
                 label = { licenseClass ->
@@ -218,48 +224,33 @@ private fun languageLabel(language: Language): String {
 
 @Composable
 private fun ProfileCard(licenseClass: String) {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+        contentPadding = Dimen.cardPadding,
     ) {
         Row(
-            modifier = Modifier.padding(16.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Dimen.spaceM),
         ) {
-            Surface(
-                modifier = Modifier.size(64.dp),
+            IconBadge(
+                icon = Icons.Default.Person,
+                size = 64.dp,
+                iconSize = 32.dp,
                 shape = CircleShape,
-                color = MaterialTheme.colorScheme.primaryContainer,
-            ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        Icons.Default.Person,
-                        contentDescription = null,
-                        modifier = Modifier.size(32.dp),
-                        tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                    )
-                }
-            }
+                containerColor = MaterialTheme.colorScheme.primaryContainer,
+                contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+            )
             Column(verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS)) {
                 Text(
                     stringResource(R.string.settings_profile_title),
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.Bold,
                 )
-                Surface(
-                    shape = RoundedCornerShape(50),
-                    color = MaterialTheme.colorScheme.primaryFixed,
-                ) {
-                    Text(
-                        stringResource(R.string.settings_profile_subtitle, licenseClass),
-                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onPrimaryFixed,
-                    )
-                }
+                StatusPill(
+                    text = stringResource(R.string.settings_profile_subtitle, licenseClass),
+                    containerColor = MaterialTheme.colorScheme.primaryFixed,
+                    contentColor = MaterialTheme.colorScheme.onPrimaryFixed,
+                )
             }
         }
     }
@@ -291,16 +282,12 @@ private fun SectionHeader(
 
 @Composable
 private fun SettingsGroup(content: @Composable ColumnScope.() -> Unit) {
-    Surface(
-        shape = RoundedCornerShape(28.dp),
-        color = MaterialTheme.colorScheme.surfaceContainerLowest,
-    ) {
-        Column(
-            modifier = Modifier.padding(4.dp),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS),
-            content = content,
-        )
-    }
+    AppCard(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
+        contentPadding = Dimen.spaceXS,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS),
+        content = content,
+    )
 }
 
 @Composable
@@ -313,27 +300,26 @@ private fun SettingRow(
     iconTint: Color,
     onClick: () -> Unit,
 ) {
-    Surface(
+    AppCard(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick),
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
         shape = RoundedCornerShape(20.dp),
-        color = MaterialTheme.colorScheme.surfaceContainerLowest,
+        contentPadding = 14.dp,
     ) {
         Row(
-            modifier = Modifier.padding(14.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Dimen.spaceM),
         ) {
-            Surface(
-                modifier = Modifier.size(40.dp),
+            IconBadge(
+                icon = icon,
+                size = 40.dp,
+                iconSize = 24.dp,
                 shape = CircleShape,
-                color = iconBackground,
-            ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(icon, contentDescription = null, tint = iconTint)
-                }
-            }
+                containerColor = iconBackground,
+                contentColor = iconTint,
+            )
             Column(modifier = Modifier.weight(1f)) {
                 Text(title, style = MaterialTheme.typography.titleMedium)
                 Text(
@@ -343,16 +329,11 @@ private fun SettingRow(
                 )
             }
             if (value != null) {
-                Surface(
-                    shape = RoundedCornerShape(50),
-                    color = MaterialTheme.colorScheme.surfaceContainer,
-                ) {
-                    Text(
-                        value,
-                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                        style = MaterialTheme.typography.labelSmall,
-                    )
-                }
+                StatusPill(
+                    text = value,
+                    containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                    contentColor = MaterialTheme.colorScheme.onSurface,
+                )
             }
             Icon(
                 Icons.Default.ChevronRight,
@@ -430,58 +411,43 @@ private fun LicenseCard(
     } else {
         MaterialTheme.colorScheme.onSurface
     }
-    Surface(
+    AppCard(
         modifier = modifier
             .heightIn(min = 112.dp)
             .clickable(onClick = onClick),
-        shape = RoundedCornerShape(28.dp),
-        color = containerColor,
+        containerColor = containerColor,
+        contentPadding = Dimen.cardPadding,
+        verticalArrangement = Arrangement.SpaceBetween,
     ) {
-        Column(
-            modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.SpaceBetween,
+        IconBadge(
+            icon = Icons.Default.DirectionsCar,
+            size = 36.dp,
+            iconSize = 20.dp,
+            containerColor = if (selected) {
+                MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.2f)
+            } else {
+                MaterialTheme.colorScheme.surfaceContainerHigh
+            },
+            contentColor = contentColor,
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
         ) {
-            Surface(
-                modifier = Modifier.size(36.dp),
-                shape = RoundedCornerShape(12.dp),
-                color = if (selected) {
-                    MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.2f)
-                } else {
-                    MaterialTheme.colorScheme.surfaceContainerHigh
-                },
-            ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        Icons.Default.DirectionsCar,
-                        contentDescription = null,
-                        tint = contentColor,
-                    )
-                }
-            }
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Text(
-                    stringResource(R.string.settings_license_class, licenseClass),
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.Bold,
-                    color = contentColor,
+            Text(
+                stringResource(R.string.settings_license_class, licenseClass),
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold,
+                color = contentColor,
+            )
+            if (selected) {
+                StatusPill(
+                    text = stringResource(R.string.settings_license_active),
+                    containerColor = MaterialTheme.colorScheme.onPrimary,
+                    contentColor = MaterialTheme.colorScheme.primary,
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp),
                 )
-                if (selected) {
-                    Surface(
-                        shape = RoundedCornerShape(50),
-                        color = MaterialTheme.colorScheme.onPrimary,
-                    ) {
-                        Text(
-                            stringResource(R.string.settings_license_active),
-                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.primary,
-                        )
-                    }
-                }
             }
         }
     }
@@ -489,35 +455,25 @@ private fun LicenseCard(
 
 @Composable
 private fun FooterCard() {
-    Card(
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
-        ),
-        shape = RoundedCornerShape(28.dp),
+    AppCard(
+        modifier = Modifier.fillMaxWidth(),
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+        contentPadding = Dimen.cardPaddingLarge,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS),
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Column(
-            modifier = Modifier.fillMaxWidth().padding(20.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS),
-        ) {
-            Surface(
-                modifier = Modifier.size(40.dp),
-                shape = CircleShape,
-                color = MaterialTheme.colorScheme.primaryContainer,
-            ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        Icons.Default.CheckCircle,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                    )
-                }
-            }
-            Text(
-                stringResource(R.string.settings_footer, BuildConfig.VERSION_NAME),
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.Bold,
-            )
-        }
+        IconBadge(
+            icon = Icons.Default.CheckCircle,
+            size = 40.dp,
+            iconSize = 24.dp,
+            shape = CircleShape,
+            containerColor = MaterialTheme.colorScheme.primaryContainer,
+            contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+        )
+        Text(
+            stringResource(R.string.settings_footer, BuildConfig.VERSION_NAME),
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Bold,
+        )
     }
 }

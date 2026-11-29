@@ -15,10 +15,12 @@ object Dimen {
     val gutter = 16.dp
     val contentMaxWidth = 840.dp
     val cardPadding = 16.dp
+    val cardPaddingLarge = 20.dp
 
     val cornerSmall = 8.dp
     val cornerMedium = 12.dp
     val cornerLarge = 16.dp
+    val cornerXL = 28.dp
 
     val buttonMinHeight = 48.dp
     val primaryButtonHeight = 56.dp

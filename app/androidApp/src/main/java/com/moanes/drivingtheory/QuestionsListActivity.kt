@@ -13,16 +13,14 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExtendedFloatingActionButton
-import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -31,9 +29,14 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import com.moanes.drivingtheory.ui.components.AppCard
 import com.moanes.drivingtheory.ui.components.AppTopBar
+import com.moanes.drivingtheory.ui.components.FilterChipRow
+import com.moanes.drivingtheory.ui.components.FilterOption
+import com.moanes.drivingtheory.ui.components.SearchField
 import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
+import kotlinx.collections.immutable.persistentListOf
 import org.koin.androidx.compose.koinViewModel
 
 const val EXTRA_QUESTION_FILTER = "question_filter"
@@ -106,55 +109,37 @@ private fun QuestionsListScreen(
                 modifier = Modifier.fillMaxSize().padding(padding).padding(Dimen.screenPaddingCompact),
                 verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
             ) {
-                OutlinedTextField(
+                SearchField(
                     value = uiState.search,
                     onValueChange = onSearch,
-                    placeholder = { Text(stringResource(R.string.questions_search_placeholder, uiState.allCount)) },
-                    singleLine = true,
-                    shape = MaterialTheme.shapes.extraLarge,
-                    modifier = Modifier.fillMaxWidth(),
+                    placeholder = stringResource(
+                        R.string.questions_search_placeholder,
+                        uiState.allCount,
+                    ),
                 )
 
-                LazyRow(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS),
-                ) {
-                    item {
-                        FilterChip(
-                            selected = uiState.filter == QuestionsListFilter.All,
-                            onClick = { onFilter(QuestionsListFilter.All) },
-                            label = { Text(stringResource(R.string.questions_filter_all, uiState.allCount)) },
-                        )
-                    }
-                    item {
-                        FilterChip(
-                            selected = uiState.filter == QuestionsListFilter.NeedsRetry,
-                            onClick = { onFilter(QuestionsListFilter.NeedsRetry) },
-                            label = {
-                                Text(
-                                    stringResource(
-                                        R.string.questions_filter_weak,
-                                        uiState.needsRetryCount,
-                                    ),
-                                )
-                            },
-                        )
-                    }
-                    item {
-                        FilterChip(
-                            selected = uiState.filter == QuestionsListFilter.Unseen,
-                            onClick = { onFilter(QuestionsListFilter.Unseen) },
-                            label = { Text(stringResource(R.string.questions_filter_unseen, uiState.unseenCount)) },
-                        )
-                    }
-                    item {
-                        FilterChip(
-                            selected = uiState.filter == QuestionsListFilter.Mastered,
-                            onClick = { onFilter(QuestionsListFilter.Mastered) },
-                            label = { Text(stringResource(R.string.questions_filter_mastered, uiState.masteredCount)) },
-                        )
-                    }
-                }
+                FilterChipRow(
+                    options = persistentListOf(
+                        FilterOption(
+                            QuestionsListFilter.All,
+                            stringResource(R.string.questions_filter_all, uiState.allCount),
+                        ),
+                        FilterOption(
+                            QuestionsListFilter.NeedsRetry,
+                            stringResource(R.string.questions_filter_weak, uiState.needsRetryCount),
+                        ),
+                        FilterOption(
+                            QuestionsListFilter.Unseen,
+                            stringResource(R.string.questions_filter_unseen, uiState.unseenCount),
+                        ),
+                        FilterOption(
+                            QuestionsListFilter.Mastered,
+                            stringResource(R.string.questions_filter_mastered, uiState.masteredCount),
+                        ),
+                    ),
+                    selected = uiState.filter,
+                    onSelect = onFilter,
+                )
 
                 Text(
                     stringResource(R.string.questions_count, uiState.items.size),
@@ -174,7 +159,7 @@ private fun QuestionsListScreen(
                 ExtendedFloatingActionButton(
                     onClick = onShuffle,
                     modifier = Modifier.align(Alignment.CenterHorizontally),
-                    icon = { Text("↻") },
+                    icon = { Icon(Icons.Default.Refresh, contentDescription = null) },
                     text = { Text(stringResource(R.string.questions_shuffle)) },
                 )
             }
@@ -184,22 +169,18 @@ private fun QuestionsListScreen(
 
 @Composable
 private fun QuestionCard(row: QuestionRow, onOpenQuestion: (String) -> Unit) {
-    Card(
+    AppCard(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
-        ),
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
         shape = MaterialTheme.shapes.large,
+        contentPadding = Dimen.cardPadding,
+        verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
     ) {
-        Column(
-            modifier = Modifier.padding(Dimen.cardPadding),
-            verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
                 Text(
                     stringResource(R.string.questions_card_meta, row.id, row.chapterName),
                     style = MaterialTheme.typography.labelSmall,
@@ -226,7 +207,6 @@ private fun QuestionCard(row: QuestionRow, onOpenQuestion: (String) -> Unit) {
                     Text(stringResource(actionLabel(row.status)))
                 }
             }
-        }
     }
 }
 
