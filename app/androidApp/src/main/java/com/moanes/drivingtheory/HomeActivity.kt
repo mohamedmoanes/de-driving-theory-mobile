@@ -66,11 +66,6 @@ import com.moanes.drivingtheory.ui.theme.Dimen
 import com.moanes.drivingtheory.ui.theme.DrivingTheoryTheme
 import org.koin.androidx.compose.koinViewModel
 
-data class HomeLaunch(
-    val key: String,
-    val questionId: String? = null,
-)
-
 class HomeActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -82,24 +77,25 @@ class HomeActivity : AppCompatActivity() {
             DrivingTheoryTheme {
                 HomeScreen(
                     uiState = uiState,
-                    viewModel = viewModel,
                     onSettings = { startActivity(SettingsActivity.newIntent(this)) },
-                    onLaunch = { launch ->
-                        val intent = when (launch.key) {
-                            "all" -> QuestionsListActivity.newIntent(this)
-                            "theme" -> BrowseActivity.newIntent(this, BrowseMode.Themes)
-                            "chapter" -> BrowseActivity.newIntent(this, BrowseMode.Chapters)
-                            "resume" -> {
-                                val questionId = launch.questionId ?: return@HomeScreen
-                                QuizActivity.newIntent(this, questionId)
-                            }
-                            "mistakes" -> QuestionsListActivity.newIntent(
-                                context = this,
-                                filter = QuestionsListFilter.NeedsRetry,
+                    onDestination = { destination ->
+                        when (destination) {
+                            HomeDestination.AllQuestions ->
+                                startActivity(QuestionsListActivity.newIntent(this))
+                            HomeDestination.Themes ->
+                                startActivity(BrowseActivity.newIntent(this, BrowseMode.Themes))
+                            HomeDestination.Chapters ->
+                                startActivity(BrowseActivity.newIntent(this, BrowseMode.Chapters))
+                            HomeDestination.Mistakes -> startActivity(
+                                QuestionsListActivity.newIntent(
+                                    context = this,
+                                    filter = QuestionsListFilter.NeedsRetry,
+                                ),
                             )
-                            else -> return@HomeScreen
+                            is HomeDestination.Resume ->
+                                startActivity(QuizActivity.newIntent(this, destination.questionId))
+                            HomeDestination.KnowledgeBase -> viewModel.showKnowledgePlaceholder()
                         }
-                        startActivity(intent)
                     },
                 )
             }
@@ -114,9 +110,8 @@ class HomeActivity : AppCompatActivity() {
 @Composable
 private fun HomeScreen(
     uiState: HomeUiState,
-    viewModel: HomeViewModel,
     onSettings: () -> Unit,
-    onLaunch: (HomeLaunch) -> Unit,
+    onDestination: (HomeDestination) -> Unit,
 ) {
     Scaffold(
         topBar = { HomeTopBar(uiState.licenseClass, onSettings) },
@@ -137,26 +132,28 @@ private fun HomeScreen(
                 item { ReadinessCard(summary) }
             }
             uiState.resume?.let { resume ->
-                item { ResumeCard(resume, onLaunch) }
+                item { ResumeCard(resume, onDestination) }
             }
             uiState.summary?.let { summary ->
                 if (summary.needsRetry > 0) {
-                    item { AttentionCard(summary.needsRetry, onLaunch) }
+                    item { AttentionCard(summary.needsRetry, onDestination) }
                 }
             }
             item {
                 StudyModules(
                     uiState = uiState,
-                    onLaunch = onLaunch,
-                    onPlaceholder = viewModel::selectDestination,
+                    onDestination = onDestination,
                 )
             }
             item { HazardTipCard() }
-            uiState.selectedDestination?.let { key ->
+            if (uiState.showKnowledgePlaceholder) {
                 item {
                     SectionCard(modifier = Modifier.fillMaxWidth()) {
                         Text(
-                            stringResource(R.string.home_placeholder, stringResource(placeholderLabel(key))),
+                            stringResource(
+                                R.string.home_placeholder,
+                                stringResource(R.string.home_knowledge_base),
+                            ),
                             style = MaterialTheme.typography.bodyMedium,
                         )
                     }
@@ -164,12 +161,6 @@ private fun HomeScreen(
             }
         }
     }
-}
-
-private fun placeholderLabel(key: String): Int = when (key) {
-    "knowledge" -> R.string.home_knowledge_base
-    "settings" -> R.string.home_settings
-    else -> R.string.home_exams
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -400,7 +391,7 @@ private fun MetricRow(label: String, value: String) {
 @Composable
 private fun ResumeCard(
     resume: HomeResume,
-    onLaunch: (HomeLaunch) -> Unit,
+    onDestination: (HomeDestination) -> Unit,
 ) {
     AppCard(
         containerColor = MaterialTheme.colorScheme.surfaceContainerLowest,
@@ -449,7 +440,7 @@ private fun ResumeCard(
             )
             Row(horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS)) {
                 Button(
-                    onClick = { onLaunch(HomeLaunch("resume", resume.questionId)) },
+                    onClick = { onDestination(HomeDestination.Resume(resume.questionId)) },
                     modifier = Modifier.weight(1f).heightIn(min = Dimen.buttonMinHeight),
                     shape = MaterialTheme.shapes.extraLarge,
                 ) {
@@ -461,7 +452,7 @@ private fun ResumeCard(
                     )
                 }
                 OutlinedButton(
-                    onClick = { onLaunch(HomeLaunch("chapter")) },
+                    onClick = { onDestination(HomeDestination.Chapters) },
                     modifier = Modifier.heightIn(min = Dimen.buttonMinHeight),
                     shape = MaterialTheme.shapes.extraLarge,
                 ) {
@@ -480,7 +471,7 @@ private fun ResumeCard(
 @Composable
 private fun AttentionCard(
     count: Int,
-    onLaunch: (HomeLaunch) -> Unit,
+    onDestination: (HomeDestination) -> Unit,
 ) {
     AppCard(
         containerColor = MaterialTheme.colorScheme.errorContainer,
@@ -530,7 +521,7 @@ private fun AttentionCard(
                 color = MaterialTheme.colorScheme.onErrorContainer,
             )
             Button(
-                onClick = { onLaunch(HomeLaunch("mistakes")) },
+                onClick = { onDestination(HomeDestination.Mistakes) },
                 shape = MaterialTheme.shapes.extraLarge,
             ) {
                 Icon(
@@ -547,8 +538,7 @@ private fun AttentionCard(
 @Composable
 private fun StudyModules(
     uiState: HomeUiState,
-    onLaunch: (HomeLaunch) -> Unit,
-    onPlaceholder: (String) -> Unit,
+    onDestination: (HomeDestination) -> Unit,
 ) {
     Column(verticalArrangement = Arrangement.spacedBy(Dimen.spaceS)) {
         Row(
@@ -578,7 +568,7 @@ private fun StudyModules(
                 footerEnd = stringResource(R.string.home_zone_needs_retry, summary?.needsRetry ?: 0),
                 icon = Icons.Default.Help,
                 modifier = Modifier.weight(1f),
-                onClick = { onLaunch(HomeLaunch("all")) },
+                onClick = { onDestination(HomeDestination.AllQuestions) },
             )
             ModuleCard(
                 title = stringResource(R.string.home_by_theme),
@@ -586,7 +576,7 @@ private fun StudyModules(
                 footerStart = stringResource(R.string.home_module_chapters, uiState.chapterCount),
                 icon = Icons.Default.FolderOpen,
                 modifier = Modifier.weight(1f),
-                onClick = { onLaunch(HomeLaunch("theme")) },
+                onClick = { onDestination(HomeDestination.Themes) },
             )
         }
         Row(horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS)) {
@@ -596,7 +586,7 @@ private fun StudyModules(
                 footerStart = stringResource(R.string.home_module_search),
                 icon = Icons.Default.List,
                 modifier = Modifier.weight(1f),
-                onClick = { onLaunch(HomeLaunch("chapter")) },
+                onClick = { onDestination(HomeDestination.Chapters) },
             )
             ModuleCard(
                 title = stringResource(R.string.home_knowledge_base),
@@ -604,7 +594,7 @@ private fun StudyModules(
                 footerStart = stringResource(R.string.home_module_search),
                 icon = Icons.Default.LibraryBooks,
                 modifier = Modifier.weight(1f),
-                onClick = { onPlaceholder("knowledge") },
+                onClick = { onDestination(HomeDestination.KnowledgeBase) },
             )
         }
         Row(horizontalArrangement = Arrangement.spacedBy(Dimen.spaceS)) {

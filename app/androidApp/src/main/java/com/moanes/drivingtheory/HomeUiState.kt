@@ -11,10 +11,19 @@ data class HomeResume(
     val percent: Int,
 )
 
+sealed interface HomeDestination {
+    data object AllQuestions : HomeDestination
+    data object Themes : HomeDestination
+    data object Chapters : HomeDestination
+    data object Mistakes : HomeDestination
+    data object KnowledgeBase : HomeDestination
+    data class Resume(val questionId: String) : HomeDestination
+}
+
 data class HomeUiState(
     val summary: ProgressSummary? = null,
     val isLoading: Boolean = true,
-    val selectedDestination: String? = null,
+    val showKnowledgePlaceholder: Boolean = false,
     val licenseClass: String? = null,
     val questionLanguage: Language? = null,
     val themeCount: Int = 0,

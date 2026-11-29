@@ -25,7 +25,6 @@
     <string name="home_all_questions">Alle Fragen</string>
     <string name="home_by_theme">Nach Thema</string>
     <string name="home_by_chapter">Nach Kapitel</string>
-    <string name="home_exams">Prüfungen (demnächst)</string>
     <string name="home_knowledge_base">Wissensdatenbank</string>
     <string name="home_settings">Einstellungen</string>
     <string name="home_placeholder">%1$s wird hier implementiert.</string>

@@ -72,7 +72,7 @@ class HomeViewModel(
         }
     }
 
-    fun selectDestination(key: String) {
-        _uiState.update { it.copy(selectedDestination = key) }
+    fun showKnowledgePlaceholder() {
+        _uiState.update { it.copy(showKnowledgePlaceholder = true) }
     }
 }
