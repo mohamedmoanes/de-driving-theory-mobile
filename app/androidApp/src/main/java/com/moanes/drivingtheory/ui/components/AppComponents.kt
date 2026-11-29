@@ -23,6 +23,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -306,11 +307,14 @@ fun ProgressHeader(
     Column(verticalArrangement = Arrangement.spacedBy(Dimen.spaceXS)) {
         Row(
             modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = androidx.compose.ui.Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween,
         ) {
-            TextButton(onClick = onBack) {
-                Text("←")
+            IconButton(onClick = onBack) {
+                Icon(
+                    Icons.Default.ArrowBack,
+                    contentDescription = stringResource(R.string.back),
+                )
             }
             Text(
                 stepLabel,
@@ -352,7 +356,7 @@ fun SelectionCard(
     ) {
         Row(
             modifier = Modifier.padding(Dimen.cardPadding),
-            verticalAlignment = androidx.compose.ui.Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Dimen.spaceM),
         ) {
             Column(
@@ -376,13 +380,13 @@ fun SelectionCard(
                     )
                 }
             }
-            Text(
-                if (selected) "✓" else "",
-                style = MaterialTheme.typography.titleMedium,
-                color = if (selected) {
+            Icon(
+                Icons.Default.Check,
+                contentDescription = null,
+                tint = if (selected) {
                     MaterialTheme.colorScheme.onSecondaryContainer
                 } else {
-                    MaterialTheme.colorScheme.outline
+                    Color.Transparent
                 },
             )
         }
