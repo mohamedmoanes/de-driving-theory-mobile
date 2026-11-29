@@ -43,6 +43,7 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -77,6 +78,7 @@ class HomeActivity : AppCompatActivity() {
             DrivingTheoryTheme {
                 HomeScreen(
                     uiState = uiState,
+                    onRefresh = viewModel::loadSummary,
                     onSettings = { startActivity(SettingsActivity.newIntent(this)) },
                     onDestination = { destination ->
                         when (destination) {
@@ -109,26 +111,29 @@ class HomeActivity : AppCompatActivity() {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun HomeScreen(
     uiState: HomeUiState,
+    onRefresh: () -> Unit,
     onSettings: () -> Unit,
     onDestination: (HomeDestination) -> Unit,
 ) {
     Scaffold(
         topBar = { HomeTopBar(uiState.licenseClass, onSettings) },
     ) { padding ->
+        PullToRefreshBox(
+            isRefreshing = uiState.isLoading,
+            onRefresh = onRefresh,
+            modifier = Modifier.fillMaxSize().padding(padding),
+        ) {
         LazyColumn(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(padding)
                 .padding(Dimen.screenPaddingCompact)
                 .widthIn(max = Dimen.contentMaxWidth),
             verticalArrangement = Arrangement.spacedBy(Dimen.spaceM),
         ) {
-            if (uiState.isLoading && uiState.summary == null) {
-                item { LinearProgressIndicator(modifier = Modifier.fillMaxWidth()) }
-            }
             item { GreetingCard(uiState.licenseClass) }
             uiState.summary?.let { summary ->
                 item { ReadinessCard(summary) }
@@ -161,6 +166,7 @@ private fun HomeScreen(
                     }
                 }
             }
+        }
         }
     }
 }
