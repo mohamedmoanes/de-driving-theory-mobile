@@ -114,7 +114,7 @@ class QuizViewModel(
             index = index,
             total = questions.size,
             questionText = resolver.resolve(question.textKey, language),
-            options = question.optionKeys.map { key ->
+            options = question.optionKeys.shuffled().map { key ->
                 QuizOption(key = key, label = resolver.resolve(key, language))
             }.toImmutableList(),
             answerKeys = question.answerKeys.toImmutableList(),
