@@ -62,6 +62,7 @@ import org.koin.androidx.compose.koinViewModel
 const val EXTRA_THEME_ID = "theme_id"
 const val EXTRA_CHAPTER_ID = "chapter_id"
 const val EXTRA_QUESTION_ID = "question_id"
+const val EXTRA_QUESTION_IDS = "question_ids"
 
 class QuizActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -78,8 +79,16 @@ class QuizActivity : AppCompatActivity() {
     }
 
     companion object {
-        fun newIntent(context: Context, questionId: String): Intent =
-            Intent(context, QuizActivity::class.java).putExtra(EXTRA_QUESTION_ID, questionId)
+        fun newIntent(
+            context: Context,
+            questionId: String,
+            questionIds: List<String> = emptyList(),
+        ): Intent = Intent(context, QuizActivity::class.java).apply {
+            putExtra(EXTRA_QUESTION_ID, questionId)
+            if (questionIds.isNotEmpty()) {
+                putExtra(EXTRA_QUESTION_IDS, questionIds.toTypedArray())
+            }
+        }
     }
 }
 

@@ -29,6 +29,7 @@ class QuizViewModel(
     savedStateHandle: SavedStateHandle,
 ) : ViewModel() {
     private val questionId = savedStateHandle.get<String>(EXTRA_QUESTION_ID)
+    private val questionIds = savedStateHandle.get<Array<String>>(EXTRA_QUESTION_IDS)?.toList()
 
     private val _uiState = MutableStateFlow(QuizUiState())
     val uiState: StateFlow<QuizUiState> = _uiState.asStateFlow()
@@ -43,7 +44,11 @@ class QuizViewModel(
         viewModelScope.launch {
             val scope = QuizScope(licenseClass = settings.licenseClass() ?: "B")
             language = settings.questionLanguage() ?: Language.English
-            questions = sessionUseCase.questionsFor(scope)
+            val available = sessionUseCase.questionsFor(scope)
+            questions = questionIds?.let { ids ->
+                val byId = available.associateBy { it.id }
+                ids.mapNotNull(byId::get).ifEmpty { available }
+            } ?: available
             index = questionId?.let { id -> questions.indexOfFirst { it.id == id } }
                 ?.takeIf { it >= 0 }
                 ?: 0

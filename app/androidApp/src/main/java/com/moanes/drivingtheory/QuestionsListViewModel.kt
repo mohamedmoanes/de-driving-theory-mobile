@@ -108,8 +108,6 @@ class QuestionsListViewModel(
         publish()
     }
 
-    fun shuffledQuestionId(): String? = _uiState.value.items.randomOrNull()?.id
-
     private fun publish() {
         val state = _uiState.value
         val query = state.search.trim()

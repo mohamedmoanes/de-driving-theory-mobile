@@ -57,12 +57,12 @@ class QuestionsListActivity : AppCompatActivity() {
                     onFilter = viewModel::setFilter,
                     onPointsFilter = viewModel::setPointsFilter,
                     onSort = viewModel::setSort,
-                    onOpenQuestion = { questionId ->
-                        startActivity(QuizActivity.newIntent(this, questionId))
+                    onOpenQuestion = { questionId, ids ->
+                        startActivity(QuizActivity.newIntent(this, questionId, ids))
                     },
-                    onShuffle = {
-                        viewModel.shuffledQuestionId()?.let { questionId ->
-                            startActivity(QuizActivity.newIntent(this, questionId))
+                    onShuffle = { ids ->
+                        ids.randomOrNull()?.let { questionId ->
+                            startActivity(QuizActivity.newIntent(this, questionId, ids))
                         }
                     },
                 )
@@ -98,9 +98,10 @@ private fun QuestionsListScreen(
     onFilter: (QuestionsListFilter) -> Unit,
     onPointsFilter: (Int?) -> Unit,
     onSort: (QuestionsListSort) -> Unit,
-    onOpenQuestion: (String) -> Unit,
-    onShuffle: () -> Unit,
+    onOpenQuestion: (String, List<String>) -> Unit,
+    onShuffle: (List<String>) -> Unit,
 ) {
+    val questionIds = uiState.items.map { it.id }
     Scaffold(
         topBar = {
             AppTopBar(stringResource(R.string.questions_list_title), onBack)
@@ -212,12 +213,12 @@ private fun QuestionsListScreen(
                     verticalArrangement = Arrangement.spacedBy(Dimen.spaceS),
                 ) {
                     items(uiState.items) { row ->
-                        QuestionCard(row, onOpenQuestion)
+                        QuestionCard(row) { onOpenQuestion(row.id, questionIds) }
                     }
                 }
 
                 ExtendedFloatingActionButton(
-                    onClick = onShuffle,
+                    onClick = { onShuffle(questionIds) },
                     modifier = Modifier.align(Alignment.CenterHorizontally),
                     icon = { Icon(Icons.Default.Refresh, contentDescription = null) },
                     text = { Text(stringResource(R.string.questions_shuffle)) },
