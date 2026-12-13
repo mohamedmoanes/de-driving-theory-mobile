@@ -105,6 +105,13 @@
     <string name="questions_filter_weak">Falsch / Schwach (%1$d)</string>
     <string name="questions_filter_unseen">Unbeantwortet (%1$d)</string>
     <string name="questions_filter_mastered">Beherrscht (%1$d)</string>
+    <string name="questions_filters_title">Filter &amp; Sortierung</string>
+    <string name="questions_filters_expand">Filter und Sortierung anzeigen</string>
+    <string name="questions_filters_collapse">Filter und Sortierung ausblenden</string>
+    <string name="questions_media_filter_label">Fragentyp</string>
+    <string name="questions_media_filter_all">Alle Typen</string>
+    <string name="questions_media_filter_image">Mit Bild (%1$d)</string>
+    <string name="questions_media_filter_video">Mit Video (%1$d)</string>
     <string name="questions_count">%1$d Einträge</string>
     <string name="questions_shuffle">Zufallsübung</string>
     <string name="questions_card_meta">#%1$s • %2$s</string>

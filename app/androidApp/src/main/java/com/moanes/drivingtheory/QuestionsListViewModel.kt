@@ -74,6 +74,8 @@ class QuestionsListViewModel(
                     chapterName = chapterNames[question.chapterId].orEmpty(),
                     points = question.points,
                     status = status,
+                    hasImage = question.imageUrls.isNotEmpty(),
+                    hasVideo = question.videoUrls.isNotEmpty(),
                 )
             }
             _uiState.value = QuestionsListUiState(
@@ -82,6 +84,8 @@ class QuestionsListViewModel(
                 needsRetryCount = allItems.count { it.status == QuestionListStatus.NeedsRetry },
                 unseenCount = allItems.count { it.status == QuestionListStatus.Unseen },
                 masteredCount = allItems.count { it.status == QuestionListStatus.Mastered },
+                imageCount = allItems.count { it.hasImage },
+                videoCount = allItems.count { it.hasVideo },
                 isLoading = false,
             )
             publish()
@@ -95,6 +99,11 @@ class QuestionsListViewModel(
 
     fun setFilter(filter: QuestionsListFilter) {
         _uiState.update { it.copy(filter = filter) }
+        publish()
+    }
+
+    fun setMediaFilter(filter: QuestionsListMediaFilter) {
+        _uiState.update { it.copy(mediaFilter = filter) }
         publish()
     }
 
@@ -118,11 +127,16 @@ class QuestionsListViewModel(
                 QuestionsListFilter.Unseen -> row.status == QuestionListStatus.Unseen
                 QuestionsListFilter.Mastered -> row.status == QuestionListStatus.Mastered
             }
+            val matchesMedia = when (state.mediaFilter) {
+                QuestionsListMediaFilter.All -> true
+                QuestionsListMediaFilter.Image -> row.hasImage
+                QuestionsListMediaFilter.Video -> row.hasVideo
+            }
             val matchesPoints = state.pointsFilter == null || row.points == state.pointsFilter
             val matchesQuery = query.isEmpty() ||
                 row.title.contains(query, ignoreCase = true) ||
                 row.id.contains(query, ignoreCase = true)
-            matchesFilter && matchesPoints && matchesQuery
+            matchesFilter && matchesMedia && matchesPoints && matchesQuery
         }
         val sorted = when (state.sort) {
             QuestionsListSort.Default -> items

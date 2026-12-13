@@ -105,6 +105,13 @@
     <string name="questions_filter_weak">غير صحيح / ضعيف (%1$d)</string>
     <string name="questions_filter_unseen">لم تُجب (%1$d)</string>
     <string name="questions_filter_mastered">متقن (%1$d)</string>
+    <string name="questions_filters_title">الفلاتر والترتيب</string>
+    <string name="questions_filters_expand">إظهار الفلاتر والترتيب</string>
+    <string name="questions_filters_collapse">إخفاء الفلاتر والترتيب</string>
+    <string name="questions_media_filter_label">نوع السؤال</string>
+    <string name="questions_media_filter_all">أي نوع</string>
+    <string name="questions_media_filter_image">مع صورة (%1$d)</string>
+    <string name="questions_media_filter_video">مع فيديو (%1$d)</string>
     <string name="questions_count">%1$d عنصر</string>
     <string name="questions_shuffle">تدريب عشوائي</string>
     <string name="questions_card_meta">#%1$s • %2$s</string>

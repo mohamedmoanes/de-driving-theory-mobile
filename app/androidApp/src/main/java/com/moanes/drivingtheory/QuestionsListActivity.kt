@@ -15,10 +15,13 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
@@ -26,6 +29,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -55,6 +61,7 @@ class QuestionsListActivity : AppCompatActivity() {
                     onBack = { finish() },
                     onSearch = viewModel::setSearch,
                     onFilter = viewModel::setFilter,
+                    onMediaFilter = viewModel::setMediaFilter,
                     onPointsFilter = viewModel::setPointsFilter,
                     onSort = viewModel::setSort,
                     onOpenQuestion = { questionId, ids ->
@@ -96,12 +103,14 @@ private fun QuestionsListScreen(
     onBack: () -> Unit,
     onSearch: (String) -> Unit,
     onFilter: (QuestionsListFilter) -> Unit,
+    onMediaFilter: (QuestionsListMediaFilter) -> Unit,
     onPointsFilter: (Int?) -> Unit,
     onSort: (QuestionsListSort) -> Unit,
     onOpenQuestion: (String, List<String>) -> Unit,
     onShuffle: (List<String>) -> Unit,
 ) {
     val questionIds = uiState.items.map { it.id }
+    var filtersExpanded by rememberSaveable { mutableStateOf(false) }
     Scaffold(
         topBar = {
             AppTopBar(stringResource(R.string.questions_list_title), onBack)
@@ -123,84 +132,133 @@ private fun QuestionsListScreen(
                     ),
                 )
 
-                FilterChipRow(
-                    options = persistentListOf(
-                        FilterOption(
-                            QuestionsListFilter.All,
-                            stringResource(R.string.questions_filter_all, uiState.allCount),
-                        ),
-                        FilterOption(
-                            QuestionsListFilter.NeedsRetry,
-                            stringResource(R.string.questions_filter_weak, uiState.needsRetryCount),
-                        ),
-                        FilterOption(
-                            QuestionsListFilter.Unseen,
-                            stringResource(R.string.questions_filter_unseen, uiState.unseenCount),
-                        ),
-                        FilterOption(
-                            QuestionsListFilter.Mastered,
-                            stringResource(R.string.questions_filter_mastered, uiState.masteredCount),
-                        ),
-                    ),
-                    selected = uiState.filter,
-                    onSelect = onFilter,
-                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                ) {
+                    Text(
+                        stringResource(R.string.questions_filters_title),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    IconButton(onClick = { filtersExpanded = !filtersExpanded }) {
+                        Icon(
+                            if (filtersExpanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
+                            contentDescription = stringResource(
+                                if (filtersExpanded) R.string.questions_filters_collapse
+                                else R.string.questions_filters_expand,
+                            ),
+                        )
+                    }
+                }
 
-                Text(
-                    stringResource(R.string.questions_points_filter_label),
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                FilterChipRow(
-                    options = persistentListOf(
-                        FilterOption<Int?>(
-                            null,
-                            stringResource(R.string.questions_points_filter_all),
-                        ),
-                        FilterOption(
-                            2,
-                            stringResource(R.string.questions_points_filter_value, 2),
-                        ),
-                        FilterOption(
-                            3,
-                            stringResource(R.string.questions_points_filter_value, 3),
-                        ),
-                        FilterOption(
-                            4,
-                            stringResource(R.string.questions_points_filter_value, 4),
-                        ),
-                        FilterOption(
-                            5,
-                            stringResource(R.string.questions_points_filter_value, 5),
-                        ),
-                    ),
-                    selected = uiState.pointsFilter,
-                    onSelect = onPointsFilter,
-                )
+                if (filtersExpanded) {
+                    Column(verticalArrangement = Arrangement.spacedBy(Dimen.spaceM)) {
+                        FilterChipRow(
+                            options = persistentListOf(
+                                FilterOption(
+                                    QuestionsListFilter.All,
+                                    stringResource(R.string.questions_filter_all, uiState.allCount),
+                                ),
+                                FilterOption(
+                                    QuestionsListFilter.NeedsRetry,
+                                    stringResource(R.string.questions_filter_weak, uiState.needsRetryCount),
+                                ),
+                                FilterOption(
+                                    QuestionsListFilter.Unseen,
+                                    stringResource(R.string.questions_filter_unseen, uiState.unseenCount),
+                                ),
+                                FilterOption(
+                                    QuestionsListFilter.Mastered,
+                                    stringResource(R.string.questions_filter_mastered, uiState.masteredCount),
+                                ),
+                            ),
+                            selected = uiState.filter,
+                            onSelect = onFilter,
+                        )
 
-                Text(
-                    stringResource(R.string.questions_sort_label),
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                FilterChipRow(
-                    options = persistentListOf(
-                        FilterOption(
-                            QuestionsListSort.Default,
-                            stringResource(R.string.questions_sort_default),
-                        ),
-                        FilterOption(
-                            QuestionsListSort.PointsAscending,
-                            stringResource(R.string.questions_sort_points_asc),
-                        ),
-                        FilterOption(
-                            QuestionsListSort.PointsDescending,
-                            stringResource(R.string.questions_sort_points_desc),
-                        ),
-                    ),
-                    selected = uiState.sort,
-                    onSelect = onSort,
-                )
+                        Text(
+                            stringResource(R.string.questions_media_filter_label),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                        FilterChipRow(
+                            options = persistentListOf(
+                                FilterOption(
+                                    QuestionsListMediaFilter.All,
+                                    stringResource(R.string.questions_media_filter_all),
+                                ),
+                                FilterOption(
+                                    QuestionsListMediaFilter.Image,
+                                    stringResource(R.string.questions_media_filter_image, uiState.imageCount),
+                                ),
+                                FilterOption(
+                                    QuestionsListMediaFilter.Video,
+                                    stringResource(R.string.questions_media_filter_video, uiState.videoCount),
+                                ),
+                            ),
+                            selected = uiState.mediaFilter,
+                            onSelect = onMediaFilter,
+                        )
+
+                        Text(
+                            stringResource(R.string.questions_points_filter_label),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                        FilterChipRow(
+                            options = persistentListOf(
+                                FilterOption<Int?>(
+                                    null,
+                                    stringResource(R.string.questions_points_filter_all),
+                                ),
+                                FilterOption(
+                                    2,
+                                    stringResource(R.string.questions_points_filter_value, 2),
+                                ),
+                                FilterOption(
+                                    3,
+                                    stringResource(R.string.questions_points_filter_value, 3),
+                                ),
+                                FilterOption(
+                                    4,
+                                    stringResource(R.string.questions_points_filter_value, 4),
+                                ),
+                                FilterOption(
+                                    5,
+                                    stringResource(R.string.questions_points_filter_value, 5),
+                                ),
+                            ),
+                            selected = uiState.pointsFilter,
+                            onSelect = onPointsFilter,
+                        )
+
+                        Text(
+                            stringResource(R.string.questions_sort_label),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                        FilterChipRow(
+                            options = persistentListOf(
+                                FilterOption(
+                                    QuestionsListSort.Default,
+                                    stringResource(R.string.questions_sort_default),
+                                ),
+                                FilterOption(
+                                    QuestionsListSort.PointsAscending,
+                                    stringResource(R.string.questions_sort_points_asc),
+                                ),
+                                FilterOption(
+                                    QuestionsListSort.PointsDescending,
+                                    stringResource(R.string.questions_sort_points_desc),
+                                ),
+                            ),
+                            selected = uiState.sort,
+                            onSelect = onSort,
+                        )
+                    }
+                }
 
                 Text(
                     stringResource(R.string.questions_count, uiState.items.size),

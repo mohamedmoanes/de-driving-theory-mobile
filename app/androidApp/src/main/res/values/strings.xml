@@ -105,6 +105,13 @@
     <string name="questions_filter_weak">Incorrect / Weak (%1$d)</string>
     <string name="questions_filter_unseen">Unanswered (%1$d)</string>
     <string name="questions_filter_mastered">Mastered (%1$d)</string>
+    <string name="questions_filters_title">Filters &amp; sort</string>
+    <string name="questions_filters_expand">Show filters and sort</string>
+    <string name="questions_filters_collapse">Hide filters and sort</string>
+    <string name="questions_media_filter_label">Question type</string>
+    <string name="questions_media_filter_all">Any type</string>
+    <string name="questions_media_filter_image">With image (%1$d)</string>
+    <string name="questions_media_filter_video">With video (%1$d)</string>
     <string name="questions_count">%1$d items</string>
     <string name="questions_shuffle">Shuffle Practice</string>
     <string name="questions_card_meta">#%1$s • %2$s</string>

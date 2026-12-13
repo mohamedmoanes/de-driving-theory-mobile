@@ -17,6 +17,12 @@ enum class QuestionsListFilter {
     Mastered,
 }
 
+enum class QuestionsListMediaFilter {
+    All,
+    Image,
+    Video,
+}
+
 enum class QuestionsListSort {
     Default,
     PointsAscending,
@@ -29,6 +35,8 @@ data class QuestionRow(
     val chapterName: String,
     val points: Int,
     val status: QuestionListStatus,
+    val hasImage: Boolean,
+    val hasVideo: Boolean,
 )
 
 data class QuestionsListUiState(
@@ -37,8 +45,11 @@ data class QuestionsListUiState(
     val needsRetryCount: Int = 0,
     val unseenCount: Int = 0,
     val masteredCount: Int = 0,
+    val imageCount: Int = 0,
+    val videoCount: Int = 0,
     val search: String = "",
     val filter: QuestionsListFilter = QuestionsListFilter.All,
+    val mediaFilter: QuestionsListMediaFilter = QuestionsListMediaFilter.All,
     val pointsFilter: Int? = null,
     val sort: QuestionsListSort = QuestionsListSort.Default,
     val isLoading: Boolean = true,
