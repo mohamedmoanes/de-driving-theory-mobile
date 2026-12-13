@@ -118,9 +118,6 @@
     <string name="questions_action_review">راجع</string>
     <string name="quiz_image_open">فتح الصورة</string>
     <string name="quiz_close">إغلاق</string>
-    <string name="quiz_video_watch">شاهد الفيديو (متبقٍ %1$d مشاهدة)</string>
-    <string name="quiz_video_limit">تم بلوغ حد الفيديو — سيتم عرض الصورة بدلاً منه</string>
-    <string name="quiz_video_no_image">لا توجد صورة متاحة لهذا السؤال</string>
     <string name="browse_screen_title">الموضوعات والمنهج</string>
     <string name="browse_theory_curriculum">منهج النظريات</string>
     <string name="browse_license_class">فئة الرخصة %1$s</string>
@@ -241,4 +238,8 @@
     <string name="stats_review">مراجعة</string>
     <string name="home_module_stats">إحصائيات التعلم</string>
     <string name="home_module_stats_subtitle">تابع تقدمك</string>
+    <string name="quiz_video_watch_now">شاهد الفيديو</string>
+    <string name="quiz_video_unlock_hint">افتح الفيديو لفتح خيارات الإجابة.</string>
+    <string name="quiz_video_unlocked">تمت مشاهدة الفيديو — الإجابات متاحة</string>
+    <string name="quiz_video_replay">إعادة تشغيل الفيديو</string>
 </resources>

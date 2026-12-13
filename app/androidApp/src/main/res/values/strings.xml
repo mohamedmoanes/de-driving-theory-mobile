@@ -118,9 +118,6 @@
     <string name="questions_action_review">Review</string>
     <string name="quiz_image_open">Open image</string>
     <string name="quiz_close">Close</string>
-    <string name="quiz_video_watch">Watch video (%1$d views left)</string>
-    <string name="quiz_video_limit">Video limit reached — showing image instead</string>
-    <string name="quiz_video_no_image">No image available for this question</string>
     <string name="browse_screen_title">Themes &amp; Curriculum</string>
     <string name="browse_theory_curriculum">THEORY CURRICULUM</string>
     <string name="browse_license_class">License Class %1$s</string>
@@ -241,4 +238,8 @@
     <string name="stats_review">Review</string>
     <string name="home_module_stats">Learning Stats</string>
     <string name="home_module_stats_subtitle">Track your progress</string>
+    <string name="quiz_video_watch_now">Watch video</string>
+    <string name="quiz_video_unlock_hint">Open the video to unlock the answer options.</string>
+    <string name="quiz_video_unlocked">Video watched — answers unlocked</string>
+    <string name="quiz_video_replay">Replay video</string>
 </resources>

@@ -33,5 +33,6 @@ data class QuizUiState(
     val answerState: QuizAnswerState = QuizAnswerState.Idle,
     val lastAnswerState: AnswerState? = null,
     val videoViews: ImmutableMap<String, Int> = persistentMapOf(),
+    val videoOpenedKeys: ImmutableSet<String> = persistentSetOf(),
     val isLoading: Boolean = true,
 )

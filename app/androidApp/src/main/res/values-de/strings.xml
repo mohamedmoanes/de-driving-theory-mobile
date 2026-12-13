@@ -118,9 +118,6 @@
     <string name="questions_action_review">Ansehen</string>
     <string name="quiz_image_open">Bild öffnen</string>
     <string name="quiz_close">Schließen</string>
-    <string name="quiz_video_watch">Video ansehen (%1$d Aufrufe übrig)</string>
-    <string name="quiz_video_limit">Videolimit erreicht – stattdessen wird das Bild angezeigt</string>
-    <string name="quiz_video_no_image">Für diese Frage ist kein Bild verfügbar</string>
     <string name="browse_screen_title">Themen &amp; Lehrplan</string>
     <string name="browse_theory_curriculum">THEORETISCHER LEHRPLAN</string>
     <string name="browse_license_class">Führerscheinklasse %1$s</string>
@@ -241,4 +238,8 @@
     <string name="stats_review">Wiederholen</string>
     <string name="home_module_stats">Lernstatistik</string>
     <string name="home_module_stats_subtitle">Verfolge deinen Fortschritt</string>
+    <string name="quiz_video_watch_now">Video ansehen</string>
+    <string name="quiz_video_unlock_hint">Öffne das Video, um die Antwortmöglichkeiten freizuschalten.</string>
+    <string name="quiz_video_unlocked">Video gesehen — Antworten freigeschaltet</string>
+    <string name="quiz_video_replay">Video wiederholen</string>
 </resources>

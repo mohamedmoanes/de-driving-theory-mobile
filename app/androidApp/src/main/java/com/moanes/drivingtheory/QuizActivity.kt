@@ -21,7 +21,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Replay
 import androidx.compose.material3.Button
+import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -35,16 +38,16 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.viewinterop.AndroidView
 import androidx.media3.common.MediaItem
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
-import androidx.media3.ui.PlayerView
+import androidx.media3.ui.compose.material3.Player
 import coil.compose.AsyncImage
 import com.drivingtheory.model.AnswerType
 import com.moanes.drivingtheory.ui.components.AppTopBar
@@ -59,8 +62,6 @@ import org.koin.androidx.compose.koinViewModel
 const val EXTRA_THEME_ID = "theme_id"
 const val EXTRA_CHAPTER_ID = "chapter_id"
 const val EXTRA_QUESTION_ID = "question_id"
-
-private const val MAX_VIDEO_VIEWS = 5
 
 class QuizActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -112,10 +113,16 @@ private fun QuizScreen(
                     QuestionContent(
                         uiState = uiState,
                         onImageClick = { fullImage = it },
-                        onVideoClick = { fullVideo = it },
+                        onVideoClick = { url ->
+                            uiState.question?.id?.let(viewModel::openVideo)
+                            fullVideo = url
+                        },
                     )
-                    AnswerSection(uiState, viewModel)
-                    FeedbackSection(uiState, viewModel)
+                    val videoOpened = uiState.question?.id?.let { it in uiState.videoOpenedKeys } ?: true
+                    if (uiState.question?.videoUrls?.firstOrNull() == null || videoOpened) {
+                        AnswerSection(uiState, viewModel)
+                        FeedbackSection(uiState, viewModel)
+                    }
                 }
             }
         }
@@ -165,33 +172,29 @@ private fun QuestionContent(
         }
 
         question.videoUrls.firstOrNull()?.let { url ->
-            val views = uiState.videoViews[url].orZero()
-            if (views < MAX_VIDEO_VIEWS) {
+            val opened = question.id in uiState.videoOpenedKeys
+            if (opened) {
+                Text(
+                    stringResource(R.string.quiz_video_unlocked),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            } else {
                 Button(
                     onClick = { onVideoClick(url) },
                     modifier = Modifier.fillMaxWidth(),
                 ) {
-                    Text(stringResource(R.string.quiz_video_watch, MAX_VIDEO_VIEWS - views))
+                    Text(stringResource(R.string.quiz_video_watch_now))
                 }
-            } else {
                 Text(
-                    stringResource(R.string.quiz_video_limit),
+                    stringResource(R.string.quiz_video_unlock_hint),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
-                if (question.imageUrls.isEmpty()) {
-                    Text(
-                        stringResource(R.string.quiz_video_no_image),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
             }
         }
     }
 }
-
-private fun Int?.orZero(): Int = this ?: 0
 
 private tailrec fun Context.findActivity(): Activity? = when (this) {
     is Activity -> this
@@ -201,12 +204,16 @@ private tailrec fun Context.findActivity(): Activity? = when (this) {
 
 @Composable
 private fun ImagePreview(url: String, onClick: () -> Unit) {
-    Box(modifier = Modifier.fillMaxWidth().clickable(onClick = onClick)) {
+    Box(modifier = Modifier
+        .fillMaxWidth()
+        .clickable(onClick = onClick)) {
         AsyncImage(
             model = url,
             contentDescription = stringResource(R.string.quiz_image_open),
             contentScale = ContentScale.Crop,
-            modifier = Modifier.fillMaxWidth().height(180.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(180.dp),
         )
     }
 }
@@ -221,7 +228,9 @@ private fun FullScreenImage(url: String, onDismiss: () -> Unit) {
             model = url,
             contentDescription = null,
             contentScale = ContentScale.Fit,
-            modifier = Modifier.fillMaxSize().clickable(onClick = onDismiss),
+            modifier = Modifier
+                .fillMaxSize()
+                .clickable(onClick = onDismiss),
         )
     }
 }
@@ -231,13 +240,14 @@ private fun FullScreenVideo(url: String, onClose: () -> Unit, onWatched: () -> U
     val context = LocalContext.current
     val activity = context.findActivity()
     val originalOrientation = rememberSaveable { mutableStateOf<Int?>(null) }
+    var invalidView by remember(url) { mutableStateOf(false) }
+    var videoEnded by remember(url) { mutableStateOf(false) }
+    val counted = remember(url) { mutableStateOf(false) }
     val player = remember(url) {
         ExoPlayer.Builder(context).build().apply {
             setMediaItem(MediaItem.fromUri(url))
             playWhenReady = true
             addListener(object : Player.Listener {
-                var invalidView = false
-
                 override fun onIsPlayingChanged(isPlaying: Boolean) {
                     if (!isPlaying && playbackState != Player.STATE_ENDED && currentPosition > 0) {
                         invalidView = true
@@ -255,7 +265,9 @@ private fun FullScreenVideo(url: String, onClose: () -> Unit, onWatched: () -> U
                 }
 
                 override fun onPlaybackStateChanged(playbackState: Int) {
-                    if (playbackState == Player.STATE_ENDED && !invalidView) {
+                    videoEnded = playbackState == Player.STATE_ENDED
+                    if (playbackState == Player.STATE_ENDED && !invalidView && !counted.value) {
+                        counted.value = true
                         onWatched()
                     }
                 }
@@ -280,15 +292,27 @@ private fun FullScreenVideo(url: String, onClose: () -> Unit, onWatched: () -> U
         closeLabel = stringResource(R.string.quiz_close),
         onDismiss = onClose,
     ) {
-        AndroidView(
-            factory = { viewContext ->
-                PlayerView(viewContext).apply {
-                    this.player = player
-                    useController = false
+        Box(modifier = Modifier.fillMaxSize()) {
+            Player(
+                player = player,
+                modifier = Modifier.fillMaxSize(),
+            )
+            if (videoEnded) {
+                Button(
+                    onClick = {
+                        invalidView = false
+                        player.seekTo(0)
+                        player.playWhenReady = true
+                    },
+                    modifier = Modifier
+                        .align(Alignment.BottomCenter)
+                        .padding(Dimen.screenPaddingCompact),
+                ) {
+                    Icon(Icons.Default.Replay, contentDescription = null)
+                    Text(stringResource(R.string.quiz_video_replay))
                 }
-            },
-            modifier = Modifier.fillMaxSize(),
-        )
+            }
+        }
     }
 }
 
@@ -322,6 +346,7 @@ private fun OptionAnswers(uiState: QuizUiState, viewModel: QuizViewModel) {
         val state = when {
             uiState.answerState == QuizAnswerState.Idle ->
                 if (isSelected) ChoiceButtonState.Selected else ChoiceButtonState.Idle
+
             isCorrect && isSelected -> ChoiceButtonState.Correct
             isCorrect -> ChoiceButtonState.MissedCorrect
             isSelected -> ChoiceButtonState.Incorrect
@@ -341,7 +366,9 @@ private fun FeedbackSection(uiState: QuizUiState, viewModel: QuizViewModel) {
     if (uiState.answerState == QuizAnswerState.Idle) {
         Button(
             onClick = viewModel::checkAnswer,
-            modifier = Modifier.fillMaxWidth().heightIn(min = Dimen.buttonMinHeight),
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(min = Dimen.buttonMinHeight),
         ) {
             Text(stringResource(R.string.quiz_check))
         }
@@ -360,7 +387,9 @@ private fun FeedbackSection(uiState: QuizUiState, viewModel: QuizViewModel) {
     )
     Button(
         onClick = viewModel::nextQuestion,
-        modifier = Modifier.fillMaxWidth().heightIn(min = Dimen.buttonMinHeight),
+        modifier = Modifier
+            .fillMaxWidth()
+            .heightIn(min = Dimen.buttonMinHeight),
     ) {
         Text(stringResource(R.string.quiz_next))
     }

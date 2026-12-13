@@ -37,6 +37,7 @@ class QuizViewModel(
     private var index = 0
     private var language: Language = Language.English
     private val videoViews = mutableMapOf<String, Int>()
+    private val openedVideoQuestions = mutableSetOf<String>()
 
     init {
         viewModelScope.launch {
@@ -99,6 +100,13 @@ class QuizViewModel(
         }
     }
 
+    fun openVideo(questionId: String) {
+        openedVideoQuestions.add(questionId)
+        _uiState.update {
+            it.copy(videoOpenedKeys = openedVideoQuestions.toImmutableSet())
+        }
+    }
+
     fun recordVideoView(url: String) {
         videoViews[url] = videoViews.getOrDefault(url, 0) + 1
         _uiState.update { it.copy(videoViews = videoViews.toImmutableMap()) }
@@ -120,6 +128,7 @@ class QuizViewModel(
             answerKeys = question.answerKeys.toImmutableList(),
             explanation = resolver.resolve(question.explanationKey, language),
             videoViews = videoViews.toImmutableMap(),
+            videoOpenedKeys = openedVideoQuestions.toImmutableSet(),
             isLoading = false,
         )
     }
